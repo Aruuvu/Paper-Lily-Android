@@ -1,0 +1,1 @@
+package com.godot.game; import android.app.*; import android.os.*; public class GodotApp extends Activity{public void onCreate(Bundle b){super.onCreate(b);}}

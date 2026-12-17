@@ -1,0 +1,150 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Battle"
+msgstr "Pertarungan"
+
+msgid "Move around to avoid the spikes!"
+msgstr "Bergeraklah untuk menghindari duri-durinya!"
+
+msgid "Minigame: Box Puzzle"
+msgstr "Minigame: Puzzle Kotak"
+
+msgid "Push the desks into the green zones to complete the puzzle"
+msgstr "Dorong meja-meja ke zona hijau untuk menyelesaikan puzzle"
+
+msgid "Documents"
+msgstr "Dokumen"
+
+msgid "Your papers and notes are stored in the notebook in your inventory."
+msgstr "Kertas dan catatanmu disimpan di buku catatan di inventarismu."
+
+msgid "Hiding"
+msgstr "Bersembunyi"
+
+msgid "Hide in the bushes with {0} to avoid being caught."
+msgstr "Bersembunyilah di semak-semak dengan {0} untuk menghindari tertangkap."
+
+msgctxt "tutorials.name.interaction"
+msgid "Interacting"
+msgstr "Berinteraksi"
+
+msgctxt "tutorials.text.interaction"
+msgid "Press {0} to interact with the environment"
+msgstr "Tekan {0} untuk berinteraksi dengan lingkungan"
+
+msgctxt "tutorials.name.interaction_lacie"
+msgid "Interacting"
+msgstr "Berinteraksi"
+
+msgctxt "tutorials.text.interaction_lacie"
+msgid "Press {0} to interact with the environment"
+msgstr "Tekan {0} untuk berinteraksi dengan lingkungan"
+
+msgctxt "tutorials.name.itemuse"
+msgid "Using Items"
+msgstr "Menggunakan Benda"
+
+msgid "To use an item, stand close and select the item from the menu ({0})"
+msgstr "Untuk menggunakan benda, berdirilah di dekatnya dan pilih benda itu dari menu ({0})"
+
+msgctxt "tutorials.name.itemuse_lacie"
+msgid "Using Items"
+msgstr "Menggunakan Benda"
+
+msgid "To use an item, stand close and select the item from the menu"
+msgstr "Untuk menggunakan benda, berdirilah di dekatnya dan pilih benda itu dari menu"
+
+msgctxt "tutorials.name.menu"
+msgid "Opening the Menu"
+msgstr "Membuka Menu"
+
+msgctxt "tutorials.text.menu"
+msgid "Press {0} to open the menu and see your items"
+msgstr "Tekan {0} untuk membuka menu dan melihat benda-bendamu"
+
+msgctxt "tutorials.name.menu_lacie"
+msgid "Opening the Menu"
+msgstr "Membuka Menu"
+
+msgctxt "tutorials.text.menu_lacie"
+msgid "Press {0} to open the menu and see your items"
+msgstr "Tekan {0} untuk membuka menu dan melihat benda-bendamu"
+
+msgctxt "tutorials.name.movement"
+msgid "Moving"
+msgstr "Bergerak"
+
+msgctxt "tutorials.text.movement"
+msgid "Use {0}{1}{2}{3} to move"
+msgstr "Gunakan {0}{1}{2}{3} untuk bergerak"
+
+msgctxt "tutorials.name.movement_lacie"
+msgid "Moving"
+msgstr "Bergerak"
+
+msgctxt "tutorials.text.movement_lacie"
+msgid "Use {0}{1}{2}{3} to move"
+msgstr "Gunakan {0}{1}{2}{3} untuk bergerak"
+
+msgid "Picking Up Items"
+msgstr "Mengambil Benda"
+
+msgid "Press {0} to pick up items"
+msgstr "Tekan {0} untuk mengambil benda"
+
+msgctxt "tutorials.name.running"
+msgid "Running"
+msgstr "Berlari"
+
+msgctxt "tutorials.text.running"
+msgid "While moving, hold {0} to run"
+msgstr "Saat bergerak, tahan {0} untuk berlari"
+
+msgctxt "tutorials.name.running_lacie"
+msgid "Running"
+msgstr "Berlari"
+
+msgctxt "tutorials.text.running_lacie"
+msgid "While moving, hold {0} to run"
+msgstr "Saat bergerak, tahan {0} untuk berlari"
+
+msgctxt "tutorials.name.save"
+msgid "Saving the Game"
+msgstr "Menyimpan Game"
+
+msgctxt "tutorials.text.save"
+msgid "Crows can save your game. Save often, since the future is uncertain"
+msgstr "Gagak bisa menyimpan gamemu. Sering-seringlah menyimpan, karena masa depan tidak pasti"
+
+msgctxt "tutorials.name.save_lacie"
+msgid "Saving the Game"
+msgstr "Menyimpan Game"
+
+msgctxt "tutorials.text.save_lacie"
+msgid "Crows can save your game. Save often, since the future is uncertain"
+msgstr "Gagak bisa menyimpan gamemu. Sering-seringlah menyimpan, karena masa depan tidak pasti"
+
+msgid "Sneaking"
+msgstr "Mengendap-endap"
+
+msgid "Running will make you easier to spot. Hold {0} to sneak past enemies"
+msgstr "Berlari akan membuatmu lebih mudah terlihat. Tahan {0} untuk mengendap melewati musuh"
+
+msgid "Climbing Stairs"
+msgstr "Naik Tangga"
+
+msgid "Hold {0} while moving to climb up the stairs"
+msgstr "Tahan {0} saat bergerak untuk menaiki tangga"
+
+msgid "Timed Event"
+msgstr "Acara Berbatas Waktu"
+
+msgid "Get to the bus before the time runs out!"
+msgstr "Sampailah ke bus sebelum waktunya habis!"
+
+msgid "Minigame: Timing Bar"
+msgstr "Minigame: Bilah Waktu"
+
+msgid "Press {0} when the indicator matches the green zone"
+msgstr "Tekan {0} saat indikatornya cocok dengan zona hijau"

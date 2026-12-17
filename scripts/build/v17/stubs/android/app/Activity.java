@@ -1,0 +1,1 @@
+package android.app; import android.content.*; import android.os.*; import android.view.*; public class Activity extends Context{public void onCreate(Bundle b){} public Window getWindow(){return null;} public boolean dispatchKeyEvent(KeyEvent e){return false;}}

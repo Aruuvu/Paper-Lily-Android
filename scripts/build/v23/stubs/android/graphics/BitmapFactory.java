@@ -1,0 +1,1 @@
+package android.graphics; import java.io.*; public class BitmapFactory{public static Bitmap decodeStream(InputStream i){return null;}}

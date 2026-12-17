@@ -1,0 +1,172 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_barrel.dlg.narrator"
+msgid "A storage compartment filled with various types of food."
+msgstr "Kompartemen penyimpanan yang penuh berbagai jenis makanan."
+
+msgid "There's a key in there as well."
+msgstr "Ada kunci juga di sana."
+
+msgctxt "events.Ch1_MK_Kitchen.misc_barrel_2.dlg.narrator"
+msgid "A storage compartment filled with various types of food."
+msgstr "Kompartemen penyimpanan yang penuh berbagai jenis makanan."
+
+msgid "A large cauldron."
+msgstr "Kuali besar."
+
+msgid "Is this where she cooks children?"
+msgstr "Di sinikah dia memasak anak-anak?"
+
+msgid "It wouldn't surprise me, after the day I've had."
+msgstr "Nggak akan mengejutkanku, setelah hari yang kualami."
+
+msgid "It looks like some sort of stew."
+msgstr "Kelihatannya seperti semacam rebusan."
+
+msgid "It's cold and it doesn't seem to have been looked after in a long time."
+msgstr "Sudah dingin dan kelihatannya sudah lama nggak diurus."
+
+msgid "There's a black thing sticking out from the stew."
+msgstr "Ada benda hitam yang mencuat dari rebusan itu."
+
+msgid "Take it with you?"
+msgstr "Bawa bersamamu?"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_cauldron_ladder.choice.Take it with you?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_cauldron_ladder.choice.Take it with you?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "...It seems to be part of something bigger."
+msgstr "...Kelihatannya ini bagian dari sesuatu yang lebih besar."
+
+msgid "You can't take all of it."
+msgstr "Kamu nggak bisa membawa semuanya."
+
+msgid "There's nothing else of interest."
+msgstr "Nggak ada lagi yang menarik."
+
+msgid "Stir it up?"
+msgstr "Aduk?"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_cauldron_ladder.choice.Stir it up?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_cauldron_ladder.choice.Stir it up?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A kitchen counter."
+msgstr "Meja dapur."
+
+msgid "A cutting board."
+msgstr "Talenan."
+
+msgid "Nothing on the shelves above looks useful."
+msgstr "Nggak ada di rak-rak di atas yang kelihatan berguna."
+
+msgid "A cookie jar."
+msgstr "Toples kue."
+
+msgid "There's something inside that doesn't belong."
+msgstr "Ada sesuatu di dalamnya yang nggak seharusnya di sana."
+
+msgid "Take it?"
+msgstr "Ambil?"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf2.choice.Take it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf2.choice.Take it?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf2.dlg.lacie"
+msgid "Maybe I could feed this to the plant..."
+msgstr "Mungkin aku bisa memberi ini ke tanaman itu..."
+
+msgid "Bring the cookies to the plant?"
+msgstr "Bawa kue-kue itu ke tanaman?"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf2.choice.Bring the cookies to the plant?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf2.choice.Bring the cookies to the plant?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "The plant rejects the cookies..."
+msgstr "Tanaman itu menolak kue-kue itu..."
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf2_sai_react.dlg.sai"
+msgid "Whoa neat! Can I have one?"
+msgstr "Wah, keren! Boleh aku minta satu?"
+
+msgid "There was an eyeball in there."
+msgstr "Ada bola mata di dalamnya."
+
+msgid "Ah. So, no cookie?"
+msgstr "Ah. Jadi, nggak ada kue?"
+
+msgid "There's an eyeball in there."
+msgstr "Ada bola mata di dalamnya."
+
+msgid "Well, not the eyeball, I meant the cookie."
+msgstr "Yah, bukan bola matanya, maksudku kuenya."
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf2_sai_react.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "I don't think you should eat that."
+msgstr "Menurutku kamu nggak boleh makan itu."
+
+msgid "Bummer."
+msgstr "Yah... sayang sekali."
+
+msgid "A green frog."
+msgstr "Katak hijau."
+
+msgid "Is that a frog?"
+msgstr "Itu katak?"
+
+msgid "Is it alive?"
+msgstr "Masih hidup?"
+
+msgid "Yes."
+msgstr "Ya."
+
+msgid "Maybe the knives lady will cook it."
+msgstr "Mungkin wanita pisau itu akan memasaknya."
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf3.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "An empty, frog-less spot on the shelf."
+msgstr "Tempat kosong tanpa katak di rak."
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf3.dlg.lacie"
+msgid "Maybe I could feed this to the plant..."
+msgstr "Mungkin aku bisa memberi ini ke tanaman itu..."
+
+msgid "Bring the frog to the plant?"
+msgstr "Bawa katak itu ke tanaman?"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf3.choice.Bring the frog to the plant?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Kitchen.misc_shelf3.choice.Bring the frog to the plant?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "\"Thank you.\""
+msgstr "\"Terima kasih.\""

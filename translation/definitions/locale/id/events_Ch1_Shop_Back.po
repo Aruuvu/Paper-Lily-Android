@@ -1,0 +1,106 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The little girl is swaying slowly."
+msgstr "Gadis kecil itu bergoyang perlahan."
+
+msgid "Hello."
+msgstr "Halo."
+
+msgctxt "events.Ch1_Shop_Back.event_shadowgirl.dlg.shadowgirl"
+msgid "..."
+msgstr "..."
+
+msgid "Um.... What do you do here?"
+msgstr "Um.... Kamu ngapain di sini?"
+
+msgctxt "events.Ch1_Shop_Back.event_shadowgirl.dlg.shadowgirl"
+msgid "...!"
+msgstr "...!"
+
+msgid "Is she... giving me something?"
+msgstr "Apa dia... memberiku sesuatu?"
+
+msgid "Oh... Thank you."
+msgstr "Oh... Terima kasih."
+
+msgid "I guess."
+msgstr "Kurasa."
+
+msgctxt "events.Ch1_Shop_Back.item_bunny_on_shadowgirl.dlg.shadowgirl"
+msgid "...!"
+msgstr "...!"
+
+msgid "(The shadow girl happily takes the bunny off your hands.)"
+msgstr "(Gadis bayangan itu dengan senang hati mengambil kelinci itu darimu.)"
+
+msgctxt "events.Ch1_Shop_Back.item_caterpillar_on_shadowgirl.dlg.shadowgirl"
+msgid "...!"
+msgstr "...!"
+
+msgid "(The shadow girl lovingly takes the caterpillar from you.)"
+msgstr "(Gadis bayangan itu dengan penuh sayang mengambil ulat itu darimu.)"
+
+msgctxt "events.Ch1_Shop_Back.item_fireflies_on_shadowgirl.dlg.shadowgirl"
+msgid "...!"
+msgstr "...!"
+
+msgid "(The shadow girl happily accepts the fireflies.)"
+msgstr "(Gadis bayangan itu dengan senang hati menerima kunang-kunang itu.)"
+
+msgctxt "events.Ch1_Shop_Back.item_fragment_on_shadowgirl.dlg.shadowgirl"
+msgid "...!"
+msgstr "...!"
+
+msgid "(The shadow girl takes the fragment and looks up at you.)"
+msgstr "(Gadis bayangan itu mengambil pecahannya dan menatapmu.)"
+
+msgid "...? ...?"
+msgstr "...? ...?"
+
+msgid "Oh... I don't have any more pieces than that one..."
+msgstr "Oh... Aku nggak punya potongan lain selain yang itu..."
+
+msgctxt "events.Ch1_Shop_Back.item_fragment_on_shadowgirl.dlg.shadowgirl"
+msgid "... ..."
+msgstr "... ..."
+
+msgid "(The shadow girl returns the fragment to you with a sad expression.)"
+msgstr "(Gadis bayangan itu mengembalikan pecahannya padamu dengan ekspresi sedih.)"
+
+msgctxt "events.Ch1_Shop_Back.item_fragment_on_shadowgirl.dlg.narrator"
+msgid "(The shadow girl takes the fragments from you.)"
+msgstr "(Gadis bayangan itu mengambil pecahan-pecahannya darimu.)"
+
+msgid "(After a few seconds, she returns them to you.)"
+msgstr "(Setelah beberapa detik, dia mengembalikannya padamu.)"
+
+msgid "Oh... I'm still missing a piece, am I not...?"
+msgstr "Oh... Aku masih kekurangan satu potongan, ya...?"
+
+msgid "Sorry for bothering you."
+msgstr "Maaf mengganggumu."
+
+msgid "(With some effort, she fits them together and returns them to you.)"
+msgstr "(Dengan sedikit usaha, dia menyatukannya dan mengembalikannya padamu.)"
+
+msgid "Thank you, I appreciate it."
+msgstr "Terima kasih, aku menghargainya."
+
+msgid "Various colorful liquids and drinks are stored on the shelf."
+msgstr "Berbagai cairan dan minuman warna-warni disimpan di rak."
+
+msgid "Some papers with opening hours and upcoming shop discounts."
+msgstr "Beberapa kertas berisi jam buka dan diskon toko yang akan datang."
+
+msgid "There's a... shadow of a girl sitting on the other side of the desk."
+msgstr "Ada... bayangan seorang gadis duduk di seberang meja."
+
+msgid "She doesn't seem much for conversation."
+msgstr "Dia kelihatannya nggak suka mengobrol."
+
+msgid "\"CLOSED. DO NOT ENTER\" is marked on the sign."
+msgstr "\"TUTUP. DILARANG MASUK\" tertulis di papan itu."
+
+msgid "The door is locked."
+msgstr "Pintunya terkunci."

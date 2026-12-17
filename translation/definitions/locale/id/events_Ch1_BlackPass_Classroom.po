@@ -1,0 +1,291 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Hey, where do you think you're going?"
+msgstr "Hei, kamu mau ke mana?"
+
+msgctxt "events.Ch1_BlackPass_Classroom.event_bouncer.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Ch1_BlackPass_Classroom.event_cutscene.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "There she is."
+msgstr "Itu dia."
+
+msgid "That's her?"
+msgstr "Itu dia?"
+
+msgid "She's so cursed that the bird dropped dead."
+msgstr "Dia saking terkutuknya sampai burung itu mati mendadak."
+
+msgid "If she can make a bird die, I wonder what she could do to people."
+msgstr "Kalau dia bisa membuat burung mati, aku penasaran apa yang bisa dia lakukan ke orang."
+
+msgid "What a freak."
+msgstr "Aneh banget."
+
+msgid "Hey, you killed that poor bird."
+msgstr "Hei, kamu membunuh burung malang itu."
+
+msgid "...N-no..."
+msgstr "...N-nggak..."
+
+msgid "It flew into the window next to YOUR seat."
+msgstr "Burung itu menabrak jendela di sebelah kursimu."
+
+msgid "...but.. I didn't..."
+msgstr "...tapi.. aku nggak..."
+
+msgid "It died because of you."
+msgstr "Burung itu mati karenamu."
+
+msgid "This is your fault."
+msgstr "Ini salahmu."
+
+msgid "Aargh!"
+msgstr "Aargh!"
+
+msgid "........"
+msgstr "........"
+
+msgid "What the hell!?"
+msgstr "Apa-apaan ini!?"
+
+msgid "Did she kill him?"
+msgstr "Apa dia membunuhnya?"
+
+msgid "Is he dead?"
+msgstr "Apa dia mati?"
+
+msgctxt "events.Ch1_BlackPass_Classroom.item_knife_on_person_left.dlg.unknown"
+msgid "MURDERER!"
+msgstr "PEMBUNUH!"
+
+msgctxt "events.Ch1_BlackPass_Classroom.item_knife_on_person_left.dlg.unknown"
+msgid "MURDERER! MURDERER! MURDERER!"
+msgstr "PEMBUNUH! PEMBUNUH! PEMBUNUH!"
+
+msgctxt "events.Ch1_BlackPass_Classroom.item_knife_on_person_left.dlg.lacie"
+msgid "....."
+msgstr "....."
+
+msgid "Wait... what are you doing!?"
+msgstr "Tunggu... apa yang kamu lakukan!?"
+
+msgid "I'm doing something, unlike you."
+msgstr "Aku melakukan sesuatu, nggak kayak kamu."
+
+msgid "AAAAH!"
+msgstr "AAAAH!"
+
+msgid "She killed him!"
+msgstr "Dia membunuhnya!"
+
+msgid "Oh my god! She's crazy!"
+msgstr "Ya ampun! Dia gila!"
+
+msgctxt "events.Ch1_BlackPass_Classroom.item_knife_on_person_right.dlg.unknown"
+msgid "MURDERER!"
+msgstr "PEMBUNUH!"
+
+msgctxt "events.Ch1_BlackPass_Classroom.item_knife_on_person_right.dlg.unknown"
+msgid "MURDERER! MURDERER! MURDERER!"
+msgstr "PEMBUNUH! PEMBUNUH! PEMBUNUH!"
+
+msgctxt "events.Ch1_BlackPass_Classroom.item_knife_on_person_right.dlg.lacie"
+msgid "....."
+msgstr "....."
+
+msgid "Pick up ${item:global.reditem_3}?"
+msgstr "Ambil ${item:global.reditem_3}?"
+
+msgctxt "events.Ch1_BlackPass_Classroom.item_red_item_get.choice.Pick up ${item:global.reditem_3}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_BlackPass_Classroom.item_red_item_get.choice.Pick up ${item:global.reditem_3}?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_desk.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "This isn't my fault..."
+msgstr "Ini bukan salahku..."
+
+msgid "Can't believe you're still acting innocent."
+msgstr "Nggak percaya kamu masih pura-pura nggak bersalah."
+
+msgid "You disgust me."
+msgstr "Kamu membuatku jijik."
+
+msgid "You cause nothing but ruin everywhere you go!"
+msgstr "Kamu cuma membawa kehancuran ke mana pun kamu pergi!"
+
+msgid "I-I'm sorry... I'm really sorry... I don't do it on purpose... I didn't do anything..."
+msgstr "M-maaf... Aku benar-benar minta maaf... Aku nggak melakukannya dengan sengaja... Aku nggak melakukan apa-apa..."
+
+msgid "Maybe you SHOULD do something..."
+msgstr "Mungkin kamu HARUS melakukan sesuatu..."
+
+msgid "...Huh?"
+msgstr "...Hah?"
+
+msgid "...To make it up to us. Why don't you take responsibility for messing up everything?"
+msgstr "...Untuk menebusnya ke kami. Kenapa kamu nggak bertanggung jawab karena sudah mengacaukan semuanya?"
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_desk.dlg.lacie"
+msgid "....."
+msgstr "....."
+
+msgid "...H-How...?"
+msgstr "...B-bagaimana...?"
+
+msgid "Hmmm."
+msgstr "Hmmm."
+
+msgid "Make her eat it!"
+msgstr "Suruh dia memakannya!"
+
+msgid "Yeah! Eat the bird!"
+msgstr "Ya! Makan burungnya!"
+
+msgid "...What..?!"
+msgstr "...Apa..?!"
+
+msgid "You heard them."
+msgstr "Kamu dengar kata mereka."
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_desk.dlg.unknown"
+msgid "Eat it, witch."
+msgstr "Makan itu, penyihir."
+
+msgid "If you eat it, maybe we'll forgive you."
+msgstr "Kalau kamu memakannya, mungkin kami akan memaafkanmu."
+
+msgid "Eat the bird, murderer."
+msgstr "Makan burungnya, pembunuh."
+
+msgid "(This isn't real...)"
+msgstr "(Ini nggak nyata...)"
+
+msgid "(Do I really have to do this...?)"
+msgstr "(Apa aku benar-benar harus melakukan ini...?)"
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_desk.choice.(Do I really have to do this...?)"
+msgid "Eat the bird"
+msgstr "Makan burungnya"
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_desk.choice.(Do I really have to do this...?)"
+msgid "Do not"
+msgstr "Jangan"
+
+msgid "Take the _____"
+msgstr "Ambil _____ itu"
+
+msgid "(Will this get them to stop...?)"
+msgstr "(Apa ini akan membuat mereka berhenti...?)"
+
+msgid "(Ugh... I feel sick...)"
+msgstr "(Ugh... Aku merasa mual...)"
+
+msgid "She actually did it! She's insane!"
+msgstr "Dia benar-benar melakukannya! Dia gila!"
+
+msgid "She's such a freak! HAHAHAHA!"
+msgstr "Dia aneh banget! HAHAHAHA!"
+
+msgid "HAHAHAHA It's all bloody now!"
+msgstr "HAHAHAHA Sekarang berdarah semua!"
+
+msgid "HAHAHAHAHA"
+msgstr "HAHAHAHAHA"
+
+msgid "HAHAHAHAHAHAHAHAHAHAHA"
+msgstr "HAHAHAHAHAHAHAHAHAHAHA"
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_desk.choice"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_desk.choice...."
+msgid "Stab self"
+msgstr "Tusuk diri sendiri"
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_desk.choice...."
+msgid "Do not"
+msgstr "Jangan"
+
+msgid "(This dream...)"
+msgstr "(Mimpi ini...)"
+
+msgid "(The easiest way to get out...)"
+msgstr "(Cara termudah untuk keluar...)"
+
+msgid "(It's obvious, isn't it?)"
+msgstr "(Sudah jelas, kan?)"
+
+msgid "...Ah! It hurts! ...it hurts..."
+msgstr "...Ah! Sakit! ...sakit..."
+
+msgid "...When am I waking up..."
+msgstr "...Kapan aku bangun..."
+
+msgid "...Let this stupid... nightmare... end..."
+msgstr "...Biarkan mimpi buruk... bodoh ini... berakhir..."
+
+msgid "...Why..."
+msgstr "...Kenapa..."
+
+msgid "...It's just a dream... so why..."
+msgstr "...Ini cuma mimpi... jadi kenapa..."
+
+msgid "...It hurts..."
+msgstr "...Sakit..."
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_desk.choice...."
+msgid "Eat the bird"
+msgstr "Makan burungnya"
+
+msgid "Do nothing"
+msgstr "Jangan lakukan apa-apa"
+
+msgid "There's nothing else to do here."
+msgstr "Tidak ada lagi yang bisa dilakukan di sini."
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_person_left.dlg.unknown"
+msgid "Eat it, witch."
+msgstr "Makan itu, penyihir."
+
+msgid "Sorry, I can't let you pass."
+msgstr "Maaf, aku nggak bisa membiarkanmu lewat."
+
+msgid "Please?"
+msgstr "Kumohon?"
+
+msgid "Just do what they say."
+msgstr "Lakukan saja kata mereka."
+
+msgid "(A strong force prevents you from entering the wardrobe.)"
+msgstr "(Kekuatan besar mencegahmu masuk ke lemari pakaian itu.)"
+
+msgid "(Push through?)"
+msgstr "(Terobos?)"
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_wardrobe.choice.(Push through?)"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_BlackPass_Classroom.misc_wardrobe.choice.(Push through?)"
+msgid "No"
+msgstr "Tidak"
+
+msgid "\"MURDERER\""
+msgstr "\"PEMBUNUH\""
+
+msgid "The passageway has closed behind you."
+msgstr "Lorong di belakangmu sudah tertutup."

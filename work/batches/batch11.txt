@@ -1,0 +1,1014 @@
+# Batch 11 files: events_Ch1_Red_1F.po, events_Ch1_Red_B1F.po, events_Ch1_Red_Path.po, events_Ch1_Shop_Back.po, items_prologue.po, objectives_prologue.po, prologue.po, save.po, tutorials.po
+
+
+## FILE events_Ch1_Red_1F.po (72 entries)
+events_Ch1_Red_1F.po#0
+EN: "I don't want to carry these around..."
+events_Ch1_Red_1F.po#1
+EN: "(Discarded ingredients)."
+events_Ch1_Red_1F.po#2
+EN: "I still don't have all the ingredients to make this..."
+events_Ch1_Red_1F.po#3
+EN: "I'm missing \"Artist's Inspiration\"..."
+events_Ch1_Red_1F.po#4
+EN: "Could it be Kett's flowers?"
+events_Ch1_Red_1F.po#5
+EN: "What in the world is that?"
+events_Ch1_Red_1F.po#6
+EN: "(You don't know what to do with this...)"
+events_Ch1_Red_1F.po#7
+EN: "You can't cut through that with scissors."
+events_Ch1_Red_1F.po#8
+EN: "Some books about cursed trees."
+events_Ch1_Red_1F.po#9 [events.Ch1_Red_1F.misc_books.choice]
+EN: "Read a passage?"
+events_Ch1_Red_1F.po#10 [events.Ch1_Red_1F.misc_books.choice.Read a passage?]
+EN: "Yes"
+events_Ch1_Red_1F.po#11 [events.Ch1_Red_1F.misc_books.choice.Read a passage?]
+EN: "No"
+events_Ch1_Red_1F.po#12
+EN: "\"Despite their usually small size, cursed trees have a distinctive habit of extending their roots to a distance of up to 60 meters."
+events_Ch1_Red_1F.po#13
+EN: "Their roots extend even deeper underground. It is unknown how far they are able to reach before stopping.\""
+events_Ch1_Red_1F.po#14
+EN: "Four small blue butterflies on display."
+events_Ch1_Red_1F.po#15
+EN: "They're somewhat mesmerizing."
+events_Ch1_Red_1F.po#16
+EN: "A large blue butterfly on display."
+events_Ch1_Red_1F.po#17
+EN: "It's kind of mesmerizing..."
+events_Ch1_Red_1F.po#18
+EN: "A small blue butterfly on display."
+events_Ch1_Red_1F.po#19
+EN: "It's not as mesmerizing."
+events_Ch1_Red_1F.po#20
+EN: "A simple chemistry set for mixing substances."
+events_Ch1_Red_1F.po#21
+EN: "Some bottles and other containers."
+events_Ch1_Red_1F.po#22
+EN: "A book filled with extensive research on all sorts of materials."
+events_Ch1_Red_1F.po#23
+EN: "There's also an AC adapter in the drawers."
+events_Ch1_Red_1F.po#24
+EN: "Take ${item:ch1.forest_adapter}?"
+events_Ch1_Red_1F.po#25 [events.Ch1_Red_1F.misc_desk_1.choice.Take ${item:ch1.forest_adapter}?]
+EN: "Yes"
+events_Ch1_Red_1F.po#26 [events.Ch1_Red_1F.misc_desk_1.choice.Take ${item:ch1.forest_adapter}?]
+EN: "No"
+events_Ch1_Red_1F.po#27
+EN: "Some notes on curse removal rituals."
+events_Ch1_Red_1F.po#28
+EN: "Take ${item:ch1.red_notes}?"
+events_Ch1_Red_1F.po#29 [events.Ch1_Red_1F.misc_desk_2.choice.Take ${item:ch1.red_notes}?]
+EN: "Yes"
+events_Ch1_Red_1F.po#30 [events.Ch1_Red_1F.misc_desk_2.choice.Take ${item:ch1.red_notes}?]
+EN: "No"
+events_Ch1_Red_1F.po#31
+EN: "(Can I even use this for anything...?)"
+events_Ch1_Red_1F.po#32
+EN: "An empty desk that you stole some notes from."
+events_Ch1_Red_1F.po#33
+EN: "A red doll. Both eyes are colored in."
+events_Ch1_Red_1F.po#34
+EN: "I know this."
+events_Ch1_Red_1F.po#35
+EN: "It's a doll that helps you reach your wishes."
+events_Ch1_Red_1F.po#36
+EN: "You color in one eye when you make a wish, and the doll will help grant it."
+events_Ch1_Red_1F.po#37
+EN: "In return, once you've reached your goal, you color in the other eye..."
+events_Ch1_Red_1F.po#38
+EN: "...essentially giving the doll his sight back as gratitude."
+events_Ch1_Red_1F.po#39
+EN: "..."
+events_Ch1_Red_1F.po#40
+EN: "Hiro reads a lot about this kind of stuff."
+events_Ch1_Red_1F.po#41
+EN: "I wonder what this person's wish was."
+events_Ch1_Red_1F.po#42
+EN: "Some books about butterflies."
+events_Ch1_Red_1F.po#43 [events.Ch1_Red_1F.misc_desk_4.choice]
+EN: "Read a passage?"
+events_Ch1_Red_1F.po#44 [events.Ch1_Red_1F.misc_desk_4.choice.Read a passage?]
+EN: "Yes"
+events_Ch1_Red_1F.po#45 [events.Ch1_Red_1F.misc_desk_4.choice.Read a passage?]
+EN: "No"
+events_Ch1_Red_1F.po#46
+EN: "\"A blue butterfly appears for each curse lifted."
+events_Ch1_Red_1F.po#47
+EN: "They are attracted to cursed trees and will burrow into the trunk, rendering it completely hollow with time."
+events_Ch1_Red_1F.po#48
+EN: "It is unknown why this behavior happens.\""
+events_Ch1_Red_1F.po#49
+EN: "A furnace."
+events_Ch1_Red_1F.po#50
+EN: "Inside is a... thing."
+events_Ch1_Red_1F.po#51
+EN: "Is this... art? It looks like the carcass of a sculpture of some sort."
+events_Ch1_Red_1F.po#52
+EN: "Maybe it could work for Kozmo, but he might hate me for it."
+events_Ch1_Red_1F.po#53
+EN: "Take ${item:ch1.red_pot}?"
+events_Ch1_Red_1F.po#54 [events.Ch1_Red_1F.misc_firerplace.choice.Take ${item:ch1.red_pot}?]
+EN: "Yes"
+events_Ch1_Red_1F.po#55 [events.Ch1_Red_1F.misc_firerplace.choice.Take ${item:ch1.red_pot}?]
+EN: "No"
+events_Ch1_Red_1F.po#56
+EN: "Some incomplete notes on removing curses."
+events_Ch1_Red_1F.po#57
+EN: "I don't really understand any of this."
+events_Ch1_Red_1F.po#58
+EN: "A small plant."
+events_Ch1_Red_1F.po#59
+EN: "The leaves look like they're tied in a bow."
+events_Ch1_Red_1F.po#60
+EN: "A plant that looks like a bow."
+events_Ch1_Red_1F.po#61
+EN: "Some purple mushrooms are growing here."
+events_Ch1_Red_1F.po#62
+EN: "Some black mushrooms are growing here."
+events_Ch1_Red_1F.po#63
+EN: "Some pink plants are growing here."
+events_Ch1_Red_1F.po#64
+EN: "The carpet here seems suspicious."
+events_Ch1_Red_1F.po#65
+EN: "Take a closer look?"
+events_Ch1_Red_1F.po#66 [events.Ch1_Red_1F.misc_rug_hatch.choice.Take a closer look?]
+EN: "Yes"
+events_Ch1_Red_1F.po#67 [events.Ch1_Red_1F.misc_rug_hatch.choice.Take a closer look?]
+EN: "No"
+events_Ch1_Red_1F.po#68
+EN: "There's a ladder, but the entrance is locked with a padlock."
+events_Ch1_Red_1F.po#69
+EN: "Gardening supplies are laid on the shelf."
+events_Ch1_Red_1F.po#70
+EN: "A tree filled with blue butterflies."
+events_Ch1_Red_1F.po#71
+EN: "Thin vertical windows."
+
+## FILE events_Ch1_Red_B1F.po (191 entries)
+events_Ch1_Red_B1F.po#0 [events.Ch1_Red_B1F.event_code_failure.dlg.narrator]
+EN: "..."
+events_Ch1_Red_B1F.po#1
+EN: "The code was incorrect."
+events_Ch1_Red_B1F.po#2 [events.Ch1_Red_B1F.event_code_success.dlg.narrator]
+EN: "..."
+events_Ch1_Red_B1F.po#3
+EN: "The door opens!"
+events_Ch1_Red_B1F.po#4
+EN: "Now that I think about it, this is a strange location for such a large mirror."
+events_Ch1_Red_B1F.po#5
+EN: "Maybe there's something behind it?"
+events_Ch1_Red_B1F.po#6
+EN: "Kick the mirror?"
+events_Ch1_Red_B1F.po#7 [events.Ch1_Red_B1F.event_kick_mirror.choice.Kick the mirror?]
+EN: "Yes"
+events_Ch1_Red_B1F.po#8 [events.Ch1_Red_B1F.event_kick_mirror.choice.Kick the mirror?]
+EN: "No"
+events_Ch1_Red_B1F.po#9
+EN: "A door... and a keypad... for a code, I think."
+events_Ch1_Red_B1F.po#10
+EN: "Is it the door behind the mirror?"
+events_Ch1_Red_B1F.po#11
+EN: "(Maybe there's a better way?)"
+events_Ch1_Red_B1F.po#12 [events.Ch1_Red_B1F.event_kick_mirror.dlg.unknown]
+EN: "Here you go."
+events_Ch1_Red_B1F.po#13
+EN: "...Huh. Thanks."
+events_Ch1_Red_B1F.po#14
+EN: "I'm not carrying this thing around..."
+events_Ch1_Red_B1F.po#15
+EN: "Pssst."
+events_Ch1_Red_B1F.po#16
+EN: "Hey girlie."
+events_Ch1_Red_B1F.po#17 [events.Ch1_Red_B1F.event_prisoner.dlg.lacie]
+EN: "...?"
+events_Ch1_Red_B1F.po#18
+EN: "Been a while since I've seen anybody come down here."
+events_Ch1_Red_B1F.po#19
+EN: "Even that smug asshole hasn't been around."
+events_Ch1_Red_B1F.po#20
+EN: "Who do you mean?"
+events_Ch1_Red_B1F.po#21
+EN: "You know who I mean, or you wouldn't be snooping around here, would ya?"
+events_Ch1_Red_B1F.po#22
+EN: "...Red?"
+events_Ch1_Red_B1F.po#23
+EN: "Ding ding diiiing!"
+events_Ch1_Red_B1F.po#24
+EN: "Did Red lock you in here?"
+events_Ch1_Red_B1F.po#25 [events.Ch1_Red_B1F.event_prisoner.dlg.unknown]
+EN: "Correct."
+events_Ch1_Red_B1F.po#26
+EN: "Why?"
+events_Ch1_Red_B1F.po#27
+EN: "My, aren't you asking lots of questions..."
+events_Ch1_Red_B1F.po#28
+EN: "Maybe I'll tell you if you come a bit closer."
+events_Ch1_Red_B1F.po#29 [events.Ch1_Red_B1F.event_prisoner.choice]
+EN: "Get closer?"
+events_Ch1_Red_B1F.po#30 [events.Ch1_Red_B1F.event_prisoner.choice.Get closer?]
+EN: "Yes"
+events_Ch1_Red_B1F.po#31 [events.Ch1_Red_B1F.event_prisoner.choice.Get closer?]
+EN: "No"
+events_Ch1_Red_B1F.po#32
+EN: "Aww... What a shame."
+events_Ch1_Red_B1F.po#33
+EN: "No more chit chat then."
+events_Ch1_Red_B1F.po#34
+EN: "(Better safe than sorry.)"
+events_Ch1_Red_B1F.po#35 [events.Ch1_Red_B1F.event_prisoner.dlg.unknown]
+EN: "That's the spirit."
+events_Ch1_Red_B1F.po#36 [events.Ch1_Red_B1F.event_prisoner.dlg.unknown]
+EN: "Red locked me in here because I can be a bit of a nuisance."
+events_Ch1_Red_B1F.po#37 [events.Ch1_Red_B1F.event_prisoner.dlg.unknown]
+EN: "I'm the only one who can cast curses."
+events_Ch1_Red_B1F.po#38 [events.Ch1_Red_B1F.event_prisoner.dlg.lacie]
+EN: "Curses...?"
+events_Ch1_Red_B1F.po#39 [events.Ch1_Red_B1F.event_prisoner.dlg.lacie]
+EN: "You're the only one? Then, did you have something to do with my curse?"
+events_Ch1_Red_B1F.po#40 [events.Ch1_Red_B1F.event_prisoner.dlg.unknown]
+EN: "If you come a bit closer, maybe I'll tell you."
+events_Ch1_Red_B1F.po#41 [events.Ch1_Red_B1F.event_prisoner_2.dlg.unknown]
+EN: "That's the spirit."
+events_Ch1_Red_B1F.po#42
+EN: "Welcome back, what is it you wanted to know again?"
+events_Ch1_Red_B1F.po#43
+EN: "Why are you locked up?"
+events_Ch1_Red_B1F.po#44 [events.Ch1_Red_B1F.event_prisoner_2.dlg.unknown]
+EN: "Red locked me in here because I can be a bit of a nuisance."
+events_Ch1_Red_B1F.po#45 [events.Ch1_Red_B1F.event_prisoner_2.dlg.unknown]
+EN: "I'm the only one who can cast curses."
+events_Ch1_Red_B1F.po#46 [events.Ch1_Red_B1F.event_prisoner_2.dlg.lacie]
+EN: "Curses...?"
+events_Ch1_Red_B1F.po#47 [events.Ch1_Red_B1F.event_prisoner_2.dlg.lacie]
+EN: "You're the only one? Then, did you have something to do with my curse?"
+events_Ch1_Red_B1F.po#48 [events.Ch1_Red_B1F.event_prisoner_2.dlg.unknown]
+EN: "If you come a bit closer, maybe I'll tell you."
+events_Ch1_Red_B1F.po#49 [events.Ch1_Red_B1F.event_prisoner_2.choice]
+EN: "Get closer?"
+events_Ch1_Red_B1F.po#50 [events.Ch1_Red_B1F.event_prisoner_2.choice.Get closer?]
+EN: "Yes"
+events_Ch1_Red_B1F.po#51 [events.Ch1_Red_B1F.event_prisoner_2.choice.Get closer?]
+EN: "No"
+events_Ch1_Red_B1F.po#52
+EN: "I have a feeling you'll just try to kill me."
+events_Ch1_Red_B1F.po#53
+EN: "Hahahaha!"
+events_Ch1_Red_B1F.po#54
+EN: "Fine then, I'll humor you this time."
+events_Ch1_Red_B1F.po#55
+EN: "I didn't curse you."
+events_Ch1_Red_B1F.po#56 [events.Ch1_Red_B1F.event_prisoner_3.dlg.lacie]
+EN: "Then who did? You said you're the only one who can inflict curses."
+events_Ch1_Red_B1F.po#57 [events.Ch1_Red_B1F.event_prisoner_3.dlg.unknown]
+EN: "...and live."
+events_Ch1_Red_B1F.po#58 [events.Ch1_Red_B1F.event_prisoner_3.dlg.lacie]
+EN: "...?"
+events_Ch1_Red_B1F.po#59
+EN: "Look girlie, I hate doing shit for free."
+events_Ch1_Red_B1F.po#60
+EN: "Yep. It's a shortcut."
+events_Ch1_Red_B1F.po#61
+EN: "It needs a code."
+events_Ch1_Red_B1F.po#62 [events.Ch1_Red_B1F.event_prisoner_door.dlg.unknown]
+EN: "Correct."
+events_Ch1_Red_B1F.po#63
+EN: "I can give it to you, provided you do one more thing for me."
+events_Ch1_Red_B1F.po#64
+EN: "How do I know it's actually a shortcut?"
+events_Ch1_Red_B1F.po#65
+EN: "You don't. You'll just have to trust me."
+events_Ch1_Red_B1F.po#66
+EN: "Sounds like a bad choice."
+events_Ch1_Red_B1F.po#67
+EN: "Your call, girlie."
+events_Ch1_Red_B1F.po#68
+EN: "If you bring me a blue light, I'll give you the code."
+events_Ch1_Red_B1F.po#69
+EN: "A blue light?"
+events_Ch1_Red_B1F.po#70
+EN: "Correct. A blue light. Not green, not red, certainly not white. A blue light."
+events_Ch1_Red_B1F.po#71
+EN: "I have this blue candle, does it count?"
+events_Ch1_Red_B1F.po#72
+EN: "I'll be damned, you already have it?"
+events_Ch1_Red_B1F.po#73
+EN: "Then give it to me, unless you don't want the code."
+events_Ch1_Red_B1F.po#74
+EN: "Where am I going to find that?"
+events_Ch1_Red_B1F.po#75
+EN: "Don't know. I think I saw a candle-looking guy selling some a while back."
+events_Ch1_Red_B1F.po#76 [events.Ch1_Red_B1F.event_prisoner_door.dlg.lacie]
+EN: "..."
+events_Ch1_Red_B1F.po#77
+EN: "Hey wait wait!"
+events_Ch1_Red_B1F.po#78
+EN: "Won't you do something for me? Pretty please little girl?"
+events_Ch1_Red_B1F.po#79 [events.Ch1_Red_B1F.event_prisoner_leave.dlg.lacie]
+EN: "No thank you."
+events_Ch1_Red_B1F.po#80
+EN: "Come oooonnn, I've been stuck here for years, help me out!"
+events_Ch1_Red_B1F.po#81 [events.Ch1_Red_B1F.event_prisoner_leave.dlg.lacie]
+EN: "..."
+events_Ch1_Red_B1F.po#82
+EN: "Tch."
+events_Ch1_Red_B1F.po#83
+EN: "When I get out of here..."
+events_Ch1_Red_B1F.po#84
+EN: "I'll make you suffer."
+events_Ch1_Red_B1F.po#85
+EN: "It's a promise."
+events_Ch1_Red_B1F.po#86
+EN: "You do something I ask, and I'll answer one of your questions. Yeah?"
+events_Ch1_Red_B1F.po#87
+EN: "You want me to open your cage?"
+events_Ch1_Red_B1F.po#88
+EN: "Hahahaha as if you could! You severely overestimate yourself, kid."
+events_Ch1_Red_B1F.po#89
+EN: "No, this is something you can actually do."
+events_Ch1_Red_B1F.po#90
+EN: "I can't see it from here, but somewhere in this room there should be a jar of slugs."
+events_Ch1_Red_B1F.po#91
+EN: "Slugs?"
+events_Ch1_Red_B1F.po#92
+EN: "Yeah. Large, slimy, gross? You know."
+events_Ch1_Red_B1F.po#93
+EN: "Bring it to me and we can continue this conversation."
+events_Ch1_Red_B1F.po#94
+EN: "I won't be coming anywhere close to you."
+events_Ch1_Red_B1F.po#95
+EN: "Fair."
+events_Ch1_Red_B1F.po#96
+EN: "Throw it to me from where you're standing right now then, if you're such a scaredy cat."
+events_Ch1_Red_B1F.po#97 [events.Ch1_Red_B1F.event_prisoner_request.dlg.lacie]
+EN: "..."
+events_Ch1_Red_B1F.po#98
+EN: "...!"
+events_Ch1_Red_B1F.po#99 [events.Ch1_Red_B1F.event_strangle_success.dlg.unknown]
+EN: "..."
+events_Ch1_Red_B1F.po#100
+EN: "You tricked me."
+events_Ch1_Red_B1F.po#101
+EN: "Not exactly."
+events_Ch1_Red_B1F.po#102
+EN: "Just tell me. Did you curse me?"
+events_Ch1_Red_B1F.po#103
+EN: "I did not."
+events_Ch1_Red_B1F.po#104 [events.Ch1_Red_B1F.event_strangle_success.dlg.lacie]
+EN: "Then who did? You said you're the only one who can inflict curses."
+events_Ch1_Red_B1F.po#105 [events.Ch1_Red_B1F.event_strangle_success.dlg.unknown]
+EN: "...and live."
+events_Ch1_Red_B1F.po#106 [events.Ch1_Red_B1F.event_strangle_success.dlg.lacie]
+EN: "...?"
+events_Ch1_Red_B1F.po#107
+EN: "Look girlie, you get the drift."
+events_Ch1_Red_B1F.po#108
+EN: "Amazing..."
+events_Ch1_Red_B1F.po#109
+EN: "I haven't seen a light in years..."
+events_Ch1_Red_B1F.po#110
+EN: "So bright..."
+events_Ch1_Red_B1F.po#111
+EN: "So warm..."
+events_Ch1_Red_B1F.po#112
+EN: "*Ahem*"
+events_Ch1_Red_B1F.po#113
+EN: "Yeah yeah, thanks girlie."
+events_Ch1_Red_B1F.po#114
+EN: "You really did me a solid here."
+events_Ch1_Red_B1F.po#115 [events.Ch1_Red_B1F.item_bluecandle_on_prisoner.dlg.unknown]
+EN: "I'll remember this."
+events_Ch1_Red_B1F.po#116 [events.Ch1_Red_B1F.item_bluecandle_on_prisoner.dlg.lacie]
+EN: "..."
+events_Ch1_Red_B1F.po#117 [events.Ch1_Red_B1F.item_bluecandle_on_prisoner.dlg.unknown]
+EN: "Here you go."
+events_Ch1_Red_B1F.po#118
+EN: "Thanks."
+events_Ch1_Red_B1F.po#119
+EN: "What's your name?"
+events_Ch1_Red_B1F.po#120
+EN: "There's no need to get buddy-buddy. You won't be alive for long enough for us to meet again."
+events_Ch1_Red_B1F.po#121
+EN: "...But if we do, I'll make sure to introduce myself properly."
+events_Ch1_Red_B1F.po#122
+EN: "Why... why are you giving this to me?"
+events_Ch1_Red_B1F.po#123
+EN: "I don't know... just a feeling?"
+events_Ch1_Red_B1F.po#124
+EN: "Hahahahahaha incredible... were you just screwing with me before?"
+events_Ch1_Red_B1F.po#125
+EN: "I guess I'm not gonna make you suffer after all."
+events_Ch1_Red_B1F.po#126
+EN: "Here, take the slugs as well."
+events_Ch1_Red_B1F.po#127
+EN: "Huh..."
+events_Ch1_Red_B1F.po#128
+EN: "I don't know who you are but..."
+events_Ch1_Red_B1F.po#129
+EN: "So... about this room..."
+events_Ch1_Red_B1F.po#130
+EN: "Oh man you're slow. Check the mirror."
+events_Ch1_Red_B1F.po#131
+EN: "Hahahahahaha oh god... so good..."
+events_Ch1_Red_B1F.po#132
+EN: "There's your jar."
+events_Ch1_Red_B1F.po#133
+EN: "Good..."
+events_Ch1_Red_B1F.po#134
+EN: "What would you like to know?"
+events_Ch1_Red_B1F.po#135
+EN: "You said you're the only demon who can inflict curses, correct?"
+events_Ch1_Red_B1F.po#136
+EN: "Did you place this curse on me?"
+events_Ch1_Red_B1F.po#137
+EN: "I'm the only demon who can inflict curses and LIVE."
+events_Ch1_Red_B1F.po#138
+EN: "Any demon can place a curse on someone on their dying breath."
+events_Ch1_Red_B1F.po#139
+EN: "But I can place a thousand, with no repercussions."
+events_Ch1_Red_B1F.po#140
+EN: "(Isn't that a bit OP?)"
+events_Ch1_Red_B1F.po#141
+EN: "That sounds too powerful."
+events_Ch1_Red_B1F.po#142
+EN: "Why do you think I'm locked up?"
+events_Ch1_Red_B1F.po#143
+EN: "Red's being a little bitch about it."
+events_Ch1_Red_B1F.po#144 [events.Ch1_Red_B1F.item_jar_on_prisoner.dlg.lacie]
+EN: "..."
+events_Ch1_Red_B1F.po#145
+EN: "You're obviously a human with a weird aura."
+events_Ch1_Red_B1F.po#146
+EN: "You lookin' to remove your curse?"
+events_Ch1_Red_B1F.po#147
+EN: "Yes."
+events_Ch1_Red_B1F.po#148
+EN: "Then you'd probably need Red's help."
+events_Ch1_Red_B1F.po#149
+EN: "Yes, that's the idea."
+events_Ch1_Red_B1F.po#150
+EN: "How do you plan to do that?"
+events_Ch1_Red_B1F.po#151
+EN: "Someone told me to go to the lighthouse, so I have to go North."
+events_Ch1_Red_B1F.po#152
+EN: "Ooh~ North."
+events_Ch1_Red_B1F.po#153
+EN: "You're gonna die if you go through the locked site, y'know?"
+events_Ch1_Red_B1F.po#154
+EN: "What other choice do I have?"
+events_Ch1_Red_B1F.po#155
+EN: "There's always another choice."
+events_Ch1_Red_B1F.po#156
+EN: "Do you mean that door to the right?"
+events_Ch1_Red_B1F.po#157
+EN: "Is that so..."
+events_Ch1_Red_B1F.po#158
+EN: "You just haven't looked around this room well enough."
+events_Ch1_Red_B1F.po#159
+EN: "...Actually, I have no idea."
+events_Ch1_Red_B1F.po#160
+EN: "Ahahahaha, you crack me up!"
+events_Ch1_Red_B1F.po#161
+EN: "Any suggestions?"
+events_Ch1_Red_B1F.po#162
+EN: "Why not follow Red? That little shit left through here last time."
+events_Ch1_Red_B1F.po#163
+EN: "But that was long ago."
+events_Ch1_Red_B1F.po#164
+EN: "Do you mean through that door to the right?"
+events_Ch1_Red_B1F.po#165
+EN: "Through... here? What do you mean?"
+events_Ch1_Red_B1F.po#166
+EN: "You haven't looked at this room much, have you?"
+events_Ch1_Red_B1F.po#167
+EN: "A plain cardboard box."
+events_Ch1_Red_B1F.po#168
+EN: "Some cardboard boxes."
+events_Ch1_Red_B1F.po#169
+EN: "A blue butterfly."
+events_Ch1_Red_B1F.po#170
+EN: "A sturdy cage housing a being."
+events_Ch1_Red_B1F.po#171 [events.Ch1_Red_B1F.misc_drawer_1.dlg.narrator]
+EN: "The drawers are empty."
+events_Ch1_Red_B1F.po#172
+EN: "A jar filled with slugs."
+events_Ch1_Red_B1F.po#173
+EN: "(They're alive in there...)"
+events_Ch1_Red_B1F.po#174
+EN: "Take ${item:ch1.red_jar}?"
+events_Ch1_Red_B1F.po#175 [events.Ch1_Red_B1F.misc_drawer_2.choice.Take ${item:ch1.red_jar}?]
+EN: "Yes"
+events_Ch1_Red_B1F.po#176 [events.Ch1_Red_B1F.misc_drawer_2.choice.Take ${item:ch1.red_jar}?]
+EN: "No"
+events_Ch1_Red_B1F.po#177
+EN: "The drawers underneath are empty."
+events_Ch1_Red_B1F.po#178 [events.Ch1_Red_B1F.misc_drawer_2.dlg.narrator]
+EN: "The drawers are empty."
+events_Ch1_Red_B1F.po#179
+EN: "Bug-themed lamps."
+events_Ch1_Red_B1F.po#180
+EN: "I'm not going to carry the slugs with me..."
+events_Ch1_Red_B1F.po#181
+EN: "A large mirror."
+events_Ch1_Red_B1F.po#182 [events.Ch1_Red_B1F.move_secret.dlg.lacie]
+EN: "...?"
+events_Ch1_Red_B1F.po#183
+EN: "A door with a keypad has been exposed."
+events_Ch1_Red_B1F.po#184
+EN: "Input a code?"
+events_Ch1_Red_B1F.po#185 [events.Ch1_Red_B1F.move_secret.choice.Input a code?]
+EN: "Yes"
+events_Ch1_Red_B1F.po#186 [events.Ch1_Red_B1F.move_secret.choice.Input a code?]
+EN: "No"
+events_Ch1_Red_B1F.po#187
+EN: "I don't think I can help Kozmo by going this way..."
+events_Ch1_Red_B1F.po#188
+EN: "Continue down this path?"
+events_Ch1_Red_B1F.po#189 [events.Ch1_Red_B1F.move_secret.choice.Continue down this path?]
+EN: "Yes"
+events_Ch1_Red_B1F.po#190 [events.Ch1_Red_B1F.move_secret.choice.Continue down this path?]
+EN: "No"
+
+## FILE events_Ch1_Red_Path.po (19 entries)
+events_Ch1_Red_Path.po#0
+EN: "Nothing happened."
+events_Ch1_Red_Path.po#1
+EN: "A crack in the wall."
+events_Ch1_Red_Path.po#2
+EN: "There's nothing else in there."
+events_Ch1_Red_Path.po#3
+EN: "There seems to be something inside..."
+events_Ch1_Red_Path.po#4
+EN: "Take ${item:ch1.doorknob_library_fragment}?"
+events_Ch1_Red_Path.po#5 [events.Ch1_Red_Path.misc_crack.choice.Take ${item:ch1.doorknob_library_fragment}?]
+EN: "Yes"
+events_Ch1_Red_Path.po#6 [events.Ch1_Red_Path.misc_crack.choice.Take ${item:ch1.doorknob_library_fragment}?]
+EN: "No"
+events_Ch1_Red_Path.po#7 [events.Ch1_Red_Path.misc_gate_1.dlg.narrator]
+EN: "The gate is locked. A keypad is attached to it."
+events_Ch1_Red_Path.po#8 [events.Ch1_Red_Path.misc_gate_1.choice]
+EN: "Input a code?"
+events_Ch1_Red_Path.po#9 [events.Ch1_Red_Path.misc_gate_1.choice.Input a code?]
+EN: "Yes"
+events_Ch1_Red_Path.po#10 [events.Ch1_Red_Path.misc_gate_1.choice.Input a code?]
+EN: "No"
+events_Ch1_Red_Path.po#11 [events.Ch1_Red_Path.misc_gate_2.dlg.narrator]
+EN: "The gate is locked. A keypad is attached to it."
+events_Ch1_Red_Path.po#12 [events.Ch1_Red_Path.misc_gate_2.choice]
+EN: "Input a code?"
+events_Ch1_Red_Path.po#13 [events.Ch1_Red_Path.misc_gate_2.choice.Input a code?]
+EN: "Yes"
+events_Ch1_Red_Path.po#14 [events.Ch1_Red_Path.misc_gate_2.choice.Input a code?]
+EN: "No"
+events_Ch1_Red_Path.po#15 [events.Ch1_Red_Path.misc_gate_3.dlg.narrator]
+EN: "The gate is locked. A keypad is attached to it."
+events_Ch1_Red_Path.po#16 [events.Ch1_Red_Path.misc_gate_3.choice]
+EN: "Input a code?"
+events_Ch1_Red_Path.po#17 [events.Ch1_Red_Path.misc_gate_3.choice.Input a code?]
+EN: "Yes"
+events_Ch1_Red_Path.po#18 [events.Ch1_Red_Path.misc_gate_3.choice.Input a code?]
+EN: "No"
+
+## FILE events_Ch1_Shop_Back.po (32 entries)
+events_Ch1_Shop_Back.po#0
+EN: "The little girl is swaying slowly."
+events_Ch1_Shop_Back.po#1
+EN: "Hello."
+events_Ch1_Shop_Back.po#2 [events.Ch1_Shop_Back.event_shadowgirl.dlg.shadowgirl]
+EN: "..."
+events_Ch1_Shop_Back.po#3
+EN: "Um.... What do you do here?"
+events_Ch1_Shop_Back.po#4 [events.Ch1_Shop_Back.event_shadowgirl.dlg.shadowgirl]
+EN: "...!"
+events_Ch1_Shop_Back.po#5
+EN: "Is she... giving me something?"
+events_Ch1_Shop_Back.po#6
+EN: "Oh... Thank you."
+events_Ch1_Shop_Back.po#7
+EN: "I guess."
+events_Ch1_Shop_Back.po#8 [events.Ch1_Shop_Back.item_bunny_on_shadowgirl.dlg.shadowgirl]
+EN: "...!"
+events_Ch1_Shop_Back.po#9
+EN: "(The shadow girl happily takes the bunny off your hands.)"
+events_Ch1_Shop_Back.po#10 [events.Ch1_Shop_Back.item_caterpillar_on_shadowgirl.dlg.shadowgirl]
+EN: "...!"
+events_Ch1_Shop_Back.po#11
+EN: "(The shadow girl lovingly takes the caterpillar from you.)"
+events_Ch1_Shop_Back.po#12 [events.Ch1_Shop_Back.item_fireflies_on_shadowgirl.dlg.shadowgirl]
+EN: "...!"
+events_Ch1_Shop_Back.po#13
+EN: "(The shadow girl happily accepts the fireflies.)"
+events_Ch1_Shop_Back.po#14 [events.Ch1_Shop_Back.item_fragment_on_shadowgirl.dlg.shadowgirl]
+EN: "...!"
+events_Ch1_Shop_Back.po#15
+EN: "(The shadow girl takes the fragment and looks up at you.)"
+events_Ch1_Shop_Back.po#16
+EN: "...? ...?"
+events_Ch1_Shop_Back.po#17
+EN: "Oh... I don't have any more pieces than that one..."
+events_Ch1_Shop_Back.po#18 [events.Ch1_Shop_Back.item_fragment_on_shadowgirl.dlg.shadowgirl]
+EN: "... ..."
+events_Ch1_Shop_Back.po#19
+EN: "(The shadow girl returns the fragment to you with a sad expression.)"
+events_Ch1_Shop_Back.po#20 [events.Ch1_Shop_Back.item_fragment_on_shadowgirl.dlg.narrator]
+EN: "(The shadow girl takes the fragments from you.)"
+events_Ch1_Shop_Back.po#21
+EN: "(After a few seconds, she returns them to you.)"
+events_Ch1_Shop_Back.po#22
+EN: "Oh... I'm still missing a piece, am I not...?"
+events_Ch1_Shop_Back.po#23
+EN: "Sorry for bothering you."
+events_Ch1_Shop_Back.po#24
+EN: "(With some effort, she fits them together and returns them to you.)"
+events_Ch1_Shop_Back.po#25
+EN: "Thank you, I appreciate it."
+events_Ch1_Shop_Back.po#26
+EN: "Various colorful liquids and drinks are stored on the shelf."
+events_Ch1_Shop_Back.po#27
+EN: "Some papers with opening hours and upcoming shop discounts."
+events_Ch1_Shop_Back.po#28
+EN: "There's a... shadow of a girl sitting on the other side of the desk."
+events_Ch1_Shop_Back.po#29
+EN: "She doesn't seem much for conversation."
+events_Ch1_Shop_Back.po#30
+EN: "\"CLOSED. DO NOT ENTER\" is marked on the sign."
+events_Ch1_Shop_Back.po#31
+EN: "The door is locked."
+
+## FILE items_prologue.po (48 entries)
+items_prologue.po#0
+EN: "White Flower"
+items_prologue.po#1
+EN: "A white flower I found on the grass. It appears to be a lily... I think."
+items_prologue.po#2
+EN: "Wet White Flower"
+items_prologue.po#3
+EN: "A white flower I took from a vase. It's probably a Lily."
+items_prologue.po#4
+EN: "Ritual Notes"
+items_prologue.po#5
+EN: "I put everything I need to remember here."
+items_prologue.po#6
+EN: "Ritual Notes (Drawing)"
+items_prologue.po#7
+EN: "This is how it looks in my head."
+items_prologue.po#8
+EN: "Candles"
+items_prologue.po#9
+EN: "A bunch of candles. I need these for the ritual."
+items_prologue.po#10
+EN: "Chalk"
+items_prologue.po#11
+EN: "A piece of chalk. I can draw various things with it."
+items_prologue.po#12
+EN: "Curtains"
+items_prologue.po#13
+EN: "Red blackout curtains used to block as much light as possible."
+items_prologue.po#14
+EN: "Lighter"
+items_prologue.po#15
+EN: "My personal lighter. I don't smoke, but I enjoy watching things burn."
+items_prologue.po#16
+EN: "Old Lighter"
+items_prologue.po#17
+EN: "An old lighter I had lost a long time ago. It doesn't seem to work anymore."
+items_prologue.po#18
+EN: "Scissors"
+items_prologue.po#19
+EN: "A regular pair of scissors. Not pointy enough to stab people with."
+items_prologue.po#20 [items.name.prologue.tuft01]
+EN: "Girl's Hair"
+items_prologue.po#21
+EN: "A tuft of hair I cut from the girl with brown hair."
+items_prologue.po#22 [items.name.prologue.tuft02]
+EN: "Girl's Hair"
+items_prologue.po#23
+EN: "A tuft of hair I cut from the girl with black hair."
+items_prologue.po#24 [items.name.prologue.tuft03]
+EN: "Girl's Hair"
+items_prologue.po#25
+EN: "A tuft of hair I cut from the girl with dark brown hair."
+items_prologue.po#26
+EN: "My Hair"
+items_prologue.po#27
+EN: "A bit of hair I cut from myself. Looking at it makes me sad."
+items_prologue.po#28 [items.name.prologue.rune_berkana]
+EN: "Protective Rune"
+items_prologue.po#29 [items.desc.prologue.rune_berkana]
+EN: "A rune with some ancient symbol engraved."
+items_prologue.po#30 [items.name.prologue.rune_inguz]
+EN: "Protective Rune"
+items_prologue.po#31 [items.desc.prologue.rune_inguz]
+EN: "A rune with some ancient symbol engraved."
+items_prologue.po#32 [items.name.prologue.rune_kaunaz]
+EN: "Protective Rune"
+items_prologue.po#33 [items.desc.prologue.rune_kaunaz]
+EN: "A rune with some ancient symbol engraved."
+items_prologue.po#34
+EN: "Student's Notebook"
+items_prologue.po#35
+EN: "A red notebook, probably forgotten by a student. The color and design are not my style."
+items_prologue.po#36
+EN: "Theater Club Key"
+items_prologue.po#37
+EN: "The key to open the theater club room."
+items_prologue.po#38
+EN: "Dusty Hairpin"
+items_prologue.po#39
+EN: "My trusty hairpin! I have a feeling this could come in handy."
+items_prologue.po#40
+EN: "Fairly Normal-Looking Key"
+items_prologue.po#41
+EN: "A key I found on a long hallway."
+items_prologue.po#42
+EN: "Lettuce"
+items_prologue.po#43
+EN: "You're not supposed to have this in your inventory."
+items_prologue.po#44
+EN: "Small Key"
+items_prologue.po#45
+EN: "A small key, probably for a locker."
+items_prologue.po#46
+EN: "Strange Blueprints"
+items_prologue.po#47
+EN: "Blueprints for an unknown device. You can't make heads or tails out of it."
+
+## FILE objectives_prologue.po (42 entries)
+objectives_prologue.po#0
+EN: "Explore your surroundings"
+objectives_prologue.po#1
+EN: "I woke up in a strange garden. Where am I?"
+objectives_prologue.po#2
+EN: "Check your notes to refresh your memory"
+objectives_prologue.po#3
+EN: "I should go over my ritual notes to make sure I don't forget anything."
+objectives_prologue.po#4
+EN: "Gather items for the ritual"
+objectives_prologue.po#5
+EN: "I should gather everything I'll need for the ritual first."
+objectives_prologue.po#6
+EN: "Chalk"
+objectives_prologue.po#7
+EN: "This is a school - surely I can find chalk here."
+objectives_prologue.po#8
+EN: "Candles"
+objectives_prologue.po#9
+EN: "I brought some from home."
+objectives_prologue.po#10
+EN: "A tuft of hair"
+objectives_prologue.po#11
+EN: "It has to be human hair."
+objectives_prologue.po#12
+EN: "A rune"
+objectives_prologue.po#13
+EN: "My friend said that the occult club keeps some runes somewhere in their room. I need one for my ritual, so I should look for it there."
+objectives_prologue.po#14
+EN: "Find a way to open the box with the runes"
+objectives_prologue.po#15
+EN: "I found the box with the runes in the occult club, but it's sealed with tape - anything pointy should do the trick."
+objectives_prologue.po#16
+EN: "Sort the desks in all three classrooms"
+objectives_prologue.po#17
+EN: "According to the ritual instructions, I need to get the desks out of the way in all three of the classrooms."
+objectives_prologue.po#18
+EN: "Shut the curtains in all three classrooms"
+objectives_prologue.po#19
+EN: "According to the ritual instructions, I need to make it as dark as possible in all three classrooms, so curtains should be shut."
+objectives_prologue.po#20
+EN: "Find a curtain to replace the missing one in Classroom 3-B"
+objectives_prologue.po#21
+EN: "I can't shut all the curtains if one of them is missing. I need to find something to cover that window."
+objectives_prologue.po#22
+EN: "Find a way into the Theater Club room"
+objectives_prologue.po#23
+EN: "I'm fairly sure I can find some curtains in the Theater Club room, but it's locked. I need to find a way in."
+objectives_prologue.po#24
+EN: "Retrieve the girl's notebook"
+objectives_prologue.po#25
+EN: "One of the girls forgot her notebook in classroom 3-C. If I get it, she might lend me her Theater Club room key. She said not to look through it."
+objectives_prologue.po#26
+EN: "Finalize ritual preparations"
+objectives_prologue.po#27
+EN: "Finally, I need to set candles, and draw a path with chalk in all 3 classrooms."
+objectives_prologue.po#28
+EN: "Draw a path with chalk in all 3 classrooms"
+objectives_prologue.po#29
+EN: "I need to draw a path with chalk on the floor connecting all 3 classrooms. My drawing may help me visualize it."
+objectives_prologue.po#30
+EN: "Set and light candles in the middle room"
+objectives_prologue.po#31
+EN: "I need to set and light the candles on top of all the desks in classroom 3-B."
+objectives_prologue.po#32
+EN: "Burn the hair tuft on a candle"
+objectives_prologue.po#33
+EN: "Preparations are complete. Let's burn the hair tuft on a candle to start the ritual."
+objectives_prologue.po#34
+EN: "Explore the strange place"
+objectives_prologue.po#35
+EN: "I arrived at a mysterious location, let's take a look around!"
+objectives_prologue.po#36
+EN: "Escape this cursed place"
+objectives_prologue.po#37
+EN: "This isn't fun anymore. I need to find a way back!"
+objectives_prologue.po#38
+EN: "Go home"
+objectives_prologue.po#39
+EN: "I'm going home. Maybe I'll finish the ritual some other time."
+objectives_prologue.po#40
+EN: "Test your theory"
+objectives_prologue.po#41
+EN: "If I'm really trapped in a loop, then the X will still be there when I go up or down. But that couldn't be the case... right?"
+
+## FILE prologue.po (36 entries)
+prologue.po#0
+EN: "WARNING\n\nThis game may contain flashing lights and effects,\nas well as depictions of violence and strong language."
+prologue.po#1
+EN: "Special Thanks"
+prologue.po#2
+EN: "Everyone who made a video or stream"
+prologue.po#3
+EN: "Everyone who completed the survey"
+prologue.po#4
+EN: "Everyone who left a comment or rating"
+prologue.po#5
+EN: "Our families and friends"
+prologue.po#6
+EN: "And You!"
+prologue.po#7
+EN: "Note from the devs:\nWe really appreciate you taking the time to play our little game! It means the world to us!\n\nWhat you have played is the prologue of Paper Lily, a larger project we are currently working on. Right now, Chapter 1 is out so we hope you'll give it a try!\n\nIf you liked what you played, it would help us a lot if you could leave a review!\n\nThank you so much!"
+prologue.po#8
+EN: "True End K1 - Curiosity Killed the Kat"
+prologue.po#9
+EN: "I need:"
+prologue.po#10
+EN: "Preparations:"
+prologue.po#11
+EN: "After waiting:"
+prologue.po#12
+EN: "3 rooms"
+prologue.po#13
+EN: "12 candles"
+prologue.po#14
+EN: "A lighter"
+prologue.po#15
+EN: "A rune"
+prologue.po#16
+EN: "A tuft of hair"
+prologue.po#17
+EN: "Chalk"
+prologue.po#18
+EN: "1) Sort the desks in each classroom"
+prologue.po#19
+EN: "2) Turn off all the lights & draw the curtains in each classroom"
+prologue.po#20
+EN: "3) Draw a path going through the 3 rooms (with chalk)"
+prologue.po#21
+EN: "4) In the middle room, place one candle on each desk"
+prologue.po#22
+EN: "5) Light the candles & wait at least 5 minutes"
+prologue.po#23
+EN: "6) Burn the tuft of hair on one of the candles"
+prologue.po#24
+EN: "7) Blow out all of the candles"
+prologue.po#25
+EN: "8) Close your eyes and count to 100"
+prologue.po#26
+EN: "9) Open your eyes and then ?????????"
+prologue.po#27
+EN: "Something like this ??"
+prologue.po#28
+EN: "Windows (CLOSE CURTAINS!!)"
+prologue.po#29
+EN: "White chalk lines"
+prologue.po#30
+EN: "Me"
+prologue.po#31
+EN: "Desks (candle on each)"
+prologue.po#32
+EN: "???"
+prologue.po#33
+EN: "Ponytail Girl"
+prologue.po#34
+EN: "Pretty Girl"
+prologue.po#35
+EN: "Quiet Girl"
+
+## FILE save.po (15 entries)
+save.po#0
+EN: "Prologue: School"
+save.po#1
+EN: "Prologue: Occult Club"
+save.po#2
+EN: "Prologue: Hallway of Doors"
+save.po#3
+EN: "Prologue: Into the Door"
+save.po#4
+EN: "Paper Lily: Chapter 1"
+save.po#5
+EN: "Chapter 1: Home"
+save.po#6
+EN: "Chapter 1: Home (Night)"
+save.po#7
+EN: "Chapter 1: Bus Stop"
+save.po#8
+EN: "Chapter 1: Forest"
+save.po#9
+EN: "Chapter 1: Red's Treehouse"
+save.po#10
+EN: "Chapter 1: Lakeside"
+save.po#11
+EN: "Chapter 1: Lavender Area"
+save.po#12
+EN: "Chapter 1: Facility"
+save.po#13
+EN: "Chapter 1: Miss Knives' Home"
+save.po#14
+EN: "Paper Lily: Chapter 2"
+
+## FILE tutorials.po (42 entries)
+tutorials.po#0
+EN: "Battle"
+tutorials.po#1
+EN: "Move around to avoid the spikes!"
+tutorials.po#2
+EN: "Minigame: Box Puzzle"
+tutorials.po#3
+EN: "Push the desks into the green zones to complete the puzzle"
+tutorials.po#4
+EN: "Documents"
+tutorials.po#5
+EN: "Your papers and notes are stored in the notebook in your inventory."
+tutorials.po#6
+EN: "Hiding"
+tutorials.po#7
+EN: "Hide in the bushes with {0} to avoid being caught."
+tutorials.po#8 [tutorials.name.interaction]
+EN: "Interacting"
+tutorials.po#9 [tutorials.text.interaction]
+EN: "Press {0} to interact with the environment"
+tutorials.po#10 [tutorials.name.interaction_lacie]
+EN: "Interacting"
+tutorials.po#11 [tutorials.text.interaction_lacie]
+EN: "Press {0} to interact with the environment"
+tutorials.po#12 [tutorials.name.itemuse]
+EN: "Using Items"
+tutorials.po#13
+EN: "To use an item, stand close and select the item from the menu ({0})"
+tutorials.po#14 [tutorials.name.itemuse_lacie]
+EN: "Using Items"
+tutorials.po#15
+EN: "To use an item, stand close and select the item from the menu"
+tutorials.po#16 [tutorials.name.menu]
+EN: "Opening the Menu"
+tutorials.po#17 [tutorials.text.menu]
+EN: "Press {0} to open the menu and see your items"
+tutorials.po#18 [tutorials.name.menu_lacie]
+EN: "Opening the Menu"
+tutorials.po#19 [tutorials.text.menu_lacie]
+EN: "Press {0} to open the menu and see your items"
+tutorials.po#20 [tutorials.name.movement]
+EN: "Moving"
+tutorials.po#21 [tutorials.text.movement]
+EN: "Use {0}{1}{2}{3} to move"
+tutorials.po#22 [tutorials.name.movement_lacie]
+EN: "Moving"
+tutorials.po#23 [tutorials.text.movement_lacie]
+EN: "Use {0}{1}{2}{3} to move"
+tutorials.po#24
+EN: "Picking Up Items"
+tutorials.po#25
+EN: "Press {0} to pick up items"
+tutorials.po#26 [tutorials.name.running]
+EN: "Running"
+tutorials.po#27 [tutorials.text.running]
+EN: "While moving, hold {0} to run"
+tutorials.po#28 [tutorials.name.running_lacie]
+EN: "Running"
+tutorials.po#29 [tutorials.text.running_lacie]
+EN: "While moving, hold {0} to run"
+tutorials.po#30 [tutorials.name.save]
+EN: "Saving the Game"
+tutorials.po#31 [tutorials.text.save]
+EN: "Crows can save your game. Save often, since the future is uncertain"
+tutorials.po#32 [tutorials.name.save_lacie]
+EN: "Saving the Game"
+tutorials.po#33 [tutorials.text.save_lacie]
+EN: "Crows can save your game. Save often, since the future is uncertain"
+tutorials.po#34
+EN: "Sneaking"
+tutorials.po#35
+EN: "Running will make you easier to spot. Hold {0} to sneak past enemies"
+tutorials.po#36
+EN: "Climbing Stairs"
+tutorials.po#37
+EN: "Hold {0} while moving to climb up the stairs"
+tutorials.po#38
+EN: "Timed Event"
+tutorials.po#39
+EN: "Get to the bus before the time runs out!"
+tutorials.po#40
+EN: "Minigame: Timing Bar"
+tutorials.po#41
+EN: "Press {0} when the indicator matches the green zone"

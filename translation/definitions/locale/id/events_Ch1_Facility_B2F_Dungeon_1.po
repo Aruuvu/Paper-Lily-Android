@@ -1,0 +1,163 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "...This door doesn't seem to open."
+msgstr "...Pintu ini kayaknya nggak bisa dibuka."
+
+msgid "So I AM trapped here after all, just not in that tiny cell."
+msgstr "Jadi aku MEMANG terjebak di sini, cuma bukan di sel sempit itu."
+
+msgid "I suppose that's less bad..."
+msgstr "Kurasa itu lebih mending..."
+
+msgid "Alright, vent it is."
+msgstr "Oke, lewat ventilasi saja."
+
+msgid "Let's hope there's another way out."
+msgstr "Semoga ada jalan keluar lain."
+
+msgid "The door won't open."
+msgstr "Pintunya nggak bisa dibuka."
+
+msgid "Looks like human bones."
+msgstr "Kelihatannya tulang manusia."
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.misc_cell_1.dlg.narrator"
+msgid "..."
+msgstr "..."
+
+msgid "It doesn't open. Something seems to be holding it from the other side."
+msgstr "Nggak bisa dibuka. Kayaknya ada yang menahannya dari sisi lain."
+
+msgid "\"Subject 66. Age: 38. Sex: Female. Status: Incapacitated. Extraction scheduled. Priority: Medium.\""
+msgstr "\"Subjek 66. Usia: 38. Jenis kelamin: Perempuan. Status: Tidak berdaya. Ekstraksi dijadwalkan. Prioritas: Sedang.\""
+
+msgid "That's not me. Someone else must've been kept in here."
+msgstr "Itu bukan aku. Pasti ada orang lain yang ditahan di sini."
+
+msgid "It was just... open?"
+msgstr "Pintunya cuma... terbuka?"
+
+msgid "\"Subject 41. Age: 53. Sex: Male. Status: Incapacitated. Extraction scheduled. Priority: Low.\""
+msgstr "\"Subjek 41. Usia: 53. Jenis kelamin: Laki-laki. Status: Tidak berdaya. Ekstraksi dijadwalkan. Prioritas: Rendah.\""
+
+msgid "\"Subject 37. Age: 13. Sex: Male. Status: Incapacitated. Extraction on hold. Awaiting further results. Follow-up tests scheduled. Priority: High.\""
+msgstr "\"Subjek 37. Usia: 13. Jenis kelamin: Laki-laki. Status: Tidak berdaya. Ekstraksi ditunda. Menunggu hasil lebih lanjut. Tes lanjutan dijadwalkan. Prioritas: Tinggi.\""
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.misc_cell_5.dlg.narrator"
+msgid "..."
+msgstr "..."
+
+msgid "It doesn't open anymore. Something seems to be holding it from the other side."
+msgstr "Pintunya nggak bisa dibuka lagi. Kayaknya ada yang menahannya dari sisi lain."
+
+msgid "These are my things... most of it anyway."
+msgstr "Ini barang-barangku... kebanyakan, sih."
+
+msgid "I hadn't even noticed I had lost them."
+msgstr "Aku bahkan nggak sadar sudah kehilangan semuanya."
+
+msgid "Why are they here...?"
+msgstr "Kenapa barang-barang ini ada di sini...?"
+
+msgid "(You got your items back.)"
+msgstr "(Kamu mendapatkan kembali barang-barangmu.)"
+
+msgid "There's nothing else on the desk."
+msgstr "Nggak ada apa-apa lagi di meja."
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.misc_desk_left.dlg.narrator"
+msgid "The drawers are empty."
+msgstr "Laci-lacinya kosong."
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.misc_desk_right.dlg.narrator"
+msgid "The drawers are empty."
+msgstr "Laci-lacinya kosong."
+
+msgid "A huge hole."
+msgstr "Lubang besar."
+
+msgid "I hope the floor is stable..."
+msgstr "Semoga lantainya kuat..."
+
+msgid "This vent is suspicious."
+msgstr "Ventilasi ini mencurigakan."
+
+msgid "Maybe I could escape through here?"
+msgstr "Mungkin aku bisa kabur lewat sini?"
+
+msgid "It's almost like it's inviting me in."
+msgstr "Rasanya kayak aku diundang masuk."
+
+msgid "It's too high to reach."
+msgstr "Terlalu tinggi untuk dijangkau."
+
+msgid "Wait, there's something on the desk."
+msgstr "Tunggu, ada sesuatu di meja."
+
+msgid "Climb the box and remove the vent cover?"
+msgstr "Naik ke kotak dan lepas penutup ventilasinya?"
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Climb the box and remove the vent cover?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Climb the box and remove the vent cover?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Crawl into the vents?"
+msgstr "Merangkak masuk ke ventilasi?"
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Crawl into the vents?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Crawl into the vents?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "No... at that point, it would just be silly."
+msgstr "Nggak... kalau sampai segitunya, konyol saja jadinya."
+
+msgid "That guy is waiting for me outside..."
+msgstr "Orang itu menungguku di luar..."
+
+msgid "If I go through here right now, it would take him a while to realize I left."
+msgstr "Kalau aku lewat sini sekarang, dia butuh waktu untuk sadar aku sudah pergi."
+
+msgid "I could get rid of him that way, I think."
+msgstr "Kurasa aku bisa menyingkirkannya dengan cara itu."
+
+msgid "Go through the vent and leave Sai behind?"
+msgstr "Lewat ventilasi dan tinggalkan Sai?"
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Go through the vent and leave Sai behind?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Go through the vent and leave Sai behind?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "No... that would probably be pretty rude."
+msgstr "Nggak... itu kayaknya nggak sopan."
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_1.move_climb.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Having fun?"
+msgstr "Senang-senang, ya?"
+
+msgid "...Yep, plenty."
+msgstr "...Iya, senang banget."
+
+msgid "Let's go then?"
+msgstr "Kalau begitu, ayo pergi?"
+
+msgid "Safe!"
+msgstr "Aman!"
+
+msgid "(Sai joined your party.)"
+msgstr "(Sai bergabung dengan kelompokmu.)"

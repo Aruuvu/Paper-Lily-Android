@@ -1,0 +1,26 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "...Damn it."
+msgstr "...Sialan."
+
+msgid "There's nothing there."
+msgstr "Tidak ada apa-apa di sana."
+
+msgid "It's too dark to see anything on the other side."
+msgstr "Terlalu gelap untuk melihat apa pun di sisi lain."
+
+msgid "Do you even know where you are? You chose a one-way trip to hell, kid."
+msgstr "Apa kamu bahkan tahu kamu di mana? Kamu memilih perjalanan sekali jalan ke neraka, Nak."
+
+msgid "Where are you...?"
+msgstr "Kamu di mana...?"
+
+msgid "Well, If you're not gonna help, then be quiet."
+msgstr "Yah, kalau kamu tidak mau membantu, diam saja."
+
+msgid "I'll leave once I find what I came for."
+msgstr "Aku akan pergi setelah menemukan apa yang kucari."
+
+msgid "The door is stuck. It won't open."
+msgstr "Pintunya macet. Tidak mau terbuka."

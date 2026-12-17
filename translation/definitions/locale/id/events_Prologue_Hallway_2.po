@@ -1,0 +1,20 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Wait a moment."
+msgstr "Tunggu sebentar."
+
+msgid "This doesn't look right. We should've come across stairs a while back."
+msgstr "Ini tidak kelihatan benar. Seharusnya kita sudah menemukan tangga sejak tadi."
+
+msgid "That's true."
+msgstr "Benar juga."
+
+msgid "Maybe we took a wrong turn somewhere...?"
+msgstr "Mungkin kita salah belok di suatu tempat...?"
+
+msgid "Let's just keep going."
+msgstr "Ayo terus saja."
+
+msgid "I want to see what's on the other side of this hallway."
+msgstr "Aku ingin melihat apa yang ada di sisi lain lorong ini."

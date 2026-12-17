@@ -1,0 +1,1340 @@
+# Batch 02 files: events_Prologue_Club_Occult.po, events_Prologue_Club_Theater.po, events_Prologue_Ending_K3.po, events_Prologue_Ending_K5.po, events_Prologue_Ending_K7_1.po, events_Prologue_Ending_K7_2.po, events_Prologue_Ending_K7_3.po
+
+
+## FILE events_Prologue_Club_Occult.po (404 entries)
+events_Prologue_Club_Occult.po#0
+EN: "What are you looking at?"
+events_Prologue_Club_Occult.po#1
+EN: "Get out of my face."
+events_Prologue_Club_Occult.po#2
+EN: "My seat is on the second row from the front, in class 3-C."
+events_Prologue_Club_Occult.po#3
+EN: "Maybe you don't suck as much as I thought."
+events_Prologue_Club_Occult.po#4
+EN: "I'm surprised you even gave it back. Maybe I misjudged you."
+events_Prologue_Club_Occult.po#5
+EN: "I bet you think you're SO funny. We have other plans for the night anyway."
+events_Prologue_Club_Occult.po#6
+EN: "Whatever you say!"
+events_Prologue_Club_Occult.po#7
+EN: "Don't talk to me anymore. I won't forget this."
+events_Prologue_Club_Occult.po#8
+EN: "Good luck with your game."
+events_Prologue_Club_Occult.po#9
+EN: "(She's really concentrated on fixing her ribbon. Best not to disturb her.)"
+events_Prologue_Club_Occult.po#10
+EN: "(She's angrily fidgeting with her ribbon. Best not to bother her anymore.)"
+events_Prologue_Club_Occult.po#11
+EN: "It's good to finally make some new friends."
+events_Prologue_Club_Occult.po#12
+EN: "Are you leaving this here?"
+events_Prologue_Club_Occult.po#13
+EN: "Why not? I'll pick it up before going home."
+events_Prologue_Club_Occult.po#14
+EN: "May I look through it?"
+events_Prologue_Club_Occult.po#15
+EN: "No...?"
+events_Prologue_Club_Occult.po#16
+EN: "Ok, let's see..."
+events_Prologue_Club_Occult.po#17
+EN: "Um... why is there lettuce in your bag?"
+events_Prologue_Club_Occult.po#18
+EN: "Wha- WHAT DID I JUST SAY!?"
+events_Prologue_Club_Occult.po#19
+EN: "So... why is there lettuce in your bag?"
+events_Prologue_Club_Occult.po#20
+EN: "My mom asked me to pick it up on the way home, okay?"
+events_Prologue_Club_Occult.po#21
+EN: "God!"
+events_Prologue_Club_Occult.po#22
+EN: "Fine, fine..."
+events_Prologue_Club_Occult.po#23
+EN: "You put the lettuce back."
+events_Prologue_Club_Occult.po#24
+EN: "It's Saki's bag."
+events_Prologue_Club_Occult.po#25
+EN: "Saki's bag is gone."
+events_Prologue_Club_Occult.po#26
+EN: "What? Where is my bag?"
+events_Prologue_Club_Occult.po#27
+EN: "Is someone else here with us?"
+events_Prologue_Club_Occult.po#28 [events.Prologue_Club_Occult.event_bag_with_girls.dlg.prologue_girl2]
+EN: "This isn't good..."
+events_Prologue_Club_Occult.po#29
+EN: "Hopefully it was just the janitor and you can get it back on Monday."
+events_Prologue_Club_Occult.po#30 [events.Prologue_Club_Occult.event_bag_with_girls.dlg.prologue_girl1]
+EN: "Uuugh..."
+events_Prologue_Club_Occult.po#31
+EN: "Isn't this stuffed crow just so cool?"
+events_Prologue_Club_Occult.po#32
+EN: "Oh no."
+events_Prologue_Club_Occult.po#33
+EN: "...So you're that type, huh?"
+events_Prologue_Club_Occult.po#34
+EN: "It was an accident! And what is that supposed to mean anyways!?"
+events_Prologue_Club_Occult.po#35 [events.Prologue_Club_Occult.event_break_crow.dlg.prologue_girl2]
+EN: "This isn't good..."
+events_Prologue_Club_Occult.po#36
+EN: "It's okay, you can just apologize next week."
+events_Prologue_Club_Occult.po#37
+EN: "Yeah, it's okay. It was probably the only valuable thing in this room anyways."
+events_Prologue_Club_Occult.po#38 [events.Prologue_Club_Occult.event_break_crow.dlg.prologue_girl1]
+EN: "Uuugh..."
+events_Prologue_Club_Occult.po#39
+EN: "Say, what ARE you doing here? Visiting the school at night is hardly normal no matter what you're looking for."
+events_Prologue_Club_Occult.po#40
+EN: "I could ask you the same question."
+events_Prologue_Club_Occult.po#41
+EN: "You already know what we were doing."
+events_Prologue_Club_Occult.po#42
+EN: "Key word: \"were\"."
+events_Prologue_Club_Occult.po#43
+EN: "Truth is, I'm doing the same thing as you girls... But it's spookier than your game."
+events_Prologue_Club_Occult.po#44
+EN: "A game? Can we join in?"
+events_Prologue_Club_Occult.po#45
+EN: "I thought you had plans for the night?"
+events_Prologue_Club_Occult.po#46 [events.Prologue_Club_Occult.event_conversation_1.dlg.prologue_girl2]
+EN: "..."
+events_Prologue_Club_Occult.po#47
+EN: "We can probably spare an hour or two."
+events_Prologue_Club_Occult.po#48
+EN: "In any case, it's a one-person ritual, so you can't join me on it."
+events_Prologue_Club_Occult.po#49
+EN: "Figures."
+events_Prologue_Club_Occult.po#50
+EN: "If you like this kind of occult stuff, why aren't you in the club?"
+events_Prologue_Club_Occult.po#51
+EN: "Only nerds join this club."
+events_Prologue_Club_Occult.po#52
+EN: "That's not entirely false..."
+events_Prologue_Club_Occult.po#53
+EN: "You didn't bring any other games? Not even a deck of cards?"
+events_Prologue_Club_Occult.po#54
+EN: "No, not really."
+events_Prologue_Club_Occult.po#55
+EN: "We didn't anticipate someone ruining our game."
+events_Prologue_Club_Occult.po#56
+EN: "Fair enough."
+events_Prologue_Club_Occult.po#57
+EN: "So, how did you get in here?"
+events_Prologue_Club_Occult.po#58
+EN: "We got a key from someone."
+events_Prologue_Club_Occult.po#59
+EN: "*I* got a key from someone."
+events_Prologue_Club_Occult.po#60
+EN: "...*She* got a key from someone."
+events_Prologue_Club_Occult.po#61
+EN: "Couldn't you just have joined the club?"
+events_Prologue_Club_Occult.po#62
+EN: "Why? Is that what you did? Join the club just for the key?"
+events_Prologue_Club_Occult.po#63
+EN: "...This conversation isn't going as planned."
+events_Prologue_Club_Occult.po#64
+EN: "What were you looking for earlier?"
+events_Prologue_Club_Occult.po#65
+EN: "Materials for the ritual."
+events_Prologue_Club_Occult.po#66
+EN: "Shouldn't you have gathered them ahead of time?"
+events_Prologue_Club_Occult.po#67
+EN: "Now that's boring. Do you also do your homework ahead of time?"
+events_Prologue_Club_Occult.po#68 [events.Prologue_Club_Occult.event_conversation_5.dlg.prologue_girl2]
+EN: "..."
+events_Prologue_Club_Occult.po#69
+EN: "I don't know what to say to that."
+events_Prologue_Club_Occult.po#70
+EN: "Will you at least tell us more about your game?"
+events_Prologue_Club_Occult.po#71
+EN: "I'll let you know how it went on Monday."
+events_Prologue_Club_Occult.po#72
+EN: "If it's anything like the rest I tried, it won't really do anything."
+events_Prologue_Club_Occult.po#73
+EN: "What's with all the chit chat? Are we suddenly friends or something?"
+events_Prologue_Club_Occult.po#74 [events.Prologue_Club_Occult.event_conversation_6.dlg.prologue_girl2]
+EN: "..."
+events_Prologue_Club_Occult.po#75
+EN: "She's alright, I guess."
+events_Prologue_Club_Occult.po#76
+EN: "But she ruined our night!"
+events_Prologue_Club_Occult.po#77
+EN: "Sorry about that..."
+events_Prologue_Club_Occult.po#78 [events.Prologue_Club_Occult.event_conversation_6.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Club_Occult.po#79
+EN: "Well... alright, fine."
+events_Prologue_Club_Occult.po#80
+EN: "She means \"apology accepted\"."
+events_Prologue_Club_Occult.po#81
+EN: "Nice to meet you then, I'm Kat."
+events_Prologue_Club_Occult.po#82
+EN: "We KNOW."
+events_Prologue_Club_Occult.po#83
+EN: "I'm Juli. This is Saki, and this is Kaya."
+events_Prologue_Club_Occult.po#84
+EN: "Nice to meet you."
+events_Prologue_Club_Occult.po#85
+EN: "You know, you're quite the celebrity among third year students."
+events_Prologue_Club_Occult.po#86
+EN: "...for all the wrong reasons."
+events_Prologue_Club_Occult.po#87
+EN: "You should hang out at 3-C sometime."
+events_Prologue_Club_Occult.po#88
+EN: "Do you um... need help with that ribbon?"
+events_Prologue_Club_Occult.po#89
+EN: "Ah... no... I'm just fidgeting..."
+events_Prologue_Club_Occult.po#90
+EN: "Got it."
+events_Prologue_Club_Occult.po#91
+EN: "Don't mind Saki. She's not the bitch she pretends to be."
+events_Prologue_Club_Occult.po#92
+EN: "We will probably go home soon."
+events_Prologue_Club_Occult.po#93
+EN: "Well... at least I got what I needed."
+events_Prologue_Club_Occult.po#94
+EN: "That's cute!"
+events_Prologue_Club_Occult.po#95
+EN: "Thank you very much."
+events_Prologue_Club_Occult.po#96
+EN: "Is that supposed to be you...?"
+events_Prologue_Club_Occult.po#97
+EN: "Please never draw a portrait of me."
+events_Prologue_Club_Occult.po#98
+EN: "Wasn't planning to."
+events_Prologue_Club_Occult.po#99
+EN: "Kindergarten called, they want their drawing skills back."
+events_Prologue_Club_Occult.po#100
+EN: "This is my depiction of a child's depiction of a house."
+events_Prologue_Club_Occult.po#101
+EN: "I expected a bit better from you..."
+events_Prologue_Club_Occult.po#102
+EN: "I didn't."
+events_Prologue_Club_Occult.po#103
+EN: "Draw something on the chalkboard?"
+events_Prologue_Club_Occult.po#104 [events.Prologue_Club_Occult.event_draw_on_chalkboard.choice.Draw something on the chalkboard?]
+EN: "Yes"
+events_Prologue_Club_Occult.po#105 [events.Prologue_Club_Occult.event_draw_on_chalkboard.choice.Draw something on the chalkboard?]
+EN: "No"
+events_Prologue_Club_Occult.po#106
+EN: "What should I draw?"
+events_Prologue_Club_Occult.po#107
+EN: "A flower"
+events_Prologue_Club_Occult.po#108
+EN: "A self-portrait"
+events_Prologue_Club_Occult.po#109
+EN: "A house"
+events_Prologue_Club_Occult.po#110
+EN: "A butt"
+events_Prologue_Club_Occult.po#111
+EN: "Don't draw"
+events_Prologue_Club_Occult.po#112
+EN: "It's done!"
+events_Prologue_Club_Occult.po#113
+EN: "This was the most pointless thing you've done today."
+events_Prologue_Club_Occult.po#114
+EN: "My masterpiece is already perfect, no need for modifications."
+events_Prologue_Club_Occult.po#115
+EN: "It's too dark for that."
+events_Prologue_Club_Occult.po#116
+EN: "Say, are any of you members of the theater club?"
+events_Prologue_Club_Occult.po#117
+EN: "Not really."
+events_Prologue_Club_Occult.po#118
+EN: "Not really?"
+events_Prologue_Club_Occult.po#119
+EN: "Not me."
+events_Prologue_Club_Occult.po#120
+EN: "Who wants to know?"
+events_Prologue_Club_Occult.po#121
+EN: "Well, there's a talent agent waiting outside. He's only interested in teenage girls with a passion for roleplaying, though."
+events_Prologue_Club_Occult.po#122
+EN: "What is it that you want?"
+events_Prologue_Club_Occult.po#123
+EN: "I just need to borrow something from your club room. You have the key with you, don't you?"
+events_Prologue_Club_Occult.po#124
+EN: "Hmmm..."
+events_Prologue_Club_Occult.po#125
+EN: "Fine, you can have it... If you can do me a favor first."
+events_Prologue_Club_Occult.po#126
+EN: "I'll do you a favor: I'll conveniently forget to tell the principal that you three broke into the school at night. Deal?"
+events_Prologue_Club_Occult.po#127
+EN: "Aren't you trespassing too?"
+events_Prologue_Club_Occult.po#128
+EN: "So, what's the favor you need?"
+events_Prologue_Club_Occult.po#129
+EN: "Get my notebook. It's in classroom 3-C, under my desk."
+events_Prologue_Club_Occult.po#130
+EN: "Ponytail's Notebook"
+events_Prologue_Club_Occult.po#131
+EN: "A red notebook that the girl with the ponytail forgot. She probably wants it back."
+events_Prologue_Club_Occult.po#132
+EN: "Should I get the notebook for her?"
+events_Prologue_Club_Occult.po#133
+EN: "Alright, I'll do it"
+events_Prologue_Club_Occult.po#134
+EN: "Forget it"
+events_Prologue_Club_Occult.po#135
+EN: "You will?"
+events_Prologue_Club_Occult.po#136
+EN: "Then, when you find it, please don't look through it."
+events_Prologue_Club_Occult.po#137
+EN: "Sure, sure."
+events_Prologue_Club_Occult.po#138
+EN: "Of course, of course."
+events_Prologue_Club_Occult.po#139
+EN: "Good luck finding another key to the club room."
+events_Prologue_Club_Occult.po#140
+EN: "We'll see about that."
+events_Prologue_Club_Occult.po#141
+EN: "You mean this one?"
+events_Prologue_Club_Occult.po#142 [events.Prologue_Club_Occult.event_key_request.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Club_Occult.po#143
+EN: "How did you-?"
+events_Prologue_Club_Occult.po#144
+EN: "Yes, that's the one."
+events_Prologue_Club_Occult.po#145
+EN: "Here's the key. I expect it back at some point."
+events_Prologue_Club_Occult.po#146
+EN: "Happy to help."
+events_Prologue_Club_Occult.po#147
+EN: "Well, you brought my notebook so..."
+events_Prologue_Club_Occult.po#148
+EN: "Here you go, I guess. Please don't break anything."
+events_Prologue_Club_Occult.po#149
+EN: "And don't forget to bring it back to me."
+events_Prologue_Club_Occult.po#150 [events.Prologue_Club_Occult.event_key_request.dlg.kat]
+EN: "Thanks!"
+events_Prologue_Club_Occult.po#151
+EN: "There's a bunch of useless trash in here..."
+events_Prologue_Club_Occult.po#152
+EN: "Aha! This little box may be it."
+events_Prologue_Club_Occult.po#153
+EN: "There's three runes... but the ritual didn't mention a specific one."
+events_Prologue_Club_Occult.po#154
+EN: "Which one should I take?"
+events_Prologue_Club_Occult.po#155 [events.Prologue_Club_Occult.event_open_box.choice.Which one should I take?]
+EN: "The weird C"
+events_Prologue_Club_Occult.po#156 [events.Prologue_Club_Occult.event_open_box.choice.Which one should I take?]
+EN: "The weird B"
+events_Prologue_Club_Occult.po#157 [events.Prologue_Club_Occult.event_open_box.choice.Which one should I take?]
+EN: "The weird O"
+events_Prologue_Club_Occult.po#158
+EN: "What's that?"
+events_Prologue_Club_Occult.po#159
+EN: "A rune. The ritual calls for it."
+events_Prologue_Club_Occult.po#160
+EN: "What does it do?"
+events_Prologue_Club_Occult.po#161
+EN: "No idea."
+events_Prologue_Club_Occult.po#162
+EN: "How is this any less childish than the game we were playing...?"
+events_Prologue_Club_Occult.po#163
+EN: "There's a golden envelope in the drawer."
+events_Prologue_Club_Occult.po#164
+EN: "These are the instructions for the ritual I'm doing."
+events_Prologue_Club_Occult.po#165
+EN: "Thankfully, I shortened them when I wrote my notes."
+events_Prologue_Club_Occult.po#166
+EN: "Read the full ritual rules?"
+events_Prologue_Club_Occult.po#167 [events.Prologue_Club_Occult.event_read_letter.choice.Read the full ritual rules?]
+EN: "Yes"
+events_Prologue_Club_Occult.po#168 [events.Prologue_Club_Occult.event_read_letter.choice.Read the full ritual rules?]
+EN: "No"
+events_Prologue_Club_Occult.po#169
+EN: "You must play alone."
+events_Prologue_Club_Occult.po#170
+EN: "Requirements:"
+events_Prologue_Club_Occult.po#171
+EN: "- 3 dark, adjacent rooms\n- 12 candles\n- A lighter or matches"
+events_Prologue_Club_Occult.po#172
+EN: "- A rune\n- A tuft of human hair\n- White chalk or white paint"
+events_Prologue_Club_Occult.po#173
+EN: "Preparations:"
+events_Prologue_Club_Occult.po#174
+EN: "Start after the sun has set.\nAll 3 rooms must be pitch black; turn off all the lights, draw the curtains, and close the doors."
+events_Prologue_Club_Occult.po#175
+EN: "Using the chalk or paint, draw a path going through the 3 rooms. This path will serve to connect your current location to your destination."
+events_Prologue_Club_Occult.po#176
+EN: "In the middle room, place 6 candles on each side of the drawn path, parallel to it."
+events_Prologue_Club_Occult.po#177
+EN: "Instructions:"
+events_Prologue_Club_Occult.po#178
+EN: "Light each of the candles and let them burn for at least 5 minutes. From this point, you can no longer abort the ritual."
+events_Prologue_Club_Occult.po#179
+EN: "After the 5 minutes have passed, burn the tuft of hair on one of the candles.\nProceed to blow out all the candles one by one."
+events_Prologue_Club_Occult.po#180
+EN: "When the last candle is put out, quickly close your eyes and count to 100."
+events_Prologue_Club_Occult.po#181
+EN: "Open your eyes."
+events_Prologue_Club_Occult.po#182
+EN: "To Remember:"
+events_Prologue_Club_Occult.po#183
+EN: "You must always close the door behind you. Leaving it open may attract unwanted attention."
+events_Prologue_Club_Occult.po#184
+EN: "Do NOT let the rune out of your possession. It is your only protection."
+events_Prologue_Club_Occult.po#185
+EN: "Do NOT bring any weapons with you. If you arm yourself, so will they."
+events_Prologue_Club_Occult.po#186
+EN: "Should anything be heard or felt while you count to 100, it must be ignored."
+events_Prologue_Club_Occult.po#187
+EN: "Do NOT open your eyes."
+events_Prologue_Club_Occult.po#188
+EN: "Do NOT turn on the lights."
+events_Prologue_Club_Occult.po#189
+EN: "Do NOT move."
+events_Prologue_Club_Occult.po#190
+EN: "It is normal to feel like you are not alone. You won't be."
+events_Prologue_Club_Occult.po#191 [events.Prologue_Club_Occult.event_read_letter.dlg.kat]
+EN: "..."
+events_Prologue_Club_Occult.po#192
+EN: "There's no need to read it again."
+events_Prologue_Club_Occult.po#193
+EN: "Is that the ritual we're doing right now?"
+events_Prologue_Club_Occult.po#194
+EN: "Yeah."
+events_Prologue_Club_Occult.po#195
+EN: "I wonder if anyone else tried it..."
+events_Prologue_Club_Occult.po#196
+EN: "Probably not. It was sealed when I got to it."
+events_Prologue_Club_Occult.po#197
+EN: "That's weird. Did they think it was cursed?"
+events_Prologue_Club_Occult.po#198
+EN: "Maybe. I should probably glue it back later."
+events_Prologue_Club_Occult.po#199
+EN: "Kat."
+events_Prologue_Club_Occult.po#200
+EN: "Hm?"
+events_Prologue_Club_Occult.po#201
+EN: "Just decide already!"
+events_Prologue_Club_Occult.po#202
+EN: "This window doesn't need any curtains."
+events_Prologue_Club_Occult.po#203
+EN: "Ugh, you disgust me!"
+events_Prologue_Club_Occult.po#204
+EN: "Why are you holding that like some sort of sick trophy? What is wrong with you!?"
+events_Prologue_Club_Occult.po#205
+EN: "Leave me alone, please."
+events_Prologue_Club_Occult.po#206
+EN: "(It's too late to put it back...)"
+events_Prologue_Club_Occult.po#207
+EN: "Are you done with it?"
+events_Prologue_Club_Occult.po#208
+EN: "Yeah, thanks."
+events_Prologue_Club_Occult.po#209
+EN: "Gee, thanks."
+events_Prologue_Club_Occult.po#210
+EN: "(I can't give it back yet, I haven't even used it!)"
+events_Prologue_Club_Occult.po#211 [events.Prologue_Club_Occult.item_key_on_girl1.dlg.prologue_girl1]
+EN: "...?"
+events_Prologue_Club_Occult.po#212
+EN: "Uhh... why do you have that?"
+events_Prologue_Club_Occult.po#213
+EN: "Well, thanks for returning it, I guess?"
+events_Prologue_Club_Occult.po#214
+EN: "Let me guess. Returning my notebook was too much for you, so you just took the key instead."
+events_Prologue_Club_Occult.po#215
+EN: "Well, at least you brought it back, I suppose."
+events_Prologue_Club_Occult.po#216
+EN: "Oh wow. You just took that?"
+events_Prologue_Club_Occult.po#217
+EN: "You're a real bitch Kat, you know that?"
+events_Prologue_Club_Occult.po#218
+EN: "...of course you had it all along."
+events_Prologue_Club_Occult.po#219
+EN: "Now I feel like an idiot for worrying. Hope you enjoyed my key."
+events_Prologue_Club_Occult.po#220
+EN: "That won't accomplish anything good."
+events_Prologue_Club_Occult.po#221
+EN: "(I feel like setting her on fire but... I'll control myself.)"
+events_Prologue_Club_Occult.po#222 [events.Prologue_Club_Occult.item_lighter_on_girl1.dlg.prologue_girl1]
+EN: "What?"
+events_Prologue_Club_Occult.po#223 [events.Prologue_Club_Occult.item_lighter_on_girl1.dlg.kat]
+EN: "What?"
+events_Prologue_Club_Occult.po#224 [events.Prologue_Club_Occult.item_lighter_on_girl1.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Club_Occult.po#225 [events.Prologue_Club_Occult.item_lighter_on_girl1.dlg.kat]
+EN: "..."
+events_Prologue_Club_Occult.po#226
+EN: "(She really isn't that bad.)"
+events_Prologue_Club_Occult.po#227
+EN: "(It would be a shame to set such pretty hair on fire.)"
+events_Prologue_Club_Occult.po#228 [events.Prologue_Club_Occult.item_lighter_on_girl3.dlg.kat]
+EN: "..."
+events_Prologue_Club_Occult.po#229
+EN: "(Nah...)"
+events_Prologue_Club_Occult.po#230
+EN: "Is this your notebook?"
+events_Prologue_Club_Occult.po#231
+EN: "Yeah, that's it. I hope you didn't look through it."
+events_Prologue_Club_Occult.po#232
+EN: "Nope. Your secrets are safe."
+events_Prologue_Club_Occult.po#233
+EN: "Alright."
+events_Prologue_Club_Occult.po#234
+EN: "Nope. Your math is safe."
+events_Prologue_Club_Occult.po#235
+EN: "Of course you looked. Hope you at least solved some of the exercises."
+events_Prologue_Club_Occult.po#236 [events.Prologue_Club_Occult.item_notebook_on_girl1.dlg.kat]
+EN: "..."
+events_Prologue_Club_Occult.po#237
+EN: "What? Did you really think I'd leave my personal journal in your hands?"
+events_Prologue_Club_Occult.po#238
+EN: "Well, a promise is a promise anyways."
+events_Prologue_Club_Occult.po#239
+EN: "Here's the key. Bring it back when you're done with it."
+events_Prologue_Club_Occult.po#240 [events.Prologue_Club_Occult.item_notebook_on_girl1.dlg.kat]
+EN: "Thanks!"
+events_Prologue_Club_Occult.po#241
+EN: "Yeah, that's it. But, you don't need the key anymore, do you?"
+events_Prologue_Club_Occult.po#242
+EN: "Why did you bother stealing it if you were gonna get me the notebook either way?"
+events_Prologue_Club_Occult.po#243
+EN: "Sigh... whatever. Thanks, weirdo."
+events_Prologue_Club_Occult.po#244
+EN: "*gasp*"
+events_Prologue_Club_Occult.po#245
+EN: "I uh... I don't seem to have the key with me."
+events_Prologue_Club_Occult.po#246
+EN: "I could've sworn I had it... I'm sorry. I promise to let you use it tomorrow!"
+events_Prologue_Club_Occult.po#247
+EN: "It's fine! Don't worry about it!"
+events_Prologue_Club_Occult.po#248
+EN: "Do you seriously think I'll give you the key after what you did?"
+events_Prologue_Club_Occult.po#249
+EN: "...Yes?"
+events_Prologue_Club_Occult.po#250
+EN: "Piss off, Kat. And give me that!"
+events_Prologue_Club_Occult.po#251
+EN: "You don't even care? Whatever. Give me that!"
+events_Prologue_Club_Occult.po#252 [events.Prologue_Club_Occult.item_notebook_on_girl1.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Club_Occult.po#253
+EN: "You come here, you ruin our game, you cut our hair, you steal my things and now you just bring me this?"
+events_Prologue_Club_Occult.po#254
+EN: "I have no words left for you, you little sociopath."
+events_Prologue_Club_Occult.po#255
+EN: "Does this happen to be yours?"
+events_Prologue_Club_Occult.po#256
+EN: "Huh? Why do you have that? Are you going through my stuff now?"
+events_Prologue_Club_Occult.po#257
+EN: "Nah... I just had a feeling."
+events_Prologue_Club_Occult.po#258
+EN: "Your feeling is right. May I have my notebook back?"
+events_Prologue_Club_Occult.po#259
+EN: "Here you go."
+events_Prologue_Club_Occult.po#260
+EN: "Are you kidding me? First the hair and now blackmail?"
+events_Prologue_Club_Occult.po#261
+EN: "I don't care what you want, and I don't care why you have my notebook."
+events_Prologue_Club_Occult.po#262
+EN: "Give it back or I'll get the teacher to beat your ass tomorrow morning!"
+events_Prologue_Club_Occult.po#263
+EN: "Geez... Stuff it. I don't want your stupid notebook."
+events_Prologue_Club_Occult.po#264 [events.Prologue_Club_Occult.item_notebook_on_girl2.dlg.kat]
+EN: "Hey, is this yours?"
+events_Prologue_Club_Occult.po#265
+EN: "Um..."
+events_Prologue_Club_Occult.po#266 [events.Prologue_Club_Occult.item_notebook_on_girl2.dlg.prologue_girl1]
+EN: "Wait, can I see that...?"
+events_Prologue_Club_Occult.po#267
+EN: "For the love of... give me that!"
+events_Prologue_Club_Occult.po#268 [events.Prologue_Club_Occult.item_notebook_on_girl2.dlg.prologue_girl1]
+EN: "What are you doing...? Please bring that here."
+events_Prologue_Club_Occult.po#269 [events.Prologue_Club_Occult.item_notebook_on_girl3.dlg.kat]
+EN: "Hey, is this yours?"
+events_Prologue_Club_Occult.po#270
+EN: "Uhh..."
+events_Prologue_Club_Occult.po#271 [events.Prologue_Club_Occult.item_notebook_on_girl3.dlg.prologue_girl1]
+EN: "Wait, can I see that...?"
+events_Prologue_Club_Occult.po#272
+EN: "For the love of... bring that here!"
+events_Prologue_Club_Occult.po#273 [events.Prologue_Club_Occult.item_notebook_on_girl3.dlg.prologue_girl1]
+EN: "What are you doing...? Please bring that here."
+events_Prologue_Club_Occult.po#274
+EN: "Finally, let's cut this open."
+events_Prologue_Club_Occult.po#275
+EN: "(Nothing else needs cutting here.)"
+events_Prologue_Club_Occult.po#276
+EN: "...!"
+events_Prologue_Club_Occult.po#277
+EN: "Did you just...?"
+events_Prologue_Club_Occult.po#278
+EN: "Oh. My. God."
+events_Prologue_Club_Occult.po#279
+EN: "WHAT HAVE YOU DONE!?"
+events_Prologue_Club_Occult.po#280
+EN: "GET THE HELL OUT!!!"
+events_Prologue_Club_Occult.po#281
+EN: "Get away from me!"
+events_Prologue_Club_Occult.po#282
+EN: "(I already got all the hair I need, no need to be petty.)"
+events_Prologue_Club_Occult.po#283
+EN: "(Nah... she's fine.)"
+events_Prologue_Club_Occult.po#284
+EN: "...!?"
+events_Prologue_Club_Occult.po#285
+EN: "What in the actual hell..."
+events_Prologue_Club_Occult.po#286
+EN: "Are you kidding me right now!?"
+events_Prologue_Club_Occult.po#287
+EN: "Oh no..."
+events_Prologue_Club_Occult.po#288
+EN: "DON'T TOUCH HER! GET OUT OF HERE!"
+events_Prologue_Club_Occult.po#289
+EN: "Don't you dare..."
+events_Prologue_Club_Occult.po#290
+EN: "(I don't need to do that. Plus, I kinda like her hair - it's a pretty color.)"
+events_Prologue_Club_Occult.po#291
+EN: "(I don't wanna ruin her hair.)"
+events_Prologue_Club_Occult.po#292 [events.Prologue_Club_Occult.item_scissors_on_girl3.dlg.prologue_girl3]
+EN: "...?"
+events_Prologue_Club_Occult.po#293
+EN: "WHAT THE HELL ARE YOU DOING TO HER!?"
+events_Prologue_Club_Occult.po#294
+EN: "She cut... her hair..."
+events_Prologue_Club_Occult.po#295
+EN: "Why...?"
+events_Prologue_Club_Occult.po#296
+EN: "GET OUT RIGHT THIS SECOND!!!"
+events_Prologue_Club_Occult.po#297
+EN: "Kat, if you touch me with those scissors..."
+events_Prologue_Club_Occult.po#298
+EN: "I'll make you swallow them."
+events_Prologue_Club_Occult.po#299
+EN: "(She looks like she's asking for it, but I already have all the hair I need.)"
+events_Prologue_Club_Occult.po#300
+EN: "(She doesn't deserve it, I think.)"
+events_Prologue_Club_Occult.po#301
+EN: "It's a school bag."
+events_Prologue_Club_Occult.po#302
+EN: "There's something shiny inside."
+events_Prologue_Club_Occult.po#303
+EN: "Do you need something?"
+events_Prologue_Club_Occult.po#304
+EN: "Maybe later."
+events_Prologue_Club_Occult.po#305
+EN: "(What if I accidentally push the bag off the chair?)"
+events_Prologue_Club_Occult.po#306
+EN: "Push the bag?"
+events_Prologue_Club_Occult.po#307 [events.Prologue_Club_Occult.misc_bag.choice.Push the bag?]
+EN: "Yes"
+events_Prologue_Club_Occult.po#308 [events.Prologue_Club_Occult.misc_bag.choice.Push the bag?]
+EN: "No"
+events_Prologue_Club_Occult.po#309
+EN: "What the-!"
+events_Prologue_Club_Occult.po#310
+EN: "I'm so sorry! Oh dear me, let me pick that up for you!"
+events_Prologue_Club_Occult.po#311 [events.Prologue_Club_Occult.misc_bag.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Club_Occult.po#312
+EN: "I'll be out of your hair now!"
+events_Prologue_Club_Occult.po#313
+EN: "(No need to mess with it anymore.)"
+events_Prologue_Club_Occult.po#314
+EN: "An empty chair with no bag on it."
+events_Prologue_Club_Occult.po#315 [events.Prologue_Club_Occult.misc_bag.dlg.narrator]
+EN: "An empty chair."
+events_Prologue_Club_Occult.po#316
+EN: "It's the box for the game the girls were playing."
+events_Prologue_Club_Occult.po#317
+EN: "It says \"Wiji Game Board - for 2 to 4 players. Get answers from beyond!\"."
+events_Prologue_Club_Occult.po#318
+EN: "\"WARNING: We take no responsibility for any adverse effects playing this game could cause to you or your loved ones.\""
+events_Prologue_Club_Occult.po#319
+EN: "Such as disappointment, I presume?"
+events_Prologue_Club_Occult.po#320
+EN: "The disappointment was your fault, though..."
+events_Prologue_Club_Occult.po#321
+EN: "A thick purple book."
+events_Prologue_Club_Occult.po#322
+EN: "(A spellbook? It looks weird. And it also looks fake.)"
+events_Prologue_Club_Occult.po#323
+EN: "There's a book entitled \"Creepy Cryptids and where to find them\"."
+events_Prologue_Club_Occult.po#324
+EN: "There's a book entitled \"The truth behind mermaids exposed\"."
+events_Prologue_Club_Occult.po#325
+EN: "There's a book entitled \"Magic Circles for simpletons\"."
+events_Prologue_Club_Occult.po#326
+EN: "Cardboard boxes marked with a symbol. They're sealed with tape."
+events_Prologue_Club_Occult.po#327
+EN: "(The runes my friend mentioned may be in here, but I need a way to open it.)"
+events_Prologue_Club_Occult.po#328
+EN: "(I need a way to open this, I'm not going to carry the entire box around.)"
+events_Prologue_Club_Occult.po#329
+EN: "(There are two runes left in the box, but I only need one for the ritual.)"
+events_Prologue_Club_Occult.po#330
+EN: "(But maybe I picked the wrong one...)"
+events_Prologue_Club_Occult.po#331
+EN: "Switch my rune"
+events_Prologue_Club_Occult.po#332
+EN: "Do nothing"
+events_Prologue_Club_Occult.po#333
+EN: "Which one then?"
+events_Prologue_Club_Occult.po#334 [events.Prologue_Club_Occult.misc_boxes.choice.Which one then?]
+EN: "The weird C"
+events_Prologue_Club_Occult.po#335 [events.Prologue_Club_Occult.misc_boxes.choice.Which one then?]
+EN: "The weird B"
+events_Prologue_Club_Occult.po#336 [events.Prologue_Club_Occult.misc_boxes.choice.Which one then?]
+EN: "The weird O"
+events_Prologue_Club_Occult.po#337
+EN: "Just take everything"
+events_Prologue_Club_Occult.po#338
+EN: "Well, it doesn't say I CAN'T have more than one."
+events_Prologue_Club_Occult.po#339
+EN: "If only there were four..."
+events_Prologue_Club_Occult.po#340
+EN: "We could get one each. Not that they do anything."
+events_Prologue_Club_Occult.po#341
+EN: "There's nothing else of use."
+events_Prologue_Club_Occult.po#342
+EN: "I need to get this open..."
+events_Prologue_Club_Occult.po#343
+EN: "Um... ever heard of nails?"
+events_Prologue_Club_Occult.po#344
+EN: "Well..."
+events_Prologue_Club_Occult.po#345
+EN: "Ugh, step aside."
+events_Prologue_Club_Occult.po#346
+EN: "Tada!"
+events_Prologue_Club_Occult.po#347
+EN: "Saki is so practical..."
+events_Prologue_Club_Occult.po#348
+EN: "Man... is this your idea of fun?"
+events_Prologue_Club_Occult.po#349
+EN: "What do you mean?"
+events_Prologue_Club_Occult.po#350
+EN: "It doesn't matter. Now let's see..."
+events_Prologue_Club_Occult.po#351
+EN: "A clean chalkboard."
+events_Prologue_Club_Occult.po#352
+EN: "My fabulous masterpiece is displayed here."
+events_Prologue_Club_Occult.po#353
+EN: "There's some chalk here."
+events_Prologue_Club_Occult.po#354
+EN: "Take Chalk?"
+events_Prologue_Club_Occult.po#355 [events.Prologue_Club_Occult.misc_chalkboard.choice.Take Chalk?]
+EN: "Yes"
+events_Prologue_Club_Occult.po#356 [events.Prologue_Club_Occult.misc_chalkboard.choice.Take Chalk?]
+EN: "No"
+events_Prologue_Club_Occult.po#357
+EN: "But it's too dark to see now."
+events_Prologue_Club_Occult.po#358
+EN: "A stuffed crow."
+events_Prologue_Club_Occult.po#359
+EN: "(An interesting choice of decoration...)"
+events_Prologue_Club_Occult.po#360
+EN: "It's messed up now."
+events_Prologue_Club_Occult.po#361
+EN: "A crystal ball resting on a cushion."
+events_Prologue_Club_Occult.po#362
+EN: "(Wow, that cheap plastic exterior really makes it look authentic.)"
+events_Prologue_Club_Occult.po#363
+EN: "This drawer won't open."
+events_Prologue_Club_Occult.po#364
+EN: "(I don't see a keyhole, so it must be stuck somehow.)"
+events_Prologue_Club_Occult.po#365
+EN: "There's nothing of use here."
+events_Prologue_Club_Occult.po#366
+EN: "Don't even bother sitting with us after you ruined our night."
+events_Prologue_Club_Occult.po#367
+EN: "Can't you read the room? We don't want you around. Leave!"
+events_Prologue_Club_Occult.po#368 [events.Prologue_Club_Occult.misc_empty_chair.dlg.narrator]
+EN: "An empty chair."
+events_Prologue_Club_Occult.po#369
+EN: "An empty chair. Sit down?"
+events_Prologue_Club_Occult.po#370 [events.Prologue_Club_Occult.misc_empty_chair.choice.An empty chair. Sit down?]
+EN: "Yes"
+events_Prologue_Club_Occult.po#371 [events.Prologue_Club_Occult.misc_empty_chair.choice.An empty chair. Sit down?]
+EN: "No"
+events_Prologue_Club_Occult.po#372
+EN: "The girls are gone."
+events_Prologue_Club_Occult.po#373 [events.Prologue_Club_Occult.misc_girl_gone.dlg.kat]
+EN: "..."
+events_Prologue_Club_Occult.po#374 [events.Prologue_Club_Occult.misc_girl_gone.dlg.narrator]
+EN: "An empty chair."
+events_Prologue_Club_Occult.po#375
+EN: "A spherical model of the Earth. Red crosses mark certain locations."
+events_Prologue_Club_Occult.po#376
+EN: "Some books and jars filled with.... something."
+events_Prologue_Club_Occult.po#377
+EN: "There's no need to mess with the lights anymore."
+events_Prologue_Club_Occult.po#378
+EN: "The light switch isn't working."
+events_Prologue_Club_Occult.po#379
+EN: "Some small plants. Their quiet existence fascinates you."
+events_Prologue_Club_Occult.po#380
+EN: "The drawer underneath is empty."
+events_Prologue_Club_Occult.po#381
+EN: "Suspicious news articles and posters representing magic circles."
+events_Prologue_Club_Occult.po#382
+EN: "An expensive-looking radio."
+events_Prologue_Club_Occult.po#383
+EN: "Turn it on?"
+events_Prologue_Club_Occult.po#384 [events.Prologue_Club_Occult.misc_radio.choice.Turn it on?]
+EN: "Yes"
+events_Prologue_Club_Occult.po#385 [events.Prologue_Club_Occult.misc_radio.choice.Turn it on?]
+EN: "No"
+events_Prologue_Club_Occult.po#386
+EN: "What are you even doing?"
+events_Prologue_Club_Occult.po#387
+EN: "Just looking around."
+events_Prologue_Club_Occult.po#388
+EN: "No need to turn it on again."
+events_Prologue_Club_Occult.po#389
+EN: "It has no power."
+events_Prologue_Club_Occult.po#390
+EN: "A trash can. It seems to be full."
+events_Prologue_Club_Occult.po#391
+EN: "There's a certain level of desperation needed for someone to dig through the trash. You're not at that level."
+events_Prologue_Club_Occult.po#392
+EN: "A cool breeze blows in from outside."
+events_Prologue_Club_Occult.po#393
+EN: "Close the window?"
+events_Prologue_Club_Occult.po#394 [events.Prologue_Club_Occult.misc_window.choice.Close the window?]
+EN: "Yes"
+events_Prologue_Club_Occult.po#395 [events.Prologue_Club_Occult.misc_window.choice.Close the window?]
+EN: "No"
+events_Prologue_Club_Occult.po#396
+EN: "Open the window?"
+events_Prologue_Club_Occult.po#397 [events.Prologue_Club_Occult.misc_window.choice.Open the window?]
+EN: "Yes"
+events_Prologue_Club_Occult.po#398 [events.Prologue_Club_Occult.misc_window.choice.Open the window?]
+EN: "No"
+events_Prologue_Club_Occult.po#399
+EN: "...Huh?"
+events_Prologue_Club_Occult.po#400
+EN: "I can't seem to open it..."
+events_Prologue_Club_Occult.po#401
+EN: "Are you trying to freak us out on purpose?"
+events_Prologue_Club_Occult.po#402
+EN: "(These curtains are very thin. I don't think they would work.)"
+events_Prologue_Club_Occult.po#403
+EN: "(Better read my notes to make sure I'm not forgetting anything in this room before leaving.)"
+
+## FILE events_Prologue_Club_Theater.po (78 entries)
+events_Prologue_Club_Theater.po#0
+EN: "What's this supposed to be? Do you guys sleep here?"
+events_Prologue_Club_Theater.po#1
+EN: "Obviously not."
+events_Prologue_Club_Theater.po#2
+EN: "I can't believe this, are you five years old?"
+events_Prologue_Club_Theater.po#3
+EN: "Isn't it interesting how electronics work?"
+events_Prologue_Club_Theater.po#4
+EN: "But they DON'T work! Not anymore!"
+events_Prologue_Club_Theater.po#5
+EN: "I think you're wasting your breath..."
+events_Prologue_Club_Theater.po#6
+EN: "\"Roses are red\nViolets are probably violet\""
+events_Prologue_Club_Theater.po#7
+EN: "\"My love for you sparkles\nLike the glow of a diamond\""
+events_Prologue_Club_Theater.po#8
+EN: "\"I watch you every day\nI watch you every night\""
+events_Prologue_Club_Theater.po#9
+EN: "\"I watch you\""
+events_Prologue_Club_Theater.po#10
+EN: "\"I watch you I watch you I watch you I watch you I watch you I watch you\""
+events_Prologue_Club_Theater.po#11
+EN: "The other side of the paper is filled with black scribbles."
+events_Prologue_Club_Theater.po#12
+EN: "That... doesn't sound right."
+events_Prologue_Club_Theater.po#13
+EN: "Is... everyone in your club okay?"
+events_Prologue_Club_Theater.po#14
+EN: "Right now, I'm not sure..."
+events_Prologue_Club_Theater.po#15
+EN: "I'd rather people didn't find out I was here."
+events_Prologue_Club_Theater.po#16
+EN: "Please don't mess up this room..."
+events_Prologue_Club_Theater.po#17
+EN: "A pile of neatly folded drapes."
+events_Prologue_Club_Theater.po#18
+EN: "Take them?"
+events_Prologue_Club_Theater.po#19 [events.Prologue_Club_Theater.item_curtains_get.choice.Take them?]
+EN: "Yes"
+events_Prologue_Club_Theater.po#20 [events.Prologue_Club_Theater.item_curtains_get.choice.Take them?]
+EN: "No"
+events_Prologue_Club_Theater.po#21
+EN: "This could be useful."
+events_Prologue_Club_Theater.po#22
+EN: "You don't need this anymore."
+events_Prologue_Club_Theater.po#23
+EN: "Those poor boxes probably don't deserve it."
+events_Prologue_Club_Theater.po#24
+EN: "Oh how I wish..."
+events_Prologue_Club_Theater.po#25 [events.Prologue_Club_Theater.item_lighter_on_rack_clothes.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Club_Theater.po#26
+EN: "Alright, let's see..."
+events_Prologue_Club_Theater.po#27
+EN: "There's a ton of useless objects in the boxes and..... a letter."
+events_Prologue_Club_Theater.po#28
+EN: "Read it?"
+events_Prologue_Club_Theater.po#29 [events.Prologue_Club_Theater.item_scissors_on_boxes_bottom.choice.Read it?]
+EN: "Yes"
+events_Prologue_Club_Theater.po#30 [events.Prologue_Club_Theater.item_scissors_on_boxes_bottom.choice.Read it?]
+EN: "No"
+events_Prologue_Club_Theater.po#31
+EN: "They're already open."
+events_Prologue_Club_Theater.po#32
+EN: "There's no point in brandishing your scissors at them. They're already open."
+events_Prologue_Club_Theater.po#33
+EN: "Some blankets are sprawled all over the floor."
+events_Prologue_Club_Theater.po#34
+EN: "They are too heavy to use as curtains."
+events_Prologue_Club_Theater.po#35
+EN: "A large pile of cardboard boxes sealed with tape."
+events_Prologue_Club_Theater.po#36
+EN: "There's nothing else of interest in them."
+events_Prologue_Club_Theater.po#37
+EN: "Read the letter?"
+events_Prologue_Club_Theater.po#38 [events.Prologue_Club_Theater.misc_boxes_bottom.choice.Read the letter?]
+EN: "Yes"
+events_Prologue_Club_Theater.po#39 [events.Prologue_Club_Theater.misc_boxes_bottom.choice.Read the letter?]
+EN: "No"
+events_Prologue_Club_Theater.po#40
+EN: "Some cardboard boxes full of neatly folded costumes."
+events_Prologue_Club_Theater.po#41
+EN: "Chairs. No time to rest right now."
+events_Prologue_Club_Theater.po#42
+EN: "A chalkboard. There's a smiley face drawn on it."
+events_Prologue_Club_Theater.po#43
+EN: "A chalkboard. The letter F is written on it."
+events_Prologue_Club_Theater.po#44
+EN: "A chalkboard. I can't tell what's drawn on it."
+events_Prologue_Club_Theater.po#45
+EN: "A chalkboard. There are stars drawn on it."
+events_Prologue_Club_Theater.po#46
+EN: "Did you draw this?"
+events_Prologue_Club_Theater.po#47
+EN: "Do I look like the only member of this club?"
+events_Prologue_Club_Theater.po#48
+EN: "So... did you draw this?"
+events_Prologue_Club_Theater.po#49
+EN: "...Maybe I did."
+events_Prologue_Club_Theater.po#50
+EN: "A chalkboard. The word \"THIEF\" is written on it."
+events_Prologue_Club_Theater.po#51 [events.Prologue_Club_Theater.misc_chalkboard.dlg.kat]
+EN: "..."
+events_Prologue_Club_Theater.po#52
+EN: "A chalkboard. There's... something drawn on it."
+events_Prologue_Club_Theater.po#53
+EN: "Where did they find red chalk...?"
+events_Prologue_Club_Theater.po#54 [events.Prologue_Club_Theater.misc_curtain_left.dlg.narrator]
+EN: "A soft red curtain."
+events_Prologue_Club_Theater.po#55
+EN: "Draw curtain?"
+events_Prologue_Club_Theater.po#56 [events.Prologue_Club_Theater.misc_curtain_left.choice.Draw curtain?]
+EN: "Yes"
+events_Prologue_Club_Theater.po#57 [events.Prologue_Club_Theater.misc_curtain_left.choice.Draw curtain?]
+EN: "No"
+events_Prologue_Club_Theater.po#58 [events.Prologue_Club_Theater.misc_curtain_left.choice]
+EN: "Take them out?"
+events_Prologue_Club_Theater.po#59 [events.Prologue_Club_Theater.misc_curtain_left.choice.Take them out?]
+EN: "Yes"
+events_Prologue_Club_Theater.po#60 [events.Prologue_Club_Theater.misc_curtain_left.choice.Take them out?]
+EN: "No"
+events_Prologue_Club_Theater.po#61 [events.Prologue_Club_Theater.misc_curtain_right.dlg.narrator]
+EN: "A soft red curtain."
+events_Prologue_Club_Theater.po#62 [events.Prologue_Club_Theater.misc_curtain_right.choice]
+EN: "Take them out?"
+events_Prologue_Club_Theater.po#63 [events.Prologue_Club_Theater.misc_curtain_right.choice.Take them out?]
+EN: "Yes"
+events_Prologue_Club_Theater.po#64 [events.Prologue_Club_Theater.misc_curtain_right.choice.Take them out?]
+EN: "No"
+events_Prologue_Club_Theater.po#65
+EN: "There's some paint and brushes in the drawer."
+events_Prologue_Club_Theater.po#66
+EN: "There are various makeup kits and accessories in the drawer."
+events_Prologue_Club_Theater.po#67
+EN: "It's not working."
+events_Prologue_Club_Theater.po#68
+EN: "It's not working anymore."
+events_Prologue_Club_Theater.po#69
+EN: "Several hand made costumes are hanging from the rack."
+events_Prologue_Club_Theater.po#70
+EN: "Blegh, they have poor taste in clothes."
+events_Prologue_Club_Theater.po#71
+EN: "You DO know these are for acting, right...?"
+events_Prologue_Club_Theater.po#72
+EN: "A rack with various hats and scarves."
+events_Prologue_Club_Theater.po#73
+EN: "A table with a blank sheet of poster paper and some colored pencils."
+events_Prologue_Club_Theater.po#74
+EN: "Is this what you do here?"
+events_Prologue_Club_Theater.po#75
+EN: "If it's a drawing club, maybe I'll join, too."
+events_Prologue_Club_Theater.po#76
+EN: "Please don't."
+events_Prologue_Club_Theater.po#77
+EN: "There's really no incentive to check out the contents of the trash can."
+
+## FILE events_Prologue_Ending_K3.po (2 entries)
+events_Prologue_Ending_K3.po#0
+EN: "An X you drew with chalk."
+events_Prologue_Ending_K3.po#1
+EN: "Please work..."
+
+## FILE events_Prologue_Ending_K5.po (13 entries)
+events_Prologue_Ending_K5.po#0
+EN: "Juli's dismembered body."
+events_Prologue_Ending_K5.po#1 [events.Prologue_Ending_K5.chr_juli.dlg.kat]
+EN: "..."
+events_Prologue_Ending_K5.po#2
+EN: "What...?"
+events_Prologue_Ending_K5.po#3
+EN: "This can't be..."
+events_Prologue_Ending_K5.po#4
+EN: "Kaya's lifeless body."
+events_Prologue_Ending_K5.po#5
+EN: "Oh my god."
+events_Prologue_Ending_K5.po#6
+EN: "She didn't deserve this..."
+events_Prologue_Ending_K5.po#7
+EN: "Saki's headless body."
+events_Prologue_Ending_K5.po#8 [events.Prologue_Ending_K5.chr_saki.dlg.kat]
+EN: "..."
+events_Prologue_Ending_K5.po#9
+EN: "No way... this can't be real..."
+events_Prologue_Ending_K5.po#10
+EN: "A school desk."
+events_Prologue_Ending_K5.po#11
+EN: "It feels unnatural to the touch, like it's made of stone."
+events_Prologue_Ending_K5.po#12
+EN: "Wait...!"
+
+## FILE events_Prologue_Ending_K7_1.po (27 entries)
+events_Prologue_Ending_K7_1.po#0
+EN: "This locker has no keyhole."
+events_Prologue_Ending_K7_1.po#1
+EN: "They're already open, so there's nothing to cut."
+events_Prologue_Ending_K7_1.po#2
+EN: "Boxes filled to the brim with cleaning products."
+events_Prologue_Ending_K7_1.po#3
+EN: "It's packed with white chalk and nothing else."
+events_Prologue_Ending_K7_1.po#4
+EN: "This must be like... a year's supply."
+events_Prologue_Ending_K7_1.po#5 [events.Prologue_Ending_K7_1.misc_boxes2.dlg.kat]
+EN: "..."
+events_Prologue_Ending_K7_1.po#6
+EN: "They're packed too tightly, I can't pull any out."
+events_Prologue_Ending_K7_1.po#7
+EN: "Some boxes filled with left shoes and lighters."
+events_Prologue_Ending_K7_1.po#8
+EN: "Some brand new brooms."
+events_Prologue_Ending_K7_1.po#9
+EN: "A calendar... probably."
+events_Prologue_Ending_K7_1.po#10
+EN: "There are no dates or month names in it."
+events_Prologue_Ending_K7_1.po#11
+EN: "A cleaning cart."
+events_Prologue_Ending_K7_1.po#12
+EN: "It's sparkling clean."
+events_Prologue_Ending_K7_1.po#13
+EN: "A lamp. There's no light bulb nor a slot to place one."
+events_Prologue_Ending_K7_1.po#14
+EN: "A large locker. It's sealed shut."
+events_Prologue_Ending_K7_1.po#15
+EN: "A trash can. You can't see the bottom."
+events_Prologue_Ending_K7_1.po#16
+EN: "That's... weird."
+events_Prologue_Ending_K7_1.po#17
+EN: "What is?"
+events_Prologue_Ending_K7_1.po#18
+EN: "The existence of this room... makes no sense."
+events_Prologue_Ending_K7_1.po#19
+EN: "What do you mean?"
+events_Prologue_Ending_K7_1.po#20
+EN: "Based on the shape of the school, there can't be a room here. It would be floating in the air when seen from outside."
+events_Prologue_Ending_K7_1.po#21
+EN: "Interesting..."
+events_Prologue_Ending_K7_1.po#22
+EN: "But... we didn't even finish the ritual! What's happening?"
+events_Prologue_Ending_K7_1.po#23
+EN: "I don't know..."
+events_Prologue_Ending_K7_1.po#24
+EN: "Isn't it exciting!?"
+events_Prologue_Ending_K7_1.po#25 [events.Prologue_Ending_K7_1.move_enter.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Ending_K7_1.po#26
+EN: "Let's keep going."
+
+## FILE events_Prologue_Ending_K7_2.po (58 entries)
+events_Prologue_Ending_K7_2.po#0
+EN: "It's already unlocked."
+events_Prologue_Ending_K7_2.po#1
+EN: "...but there's nothing inside."
+events_Prologue_Ending_K7_2.po#2
+EN: "There's some schematics for some sort of machine you don't really understand."
+events_Prologue_Ending_K7_2.po#3
+EN: "What's that?"
+events_Prologue_Ending_K7_2.po#4
+EN: "Not a clue... but I'm taking it."
+events_Prologue_Ending_K7_2.po#5
+EN: "There's some official-looking documents here."
+events_Prologue_Ending_K7_2.po#6
+EN: "Read them?"
+events_Prologue_Ending_K7_2.po#7
+EN: "Yes"
+events_Prologue_Ending_K7_2.po#8
+EN: "No"
+events_Prologue_Ending_K7_2.po#9
+EN: "${img:stamp_council} MEETING 176 NOTES"
+events_Prologue_Ending_K7_2.po#10
+EN: "\"...disagreements on the distribution of the....\""
+events_Prologue_Ending_K7_2.po#11
+EN: "\"...is still not participating in our...\""
+events_Prologue_Ending_K7_2.po#12
+EN: "\"...the secondary duty of guardians...\""
+events_Prologue_Ending_K7_2.po#13
+EN: "\"...collection of stones from every...\""
+events_Prologue_Ending_K7_2.po#14
+EN: "The document continues making little sense for several pages."
+events_Prologue_Ending_K7_2.po#15 [events.Prologue_Ending_K7_2.event_read_documents.dlg.kat]
+EN: "..."
+events_Prologue_Ending_K7_2.po#16
+EN: "What the hell am I reading?"
+events_Prologue_Ending_K7_2.po#17
+EN: "There's nothing else of interest."
+events_Prologue_Ending_K7_2.po#18
+EN: "The hairpin doesn't fit into this lock."
+events_Prologue_Ending_K7_2.po#19 [events.Prologue_Ending_K7_2.item_locker_key_on_locker_0.dlg.narrator]
+EN: "The key fits!"
+events_Prologue_Ending_K7_2.po#20 [events.Prologue_Ending_K7_2.item_locker_key_on_locker_1.dlg.narrator]
+EN: "The key fits!"
+events_Prologue_Ending_K7_2.po#21 [events.Prologue_Ending_K7_2.item_locker_key_on_locker_2.dlg.narrator]
+EN: "The key fits!"
+events_Prologue_Ending_K7_2.po#22 [events.Prologue_Ending_K7_2.item_locker_key_on_locker_3.dlg.narrator]
+EN: "The key fits!"
+events_Prologue_Ending_K7_2.po#23 [events.Prologue_Ending_K7_2.item_locker_key_on_locker_4.dlg.narrator]
+EN: "The key fits!"
+events_Prologue_Ending_K7_2.po#24 [events.Prologue_Ending_K7_2.item_locker_key_on_locker_5.dlg.narrator]
+EN: "The key fits!"
+events_Prologue_Ending_K7_2.po#25
+EN: "They're already open."
+events_Prologue_Ending_K7_2.po#26
+EN: "Despite your best efforts, you can't seem to cut through it with your scissors."
+events_Prologue_Ending_K7_2.po#27
+EN: "The box contains an assortment of differently sized blue cans."
+events_Prologue_Ending_K7_2.po#28
+EN: "A pile of boxes."
+events_Prologue_Ending_K7_2.po#29 [events.Prologue_Ending_K7_2.misc_boxes.dlg.narrator]
+EN: "They seem to be stuck together."
+events_Prologue_Ending_K7_2.po#30 [events.Prologue_Ending_K7_2.misc_locker_0.dlg.narrator]
+EN: "A large locker."
+events_Prologue_Ending_K7_2.po#31 [events.Prologue_Ending_K7_2.misc_locker_0.dlg.narrator]
+EN: "It's locked."
+events_Prologue_Ending_K7_2.po#32 [events.Prologue_Ending_K7_2.misc_locker_1.dlg.narrator]
+EN: "A large locker."
+events_Prologue_Ending_K7_2.po#33 [events.Prologue_Ending_K7_2.misc_locker_1.dlg.narrator]
+EN: "It's locked."
+events_Prologue_Ending_K7_2.po#34 [events.Prologue_Ending_K7_2.misc_locker_1.dlg.narrator]
+EN: "It's empty."
+events_Prologue_Ending_K7_2.po#35 [events.Prologue_Ending_K7_2.misc_locker_2.dlg.narrator]
+EN: "A large locker."
+events_Prologue_Ending_K7_2.po#36 [events.Prologue_Ending_K7_2.misc_locker_2.dlg.narrator]
+EN: "It's locked."
+events_Prologue_Ending_K7_2.po#37 [events.Prologue_Ending_K7_2.misc_locker_2.dlg.narrator]
+EN: "It's empty."
+events_Prologue_Ending_K7_2.po#38 [events.Prologue_Ending_K7_2.misc_locker_3.dlg.narrator]
+EN: "A large locker."
+events_Prologue_Ending_K7_2.po#39 [events.Prologue_Ending_K7_2.misc_locker_3.dlg.narrator]
+EN: "It's locked."
+events_Prologue_Ending_K7_2.po#40 [events.Prologue_Ending_K7_2.misc_locker_3.dlg.narrator]
+EN: "It's empty."
+events_Prologue_Ending_K7_2.po#41 [events.Prologue_Ending_K7_2.misc_locker_4.dlg.narrator]
+EN: "A large locker."
+events_Prologue_Ending_K7_2.po#42 [events.Prologue_Ending_K7_2.misc_locker_4.dlg.narrator]
+EN: "It's locked."
+events_Prologue_Ending_K7_2.po#43 [events.Prologue_Ending_K7_2.misc_locker_4.dlg.narrator]
+EN: "It's empty."
+events_Prologue_Ending_K7_2.po#44 [events.Prologue_Ending_K7_2.misc_locker_5.dlg.narrator]
+EN: "A large locker."
+events_Prologue_Ending_K7_2.po#45 [events.Prologue_Ending_K7_2.misc_locker_5.dlg.narrator]
+EN: "It's locked."
+events_Prologue_Ending_K7_2.po#46 [events.Prologue_Ending_K7_2.misc_locker_5.dlg.narrator]
+EN: "It's empty."
+events_Prologue_Ending_K7_2.po#47
+EN: "A trash can."
+events_Prologue_Ending_K7_2.po#48
+EN: "Some black goo can be seen at the bottom."
+events_Prologue_Ending_K7_2.po#49
+EN: "A pile of trash cans."
+events_Prologue_Ending_K7_2.po#50 [events.Prologue_Ending_K7_2.misc_trashcans.dlg.narrator]
+EN: "They seem to be stuck together."
+events_Prologue_Ending_K7_2.po#51
+EN: "So... maybe the ritual worked?"
+events_Prologue_Ending_K7_2.po#52
+EN: "But the ritual wasn't finished."
+events_Prologue_Ending_K7_2.po#53
+EN: "Which means either the school has a bunch of cursed-looking rooms and a dark secret, or this isn't the school anymore."
+events_Prologue_Ending_K7_2.po#54
+EN: "If it's not the school, then what is it?"
+events_Prologue_Ending_K7_2.po#55
+EN: "No idea."
+events_Prologue_Ending_K7_2.po#56 [events.Prologue_Ending_K7_2.move_enter.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Ending_K7_2.po#57
+EN: "In any case, it doesn't feel too dangerous, so let's continue."
+
+## FILE events_Prologue_Ending_K7_3.po (80 entries)
+events_Prologue_Ending_K7_3.po#0
+EN: "It could be dangerous to topple these boxes over."
+events_Prologue_Ending_K7_3.po#1
+EN: "A large pile of boxes that goes all the way to the ceiling."
+events_Prologue_Ending_K7_3.po#2
+EN: "This room feels different..."
+events_Prologue_Ending_K7_3.po#3
+EN: "Is it safe...?"
+events_Prologue_Ending_K7_3.po#4
+EN: "Ah, there you are."
+events_Prologue_Ending_K7_3.po#5
+EN: "Who are you...? What is this place?"
+events_Prologue_Ending_K7_3.po#6
+EN: "Straight to the point I see."
+events_Prologue_Ending_K7_3.po#7
+EN: "Well, this isn't quite your world."
+events_Prologue_Ending_K7_3.po#8
+EN: "...What?"
+events_Prologue_Ending_K7_3.po#9
+EN: "Let's not get into it. You're doing a ritual, correct?"
+events_Prologue_Ending_K7_3.po#10 [events.Prologue_Ending_K7_3.misc_ending.dlg.kat]
+EN: "..."
+events_Prologue_Ending_K7_3.po#11
+EN: "Stop, and go home."
+events_Prologue_Ending_K7_3.po#12
+EN: "All of you. I mean it."
+events_Prologue_Ending_K7_3.po#13
+EN: "Excuse me...?"
+events_Prologue_Ending_K7_3.po#14
+EN: "Kat, if you keep doing what you're doing, things won't end well."
+events_Prologue_Ending_K7_3.po#15
+EN: "Do you know this person, Kat?"
+events_Prologue_Ending_K7_3.po#16
+EN: "Not at all."
+events_Prologue_Ending_K7_3.po#17
+EN: "They seem to know you, though."
+events_Prologue_Ending_K7_3.po#18
+EN: "What is it with everyone warning me lately?"
+events_Prologue_Ending_K7_3.po#19
+EN: "I need some answers."
+events_Prologue_Ending_K7_3.po#20
+EN: "So far, you haven't-"
+events_Prologue_Ending_K7_3.po#21
+EN: "Stop! Don't cross that line."
+events_Prologue_Ending_K7_3.po#22 [events.Prologue_Ending_K7_3.misc_ending.dlg.hoodie]
+EN: "..."
+events_Prologue_Ending_K7_3.po#23
+EN: "Sigh..."
+events_Prologue_Ending_K7_3.po#24
+EN: "If you haven't realized by now, the ritual works."
+events_Prologue_Ending_K7_3.po#25
+EN: "It will take you somewhere you'll never return from."
+events_Prologue_Ending_K7_3.po#26
+EN: "If it works then... I should definitely finish it."
+events_Prologue_Ending_K7_3.po#27
+EN: "Kat, what are you saying...?"
+events_Prologue_Ending_K7_3.po#28
+EN: "Sorry, but I can't listen to this person. I have my reasons for doing this."
+events_Prologue_Ending_K7_3.po#29
+EN: "I don't know how much you value what you have right now but..."
+events_Prologue_Ending_K7_3.po#30
+EN: "If you continue down this path, you'll lose everything."
+events_Prologue_Ending_K7_3.po#31
+EN: "Everything you hold dear, and everything you don't."
+events_Prologue_Ending_K7_3.po#32
+EN: "Your questions will not receive any satisfying answers..."
+events_Prologue_Ending_K7_3.po#33
+EN: "And everything you know about the world will turn meaningless."
+events_Prologue_Ending_K7_3.po#34
+EN: "Those three."
+events_Prologue_Ending_K7_3.po#35
+EN: "...?"
+events_Prologue_Ending_K7_3.po#36
+EN: "Are you willing to sacrifice their lives for your so-called \"reasons\"?"
+events_Prologue_Ending_K7_3.po#37
+EN: "Lives...?"
+events_Prologue_Ending_K7_3.po#38
+EN: "Furthermore, your own life."
+events_Prologue_Ending_K7_3.po#39
+EN: "Are you willing to die for the answers you're seeking?"
+events_Prologue_Ending_K7_3.po#40
+EN: "Let's go back, Kat."
+events_Prologue_Ending_K7_3.po#41
+EN: "I want to leave..."
+events_Prologue_Ending_K7_3.po#42
+EN: "I don't believe you. Why don't you just give me my answers yourself then? Spare me the trip."
+events_Prologue_Ending_K7_3.po#43
+EN: "I thought so."
+events_Prologue_Ending_K7_3.po#44
+EN: "I've said what I needed to."
+events_Prologue_Ending_K7_3.po#45
+EN: "Why? Who are you?"
+events_Prologue_Ending_K7_3.po#46
+EN: "Just someone who has seen too many humans die."
+events_Prologue_Ending_K7_3.po#47
+EN: "It would sadden me to add you four to the pile."
+events_Prologue_Ending_K7_3.po#48
+EN: "Go home, Kat."
+events_Prologue_Ending_K7_3.po#49
+EN: "Can't you feel it in the air here? You're all in danger."
+events_Prologue_Ending_K7_3.po#50
+EN: "Kat, please, this feels too dangerous..."
+events_Prologue_Ending_K7_3.po#51
+EN: "Kat, let's just go."
+events_Prologue_Ending_K7_3.po#52
+EN: "Yeah, let's get out of here. I didn't sign up for this."
+events_Prologue_Ending_K7_3.po#53
+EN: "Kat, we don't want something bad to happen to you."
+events_Prologue_Ending_K7_3.po#54
+EN: "Fine, let's go."
+events_Prologue_Ending_K7_3.po#55
+EN: "Are you by any chance the same person from my dream earlier today?"
+events_Prologue_Ending_K7_3.po#56
+EN: "A dream...?"
+events_Prologue_Ending_K7_3.po#57
+EN: "It must have been your subconscious warning you as well."
+events_Prologue_Ending_K7_3.po#58
+EN: "...I see."
+events_Prologue_Ending_K7_3.po#59
+EN: "(Oh.)"
+events_Prologue_Ending_K7_3.po#60
+EN: "(Should I give this person the blueprints I found...?)"
+events_Prologue_Ending_K7_3.po#61
+EN: "Yes"
+events_Prologue_Ending_K7_3.po#62
+EN: "No"
+events_Prologue_Ending_K7_3.po#63
+EN: "By the way..."
+events_Prologue_Ending_K7_3.po#64
+EN: "I found these weird blueprints a few minutes ago."
+events_Prologue_Ending_K7_3.po#65
+EN: "Just take them."
+events_Prologue_Ending_K7_3.po#66
+EN: "Otherwise I might change my mind."
+events_Prologue_Ending_K7_3.po#67
+EN: "Huh... this is..."
+events_Prologue_Ending_K7_3.po#68
+EN: "Thank you."
+events_Prologue_Ending_K7_3.po#69
+EN: "You're doing the right thing, Kat. Your father would be glad."
+events_Prologue_Ending_K7_3.po#70
+EN: "It's okay to accept the life you're left with. Don't destroy it."
+events_Prologue_Ending_K7_3.po#71
+EN: "...I guess."
+events_Prologue_Ending_K7_3.po#72
+EN: "Kat!!!"
+events_Prologue_Ending_K7_3.po#73
+EN: "Go already. You can't be here."
+events_Prologue_Ending_K7_3.po#74
+EN: "If what you said is true..."
+events_Prologue_Ending_K7_3.po#75
+EN: "Then thanks."
+events_Prologue_Ending_K7_3.po#76
+EN: "I'll pass on the ritual."
+events_Prologue_Ending_K7_3.po#77
+EN: "For tonight."
+events_Prologue_Ending_K7_3.po#78
+EN: "That's good enough."
+events_Prologue_Ending_K7_3.po#79
+EN: "A large pile of trash cans. They all seem to be empty."

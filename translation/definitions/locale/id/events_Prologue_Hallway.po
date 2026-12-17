@@ -1,0 +1,273 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The keyhole has vanished, making it impossible to pick."
+msgstr "Lubang kuncinya telah lenyap, membuatnya mustahil dibobol."
+
+msgid "What... the hell? Are you guys seeing what I'm seeing?"
+msgstr "Apa... apaan? Kalian melihat apa yang kulihat?"
+
+msgid "Maybe it's a sign..."
+msgstr "Mungkin ini pertanda..."
+
+msgctxt "events.Prologue_Hallway.event_closet_door_locked_forever.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "This leads downstairs and outside of the school."
+msgstr "Ini menuju ke lantai bawah dan keluar sekolah."
+
+msgid "I should be able to find everything I need on this floor."
+msgstr "Seharusnya aku bisa menemukan semua yang kubutuhkan di lantai ini."
+
+msgid "No need to go downstairs."
+msgstr "Tidak perlu turun."
+
+msgctxt "events.Prologue_Hallway.event_exit.choice"
+msgid "Give up and go home?"
+msgstr "Menyerah dan pulang?"
+
+msgid "Yes, this is scary"
+msgstr "Ya, ini menakutkan"
+
+msgid "No, let's finish this"
+msgstr "Tidak, ayo selesaikan ini"
+
+msgid "What are you doing? Are we done already?"
+msgstr "Apa yang kamu lakukan? Kita sudah selesai?"
+
+msgid "Are we going home?"
+msgstr "Apa kita akan pulang?"
+
+msgid "Yeah, let's go"
+msgstr "Iya, ayo pergi"
+
+msgid "No, we're not done"
+msgstr "Tidak, kita belum selesai"
+
+msgid "Really? I guess I'll go get my stuff."
+msgstr "Serius? Kurasa aku akan mengambil barang-barangku."
+
+msgid "I am a little creeped out but..."
+msgstr "Aku agak merinding tapi..."
+
+msgid "I'm going to finish what I started."
+msgstr "Aku akan menyelesaikan apa yang sudah kumulai."
+
+msgctxt "events.Prologue_Hallway.event_exit_2.choice"
+msgid "Give up and go home?"
+msgstr "Menyerah dan pulang?"
+
+msgid "Yes, let's go home"
+msgstr "Ya, ayo pulang"
+
+msgid "No, let's stay"
+msgstr "Tidak, ayo tetap di sini"
+
+msgctxt "events.Prologue_Hallway.event_lockpick_closet_fail.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Prologue_Hallway.event_lockpick_closet_success.dlg.narrator"
+msgid "The door unlocked!"
+msgstr "Pintunya tidak terkunci lagi!"
+
+msgctxt "events.Prologue_Hallway.event_lockpick_theater_fail.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "Well, that didn't go as planned."
+msgstr "Yah, itu tidak berjalan sesuai rencana."
+
+msgid "This room is..."
+msgstr "Ruangan ini..."
+
+msgid "What IS this room, anyways?"
+msgstr "Sebenarnya ruangan APA ini?"
+
+msgid "I don't think I've ever seen anybody use it."
+msgstr "Kurasa aku belum pernah melihat siapa pun menggunakannya."
+
+msgid "Me neither."
+msgstr "Aku juga tidak."
+
+msgid "Say, why don't we check it out?"
+msgstr "Hei, bagaimana kalau kita memeriksanya?"
+
+msgid "You want to break into this room...?"
+msgstr "Kamu mau membobol masuk ke ruangan ini...?"
+
+msgid "Why not? Can't be any worse than trying a silly ritual."
+msgstr "Kenapa tidak? Tidak akan lebih buruk daripada mencoba ritual konyol."
+
+msgid "I hope it's safe..."
+msgstr "Semoga aman..."
+
+msgid "We would need a way to open it, though."
+msgstr "Tapi kita butuh cara untuk membukanya."
+
+msgid "We're counting on you."
+msgstr "Kami mengandalkanmu."
+
+msgid "You can do it, Kat."
+msgstr "Kamu bisa, Kat."
+
+msgid "I never said-"
+msgstr "Aku tidak pernah bilang-"
+
+msgid "Geez, fine."
+msgstr "Astaga, oke."
+
+msgctxt "events.Prologue_Hallway.event_theater_door_unlock.dlg.narrator"
+msgid "The door unlocked!"
+msgstr "Pintunya tidak terkunci lagi!"
+
+msgid "I'm really curious as to what's behind this door..."
+msgstr "Aku benar-benar penasaran apa yang ada di balik pintu ini..."
+
+msgid "But I don't have time for this right now."
+msgstr "Tapi aku tidak punya waktu untuk ini sekarang."
+
+msgctxt "events.Prologue_Hallway.item_hairpin_on_door_closet.dlg.narrator"
+msgid "It's already open."
+msgstr "Sudah terbuka."
+
+msgid "You can't do that anymore."
+msgstr "Kamu tidak bisa melakukan itu lagi."
+
+msgid "I've gotta get in somehow."
+msgstr "Aku harus masuk entah bagaimana."
+
+msgid "Should I try to pick the lock?"
+msgstr "Haruskah aku mencoba membobol kuncinya?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "Let's give it a shot."
+msgstr "Ayo kita coba."
+
+msgctxt "events.Prologue_Hallway.item_hairpin_on_door_theater.dlg.narrator"
+msgid "It's already open."
+msgstr "Sudah terbuka."
+
+msgctxt "events.Prologue_Hallway.item_hairpin_on_door_theater.dlg.kat"
+msgid "I don't think I need anything from here."
+msgstr "Kurasa aku tidak butuh apa pun dari sini."
+
+msgid "I have the key, so there's no point in that."
+msgstr "Aku punya kuncinya, jadi tidak ada gunanya."
+
+msgid "This key doesn't fit here."
+msgstr "Kunci ini tidak cocok di sini."
+
+msgctxt "events.Prologue_Hallway.item_key_on_door_theater.dlg.narrator"
+msgid "It's already open."
+msgstr "Sudah terbuka."
+
+msgid "That's not how locks work."
+msgstr "Bukan begitu cara kerja kunci."
+
+msgid "It reads \"No running in the hallways.\""
+msgstr "Tulisannya \"Dilarang berlari di lorong.\""
+
+msgctxt "events.Prologue_Hallway.misc_paper2.dlg.narrator"
+msgid "A list of safety regulations."
+msgstr "Daftar peraturan keselamatan."
+
+msgid "The exams schedule."
+msgstr "Jadwal ujian."
+
+msgctxt "events.Prologue_Hallway.misc_paper4.dlg.narrator"
+msgid "A list of safety regulations."
+msgstr "Daftar peraturan keselamatan."
+
+msgid "A pinboard with some important school papers."
+msgstr "Papan pengumuman dengan beberapa kertas penting sekolah."
+
+msgctxt "events.Prologue_Hallway.misc_plaque1.dlg.narrator"
+msgid "\"Club Room\""
+msgstr "\"Ruang Klub\""
+
+msgid "\"Classroom 3-A\""
+msgstr "\"Ruang Kelas 3-A\""
+
+msgid "\"Classroom 3-B\""
+msgstr "\"Ruang Kelas 3-B\""
+
+msgid "\"Classroom 3-C\""
+msgstr "\"Ruang Kelas 3-C\""
+
+msgctxt "events.Prologue_Hallway.misc_plaque5.dlg.narrator"
+msgid "\"Club Room\""
+msgstr "\"Ruang Klub\""
+
+msgid "An unexciting trash can."
+msgstr "Tempat sampah yang tidak menarik."
+
+msgid "A boring trash can."
+msgstr "Tempat sampah yang membosankan."
+
+msgid "The front yard of the school is visible from here."
+msgstr "Halaman depan sekolah terlihat dari sini."
+
+msgid "Better stay clear of the windows or someone might see me."
+msgstr "Sebaiknya menjauh dari jendela atau seseorang mungkin melihatku."
+
+msgid "The windows of the classroom."
+msgstr "Jendela-jendela kelas."
+
+msgid "I can't see much through them."
+msgstr "Aku tidak bisa melihat banyak melaluinya."
+
+msgid "The window is cracked."
+msgstr "Jendelanya retak."
+
+msgid "That spooked me..."
+msgstr "Itu membuatku kaget..."
+
+msgid "This isn't good for my heart..."
+msgstr "Ini tidak baik untuk jantungku..."
+
+msgid "There's a handprint on the window."
+msgstr "Ada bekas telapak tangan di jendela."
+
+msgid "Was this always here?"
+msgstr "Apa ini selalu ada di sini?"
+
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgid "It won't open anymore."
+msgstr "Tidak mau terbuka lagi."
+
+msgid "This is the Theater Club's room. It's locked."
+msgstr "Ini ruangan Klub Teater. Terkunci."
+
+msgctxt "events.Prologue_Hallway.move_club_theater.dlg.kat"
+msgid "I don't think I need anything from here."
+msgstr "Kurasa aku tidak butuh apa pun dari sini."
+
+msgid "I may be able to find some curtains in there."
+msgstr "Mungkin aku bisa menemukan gorden di sana."
+
+msgid "I wonder if any of the girls is a member of this club?"
+msgstr "Aku penasaran apa salah satu gadis itu anggota klub ini?"
+
+msgid "I'm not on great terms with them though..."
+msgstr "Tapi aku tidak terlalu akrab dengan mereka..."
+
+msgid "I wonder if any of the girls is a member of this club."
+msgstr "Aku penasaran apa salah satu gadis itu anggota klub ini."
+
+msgid "But I have the key now."
+msgstr "Tapi sekarang aku punya kuncinya."
+
+msgid "How am I going to open it now...?"
+msgstr "Bagaimana aku akan membukanya sekarang...?"
+
+msgid "Maybe I should deliver that notebook."
+msgstr "Mungkin aku harus mengantarkan buku catatan itu."

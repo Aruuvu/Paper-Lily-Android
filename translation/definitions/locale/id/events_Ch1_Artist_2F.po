@@ -1,0 +1,37 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Blue paint."
+msgstr "Cat biru."
+
+msgid "A large stone pillar."
+msgstr "Pilar batu besar."
+
+msgid "A pile of rubble."
+msgstr "Tumpukan puing."
+
+msgctxt "events.Ch1_Artist_2F.misc_sculpture.dlg.narrator"
+msgid "A strange sculpture."
+msgstr "Patung aneh."
+
+msgctxt "events.Ch1_Artist_2F.misc_sculpture_2.dlg.narrator"
+msgid "A strange sculpture."
+msgstr "Patung aneh."
+
+msgid "This one looks kind of cute."
+msgstr "Yang ini kelihatan agak lucu."
+
+msgid "Worn art supplies are gathering dust here."
+msgstr "Perlengkapan seni usang berdebu di sini."
+
+msgid "Take ${item:ch1.forest_jar_empty}?"
+msgstr "Ambil ${item:ch1.forest_jar_empty}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "A strange vase with even stranger contents."
+msgstr "Vas aneh dengan isi yang lebih aneh lagi."

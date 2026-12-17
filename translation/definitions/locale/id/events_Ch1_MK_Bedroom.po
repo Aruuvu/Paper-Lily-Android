@@ -1,0 +1,102 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The box remains locked..."
+msgstr "Kotaknya tetap terkunci..."
+
+msgid "The box opens!"
+msgstr "Kotaknya terbuka!"
+
+msgid "There's a key inside."
+msgstr "Ada kunci di dalamnya."
+
+msgid "There's some kind of black rag here."
+msgstr "Ada semacam kain hitam di sini."
+
+msgid "Take ${item:ch1.mk_compress}?"
+msgstr "Ambil ${item:ch1.mk_compress}?"
+
+msgctxt "events.Ch1_MK_Bedroom.item_compress_get.choice.Take ${item:ch1.mk_compress}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Bedroom.item_compress_get.choice.Take ${item:ch1.mk_compress}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A large basket filled with toys."
+msgstr "Keranjang besar penuh mainan."
+
+msgid "What is all of this..?"
+msgstr "Apa semua ini..?"
+
+msgid "Any remote-controlled cars or stuff in there?"
+msgstr "Ada mobil remote control atau semacamnya di sana?"
+
+msgid "Mmm... no."
+msgstr "Mmm... nggak ada."
+
+msgid "That's oddly specific."
+msgstr "Itu spesifik banget."
+
+msgid "They're fun."
+msgstr "Seru, sih."
+
+msgid "An oversized bed."
+msgstr "Tempat tidur yang ukurannya berlebihan."
+
+msgid "(This bed is too large, even for that demon.)"
+msgstr "(Tempat tidur ini terlalu besar, bahkan untuk iblis itu.)"
+
+msgid "Wow, what a luxury."
+msgstr "Wah, mewah banget."
+
+msgid "There's nothing else in the box."
+msgstr "Nggak ada apa-apa lagi di dalam kotak."
+
+msgid "There's a box on top of the vanity table. It uses a combination lock."
+msgstr "Ada kotak di atas meja rias. Kotak itu memakai kunci kombinasi."
+
+msgid "(There's a drawing of a key on the box...)"
+msgstr "(Ada gambar kunci di kotaknya...)"
+
+msgid "Try to unlock the box?"
+msgstr "Coba buka kotaknya?"
+
+msgctxt "events.Ch1_MK_Bedroom.misc_box.choice.Try to unlock the box?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Bedroom.misc_box.choice.Try to unlock the box?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A simple coat hanger."
+msgstr "Gantungan baju sederhana."
+
+msgid "A small bedside table."
+msgstr "Meja samping tempat tidur yang kecil."
+
+msgid "(It's clearly too small, especially for this bed.)"
+msgstr "(Jelas terlalu kecil, apalagi untuk tempat tidur ini.)"
+
+msgid "A vanity table. The drawers are filled with several cosmetics."
+msgstr "Meja rias. Laci-lacinya penuh beberapa kosmetik."
+
+msgid "Why bother with makeup if you look like a monster?"
+msgstr "Buat apa dandan kalau tampangmu seperti monster?"
+
+msgid "That's not nice."
+msgstr "Itu nggak baik."
+
+msgid "She locked me in a cage."
+msgstr "Dia mengurungku di kandang."
+
+msgid "I'd say she's not nice."
+msgstr "Menurutku dia yang nggak baik."
+
+msgid "A painting of a window."
+msgstr "Lukisan sebuah jendela."
+
+msgid "Must be stuffy in here without any actual windows."
+msgstr "Pasti pengap di sini tanpa jendela sungguhan."

@@ -1,0 +1,232 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "I don't want to carry these around..."
+msgstr "Aku nggak mau bawa-bawa ini..."
+
+msgid "(Discarded ingredients)."
+msgstr "(Bahan-bahan dibuang)."
+
+msgid "I still don't have all the ingredients to make this..."
+msgstr "Aku masih belum punya semua bahan untuk membuat ini..."
+
+msgid "I'm missing \"Artist's Inspiration\"..."
+msgstr "Aku kekurangan \"Inspirasi Seniman\"..."
+
+msgid "Could it be Kett's flowers?"
+msgstr "Apa itu bunga-bunganya Kett?"
+
+msgid "What in the world is that?"
+msgstr "Apa-apaan itu?"
+
+msgid "(You don't know what to do with this...)"
+msgstr "(Kamu nggak tahu harus apa dengan ini...)"
+
+msgid "You can't cut through that with scissors."
+msgstr "Kamu nggak bisa memotong itu dengan gunting."
+
+msgid "Some books about cursed trees."
+msgstr "Beberapa buku tentang pohon terkutuk."
+
+msgctxt "events.Ch1_Red_1F.misc_books.choice"
+msgid "Read a passage?"
+msgstr "Baca satu bagian?"
+
+msgctxt "events.Ch1_Red_1F.misc_books.choice.Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Red_1F.misc_books.choice.Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "\"Despite their usually small size, cursed trees have a distinctive habit of extending their roots to a distance of up to 60 meters."
+msgstr "\"Meski ukurannya biasanya kecil, pohon terkutuk punya kebiasaan khas memanjangkan akarnya hingga sejauh 60 meter."
+
+msgid "Their roots extend even deeper underground. It is unknown how far they are able to reach before stopping.\""
+msgstr "Akarnya menjalar lebih dalam lagi ke bawah tanah. Tidak diketahui sejauh apa akar itu bisa mencapai sebelum berhenti.\""
+
+msgid "Four small blue butterflies on display."
+msgstr "Empat kupu-kupu biru kecil dipajang."
+
+msgid "They're somewhat mesmerizing."
+msgstr "Kupu-kupu itu agak memukau."
+
+msgid "A large blue butterfly on display."
+msgstr "Satu kupu-kupu biru besar dipajang."
+
+msgid "It's kind of mesmerizing..."
+msgstr "Agak memukau..."
+
+msgid "A small blue butterfly on display."
+msgstr "Satu kupu-kupu biru kecil dipajang."
+
+msgid "It's not as mesmerizing."
+msgstr "Yang ini nggak sememukau itu."
+
+msgid "A simple chemistry set for mixing substances."
+msgstr "Set kimia sederhana untuk mencampur zat."
+
+msgid "Some bottles and other containers."
+msgstr "Beberapa botol dan wadah lainnya."
+
+msgid "A book filled with extensive research on all sorts of materials."
+msgstr "Buku yang berisi penelitian mendalam tentang segala macam bahan."
+
+msgid "There's also an AC adapter in the drawers."
+msgstr "Ada juga adaptor AC di lacinya."
+
+msgid "Take ${item:ch1.forest_adapter}?"
+msgstr "Ambil ${item:ch1.forest_adapter}?"
+
+msgctxt "events.Ch1_Red_1F.misc_desk_1.choice.Take ${item:ch1.forest_adapter}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Red_1F.misc_desk_1.choice.Take ${item:ch1.forest_adapter}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Some notes on curse removal rituals."
+msgstr "Beberapa catatan tentang ritual penghilang kutukan."
+
+msgid "Take ${item:ch1.red_notes}?"
+msgstr "Ambil ${item:ch1.red_notes}?"
+
+msgctxt "events.Ch1_Red_1F.misc_desk_2.choice.Take ${item:ch1.red_notes}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Red_1F.misc_desk_2.choice.Take ${item:ch1.red_notes}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "(Can I even use this for anything...?)"
+msgstr "(Memangnya ini bisa kupakai buat apa...?)"
+
+msgid "An empty desk that you stole some notes from."
+msgstr "Meja kosong yang catatan-catatannya kamu curi."
+
+msgid "A red doll. Both eyes are colored in."
+msgstr "Boneka merah. Kedua matanya sudah diwarnai."
+
+msgid "I know this."
+msgstr "Aku tahu ini."
+
+msgid "It's a doll that helps you reach your wishes."
+msgstr "Ini boneka yang membantumu mewujudkan keinginan."
+
+msgid "You color in one eye when you make a wish, and the doll will help grant it."
+msgstr "Kamu mewarnai satu matanya saat membuat permohonan, dan boneka itu akan membantu mengabulkannya."
+
+msgid "In return, once you've reached your goal, you color in the other eye..."
+msgstr "Sebagai gantinya, setelah tujuanmu tercapai, kamu mewarnai mata satunya..."
+
+msgid "...essentially giving the doll his sight back as gratitude."
+msgstr "...pada dasarnya mengembalikan penglihatan boneka itu sebagai tanda terima kasih."
+
+msgid "..."
+msgstr "..."
+
+msgid "Hiro reads a lot about this kind of stuff."
+msgstr "Hiro banyak membaca hal-hal seperti ini."
+
+msgid "I wonder what this person's wish was."
+msgstr "Aku penasaran apa keinginan orang ini."
+
+msgid "Some books about butterflies."
+msgstr "Beberapa buku tentang kupu-kupu."
+
+msgctxt "events.Ch1_Red_1F.misc_desk_4.choice"
+msgid "Read a passage?"
+msgstr "Baca satu bagian?"
+
+msgctxt "events.Ch1_Red_1F.misc_desk_4.choice.Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Red_1F.misc_desk_4.choice.Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "\"A blue butterfly appears for each curse lifted."
+msgstr "\"Seekor kupu-kupu biru muncul untuk setiap kutukan yang terangkat."
+
+msgid "They are attracted to cursed trees and will burrow into the trunk, rendering it completely hollow with time."
+msgstr "Mereka tertarik pada pohon terkutuk dan akan menggali masuk ke batangnya, membuatnya benar-benar berongga seiring waktu."
+
+msgid "It is unknown why this behavior happens.\""
+msgstr "Tidak diketahui mengapa perilaku ini terjadi.\""
+
+msgid "A furnace."
+msgstr "Tungku."
+
+msgid "Inside is a... thing."
+msgstr "Di dalamnya ada... sesuatu."
+
+msgid "Is this... art? It looks like the carcass of a sculpture of some sort."
+msgstr "Ini... seni? Kelihatannya seperti bangkai patung entah apa."
+
+msgid "Maybe it could work for Kozmo, but he might hate me for it."
+msgstr "Mungkin ini bisa untuk Kozmo, tapi dia bisa saja membenciku karenanya."
+
+msgid "Take ${item:ch1.red_pot}?"
+msgstr "Ambil ${item:ch1.red_pot}?"
+
+msgctxt "events.Ch1_Red_1F.misc_firerplace.choice.Take ${item:ch1.red_pot}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Red_1F.misc_firerplace.choice.Take ${item:ch1.red_pot}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Some incomplete notes on removing curses."
+msgstr "Beberapa catatan yang belum lengkap tentang cara menghilangkan kutukan."
+
+msgid "I don't really understand any of this."
+msgstr "Aku nggak begitu paham semua ini."
+
+msgid "A small plant."
+msgstr "Tanaman kecil."
+
+msgid "The leaves look like they're tied in a bow."
+msgstr "Daun-daunnya kelihatan seperti terikat membentuk pita."
+
+msgid "A plant that looks like a bow."
+msgstr "Tanaman yang bentuknya seperti pita."
+
+msgid "Some purple mushrooms are growing here."
+msgstr "Beberapa jamur ungu tumbuh di sini."
+
+msgid "Some black mushrooms are growing here."
+msgstr "Beberapa jamur hitam tumbuh di sini."
+
+msgid "Some pink plants are growing here."
+msgstr "Beberapa tanaman merah muda tumbuh di sini."
+
+msgid "The carpet here seems suspicious."
+msgstr "Karpet di sini kelihatan mencurigakan."
+
+msgid "Take a closer look?"
+msgstr "Lihat lebih dekat?"
+
+msgctxt "events.Ch1_Red_1F.misc_rug_hatch.choice.Take a closer look?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Red_1F.misc_rug_hatch.choice.Take a closer look?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's a ladder, but the entrance is locked with a padlock."
+msgstr "Ada tangga, tapi jalan masuknya terkunci gembok."
+
+msgid "Gardening supplies are laid on the shelf."
+msgstr "Perlengkapan berkebun diletakkan di rak."
+
+msgid "A tree filled with blue butterflies."
+msgstr "Pohon yang penuh kupu-kupu biru."
+
+msgid "Thin vertical windows."
+msgstr "Jendela-jendela vertikal yang sempit."

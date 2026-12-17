@@ -1,0 +1,120 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "A beheaded corpse."
+msgstr "Mayat tanpa kepala."
+
+msgid "Saki's beheaded corpse lies here."
+msgstr "Mayat Saki yang tanpa kepala tergeletak di sini."
+
+msgctxt "events.Prologue_HOD_Death.chr_girl1.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "That can't be..."
+msgstr "Tidak mungkin..."
+
+msgid "How is this possible?"
+msgstr "Bagaimana ini bisa terjadi?"
+
+msgid "I just saw her a while ago..."
+msgstr "Aku baru saja melihatnya beberapa saat lalu..."
+
+msgid "I-I don't understand..."
+msgstr "A-aku tidak mengerti..."
+
+msgid "A bloody corpse. The lower half is missing."
+msgstr "Mayat berlumuran darah. Bagian bawahnya hilang."
+
+msgid "Juli's bloody corpse. Her lower half is missing."
+msgstr "Mayat Juli yang berlumuran darah. Bagian bawah tubuhnya hilang."
+
+msgctxt "events.Prologue_HOD_Death.chr_girl2.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "I..."
+msgstr "Aku..."
+
+msgid "This is my fault..."
+msgstr "Ini salahku..."
+
+msgid "A bloody corpse."
+msgstr "Mayat berlumuran darah."
+
+msgid "Kaya's bloody corpse."
+msgstr "Mayat Kaya yang berlumuran darah."
+
+msgid "Oh no no no no no..."
+msgstr "Oh tidak tidak tidak tidak tidak..."
+
+msgid "Oh my god."
+msgstr "Ya Tuhan."
+
+msgid "This can't be real... It's not real..."
+msgstr "Ini tidak mungkin nyata... Ini tidak nyata..."
+
+msgid "Right...?"
+msgstr "Kan...?"
+
+msgid "...The door..."
+msgstr "...Pintunya..."
+
+msgid "I can... leave...?"
+msgstr "Aku bisa... pergi...?"
+
+msgid "I can... go home...?"
+msgstr "Aku bisa... pulang...?"
+
+msgid "I don't want to die..."
+msgstr "Aku tidak mau mati..."
+
+msgid "Why not? Everybody should try it at least once."
+msgstr "Kenapa tidak? Semua orang harus mencobanya setidaknya sekali."
+
+msgid "Right."
+msgstr "Benar juga."
+
+msgid "...It doesn't light up..."
+msgstr "...Tidak menyala..."
+
+msgid "It's as if this place isn't dark... it's just black..."
+msgstr "Rasanya tempat ini bukan gelap... tempat ini memang hitam..."
+
+msgid "That's not going to help."
+msgstr "Itu tidak akan membantu."
+
+msgid "Unfortunately, the door has no keyhole."
+msgstr "Sayangnya, pintu itu tidak punya lubang kunci."
+
+msgid "Blood."
+msgstr "Darah."
+
+msgid "Blood puddles."
+msgstr "Genangan darah."
+
+msgctxt "events.Prologue_HOD_Death.misc_blood_2.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "There's no door here."
+msgstr "Tidak ada pintu di sini."
+
+msgid "I cant... go back..."
+msgstr "Aku tidak bisa... kembali..."
+
+msgid "A welcoming door."
+msgstr "Pintu yang menyambut."
+
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgctxt "events.Prologue_HOD_Death.move_exit.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "I... have to..."
+msgstr "Aku... harus..."
+
+msgid "...get out..."
+msgstr "...keluar..."

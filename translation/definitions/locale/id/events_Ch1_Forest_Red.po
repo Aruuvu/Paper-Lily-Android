@@ -1,0 +1,756 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "You made it!"
+msgstr "Kamu berhasil!"
+
+msgid "You must be really good at dodging spikes."
+msgstr "Kamu pasti sangat pandai menghindari duri."
+
+msgid "Thank you."
+msgstr "Terima kasih."
+
+msgid "(He seems friendly...)"
+msgstr "(Dia sepertinya ramah...)"
+
+msgid "I'm surprised you're talking to me... this much."
+msgstr "Aku terkejut kamu bicara padaku... sebanyak ini."
+
+msgid "Talking is an important means of communication, no?"
+msgstr "Bicara adalah sarana komunikasi yang penting, bukan?"
+
+msgid "Well yes... but-"
+msgstr "Yah, ya... tapi-"
+
+msgid "You talk as well!"
+msgstr "Kamu juga bicara!"
+
+msgctxt "events.Ch1_Forest_Red.chr_rune.dlg.lacie"
+msgid "I do."
+msgstr "Iya."
+
+msgid "But you're... What exactly are you?"
+msgstr "Tapi kamu... Sebenarnya kamu ini apa?"
+
+msgid "My name is Rune and I like runes!"
+msgstr "Namaku Rune dan aku suka rune!"
+
+msgid "Do you have any runes?"
+msgstr "Apa kamu punya rune?"
+
+msgid "(Do I have any runes?)"
+msgstr "(Apa aku punya rune?)"
+
+msgctxt "events.Ch1_Forest_Red.chr_rune.choice.(Do I have any runes?)"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Red.chr_rune.choice.(Do I have any runes?)"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Yes, I do."
+msgstr "Ya, aku punya."
+
+msgid "Amazing! Please give them to me!"
+msgstr "Luar biasa! Tolong berikan padaku!"
+
+msgid "I don't."
+msgstr "Aku tidak punya."
+
+msgid "Is that so."
+msgstr "Begitu ya."
+
+msgid "Are you lying?"
+msgstr "Apa kamu bohong?"
+
+msgid "N-no... I don't have any runes."
+msgstr "T-tidak... aku tidak punya rune."
+
+msgid "Interesting."
+msgstr "Menarik."
+
+msgid "Humans are quite peculiar."
+msgstr "Manusia memang cukup aneh."
+
+msgctxt "events.Ch1_Forest_Red.chr_rune.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Ch1_Forest_Red.chr_rune.dlg.rune"
+msgid "..."
+msgstr "..."
+
+msgid "Well...!"
+msgstr "Yah...!"
+
+msgid "That's terrible!"
+msgstr "Itu mengerikan!"
+
+msgid "In the future, if you have any runes, please bring them to me!"
+msgstr "Nanti, kalau kamu punya rune, tolong bawakan padaku!"
+
+msgid "I will give you trinkets in exchange!"
+msgstr "Aku akan memberimu pernak-pernik sebagai gantinya!"
+
+msgid "Okay."
+msgstr "Oke."
+
+msgid "So... are you some kind of spirit?"
+msgstr "Jadi... apa kamu semacam roh?"
+
+msgid "Not exactly!"
+msgstr "Tidak persis!"
+
+msgid "We've gone by many names in the past."
+msgstr "Kami sudah dikenal dengan banyak nama di masa lalu."
+
+msgid "But humans often refer to us as \"demons\"."
+msgstr "Tapi manusia sering menyebut kami \"iblis\"."
+
+msgid "What is your name?"
+msgstr "Siapa namamu?"
+
+msgid "Lacie."
+msgstr "Lacie."
+
+msgid "Miss Lacie!"
+msgstr "Nona Lacie!"
+
+msgid "Rare to see a human around here! How exciting!"
+msgstr "Jarang melihat manusia di sekitar sini! Seru sekali!"
+
+msgid "You ARE human, aren't you?"
+msgstr "Kamu MEMANG manusia, kan?"
+
+msgid "Yes. You can tell?"
+msgstr "Ya. Kamu bisa tahu?"
+
+msgid "A little bit."
+msgstr "Sedikit."
+
+msgid "A little bit?"
+msgstr "Sedikit?"
+
+msgid "Some of us may have the appearance of a human, but it's easy to tell the difference with a real one!"
+msgstr "Sebagian dari kami mungkin berpenampilan seperti manusia, tapi mudah membedakannya dari manusia sungguhan!"
+
+msgid "You however..."
+msgstr "Tapi kamu..."
+
+msgid "...What about me?"
+msgstr "...Ada apa denganku?"
+
+msgid "Even though you're a human, you smell a bit like..."
+msgstr "Meskipun kamu manusia, baumu agak seperti..."
+
+msgid "I can't speak of them, but... it's someone veeeery bad."
+msgstr "Aku tidak boleh membicarakannya, tapi... itu seseorang yang sangaaat jahat."
+
+msgid "Who is it?"
+msgstr "Siapa dia?"
+
+msgid "It's 1000 years of bad luck to talk about it."
+msgstr "Membicarakannya akan membawa 1000 tahun kesialan."
+
+msgid "Please, I really need help."
+msgstr "Tolong, aku benar-benar butuh bantuan."
+
+msgid "Um..."
+msgstr "Um..."
+
+msgid "I know... that there's something off about me."
+msgstr "Aku tahu... ada sesuatu yang salah denganku."
+
+msgid "I did this ritual to find out what it is... and how to fix it."
+msgstr "Aku melakukan ritual ini untuk mencari tahu apa itu... dan cara memperbaikinya."
+
+msgid "I see."
+msgstr "Begitu."
+
+msgid "For a moment I thought I might be possessed but..."
+msgstr "Sesaat aku sempat mengira aku mungkin kerasukan, tapi..."
+
+msgid "Ooh."
+msgstr "Ooh."
+
+msgid "Nonsense, possessions are an outdated concept."
+msgstr "Omong kosong, kerasukan adalah konsep kuno."
+
+msgid "Then do you know what it could be?"
+msgstr "Kalau begitu, apa kamu tahu itu apa?"
+
+msgid "A curse!"
+msgstr "Kutukan!"
+
+msgid "What?"
+msgstr "Apa?"
+
+msgid "99 percent of illnesses here are curses!"
+msgstr "99 persen penyakit di sini adalah kutukan!"
+
+msgid "What's the other 1 percent?"
+msgstr "Apa 1 persen sisanya?"
+
+msgid "What a silly question, there is no 1 percent!"
+msgstr "Pertanyaan konyol, tidak ada 1 persen itu!"
+
+msgid "...Oh..."
+msgstr "...Oh..."
+
+msgid "(So it's just 100 percent...?)"
+msgstr "(Jadi sebenarnya 100 persen...?)"
+
+msgid "Do you know how I can lift this curse?"
+msgstr "Apa kamu tahu cara menghilangkan kutukan ini?"
+
+msgid "You should seek Red! Red lifts curses!"
+msgstr "Kamu harus mencari Red! Red menghilangkan kutukan!"
+
+msgid "How can I find Red?"
+msgstr "Bagaimana cara menemukan Red?"
+
+msgid "Incidentally, this is Red's treehouse."
+msgstr "Kebetulan, ini rumah pohon Red."
+
+msgid "This? But there's nobody in there."
+msgstr "Ini? Tapi tidak ada siapa-siapa di dalam."
+
+msgctxt "events.Ch1_Forest_Red.chr_rune.dlg.rune"
+msgid "Indeed, Red hasn't been in there for a long time."
+msgstr "Memang, Red sudah lama tidak ada di sana."
+
+msgctxt "events.Ch1_Forest_Red.chr_rune.dlg.lacie"
+msgid "I see..."
+msgstr "Begitu..."
+
+msgid "Yeah, I saw the sign earlier."
+msgstr "Ya, aku melihat papannya tadi."
+
+msgid "I guess I should check it out."
+msgstr "Kurasa aku harus memeriksanya."
+
+msgid "Thank you, Rune."
+msgstr "Terima kasih, Rune."
+
+msgid "You're welcome, Miss Lacie!"
+msgstr "Sama-sama, Nona Lacie!"
+
+msgid "Good luck, Miss Lacie!"
+msgstr "Semoga beruntung, Nona Lacie!"
+
+msgid "Hello again Miss Lacie!"
+msgstr "Halo lagi, Nona Lacie!"
+
+msgid "Red wasn't there."
+msgstr "Red tidak ada di sana."
+
+msgid "Why didn't you tell me?"
+msgstr "Kenapa kamu tidak memberitahuku?"
+
+msgid "You didn't ask."
+msgstr "Kamu tidak bertanya."
+
+msgid "That's true, I suppose."
+msgstr "Benar juga, kurasa."
+
+msgid "Do you know of another way I could find Red?"
+msgstr "Apa kamu tahu cara lain untuk menemukan Red?"
+
+msgctxt "events.Ch1_Forest_Red.chr_rune.dlg.rune"
+msgid "I do."
+msgstr "Aku tahu."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Would you like to share it with me?"
+msgstr "Maukah kamu memberitahukannya padaku?"
+
+msgid "Sure!"
+msgstr "Tentu!"
+
+msgid "There's a lighthouse to the north of the big tree. Red goes there a lot!"
+msgstr "Ada mercusuar di utara pohon besar. Red sering pergi ke sana!"
+
+msgid "Have you seen the big tree? It's very large, you can't miss it."
+msgstr "Apa kamu sudah melihat pohon besar itu? Pohonnya sangat besar, kamu tidak mungkin melewatkannya."
+
+msgid "Yes, I have."
+msgstr "Ya, sudah."
+
+msgid "Well, you have to head north to reach the lighthouse, but it's quite a long walk."
+msgstr "Yah, kamu harus menuju ke utara untuk sampai ke mercusuar, tapi jalannya cukup jauh."
+
+msgid "It's right past the lake."
+msgstr "Letaknya tepat melewati danau."
+
+msgid "But... the only way to go north from here is to go through the locked site."
+msgstr "Tapi... satu-satunya cara pergi ke utara dari sini adalah melewati situs terkunci."
+
+msgid "Locked site?"
+msgstr "Situs terkunci?"
+
+msgid "Near the big tree there's a locked gate. If you go through there you'll be at the lake in no time."
+msgstr "Di dekat pohon besar ada gerbang terkunci. Kalau kamu melewatinya, kamu akan sampai di danau dalam waktu singkat."
+
+msgid "But it's quite dangerous in there."
+msgstr "Tapi di dalam sana cukup berbahaya."
+
+msgid "And you'll need a light. Since it's also very dark."
+msgstr "Dan kamu akan membutuhkan cahaya. Karena di sana juga sangat gelap."
+
+msgid "I see. Thank you for all of this information."
+msgstr "Begitu. Terima kasih atas semua informasi ini."
+
+msgid "I expected...\"demons\" such as yourself to be more hostile."
+msgstr "Kukira... \"iblis\" sepertimu akan lebih bermusuhan."
+
+msgid "That is a fair expectation!"
+msgstr "Itu dugaan yang wajar!"
+
+msgid "One that you should keep."
+msgstr "Dugaan yang sebaiknya kamu pertahankan."
+
+msgid "If anyone finds out you're human, they will kill you instantly."
+msgstr "Kalau ada yang tahu kamu manusia, mereka akan langsung membunuhmu."
+
+msgid "Take care!"
+msgstr "Hati-hati!"
+
+msgid "So..."
+msgstr "Jadi..."
+
+msgid "Why aren't you hostile?"
+msgstr "Kenapa kamu tidak bermusuhan?"
+
+msgid "Why do you collect runes?"
+msgstr "Kenapa kamu mengumpulkan rune?"
+
+msgid "Red's treehouse?"
+msgstr "Rumah pohon Red?"
+
+msgid "What will I find at the lighthouse?"
+msgstr "Apa yang akan kutemukan di mercusuar?"
+
+msgid "What is inside the locked site?"
+msgstr "Apa yang ada di dalam situs terkunci?"
+
+msgid "Never mind"
+msgstr "Tidak jadi"
+
+msgid "How come you aren't hostile like other demons?"
+msgstr "Kenapa kamu tidak bermusuhan seperti iblis lain?"
+
+msgid "I am simply well-fed."
+msgstr "Aku hanya sudah kenyang."
+
+msgid "As for runes, why do you collect them?"
+msgstr "Soal rune, kenapa kamu mengumpulkannya?"
+
+msgid "I like runes!"
+msgstr "Aku suka rune!"
+
+msgid "What are you doing with them?"
+msgstr "Apa yang kamu lakukan dengan rune-rune itu?"
+
+msgid "Liking them."
+msgstr "Menyukainya."
+
+msgid "Is that why your name is Rune?"
+msgstr "Apa itu sebabnya namamu Rune?"
+
+msgid "I might have had another name once, but I don't recall."
+msgstr "Aku mungkin pernah punya nama lain, tapi aku tidak ingat."
+
+msgid "Why do you call this place \"Red's treehouse\"? This house is not in a tree."
+msgstr "Kenapa kamu menyebut tempat ini \"rumah pohon Red\"? Rumah ini tidak ada di pohon."
+
+msgid "But the house is MADE of tree."
+msgstr "Tapi rumah ini TERBUAT dari pohon."
+
+msgid "Do you mean wood?"
+msgstr "Maksudmu kayu?"
+
+msgid "No...?"
+msgstr "Tidak...?"
+
+msgid "You are so odd, Miss Lacie!"
+msgstr "Kamu aneh sekali, Nona Lacie!"
+
+msgid "Will I find Red at the lighthouse?"
+msgstr "Apa aku akan menemukan Red di mercusuar?"
+
+msgid "Maybe. Red often goes there."
+msgstr "Mungkin. Red sering pergi ke sana."
+
+msgid "What if Red isn't there?"
+msgstr "Bagaimana kalau Red tidak ada di sana?"
+
+msgid "The lighthouse owner is a friend of Red's, he'll know how to guide you!"
+msgstr "Pemilik mercusuar adalah teman Red, dia akan tahu cara membimbingmu!"
+
+msgid "He will not eat you, don't worry!"
+msgstr "Dia tidak akan memakanmu, jangan khawatir!"
+
+msgid "That's good."
+msgstr "Syukurlah."
+
+msgid "What's behind that fence? In the locked site?"
+msgstr "Apa yang ada di balik pagar itu? Di situs terkunci?"
+
+msgid "Mainly just forest and...a monster."
+msgstr "Terutama hutan dan... seekor monster."
+
+msgid "A monster???"
+msgstr "Monster???"
+
+msgid "It's okay, he won't kill you unless he sees you or hears you!"
+msgstr "Tidak apa-apa, dia tidak akan membunuhmu kecuali dia melihat atau mendengarmu!"
+
+msgid "It's very dark in there so you'll need a bit of light. If you hear him approaching, you should hide!"
+msgstr "Di dalam sana sangat gelap, jadi kamu akan butuh sedikit cahaya. Kalau kamu mendengarnya mendekat, kamu harus bersembunyi!"
+
+msgid "That doesn't sound safe. Is it really the only way to the lighthouse?"
+msgstr "Itu kedengarannya tidak aman. Apa itu benar-benar satu-satunya jalan ke mercusuar?"
+
+msgid "It's the only way I know of."
+msgstr "Itu satu-satunya jalan yang kuketahui."
+
+msgid "How did you cross the bridge to get all the way here?"
+msgstr "Bagaimana kamu menyeberangi jembatan sampai sejauh ini?"
+
+msgid "I walked."
+msgstr "Aku berjalan."
+
+msgid "But... You didn't set off any traps?"
+msgstr "Tapi... Kamu tidak memicu jebakan apa pun?"
+
+msgid "I must have missed them."
+msgstr "Aku pasti melewatkannya."
+
+msgid "Do you live here?"
+msgstr "Apa kamu tinggal di sini?"
+
+msgid "Nope!"
+msgstr "Tidak!"
+
+msgid "I move around a lot."
+msgstr "Aku sering berpindah-pindah."
+
+msgid "Why did you come here to Red's treehouse?"
+msgstr "Kenapa kamu datang ke rumah pohon Red ini?"
+
+msgid "I'm looking for more runes!"
+msgstr "Aku sedang mencari rune lagi!"
+
+msgid "Rune is humming a tune."
+msgstr "Rune sedang menyenandungkan sebuah lagu."
+
+msgid "It sounds very off-key."
+msgstr "Kedengarannya sangat sumbang."
+
+msgid "An empty box with a crow on top."
+msgstr "Kotak kosong dengan seekor gagak di atasnya."
+
+msgid "This one decided to stay."
+msgstr "Yang ini memutuskan untuk tetap tinggal."
+
+msgctxt "events.Ch1_Forest_Red.event_birdbox_save.dlg.narrator"
+msgid "This isn't the time for that."
+msgstr "Sekarang bukan waktunya untuk itu."
+
+msgid "That was a close one."
+msgstr "Tadi nyaris sekali."
+
+msgid "You almost had it!"
+msgstr "Kamu hampir berhasil!"
+
+msgid "Will you be okay?"
+msgstr "Apa kamu akan baik-baik saja?"
+
+msgid "Maybe not."
+msgstr "Mungkin tidak."
+
+msgid "Ouch."
+msgstr "Aduh."
+
+msgid "The trick is to not touch the spikes!"
+msgstr "Triknya adalah jangan menyentuh durinya!"
+
+msgid "Everyone dies there."
+msgstr "Semua orang mati di sana."
+
+msgid "Oh well."
+msgstr "Yah, sudahlah."
+
+msgid "Try Again?"
+msgstr "Coba Lagi?"
+
+msgid "Retry"
+msgstr "Coba Lagi"
+
+msgid "Skip"
+msgstr "Lewati"
+
+msgid "Give Up"
+msgstr "Menyerah"
+
+msgid "What the... a trap?"
+msgstr "Apa-apaan... jebakan?"
+
+msgid "That was dangerous... why are there traps here?"
+msgstr "Tadi berbahaya... kenapa ada jebakan di sini?"
+
+msgid "Ooh! An interesting character appears!"
+msgstr "Ooh! Karakter menarik muncul!"
+
+msgid "(Someone's there?)"
+msgstr "(Ada seseorang di sana?)"
+
+msgid "Nobody has come in a long time!"
+msgstr "Sudah lama tidak ada yang datang!"
+
+msgid "I hope you can make it over here!"
+msgstr "Aku harap kamu bisa sampai ke sini!"
+
+msgid "Almost there!"
+msgstr "Hampir sampai!"
+
+msgid "Be careful not to die."
+msgstr "Hati-hati jangan sampai mati."
+
+msgid "How much longer is this path?"
+msgstr "Berapa lama lagi jalan ini?"
+
+msgid "Only 'till you get here!"
+msgstr "Hanya sampai kamu tiba di sini!"
+
+msgctxt "events.Ch1_Forest_Red.event_rune_2.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Don't jump!"
+msgstr "Jangan melompat!"
+
+msgid "You have so much to live for..."
+msgstr "Kamu masih punya banyak alasan untuk hidup..."
+
+msgid "...Eh?"
+msgstr "...Eh?"
+
+msgid "Oh! I wasn't..."
+msgstr "Oh! Aku tidak..."
+
+msgid "Be careful with the traps!"
+msgstr "Hati-hati dengan jebakannya!"
+
+msgid "There's more!?"
+msgstr "Ada lagi!?"
+
+msgid "Good luck!"
+msgstr "Semoga beruntung!"
+
+msgctxt "events.Ch1_Forest_Red.event_rune_bridge_talk_2.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "(I want to check out the house first...)"
+msgstr "(Aku ingin memeriksa rumahnya dulu...)"
+
+msgid "Wow! Thank you! You can have something in return!"
+msgstr "Wow! Terima kasih! Kamu boleh mengambil sesuatu sebagai gantinya!"
+
+msgid "What am I supposed to do with this?"
+msgstr "Apa yang harus kulakukan dengan ini?"
+
+msgid "Dunno! Maybe it will come in handy."
+msgstr "Tidak tahu! Mungkin nanti berguna."
+
+msgid "Yay! Another one!"
+msgstr "Hore! Satu lagi!"
+
+msgid "Here's another trinket."
+msgstr "Ini pernak-pernik lain."
+
+msgid "Wow... this actually looks useful."
+msgstr "Wow... ini sebenarnya terlihat berguna."
+
+msgid "Wow! You're amazing! Thank you!"
+msgstr "Wow! Kamu luar biasa! Terima kasih!"
+
+msgid "I gotta say, you have terrible manners!"
+msgstr "Harus kukatakan, sopan santunmu buruk sekali!"
+
+msgid "Uhm... I'm sorry."
+msgstr "Uhm... maaf."
+
+msgid "Ignoring me like that, after I cheered for you to get here and everything!"
+msgstr "Mengabaikanku seperti itu, padahal aku sudah menyemangatimu sampai ke sini dan segalanya!"
+
+msgid "(You didn't exactly help though...)"
+msgstr "(Padahal kamu tidak benar-benar membantu...)"
+
+msgid "I was just curious about the house here."
+msgstr "Aku hanya penasaran dengan rumah di sini."
+
+msgid "Let's start over. What's your name?"
+msgstr "Mari mulai dari awal. Siapa namamu?"
+
+msgid "What should I do with this?"
+msgstr "Apa yang harus kulakukan dengan ini?"
+
+msgid "I'm not sure!"
+msgstr "Aku tidak yakin!"
+
+msgid "Maybe you could cut things that need cutting."
+msgstr "Mungkin kamu bisa memotong benda yang perlu dipotong."
+
+msgid "Isn't it nice? It's a bug net. For catching bugs."
+msgstr "Bukankah ini bagus? Ini jaring serangga. Untuk menangkap serangga."
+
+msgid "There are other kinds of nets, but this one is for catching bugs."
+msgstr "Ada jenis jaring lain, tapi yang ini untuk menangkap serangga."
+
+msgid "This candle... is from the lighthouse!"
+msgstr "Lilin ini... dari mercusuar!"
+
+msgid "What? Really?"
+msgstr "Apa? Benarkah?"
+
+msgid "(Did I just miss my chance to get to the lighthouse faster...?)"
+msgstr "(Apa aku baru saja melewatkan kesempatan untuk sampai ke mercusuar lebih cepat...?)"
+
+msgid "Do you collect doorknobs, Miss Lacie?"
+msgstr "Apa kamu mengumpulkan gagang pintu, Nona Lacie?"
+
+msgid "Personally I prefer runes, but to each their own!"
+msgstr "Aku pribadi lebih suka rune, tapi selera orang berbeda-beda!"
+
+msgid "Alba sells nice fish!"
+msgstr "Alba menjual ikan yang enak!"
+
+msgid "She also gives me runes sometimes, in exchange for coins."
+msgstr "Dia juga kadang memberiku rune, sebagai ganti koin."
+
+msgid "She's a very nice person!"
+msgstr "Dia orang yang sangat baik!"
+
+msgid "How many coins does she charge you?"
+msgstr "Berapa koin yang dia minta darimu?"
+
+msgid "Usually about 40 coins."
+msgstr "Biasanya sekitar 40 koin."
+
+msgctxt "events.Ch1_Forest_Red.item_fish_on_rune.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Rune, I think she might be ripping you off."
+msgstr "Rune, kurasa dia mungkin menipumu."
+
+msgid "Not a chance! I really love runes!"
+msgstr "Tidak mungkin! Aku sangat suka rune!"
+
+msgid "An artist's inspiration!"
+msgstr "Inspirasi seorang seniman!"
+
+msgctxt "events.Ch1_Forest_Red.item_flower_on_rune.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "I heard it can be quite valuable."
+msgstr "Kudengar itu bisa cukup berharga."
+
+msgid "Artist's Inspiration"
+msgstr "Inspirasi Seniman"
+
+msgid "Apparently, that's the flower's name."
+msgstr "Rupanya, itu nama bunganya."
+
+msgid "Oh, that would make a nice container for something!"
+msgstr "Oh, itu akan jadi wadah yang bagus untuk sesuatu!"
+
+msgid "Like what?"
+msgstr "Seperti apa?"
+
+msgid "I don't know."
+msgstr "Aku tidak tahu."
+
+msgid "Did you put fireflies inside?"
+msgstr "Apa kamu memasukkan kunang-kunang ke dalamnya?"
+
+msgid "Genius!"
+msgstr "Jenius!"
+
+msgid "Pointy."
+msgstr "Runcing."
+
+msgid "Pointy pointy."
+msgstr "Runcing runcing."
+
+msgctxt "events.Ch1_Forest_Red.item_scissors_on_rune.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Miss Lacie, that's a dangerous item!"
+msgstr "Nona Lacie, itu benda berbahaya!"
+
+msgctxt "events.Ch1_Forest_Red.item_snack_2_on_rune.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "I never thought you'd try to poison me this fast."
+msgstr "Aku tidak menyangka kamu akan mencoba meracuniku secepat ini."
+
+msgid "Sorry."
+msgstr "Maaf."
+
+msgid "No thank you, I don't need to sleep!"
+msgstr "Tidak, terima kasih, aku tidak perlu tidur!"
+
+msgid "A bag filled with... garbage, probably."
+msgstr "Kantong berisi... mungkin sampah."
+
+msgid "It's tied too hard to check the contents."
+msgstr "Ikatannya terlalu kencang untuk memeriksa isinya."
+
+msgid "A box with some birds trapped inside."
+msgstr "Kotak dengan beberapa burung terperangkap di dalam."
+
+msgid "Open the box?"
+msgstr "Buka kotaknya?"
+
+msgctxt "events.Ch1_Forest_Red.misc_birdbox.choice.Open the box?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Red.misc_birdbox.choice.Open the box?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Forest_Red.misc_birdbox.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Ch1_Forest_Red.misc_birdbox.dlg.narrator"
+msgid "This isn't the time for that."
+msgstr "Sekarang bukan waktunya untuk itu."
+
+msgid "A strong lamp."
+msgstr "Lampu yang kuat."
+
+msgid "A small window. You can't see anything, so it may be fake."
+msgstr "Jendela kecil. Kamu tidak bisa melihat apa-apa, jadi mungkin itu palsu."
+
+msgid "Thin vertical windows."
+msgstr "Jendela-jendela vertikal yang tipis."
+
+msgid "I just got this far, let's take a look around."
+msgstr "Aku baru sampai sejauh ini, ayo lihat-lihat dulu."
+
+msgid "I haven't finished talking to Rune..."
+msgstr "Aku belum selesai bicara dengan Rune..."
+
+msgid "(Seems like there's nobody here...)"
+msgstr "(Sepertinya tidak ada siapa-siapa di sini...)"

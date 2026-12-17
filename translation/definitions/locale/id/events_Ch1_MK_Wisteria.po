@@ -1,0 +1,1086 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "You're done."
+msgstr "Kamu sudah selesai."
+
+msgid "Good work."
+msgstr "Kerja bagus."
+
+msgid "What now?"
+msgstr "Sekarang apa?"
+
+msgid "Now, all of these objects need to be burned in the correct order."
+msgstr "Sekarang, semua benda ini harus dibakar dengan urutan yang benar."
+
+msgid "What's the order?"
+msgstr "Urutannya apa?"
+
+msgid "That's for you to figure out. The hands over there might provide a clue."
+msgstr "Itu untuk kamu cari tahu. Tangan-tangan di sana mungkin memberi petunjuk."
+
+msgid "I see..."
+msgstr "Begitu ya..."
+
+msgid "Make sure you have a way to light the fireplace as well."
+msgstr "Pastikan kamu juga punya cara menyalakan perapian."
+
+msgid "Oh, that's true..."
+msgstr "Oh, benar juga..."
+
+msgid "(Are there any places I haven't checked yet...?)"
+msgstr "(Apa ada tempat yang belum kuperiksa...?)"
+
+msgid "Lastly... this whole thing tends to culminate with candles going out."
+msgstr "Terakhir... semua ini cenderung berpuncak pada lilin-lilin yang padam."
+
+msgid "Therefore, if you see any candles, put them out."
+msgstr "Karena itu, kalau kamu melihat lilin, padamkan."
+
+msgid "Understood."
+msgstr "Mengerti."
+
+msgid "One more thing."
+msgstr "Satu hal lagi."
+
+msgid "I couldn't help but notice how weak you look."
+msgstr "Aku nggak bisa nggak memperhatikan betapa lemahnya kamu kelihatan."
+
+msgid "The challenges ahead might be beyond your capabilities."
+msgstr "Tantangan di depan mungkin di luar kemampuanmu."
+
+msgid "There's an object inside my old hiding spot that can help with that."
+msgstr "Ada benda di tempat persembunyian lamaku yang bisa membantu soal itu."
+
+msgid "Spider is just dangling there."
+msgstr "Laba-laba hanya bergelantungan di sana."
+
+msgid "Psst..."
+msgstr "Psst..."
+
+msgid "Over here."
+msgstr "Di sini."
+
+msgid "Here. On the wall."
+msgstr "Di sini. Di dinding."
+
+msgctxt "events.Ch1_MK_Wisteria.event_spider.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Spider...?"
+msgstr "Laba-laba...?"
+
+msgid "Yes."
+msgstr "Ya."
+
+msgid "Is that really you?"
+msgstr "Itu benar-benar kamu?"
+
+msgid "Huh... you really meant it when you said you talked to a spider."
+msgstr "Huh... kamu benar-benar serius waktu bilang kamu bicara dengan laba-laba."
+
+msgid "He looked different last time, but it's still basically a spider."
+msgstr "Dia kelihatan berbeda terakhir kali, tapi pada dasarnya tetap laba-laba."
+
+msgid "Oh. There's two of you now."
+msgstr "Oh. Sekarang ada dua dari kalian."
+
+msgid "Well, no matter."
+msgstr "Yah, nggak masalah."
+
+msgid "You look... different."
+msgstr "Kamu kelihatan... berbeda."
+
+msgid "...But I can't quite put my finger on it."
+msgstr "...Tapi aku nggak bisa menunjuk tepatnya apa."
+
+msgid "I don't appreciate your humor."
+msgstr "Aku nggak menghargai humormu."
+
+msgid "Miss Knives discovered my hiding spot."
+msgstr "Miss Knives menemukan tempat persembunyianku."
+
+msgid "She's not fond of my presence."
+msgstr "Dia nggak suka kehadiranku."
+
+msgid "So she turned me into... this."
+msgstr "Jadi dia mengubahku menjadi... ini."
+
+msgid "It's pathetic."
+msgstr "Menyedihkan."
+
+msgid "Damn, she must have crazy powers."
+msgstr "Sial, kekuatannya pasti gila."
+
+msgid "Is she really that powerful?"
+msgstr "Apa dia benar-benar sekuat itu?"
+
+msgid "Not quite."
+msgstr "Nggak juga."
+
+msgid "You both must have had some time to look around this place by now."
+msgstr "Kalian berdua pasti sudah punya waktu untuk melihat-lihat tempat ini sekarang."
+
+msgid "You must have had some time to look around this place by now."
+msgstr "Kamu pasti sudah punya waktu untuk melihat-lihat tempat ini sekarang."
+
+msgid "Did you figure out anything strange?"
+msgstr "Apa kamu menemukan sesuatu yang aneh?"
+
+msgid "You mean aside from... everything?"
+msgstr "Maksudmu selain... semuanya?"
+
+msgid "Kind of a tall order, pal."
+msgstr "Itu permintaan yang berat, kawan."
+
+msgid "...Well..."
+msgstr "...Yah..."
+
+msgid "The location of this house is strange."
+msgstr "Lokasi rumah ini aneh."
+
+msgid "The walls are filled with creepy paintings."
+msgstr "Dindingnya penuh lukisan menyeramkan."
+
+msgid "It's all very purple, I guess."
+msgstr "Semuanya sangat ungu, kurasa."
+
+msgctxt "events.Ch1_MK_Wisteria.event_spider.dlg.ch1_spider"
+msgid "..."
+msgstr "..."
+
+msgid "...Maybe humans are just slow."
+msgstr "...Mungkin manusia memang lambat."
+
+msgctxt "events.Ch1_MK_Wisteria.event_spider.dlg.sai"
+msgid "..."
+msgstr "..."
+
+msgid "None of what you're seeing is real."
+msgstr "Nggak ada yang kamu lihat ini nyata."
+
+msgid "Huh?"
+msgstr "Hah?"
+
+msgctxt "events.Ch1_MK_Wisteria.event_spider.dlg.lacie"
+msgid "What?"
+msgstr "Apa?"
+
+msgid "Miss Knives is a strange case."
+msgstr "Miss Knives adalah kasus yang aneh."
+
+msgid "She created this place out of her own desires."
+msgstr "Dia menciptakan tempat ini dari keinginannya sendiri."
+
+msgid "But the house doesn't actually exist."
+msgstr "Tapi rumahnya sebenarnya nggak ada."
+
+msgid "Convenient."
+msgstr "Praktis sekali."
+
+msgid "So then... it's an illusion?"
+msgstr "Jadi... ini ilusi?"
+
+msgid "To an extent, yes."
+msgstr "Sampai batas tertentu, ya."
+
+msgid "That's also why I look like this."
+msgstr "Itu juga sebabnya aku kelihatan seperti ini."
+
+msgid "Miss Knives only sees what she wants to see."
+msgstr "Miss Knives hanya melihat apa yang ingin dia lihat."
+
+msgid "So she sees you as... a little spider on the wall?"
+msgstr "Jadi dia melihatmu sebagai... laba-laba kecil di dinding?"
+
+msgid "It would seem so."
+msgstr "Kelihatannya begitu."
+
+msgid "I see."
+msgstr "Begitu ya."
+
+msgid "Then... to escape..."
+msgstr "Lalu... untuk kabur..."
+
+msgid "You have to break the illusion."
+msgstr "Kamu harus menghancurkan ilusinya."
+
+msgid "Remind her who she is."
+msgstr "Ingatkan dia siapa dirinya."
+
+msgid "Or rather... who she isn't."
+msgstr "Atau lebih tepatnya... siapa dia bukan."
+
+msgid "That's where those objects you need to collect come into play."
+msgstr "Di situlah benda-benda yang harus kamu kumpulkan berperan."
+
+msgid "They seem to have some sort of connection to her memories."
+msgstr "Benda-benda itu kelihatannya punya semacam hubungan dengan ingatannya."
+
+msgid "Once you find and unseal them all, come back and see me."
+msgstr "Setelah kamu menemukan dan membuka segel semuanya, kembalilah menemuiku."
+
+msgid "If you need help with the burning order..."
+msgstr "Kalau kamu butuh bantuan soal urutan pembakaran..."
+
+msgid "The painting with the hands might provide you with a hint."
+msgstr "Lukisan dengan tangan-tangan itu mungkin memberimu petunjuk."
+
+msgid "That seems to be already unsealed."
+msgstr "Itu kelihatannya sudah dibuka segelnya."
+
+msgid "You don't need to do anything else with it."
+msgstr "Kamu nggak perlu melakukan apa-apa lagi dengannya."
+
+msgid "(The hands reject the item... it needs to be unsealed first.)"
+msgstr "(Tangan-tangan itu menolak bendanya... benda itu harus dibuka segelnya dulu.)"
+
+msgid "My mother got worse one day."
+msgstr "Ibuku memburuk suatu hari."
+
+msgid "Father thinks she might die."
+msgstr "Ayah mengira dia mungkin akan meninggal."
+
+msgid "I don't want mom to die."
+msgstr "Aku nggak mau Ibu meninggal."
+
+msgid "I brought her a cold compress to lower the fever."
+msgstr "Aku membawakannya kompres dingin untuk menurunkan demamnya."
+
+msgid "Mother always said that water provides the best healing."
+msgstr "Ibu selalu bilang air memberikan penyembuhan terbaik."
+
+msgid "That night, I said a prayer to try to help her."
+msgstr "Malam itu, aku berdoa untuk mencoba membantunya."
+
+msgid "I wished for her to get better, and I wished for our family to go back to normal, at least."
+msgstr "Aku berharap dia membaik, dan aku berharap keluarga kami kembali normal, setidaknya."
+
+msgid "The [color=#90EE90]third blessing[/color] came as a surprise to everyone in the village."
+msgstr "[color=#90EE90]Berkah ketiga[/color] itu datang sebagai kejutan bagi semua orang di desa."
+
+msgid "The morning after my prayer, my mother was out of bed, and cooking."
+msgstr "Pagi setelah doaku, ibuku sudah bangun dari tempat tidur, dan memasak."
+
+msgid "She said she felt much better, she even had strength to go to the market."
+msgstr "Dia bilang dia merasa jauh lebih baik, dia bahkan punya tenaga untuk pergi ke pasar."
+
+msgid "You see? The cold compress did the job!"
+msgstr "Lihat? Kompres dinginnya berhasil!"
+
+msgid "Clean water is the purest thing we have."
+msgstr "Air bersih adalah hal termurni yang kita punya."
+
+msgid "Are you sure you should be out of bed?"
+msgstr "Kamu yakin kamu boleh bangun dari tempat tidur?"
+
+msgid "This is the best I've felt in years."
+msgstr "Ini perasaan terbaikku dalam bertahun-tahun."
+
+msgid "But... the doctor said..."
+msgstr "Tapi... kata dokter..."
+
+msgid "I'm sure he was just wrong."
+msgstr "Aku yakin dia cuma salah."
+
+msgid "You know, medicine isn't always entirely accurate."
+msgstr "Kamu tahu, ilmu kedokteran nggak selalu sepenuhnya akurat."
+
+msgctxt "events.Ch1_MK_Wisteria.item_compress_on_holder.dlg.mk"
+msgid "..."
+msgstr "..."
+
+msgid "No more than two days later, some adults knocked at the door."
+msgstr "Nggak lebih dari dua hari kemudian, beberapa orang dewasa mengetuk pintu."
+
+msgid "They took my mother. They called her a witch."
+msgstr "Mereka membawa ibuku. Mereka menyebutnya penyihir."
+
+msgid "They claimed she used her powers to get cured of a deadly illness."
+msgstr "Mereka mengklaim dia menggunakan kekuatannya untuk sembuh dari penyakit mematikan."
+
+msgid "They said the village needs to be cleansed, and that witch hunts were important for this."
+msgstr "Mereka bilang desa harus dibersihkan, dan perburuan penyihir penting untuk itu."
+
+msgid "The next day, my mother was burned at the stake."
+msgstr "Keesokan harinya, ibuku dibakar di tiang pancang."
+
+msgid "Everyone watched, and everyone cheered, as she died slowly, for a sin she did not commit."
+msgstr "Semua orang menonton, dan semua orang bersorak, saat dia mati perlahan, untuk dosa yang nggak dia lakukan."
+
+msgid "This was the first time I wished that I couldn't see anymore."
+msgstr "Ini pertama kalinya aku berharap aku nggak bisa melihat lagi."
+
+msgid "Have you somehow missed the large painting that's lacking eyes?"
+msgstr "Apa kamu entah bagaimana melewatkan lukisan besar yang nggak punya mata itu?"
+
+msgid "The [color=#90EE90]fourth blessing[/color] was something I would never wish for."
+msgstr "[color=#90EE90]Berkah keempat[/color] adalah sesuatu yang nggak akan pernah kuharapkan."
+
+msgid "Give it back!"
+msgstr "Kembalikan!"
+
+msgid "How'd you get your hands on such an expensive-looking sketchbook, huh?"
+msgstr "Bagaimana kamu bisa mendapatkan buku sketsa yang kelihatan mahal seperti itu, hah?"
+
+msgid "Let's see..."
+msgstr "Coba lihat..."
+
+msgid "Stop! Just give it to me!"
+msgstr "Berhenti! Berikan saja padaku!"
+
+msgid "What the heck is this?"
+msgstr "Apa-apaan ini?"
+
+msgid "They flipped through the pages of my sketchbook, and their faces got an awful ghostly white."
+msgstr "Mereka membalik halaman-halaman buku sketsaku, dan wajah mereka menjadi putih pucat yang mengerikan."
+
+msgid "Is she a witch?"
+msgstr "Apa dia penyihir?"
+
+msgid "What are those?"
+msgstr "Apa itu?"
+
+msgid "I didn't draw that!"
+msgstr "Aku nggak menggambar itu!"
+
+msgid "Hey, I didn't know you were a witch."
+msgstr "Hei, aku nggak tahu kamu penyihir."
+
+msgid "I'm not!!!"
+msgstr "Aku bukan!!!"
+
+msgid "Pages and pages of creepy drawings."
+msgstr "Berhalaman-halaman gambar menyeramkan."
+
+msgid "What is this? Some kind of curse casting shit?"
+msgstr "Apa ini? Semacam omong kosong mantra kutukan?"
+
+msgid "I didn't make them! I don't know where they came from!"
+msgstr "Aku nggak membuat mereka! Aku nggak tahu dari mana mereka berasal!"
+
+msgid "It's the truth. Why didn't they believe me?"
+msgstr "Itu kebenarannya. Kenapa mereka nggak percaya padaku?"
+
+msgid "STOP! WHAT ARE YOU DOING?!?"
+msgstr "BERHENTI! APA YANG KAMU LAKUKAN?!?"
+
+msgid "You're just a filthy witch!"
+msgstr "Kamu cuma penyihir kotor!"
+
+msgid "I'm reporting you, you won't be needing this!"
+msgstr "Aku akan melaporkanmu, kamu nggak akan membutuhkan ini!"
+
+msgid "PLEASE DON'T BREAK IT!"
+msgstr "TOLONG JANGAN RUSAK!"
+
+msgid "You don't even need all of these colors."
+msgstr "Kamu bahkan nggak butuh semua warna ini."
+
+msgid "Nothing but black."
+msgstr "Nggak ada selain hitam."
+
+msgid "You were never supposed to see anything but darkness anyway."
+msgstr "Bagaimanapun kamu memang nggak seharusnya melihat apa pun selain kegelapan."
+
+msgid "Blind freak."
+msgstr "Orang buta aneh."
+
+msgid "Please stop... Give them back..."
+msgstr "Tolong berhenti... Kembalikan mereka..."
+
+msgid "Aww.. poor little crybaby."
+msgstr "Aww.. kasihan, si cengeng kecil."
+
+msgid "I'm gonna report you."
+msgstr "Aku akan melaporkanmu."
+
+msgid "Father will be so proud, I caught my own witch."
+msgstr "Ayah akan sangat bangga, aku menangkap penyihirku sendiri."
+
+msgid "I'm not a witch..."
+msgstr "Aku bukan penyihir..."
+
+msgid "I swear I'm not..."
+msgstr "Aku bersumpah aku bukan..."
+
+msgid "No! Don't!!!! Please!!!"
+msgstr "Nggak! Jangan!!!! Tolong!!!"
+
+msgid "(Stop, please stop...)"
+msgstr "(Berhenti, tolong berhenti...)"
+
+msgid "(Please stop...)"
+msgstr "(Tolong berhenti...)"
+
+msgid "(What did I do to you...?)"
+msgstr "(Apa yang kulakukan padamu...?)"
+
+msgid "(Please stop.......)"
+msgstr "(Tolong berhenti.......)"
+
+msgid "I hate them. I hate my life. Why is this happening to me?"
+msgstr "Aku benci mereka. Aku benci hidupku. Kenapa ini terjadi padaku?"
+
+msgid "Soon enough, the boy dropped the sketchbook."
+msgstr "Tak lama kemudian, anak laki-laki itu menjatuhkan buku sketsanya."
+
+msgid "My eyes were focused on the crumpled pages of my sketchbook hitting the ground, so I didn't see it until someone screamed."
+msgstr "Mataku terfokus pada halaman-halaman buku sketsaku yang kusut menghantam tanah, jadi aku nggak melihatnya sampai seseorang berteriak."
+
+msgid "...!?"
+msgstr "...!?"
+
+msgid "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHH!!!!"
+msgstr "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHH!!!!"
+
+msgid "The boy's right leg twisted almost 360 degrees, as if it was some form of nightmarish witchcraft."
+msgstr "Kaki kanan anak laki-laki itu terpelintir hampir 360 derajat, seolah itu semacam sihir jahat dari mimpi buruk."
+
+msgid "Then it twisted again."
+msgstr "Lalu terpelintir lagi."
+
+msgid "Something broke in his leg, and he fell down, writhing in pain."
+msgstr "Sesuatu patah di kakinya, dan dia jatuh, menggeliat kesakitan."
+
+msgid "I couldn't understand what I was seeing."
+msgstr "Aku nggak bisa memahami apa yang kulihat."
+
+msgid "Y-you... what did you do to his leg?!?"
+msgstr "K-kamu... apa yang kamu lakukan pada kakinya?!?"
+
+msgid "N-Nothing I didn't even touch him..."
+msgstr "Ng-nggak ada, aku bahkan nggak menyentuhnya..."
+
+msgid "AAAAAAAAGGGHHHH! IT HURTS!!!!"
+msgstr "AAAAAAAAGGGHHHH! SAKIT!!!!"
+
+msgid "Call someone! We need help! HELP!!!"
+msgstr "Panggil seseorang! Kita butuh bantuan! TOLONG!!!"
+
+msgid "YOU'RE A WITCH!! YOU'RE A WITCH!!!"
+msgstr "KAMU PENYIHIR!! KAMU PENYIHIR!!!"
+
+msgid "I WILL DESTROY YOU!!!! YOU'LL BE BURNED!!!!"
+msgstr "AKU AKAN MENGHANCURKANMU!!!! KAMU AKAN DIBAKAR!!!!"
+
+msgid "................."
+msgstr "................."
+
+msgid "BURN IN HELL!!!"
+msgstr "TERBAKARLAH DI NERAKA!!!"
+
+msgid "The adults came and took him away."
+msgstr "Orang-orang dewasa datang dan membawanya pergi."
+
+msgid "When I finally lifted my gaze from the dirt below my fingers, Iris was standing in front of me."
+msgstr "Saat akhirnya kualihkan pandanganku dari tanah di bawah jari-jariku, Iris berdiri di depanku."
+
+msgid "My heart sank... Did she see what happened?"
+msgstr "Hatiku mencelos... Apa dia melihat apa yang terjadi?"
+
+msgid "...A-Are you alright...?"
+msgstr "...K-kamu nggak apa-apa...?"
+
+msgctxt "events.Ch1_MK_Wisteria.item_foot_on_holder.dlg.mk"
+msgid "............"
+msgstr "............"
+
+msgid "I-I... You didn't do that to his leg, right?"
+msgstr "A-aku... Kamu nggak melakukan itu pada kakinya, kan?"
+
+msgid "No! Of course I didn't!"
+msgstr "Nggak! Tentu saja nggak!"
+
+msgctxt "events.Ch1_MK_Wisteria.item_foot_on_holder.dlg.chara1"
+msgid "..."
+msgstr "..."
+
+msgid "O-Okay."
+msgstr "O-oke."
+
+msgid "...I... Why are you here?"
+msgstr "...Aku... Kenapa kamu di sini?"
+
+msgid "Um... I came because... my parents said..."
+msgstr "Um... aku datang karena... orang tuaku bilang..."
+
+msgid "...That I'm not allowed to see you anymore."
+msgstr "...Bahwa aku nggak boleh menemuimu lagi."
+
+msgid "Take ${item:ch1.mk_jar} x3?"
+msgstr "Ambil ${item:ch1.mk_jar} x3?"
+
+msgctxt "events.Ch1_MK_Wisteria.item_jars_get.choice.Take ${item:ch1.mk_jar} x3?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Wisteria.item_jars_get.choice.Take ${item:ch1.mk_jar} x3?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "You may use that on the canvas over there."
+msgstr "Kamu boleh menggunakan itu pada kanvas di sana."
+
+msgid "That's the right idea, I think."
+msgstr "Itu gagasan yang benar, kurasa."
+
+msgid "What should I be doing with these?"
+msgstr "Apa yang harus kulakukan dengan ini?"
+
+msgid "They're probably related to that canvas over there."
+msgstr "Ini mungkin berhubungan dengan kanvas di sana."
+
+msgid "Maybe you use them to make paint."
+msgstr "Mungkin kamu menggunakannya untuk membuat cat."
+
+msgid "That's the key to the bedroom."
+msgstr "Itu kunci kamar tidur."
+
+msgid "Oh... I don't need this anymore."
+msgstr "Oh... aku nggak membutuhkan ini lagi."
+
+msgid "That's a key to the cages."
+msgstr "Itu kunci kandang-kandang."
+
+msgid "I see you don't need it anymore."
+msgstr "Kulihat kamu nggak membutuhkannya lagi."
+
+msgid "I can take that off your hands."
+msgstr "Aku bisa mengambilnya darimu."
+
+msgid "Oh... I see."
+msgstr "Oh... begitu."
+
+msgid "That's the key to this room."
+msgstr "Itu kunci ruangan ini."
+
+msgid "I shall get rid of it, given that you already made it in."
+msgstr "Aku akan membuangnya, mengingat kamu sudah berhasil masuk."
+
+msgid "After the incident with that boy's leg, the authorities knocked at our door again."
+msgstr "Setelah insiden dengan kaki anak laki-laki itu, pihak berwenang mengetuk pintu kami lagi."
+
+msgid "\"Your daughter is a witch\" they said to my father."
+msgstr "\"Putrimu penyihir,\" kata mereka kepada ayahku."
+
+msgid "They talked about how I hurt that boy, how my mother healed from a fatal illness, how my eyesight came back."
+msgstr "Mereka bicara soal bagaimana aku menyakiti anak laki-laki itu, bagaimana ibuku sembuh dari penyakit fatal, bagaimana penglihatanku kembali."
+
+msgid "They told us both me and my father are accused of witchcraft."
+msgstr "Mereka bilang kami berdua, aku dan ayahku, dituduh mempraktikkan ilmu sihir."
+
+msgid "T-That's nonsense! What are you talking about??"
+msgstr "I-itu omong kosong! Apa yang kalian bicarakan??"
+
+msgid "The whole family needs to be cleansed."
+msgstr "Seluruh keluarga harus dibersihkan."
+
+msgid "Your daughter will be tried for witchcraft, and due to your ties to her, you will be as well."
+msgstr "Putrimu akan diadili karena sihir, dan karena hubunganmu dengannya, kamu juga akan diadili."
+
+msgid "H-Hold on... Wait... You've got it all wrong. She's not my daughter."
+msgstr "T-tunggu... Sebentar... Kalian salah paham. Dia bukan putriku."
+
+msgctxt "events.Ch1_MK_Wisteria.item_knife_on_holder.dlg.mk"
+msgid "..."
+msgstr "..."
+
+msgid "I merely found her on the streets, she does not share my blood."
+msgstr "Aku hanya menemukannya di jalanan, dia bukan darah dagingku."
+
+msgid "(...Father...)"
+msgstr "(...Ayah...)"
+
+msgid "Take him."
+msgstr "Bawa dia."
+
+msgid "N-NO NO! PLEASE! I HAVE NOTHING TO DO WITH THIS!"
+msgstr "N-NGGAK NGGAK! TOLONG! AKU NGGAK ADA HUBUNGANNYA DENGAN INI!"
+
+msgid "When the men walked in the house, my father ran towards the back door."
+msgstr "Saat orang-orang itu masuk ke rumah, ayahku berlari ke pintu belakang."
+
+msgid "He was frantically bumping into the furniture to reach it."
+msgstr "Dia dengan panik menabrak perabotan untuk mencapainya."
+
+msgid "Find the girl."
+msgstr "Temukan gadis itu."
+
+msgid "And burn his body."
+msgstr "Dan bakar tubuhnya."
+
+msgid "Burn the whole house, it's cursed."
+msgstr "Bakar seluruh rumah, rumah ini terkutuk."
+
+msgid "My father's blood ran down the hallway like a small river stream."
+msgstr "Darah ayahku mengalir menyusuri lorong seperti aliran sungai kecil."
+
+msgid "It seeped into the cracks of the broken floorboards."
+msgstr "Darah itu meresap ke celah-celah papan lantai yang rusak."
+
+msgid "This is all that boy's fault."
+msgstr "Ini semua salah anak laki-laki itu."
+
+msgid "The prison cell was cold, and dark."
+msgstr "Sel penjara itu dingin, dan gelap."
+
+msgid "There was nobody else there with me, except for the occasional rat."
+msgstr "Nggak ada orang lain di sana bersamaku, kecuali tikus yang sesekali lewat."
+
+msgid "People always said rats are dirty and dangerous."
+msgstr "Orang selalu bilang tikus kotor dan berbahaya."
+
+msgid "But at that moment, I appreciated the company."
+msgstr "Tapi saat itu, aku menghargai kebersamaannya."
+
+msgid "The adults told me my execution will be the following morning."
+msgstr "Orang-orang dewasa bilang padaku eksekusiku akan dilakukan besok pagi."
+
+msgid "They said I will be burned in order to purify the village."
+msgstr "Mereka bilang aku akan dibakar untuk menyucikan desa."
+
+msgid "What does that even mean? Purify the village..."
+msgstr "Apa artinya itu? Memurnikan desa..."
+
+msgid "I was alone with my thoughts for what felt like hours before someone came by."
+msgstr "Aku sendirian dengan pikiranku selama berjam-jam rasanya sebelum seseorang datang."
+
+msgid "Hey..."
+msgstr "Hei..."
+
+msgid "Iris...?"
+msgstr "Iris...?"
+
+msgid "(Will I get out of here...??)"
+msgstr "(Apa aku akan keluar dari sini...??)"
+
+msgid "Um... listen... I'm so sorry...!"
+msgstr "Um... dengar... aku minta maaf banget...!"
+
+msgctxt "events.Ch1_MK_Wisteria.item_knife_on_holder.dlg.mk"
+msgid "...?"
+msgstr "...?"
+
+msgid "I-... I told my dad about everything..."
+msgstr "A-aku... aku menceritakan semuanya kepada ayahku..."
+
+msgid "What...?"
+msgstr "Apa...?"
+
+msgid "(...No way...)"
+msgstr "(...Nggak mungkin...)"
+
+msgid "I... I thought if you might really be a witch, he could protect you...."
+msgstr "Aku... aku pikir kalau kamu mungkin benar-benar penyihir, dia bisa melindungimu...."
+
+msgid "B-Because he knew we were friends!"
+msgstr "K-karena dia tahu kita berteman!"
+
+msgid "I'm sorry... I did this...!"
+msgstr "Maaf... aku yang melakukan ini...!"
+
+msgid "I didn't know he would kill your dad... and... and you..."
+msgstr "Aku nggak tahu dia akan membunuh ayahmu... dan... dan kamu..."
+
+msgid "Please..."
+msgstr "Tolong..."
+
+msgid "Please take this knife..."
+msgstr "Tolong ambil pisau ini..."
+
+msgid "P-please... please use it... before they kill you."
+msgstr "T-tolong... tolong gunakan ini... sebelum mereka membunuhmu."
+
+msgid "You'll be better off if you end it this way...!"
+msgstr "Kamu akan lebih baik kalau mengakhirinya dengan cara ini...!"
+
+msgctxt "events.Ch1_MK_Wisteria.item_knife_on_holder.dlg.mk"
+msgid "............"
+msgstr "............"
+
+msgid "What's happening?"
+msgstr "Apa yang terjadi?"
+
+msgid "Why would she tell me something like this?"
+msgstr "Kenapa dia mengatakan hal seperti ini padaku?"
+
+msgid "What's going on?"
+msgstr "Ada apa ini?"
+
+msgid "I-I love you and... father said burning is slow and painful...!!"
+msgstr "A-aku sayang kamu dan... ayah bilang dibakar itu lambat dan menyakitkan...!!"
+
+msgid "You're better off doing it this way..!"
+msgstr "Kamu lebih baik melakukannya dengan cara ini..!"
+
+msgctxt "events.Ch1_MK_Wisteria.item_knife_on_holder.dlg.mk"
+msgid "....."
+msgstr "....."
+
+msgid "You're asking me to kill myself..?"
+msgstr "Kamu memintaku bunuh diri..?"
+
+msgid "Y-Yes... because... I still care about you...!"
+msgstr "Y-ya... karena... aku masih peduli padamu...!"
+
+msgid "Is this what you call... care?"
+msgstr "Apa ini yang kamu sebut... peduli?"
+
+msgid "I didn't know that my vision would get blurry if I cry."
+msgstr "Aku nggak tahu penglihatanku akan kabur kalau aku menangis."
+
+msgctxt "events.Ch1_MK_Wisteria.item_knife_on_spider.dlg.lacie"
+msgid "I need help with this."
+msgstr "Aku butuh bantuan dengan ini."
+
+msgid "Ah, this is a knife."
+msgstr "Ah, ini pisau."
+
+msgid "You might have to draw some blood to unseal it."
+msgstr "Kamu mungkin harus mengeluarkan sedikit darah untuk membuka segelnya."
+
+msgid "Are you brave enough to cut yourself?"
+msgstr "Apa kamu cukup berani untuk menyayat dirimu sendiri?"
+
+msgid "Why should I cut myself?"
+msgstr "Kenapa aku harus menyayat diriku sendiri?"
+
+msgid "I don't see who else you could cut."
+msgstr "Aku nggak melihat siapa lagi yang bisa kamu sayat."
+
+msgid "I could cut you instead."
+msgstr "Aku bisa menyayatmu saja."
+
+msgid "You'll never aim properly."
+msgstr "Kamu nggak akan pernah membidik dengan tepat."
+
+msgid "Your aim is terrible."
+msgstr "Bidikkanmu buruk."
+
+msgid "Perhaps there are advantages to being small after all."
+msgstr "Mungkin ada keuntungan menjadi kecil juga."
+
+msgctxt "events.Ch1_MK_Wisteria.item_knife_on_spider.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "You're not skilled enough for that."
+msgstr "Kamu nggak cukup terampil untuk itu."
+
+msgid "(The hands reject the item... they're scared of it.)"
+msgstr "(Tangan-tangan itu menolak bendanya... mereka takut padanya.)"
+
+msgid "That should serve you well in lighting the fireplace."
+msgstr "Itu seharusnya berguna untuk menyalakan perapian."
+
+msgid "My life is below average."
+msgstr "Hidupku di bawah rata-rata."
+
+msgid "I've been blind since I was a baby, so my parents thought of abandoning me."
+msgstr "Aku buta sejak bayi, jadi orang tuaku berpikir untuk membuangku."
+
+msgid "\"A blind child cannot help the family\" they said. \"Especially not a girl.\""
+msgstr "\"Anak buta nggak bisa membantu keluarga,\" kata mereka. \"Apalagi anak perempuan.\""
+
+msgid "But my mother says they loved me so much that they wanted to give me a chance."
+msgstr "Tapi ibuku bilang mereka sangat menyayangiku sampai mereka ingin memberiku kesempatan."
+
+msgid "Right now, I manage just fine."
+msgstr "Sekarang, aku baik-baik saja."
+
+msgid "I do my chores, I go to the market, I help with the vegetable garden."
+msgstr "Aku mengerjakan tugas-tugasku, aku pergi ke pasar, aku membantu di kebun sayur."
+
+msgid "Mother is sick, so she's always in bed."
+msgstr "Ibu sakit, jadi dia selalu di tempat tidur."
+
+msgid "The doctor says she might be like this for the rest of her life."
+msgstr "Dokter bilang dia mungkin akan seperti ini seumur hidupnya."
+
+msgid "Every day, I go meet my friend at the riverbank."
+msgstr "Setiap hari, aku pergi menemui temanku di tepi sungai."
+
+msgid "Iris is always talking excitedly about everything you could find outside of the village."
+msgstr "Iris selalu bicara dengan semangat tentang semua hal yang bisa kamu temukan di luar desa."
+
+msgid "She makes the world sound so bright."
+msgstr "Dia membuat dunia terdengar begitu cerah."
+
+msgid "We made a deal, that when we turn 14, we'll run away together, and travel to mountains and seas."
+msgstr "Kami membuat perjanjian, bahwa saat kami berusia 14 tahun, kami akan kabur bersama, dan bepergian ke gunung dan laut."
+
+msgid "But I was actually fine with a simple life. The bare minimum was enough, as long as I had Iris."
+msgstr "Tapi sebenarnya aku baik-baik saja dengan hidup sederhana. Yang paling minimal pun cukup, asal aku punya Iris."
+
+msgid "If there's one thing I wanted..."
+msgstr "Kalau ada satu hal yang kuinginkan..."
+
+msgid "It was just to be able to see her."
+msgstr "Semua itu hanya agar aku bisa melihatnya."
+
+msgid "The [color=#90EE90]first blessing[/color] changed the course of my life."
+msgstr "[color=#90EE90]Berkah pertama[/color] mengubah jalan hidupku."
+
+msgctxt "events.Ch1_MK_Wisteria.item_mirror_on_holder.dlg.mk"
+msgid "..."
+msgstr "..."
+
+msgid "........."
+msgstr "........."
+
+msgid "I couldn't calm my breathing."
+msgstr "Aku nggak bisa menenangkan napasku."
+
+msgid "I woke up one morning and I could see."
+msgstr "Aku bangun suatu pagi dan aku bisa melihat."
+
+msgid "I saw shapes, and colors, and my parents."
+msgstr "Aku melihat bentuk, dan warna, dan orang tuaku."
+
+msgid "I saw the broken dining table."
+msgstr "Aku melihat meja makan yang rusak."
+
+msgid "I saw the weeds in the vegetable garden."
+msgstr "Aku melihat rumput liar di kebun sayur."
+
+msgid "I saw the chipped cup that I drank from."
+msgstr "Aku melihat cangkir retak yang kuminum."
+
+msgid "I saw my wrinkled clothes."
+msgstr "Aku melihat pakaianku yang kusut."
+
+msgid "Despite not having much, they were the most beautiful things I laid my eyes on."
+msgstr "Meskipun nggak punya banyak, itu adalah hal-hal terindah yang pernah kulihat."
+
+msgid "I couldn't say the same about my reflection."
+msgstr "Aku nggak bisa mengatakan hal yang sama tentang bayanganku."
+
+msgid "(Have I always looked like this?)"
+msgstr "(Apa aku selalu kelihatan seperti ini?)"
+
+msgid "(Were my eyes always so... bland?)"
+msgstr "(Apa mataku selalu begitu... hambar?)"
+
+msgid "(Was my hair always so... dull?)"
+msgstr "(Apa rambutku selalu begitu... kusam?)"
+
+msgid "My parents gradually grew distant."
+msgstr "Orang tuaku perlahan menjauh."
+
+msgid "People in the village stared at me, and whispered behind my back."
+msgstr "Orang-orang di desa menatapku, dan berbisik di belakangku."
+
+msgid "Why did they seem scared of me?"
+msgstr "Kenapa mereka kelihatan takut padaku?"
+
+msgid "Iris said she's a little nervous around me, but she was really happy that I got my eyesight."
+msgstr "Iris bilang dia sedikit gugup di dekatku, tapi dia sangat senang aku mendapatkan penglihatanku."
+
+msgid "She called it a miracle."
+msgstr "Dia menyebutnya mukjizat."
+
+msgid "My parents started avoiding me."
+msgstr "Orang tuaku mulai menghindariku."
+
+msgid "When I spoke to them, they always tried to brush me away."
+msgstr "Saat aku bicara pada mereka, mereka selalu mencoba mengusirku."
+
+msgid "The only times their tired eyes met mine, I only saw hatred in them."
+msgstr "Satu-satunya saat mata lelah mereka bertemu mataku, aku hanya melihat kebencian di dalamnya."
+
+msgid "Did they always look at me this way?"
+msgstr "Apa mereka selalu menatapku seperti ini?"
+
+msgctxt "events.Ch1_MK_Wisteria.item_mirror_on_spider.dlg.lacie"
+msgid "I need help with this."
+msgstr "Aku butuh bantuan dengan ini."
+
+msgid "Hmmm..."
+msgstr "Hmmm..."
+
+msgid "Have you tried simply looking at it?"
+msgstr "Apa kamu sudah mencoba sekadar melihatnya?"
+
+msgid "(The hands reject the item... it is irrelevant to them.)"
+msgstr "(Tangan-tangan itu menolak bendanya... benda itu nggak relevan bagi mereka.)"
+
+msgid "With your masterpiece complete, the canvas turns into a sketchbook."
+msgstr "Dengan mahakaryamu selesai, kanvas itu berubah menjadi buku sketsa."
+
+msgid "The pigment doesn't stick on its own..."
+msgstr "Pigmennya nggak menempel sendiri..."
+
+msgid "You soak the rag in the pool..."
+msgstr "Kamu merendam kain itu di kolam..."
+
+msgid "It's already wet enough."
+msgstr "Sudah cukup basah."
+
+msgctxt "events.Ch1_MK_Wisteria.item_rag_on_spider.dlg.lacie"
+msgid "I need help with this."
+msgstr "Aku butuh bantuan dengan ini."
+
+msgid "A dry piece of cloth?"
+msgstr "Selembar kain kering?"
+
+msgid "Try moisturizing it."
+msgstr "Coba lembapkan."
+
+msgid "The [color=#90EE90]second blessing[/color] came as a gift."
+msgstr "[color=#90EE90]Berkah kedua[/color] datang sebagai hadiah."
+
+msgid "I always met Iris out by the river, and we sat and talked for hours."
+msgstr "Aku selalu bertemu Iris di tepi sungai, dan kami duduk dan bicara berjam-jam."
+
+msgid "She told me all about the things I couldn't see."
+msgstr "Dia menceritakan padaku semua hal yang nggak bisa kulihat."
+
+msgid "But it was different now."
+msgstr "Tapi sekarang berbeda."
+
+msgid "She spoke with such happiness and excitement."
+msgstr "Dia bicara dengan begitu bahagia dan bersemangat."
+
+msgid "I couldn't take my eyes off of her."
+msgstr "Aku nggak bisa mengalihkan mataku darinya."
+
+msgid "So to celebrate this miracle..."
+msgstr "Jadi untuk merayakan mukjizat ini..."
+
+msgid "I got you something!"
+msgstr "Aku membawakanmu sesuatu!"
+
+msgctxt "events.Ch1_MK_Wisteria.item_sketchbook_on_holder.dlg.mk"
+msgid "What?"
+msgstr "Apa?"
+
+msgid "For me?"
+msgstr "Untukku?"
+
+msgid "Of course! Your eyes work now! It's amazing! We have to celebrate!"
+msgstr "Tentu saja! Matamu berfungsi sekarang! Ini luar biasa! Kita harus merayakannya!"
+
+msgid "So... I stole this from my family..."
+msgstr "Jadi... aku mencuri ini dari keluargaku..."
+
+msgid "But shh!"
+msgstr "Tapi sst!"
+
+msgid "Don't tell!"
+msgstr "Jangan bilang siapa-siapa!"
+
+msgid "Wha-.."
+msgstr "A-apa-.."
+
+msgid "Iris! A sketchbook and paints are... so expensive...!"
+msgstr "Iris! Buku sketsa dan cat itu... mahal banget...!"
+
+msgid "H-How...? Why...?"
+msgstr "B-bagaimana...? Kenapa...?"
+
+msgid "You always said you wanted to paint! I believe in you!"
+msgstr "Kamu selalu bilang kamu ingin melukis! Aku percaya padamu!"
+
+msgid "I'm so excited to see what you'll come up with!"
+msgstr "Aku sangat bersemangat melihat apa yang akan kamu buat!"
+
+msgid "I couldn't believe it! My very own sketchbook and watercolors!"
+msgstr "Aku nggak percaya! Buku sketsa dan cat airku sendiri!"
+
+msgid "There were so many things I could paint!"
+msgstr "Ada begitu banyak hal yang bisa kulukis!"
+
+msgid "Mother was always bedridden, so I made a habit of showing her my paintings."
+msgstr "Ibu selalu terbaring di tempat tidur, jadi aku membiasakan diri menunjukkan lukisanku padanya."
+
+msgid "I started with trees and objects."
+msgstr "Aku mulai dengan pohon dan benda-benda."
+
+msgid "But I took a liking to portraits of people."
+msgstr "Tapi aku jadi menyukai potret orang."
+
+msgid "They all have such distinct, beautiful faces."
+msgstr "Mereka semua punya wajah yang begitu khas dan indah."
+
+msgid "After only 2 days, I had already made 8 portraits!"
+msgstr "Setelah hanya 2 hari, aku sudah membuat 8 potret!"
+
+msgid "But when I flipped to the next page... a different kind of portrait filled the brown paper."
+msgstr "Tapi saat aku membalik ke halaman berikutnya... potret jenis lain memenuhi kertas cokelat itu."
+
+msgid "It was all painted in black, and it was twisted and scary."
+msgstr "Semuanya dilukis dengan hitam, dan terpelintir serta menyeramkan."
+
+msgid "I hadn't painted this..."
+msgstr "Aku nggak melukis ini..."
+
+msgid "I didn't even know who this person- or... creature, was."
+msgstr "Aku bahkan nggak tahu siapa orang ini—atau... makhluk ini."
+
+msgid "Every morning after that, I found new distorted portraits in the pages, but I never remembered painting them."
+msgstr "Setiap pagi setelah itu, aku menemukan potret-potret terdistorsi baru di halaman-halamannya, tapi aku nggak pernah ingat melukisnya."
+
+msgid "A bookshelf full of coloring books, and other children's books."
+msgstr "Rak buku penuh buku mewarnai, dan buku anak-anak lainnya."
+
+msgid "A bookshelf full of books about painting."
+msgstr "Rak buku penuh buku tentang melukis."
+
+msgid "One of them stands out. Read a passage?"
+msgstr "Salah satunya mencolok. Baca satu bagian?"
+
+msgctxt "events.Ch1_MK_Wisteria.misc_bookshelf_2.choice.One of them stands out. Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Wisteria.misc_bookshelf_2.choice.One of them stands out. Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "\"Should a merchant not be available in your region, it is always possible to create your own paint by mixing pigments with water.\""
+msgstr "\"Kalau pedagang nggak tersedia di wilayahmu, selalu mungkin membuat catmu sendiri dengan mencampur pigmen dengan air.\""
+
+msgid "There's something covered with a drape."
+msgstr "Ada sesuatu yang ditutupi kain penutup."
+
+msgid "Remove the drape?"
+msgstr "Singkirkan kain penutupnya?"
+
+msgctxt "events.Ch1_MK_Wisteria.misc_canvas.choice.Remove the drape?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Wisteria.misc_canvas.choice.Remove the drape?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Looks like a flat, black square."
+msgstr "Kelihatannya seperti kotak hitam yang datar."
+
+msgid "Take it with you?"
+msgstr "Bawa bersamamu?"
+
+msgctxt "events.Ch1_MK_Wisteria.misc_canvas.choice.Take it with you?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Wisteria.misc_canvas.choice.Take it with you?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "...It's too large and heavy to carry around."
+msgstr "...Terlalu besar dan berat untuk dibawa-bawa."
+
+msgid "A crow stands at the edge of the pool."
+msgstr "Seekor gagak berdiri di tepi kolam."
+
+msgid "A painting with two protruding hands expecting something."
+msgstr "Lukisan dengan dua tangan menjulur yang mengharapkan sesuatu."
+
+msgid "Looks like I can place something on these hands..."
+msgstr "Kelihatannya aku bisa meletakkan sesuatu di tangan-tangan ini..."
+
+msgid "A small pool. The water looks clean."
+msgstr "Kolam kecil. Airnya kelihatan bersih."

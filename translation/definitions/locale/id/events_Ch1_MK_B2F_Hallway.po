@@ -1,0 +1,133 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The key fits!"
+msgstr "Kuncinya pas!"
+
+msgid "You don't know how to use it..."
+msgstr "Kamu nggak tahu cara pakainya..."
+
+msgid "A portrait of a person with a brain for a head."
+msgstr "Potret seseorang dengan otak sebagai kepala."
+
+msgid "A portrait of a scary-looking person."
+msgstr "Potret seseorang yang kelihatan menyeramkan."
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_10.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "A portrait of a person with a gaping mouth."
+msgstr "Potret seseorang dengan mulut menganga."
+
+msgid "...I don't like this one."
+msgstr "...Aku nggak suka yang ini."
+
+msgid "His head looks like a spoon."
+msgstr "Kepalanya mirip sendok."
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_11.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "A portrait of a pretty-looking lady."
+msgstr "Potret seorang wanita yang kelihatan cantik."
+
+msgid "She looks like she's made of porcelain."
+msgstr "Dia kelihatan seperti terbuat dari porselen."
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_13.dlg.narrator"
+msgid "A portrait of a person with an animal skull for a head."
+msgstr "Potret seseorang dengan tengkorak hewan sebagai kepala."
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_14.dlg.narrator"
+msgid "A portrait of a person with an animal skull for a head."
+msgstr "Potret seseorang dengan tengkorak hewan sebagai kepala."
+
+msgid "A portrait of a person with many eyes."
+msgstr "Potret seseorang dengan banyak mata."
+
+msgid "Various strange portraits adorn the walls."
+msgstr "Berbagai potret aneh menghiasi dinding."
+
+msgid "A portrait of a girl with horns growing out of her face."
+msgstr "Potret seorang gadis dengan tanduk yang tumbuh dari wajahnya."
+
+msgid "A portrait of a grandma."
+msgstr "Potret seorang nenek."
+
+msgid "She looks nice... Maybe."
+msgstr "Dia kelihatan baik... Mungkin."
+
+msgid "A portrait of a person with knifes floating above their head."
+msgstr "Potret seseorang dengan pisau-pisau melayang di atas kepalanya."
+
+msgid "A portrait of a person with a heart for a head."
+msgstr "Potret seseorang dengan hati sebagai kepala."
+
+msgid "A portrait of a person with a crow for a head."
+msgstr "Potret seseorang dengan gagak sebagai kepala."
+
+msgid "It looks nothing like those cute crows I've been seeing around."
+msgstr "Sama sekali nggak mirip gagak-gagak lucu yang kulihat di sekitar sini."
+
+msgid "A portrait of a happy-looking girl."
+msgstr "Potret seorang gadis yang kelihatan bahagia."
+
+msgid "A portrait of a person with a goat for a head."
+msgstr "Potret seseorang dengan kambing sebagai kepala."
+
+msgid "Creepy portraits adorn the walls."
+msgstr "Potret-potret menyeramkan menghiasi dinding."
+
+msgid "A painting that's mostly just red."
+msgstr "Lukisan yang sebagian besar hanya merah."
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_red.choice"
+msgid "Touch it?"
+msgstr "Sentuh?"
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_red.choice.Touch it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_red.choice.Touch it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A bunch of red powder sticks to your finger."
+msgstr "Segumpal bubuk merah menempel di jarimu."
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_red.dlg.narrator"
+msgid "It should be easy to scrap off and collect more, as long as you have something to carry it with."
+msgstr "Seharusnya gampang dikerok dan dikumpulkan lebih banyak, asal kamu punya sesuatu untuk membawanya."
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_red.dlg.narrator"
+msgid "(You wipe it off.)"
+msgstr "(Kamu mengelapnya.)"
+
+msgid "A painting that's mostly just yellow."
+msgstr "Lukisan yang sebagian besar hanya kuning."
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_yellow.choice"
+msgid "Touch it?"
+msgstr "Sentuh?"
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_yellow.choice.Touch it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_yellow.choice.Touch it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A bunch of yellow powder sticks to your finger."
+msgstr "Segumpal bubuk kuning menempel di jarimu."
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_yellow.dlg.narrator"
+msgid "It should be easy to scrap off and collect more, as long as you have something to carry it with."
+msgstr "Seharusnya gampang dikerok dan dikumpulkan lebih banyak, asal kamu punya sesuatu untuk membawanya."
+
+msgctxt "events.Ch1_MK_B2F_Hallway.misc_painting_yellow.dlg.narrator"
+msgid "(You wipe it off.)"
+msgstr "(Kamu mengelapnya.)"

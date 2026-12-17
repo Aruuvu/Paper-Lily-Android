@@ -1,0 +1,1796 @@
+# Batch 07 files: events_Ch1_Forest_Grave.po, events_Ch1_Forest_Lakeside.po, events_Ch1_Forest_Lakeside_2.po, events_Ch1_Forest_Lakeside_3.po, events_Ch1_Forest_Lakeside_North.po, events_Ch1_Forest_Lakeside_Temple.po, events_Ch1_Forest_Lakeside_Tent_Exterior.po, events_Ch1_Forest_Lakeside_Tent_Interior.po, events_Ch1_Forest_Lakeside_Vista.po, events_Ch1_Forest_LockedSite.po, events_Ch1_Forest_LockedSite_Entrance.po, events_Ch1_Forest_Path_1.po, events_Ch1_Forest_Path_2.po, events_Ch1_Forest_Path_3.po, events_Ch1_Forest_Path_4.po, events_Ch1_Forest_Red.po, events_Ch1_Forest_Secret_1.po, events_Ch1_Forest_Secret_2.po, events_Ch1_Forest_Station_Interior_Hallway.po, events_Ch1_Forest_Station_Interior_Main.po, events_Ch1_Forest_Station_Path.po, events_Ch1_Forest_Station_Platform.po, events_Ch1_Forest_Station_Platform_On_Tracks.po, events_Ch1_Forest_Station_Tracks.po, events_Ch1_Forest_Station_Tracks_2.po
+
+
+## FILE events_Ch1_Forest_Grave.po (23 entries)
+events_Ch1_Forest_Grave.po#0
+EN: "(You left a flower.)"
+events_Ch1_Forest_Grave.po#1
+EN: "Some building blocks."
+events_Ch1_Forest_Grave.po#2
+EN: "A sand bucket."
+events_Ch1_Forest_Grave.po#3
+EN: "A stack of playing cards. They look handmade."
+events_Ch1_Forest_Grave.po#4
+EN: "A gravestone lies here. You can't make out the name on it."
+events_Ch1_Forest_Grave.po#5
+EN: "There's a neatly written note taped to the back of the gravestone."
+events_Ch1_Forest_Grave.po#6
+EN: "Read it?"
+events_Ch1_Forest_Grave.po#7
+EN: "Yes"
+events_Ch1_Forest_Grave.po#8
+EN: "No"
+events_Ch1_Forest_Grave.po#9
+EN: "It's been 5 years since your passing."
+events_Ch1_Forest_Grave.po#10
+EN: "I often wonder if things would have been different, had I been with you."
+events_Ch1_Forest_Grave.po#11
+EN: "Would I have been able to protect you?"
+events_Ch1_Forest_Grave.po#12
+EN: "Would I have died in your place?"
+events_Ch1_Forest_Grave.po#13
+EN: "I would have gladly accepted that resolution."
+events_Ch1_Forest_Grave.po#14
+EN: "I wish I was strong and brave enough to fight for you."
+events_Ch1_Forest_Grave.po#15
+EN: "But vengeance won't bring you back."
+events_Ch1_Forest_Grave.po#16
+EN: "I can only continue to warn everyone, and hope the locked site doesn't take another victim."
+events_Ch1_Forest_Grave.po#17
+EN: "It's been quiet in the forest for the past few years."
+events_Ch1_Forest_Grave.po#18
+EN: "But I know you always hated quiet."
+events_Ch1_Forest_Grave.po#19
+EN: "Please rest well."
+events_Ch1_Forest_Grave.po#20
+EN: "I'll visit you again soon."
+events_Ch1_Forest_Grave.po#21
+EN: "- Marzie"
+events_Ch1_Forest_Grave.po#22
+EN: "A vase with fresh cut flowers."
+
+## FILE events_Ch1_Forest_Lakeside.po (69 entries)
+events_Ch1_Forest_Lakeside.po#0
+EN: "....."
+events_Ch1_Forest_Lakeside.po#1
+EN: "Let's get rid of some items..."
+events_Ch1_Forest_Lakeside.po#2
+EN: "(You got rid of some items.)"
+events_Ch1_Forest_Lakeside.po#3
+EN: "There's a bucket here."
+events_Ch1_Forest_Lakeside.po#4
+EN: "Take ${item:ch1.bucket}?"
+events_Ch1_Forest_Lakeside.po#5 [events.Ch1_Forest_Lakeside.item_bucket_get.choice.Take ${item:ch1.bucket}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside.po#6 [events.Ch1_Forest_Lakeside.item_bucket_get.choice.Take ${item:ch1.bucket}?]
+EN: "No"
+events_Ch1_Forest_Lakeside.po#7
+EN: "There are easier ways to fill a bucket with water."
+events_Ch1_Forest_Lakeside.po#8
+EN: "It doesn't want to go in there..."
+events_Ch1_Forest_Lakeside.po#9
+EN: "The fish is long dead. Putting it in water won't change that."
+events_Ch1_Forest_Lakeside.po#10
+EN: "The monster swims away after being splashed."
+events_Ch1_Forest_Lakeside.po#11
+EN: "That won't accomplish anything."
+events_Ch1_Forest_Lakeside.po#12
+EN: "I thought it hated water...?"
+events_Ch1_Forest_Lakeside.po#13
+EN: "Well, no... it's clearly swimming in the water just fine."
+events_Ch1_Forest_Lakeside.po#14
+EN: "Maybe it's some different kind of water."
+events_Ch1_Forest_Lakeside.po#15
+EN: "The monster stares at you without moving from its spot."
+events_Ch1_Forest_Lakeside.po#16
+EN: "No... what if something lives down there?"
+events_Ch1_Forest_Lakeside.po#17
+EN: "I wouldn't want to drown it."
+events_Ch1_Forest_Lakeside.po#18
+EN: "A boat that has seen better days."
+events_Ch1_Forest_Lakeside.po#19
+EN: "It could probably take you north."
+events_Ch1_Forest_Lakeside.po#20
+EN: "Ideally, I'd like to have two paddles."
+events_Ch1_Forest_Lakeside.po#21
+EN: "I can't take it anywhere without paddles."
+events_Ch1_Forest_Lakeside.po#22
+EN: "Also..."
+events_Ch1_Forest_Lakeside.po#23
+EN: "(What should I do?)"
+events_Ch1_Forest_Lakeside.po#24
+EN: "Get on the boat"
+events_Ch1_Forest_Lakeside.po#25
+EN: "Do not"
+events_Ch1_Forest_Lakeside.po#26
+EN: "What the heck is that thing...?"
+events_Ch1_Forest_Lakeside.po#27
+EN: "(Maybe I shouldn't get on while it's there...)"
+events_Ch1_Forest_Lakeside.po#28
+EN: "A puddle of what looks like blood."
+events_Ch1_Forest_Lakeside.po#29
+EN: "Did this thing just turn into blood...?"
+events_Ch1_Forest_Lakeside.po#30 [events.Ch1_Forest_Lakeside.misc_burrow.dlg.narrator]
+EN: "A small burrow."
+events_Ch1_Forest_Lakeside.po#31 [events.Ch1_Forest_Lakeside.misc_burrow.choice]
+EN: "Reach inside?"
+events_Ch1_Forest_Lakeside.po#32 [events.Ch1_Forest_Lakeside.misc_burrow.choice.Reach inside?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside.po#33 [events.Ch1_Forest_Lakeside.misc_burrow.choice.Reach inside?]
+EN: "No"
+events_Ch1_Forest_Lakeside.po#34
+EN: "You can't feel anything special."
+events_Ch1_Forest_Lakeside.po#35 [events.Ch1_Forest_Lakeside.misc_burrow_2.dlg.narrator]
+EN: "A small burrow."
+events_Ch1_Forest_Lakeside.po#36 [events.Ch1_Forest_Lakeside.misc_burrow_2.choice]
+EN: "Reach inside?"
+events_Ch1_Forest_Lakeside.po#37 [events.Ch1_Forest_Lakeside.misc_burrow_2.choice.Reach inside?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside.po#38 [events.Ch1_Forest_Lakeside.misc_burrow_2.choice.Reach inside?]
+EN: "No"
+events_Ch1_Forest_Lakeside.po#39
+EN: "A cage attached to a tree."
+events_Ch1_Forest_Lakeside.po#40
+EN: "It looks like I could put something inside."
+events_Ch1_Forest_Lakeside.po#41
+EN: "A bunny stares at you from inside."
+events_Ch1_Forest_Lakeside.po#42
+EN: "The 5-coin fish rests inside. It's not even grilled."
+events_Ch1_Forest_Lakeside.po#43
+EN: "A pack of chips is inside."
+events_Ch1_Forest_Lakeside.po#44
+EN: "A chocolate bar is inside."
+events_Ch1_Forest_Lakeside.po#45
+EN: "(Take it back?)"
+events_Ch1_Forest_Lakeside.po#46 [events.Ch1_Forest_Lakeside.misc_cage.choice.(Take it back?)]
+EN: "Yes"
+events_Ch1_Forest_Lakeside.po#47 [events.Ch1_Forest_Lakeside.misc_cage.choice.(Take it back?)]
+EN: "No"
+events_Ch1_Forest_Lakeside.po#48
+EN: "There's no need to push the cage into the water anymore."
+events_Ch1_Forest_Lakeside.po#49
+EN: "(Push the cage into the water?)"
+events_Ch1_Forest_Lakeside.po#50 [events.Ch1_Forest_Lakeside.misc_cage.choice.(Push the cage into the water?)]
+EN: "Yes"
+events_Ch1_Forest_Lakeside.po#51 [events.Ch1_Forest_Lakeside.misc_cage.choice.(Push the cage into the water?)]
+EN: "No"
+events_Ch1_Forest_Lakeside.po#52
+EN: "(The monster seems to like what you put inside the cage.)"
+events_Ch1_Forest_Lakeside.po#53
+EN: "The cage is in the water."
+events_Ch1_Forest_Lakeside.po#54
+EN: "No need to mess with it anymore."
+events_Ch1_Forest_Lakeside.po#55
+EN: "(Pull it back up?)"
+events_Ch1_Forest_Lakeside.po#56 [events.Ch1_Forest_Lakeside.misc_cage_cord.choice.(Pull it back up?)]
+EN: "Yes"
+events_Ch1_Forest_Lakeside.po#57 [events.Ch1_Forest_Lakeside.misc_cage_cord.choice.(Pull it back up?)]
+EN: "No"
+events_Ch1_Forest_Lakeside.po#58
+EN: "A fishing rod."
+events_Ch1_Forest_Lakeside.po#59
+EN: "Try it?"
+events_Ch1_Forest_Lakeside.po#60 [events.Ch1_Forest_Lakeside.misc_fishingrod.choice.Try it?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside.po#61 [events.Ch1_Forest_Lakeside.misc_fishingrod.choice.Try it?]
+EN: "No"
+events_Ch1_Forest_Lakeside.po#62
+EN: "A structure housing a lamp."
+events_Ch1_Forest_Lakeside.po#63
+EN: "A crow standing on a rock."
+events_Ch1_Forest_Lakeside.po#64
+EN: "Is it waiting to take the boat?"
+events_Ch1_Forest_Lakeside.po#65
+EN: "Colorful logs sticking out of the water."
+events_Ch1_Forest_Lakeside.po#66
+EN: "Despite your best efforts, you can't read the note from this side of the tree."
+events_Ch1_Forest_Lakeside.po#67
+EN: "A note is attached to the tree. It says:"
+events_Ch1_Forest_Lakeside.po#68
+EN: "\"THE MONSTER\nLOVES MEAT\nHATES WATER\""
+
+## FILE events_Ch1_Forest_Lakeside_2.po (32 entries)
+events_Ch1_Forest_Lakeside_2.po#0
+EN: "Empty the ${item:ch1.bucket_full}?"
+events_Ch1_Forest_Lakeside_2.po#1 [events.Ch1_Forest_Lakeside_2.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_2.po#2 [events.Ch1_Forest_Lakeside_2.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_2.po#3
+EN: "Empty the ${item:ch1.bucket_full_holy}?"
+events_Ch1_Forest_Lakeside_2.po#4 [events.Ch1_Forest_Lakeside_2.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full_holy}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_2.po#5 [events.Ch1_Forest_Lakeside_2.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full_holy}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_2.po#6
+EN: "The faucet isn't working."
+events_Ch1_Forest_Lakeside_2.po#7
+EN: "Fill up the ${item:ch1.bucket}?"
+events_Ch1_Forest_Lakeside_2.po#8 [events.Ch1_Forest_Lakeside_2.item_bucket_on_water.choice.Fill up the ${item:ch1.bucket}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_2.po#9 [events.Ch1_Forest_Lakeside_2.item_bucket_on_water.choice.Fill up the ${item:ch1.bucket}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_2.po#10
+EN: "There's a boat paddle here."
+events_Ch1_Forest_Lakeside_2.po#11
+EN: "Take ${item:ch1.forest_paddles}?"
+events_Ch1_Forest_Lakeside_2.po#12 [events.Ch1_Forest_Lakeside_2.item_paddles_get.choice.Take ${item:ch1.forest_paddles}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_2.po#13 [events.Ch1_Forest_Lakeside_2.item_paddles_get.choice.Take ${item:ch1.forest_paddles}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_2.po#14
+EN: "I don't think this is where I'm supposed to put them..."
+events_Ch1_Forest_Lakeside_2.po#15
+EN: "The note said something about a \"little keeper\"...?"
+events_Ch1_Forest_Lakeside_2.po#16
+EN: "There's a faucet coming out of the water."
+events_Ch1_Forest_Lakeside_2.po#17
+EN: "Turn it on?"
+events_Ch1_Forest_Lakeside_2.po#18 [events.Ch1_Forest_Lakeside_2.misc_faucet.choice.Turn it on?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_2.po#19 [events.Ch1_Forest_Lakeside_2.misc_faucet.choice.Turn it on?]
+EN: "No"
+events_Ch1_Forest_Lakeside_2.po#20
+EN: "Nothing is coming out of the faucet."
+events_Ch1_Forest_Lakeside_2.po#21
+EN: "The water flows freely from the faucet."
+events_Ch1_Forest_Lakeside_2.po#22
+EN: "Something's floating near the stream..."
+events_Ch1_Forest_Lakeside_2.po#23
+EN: "Take ${item:ch1.doorknob_library_fragment}?"
+events_Ch1_Forest_Lakeside_2.po#24 [events.Ch1_Forest_Lakeside_2.misc_faucet.choice.Take ${item:ch1.doorknob_library_fragment}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_2.po#25 [events.Ch1_Forest_Lakeside_2.misc_faucet.choice.Take ${item:ch1.doorknob_library_fragment}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_2.po#26
+EN: "Pink water lilies can be seen."
+events_Ch1_Forest_Lakeside_2.po#27
+EN: "Take some ${item:ch1.lakeside_petals_pink}?"
+events_Ch1_Forest_Lakeside_2.po#28 [events.Ch1_Forest_Lakeside_2.misc_flowers.choice.Take some ${item:ch1.lakeside_petals_pink}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_2.po#29 [events.Ch1_Forest_Lakeside_2.misc_flowers.choice.Take some ${item:ch1.lakeside_petals_pink}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_2.po#30
+EN: "A structure housing a lamp."
+events_Ch1_Forest_Lakeside_2.po#31
+EN: "The water is calm."
+
+## FILE events_Ch1_Forest_Lakeside_3.po (25 entries)
+events_Ch1_Forest_Lakeside_3.po#0
+EN: "It seems to like the white tree."
+events_Ch1_Forest_Lakeside_3.po#1
+EN: "Take ${item:ch1.doorknob_grave}?"
+events_Ch1_Forest_Lakeside_3.po#2 [events.Ch1_Forest_Lakeside_3.item_doorknob_get.choice.Take ${item:ch1.doorknob_grave}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_3.po#3 [events.Ch1_Forest_Lakeside_3.item_doorknob_get.choice.Take ${item:ch1.doorknob_grave}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_3.po#4
+EN: "Fallen white leaves surround the tree."
+events_Ch1_Forest_Lakeside_3.po#5
+EN: "Take some ${item:ch1.lakeside_petals_white}?"
+events_Ch1_Forest_Lakeside_3.po#6 [events.Ch1_Forest_Lakeside_3.misc_leaves.choice.Take some ${item:ch1.lakeside_petals_white}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_3.po#7 [events.Ch1_Forest_Lakeside_3.misc_leaves.choice.Take some ${item:ch1.lakeside_petals_white}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_3.po#8 [events.Ch1_Forest_Lakeside_3.misc_log.dlg.narrator]
+EN: "A wooden log."
+events_Ch1_Forest_Lakeside_3.po#9
+EN: "It's too short to use as a bridge."
+events_Ch1_Forest_Lakeside_3.po#10 [events.Ch1_Forest_Lakeside_3.misc_log_push.dlg.narrator]
+EN: "A wooden log."
+events_Ch1_Forest_Lakeside_3.po#11
+EN: "I could use this to cross the river..."
+events_Ch1_Forest_Lakeside_3.po#12
+EN: "Push it into the water?"
+events_Ch1_Forest_Lakeside_3.po#13 [events.Ch1_Forest_Lakeside_3.misc_log_push.choice.Push it into the water?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_3.po#14 [events.Ch1_Forest_Lakeside_3.misc_log_push.choice.Push it into the water?]
+EN: "No"
+events_Ch1_Forest_Lakeside_3.po#15
+EN: "Something's weird about this spot, but you don't know what it is."
+events_Ch1_Forest_Lakeside_3.po#16
+EN: "It's just trees... right?"
+events_Ch1_Forest_Lakeside_3.po#17
+EN: "The passage is camouflaged."
+events_Ch1_Forest_Lakeside_3.po#18
+EN: "There's no way to open it from this side."
+events_Ch1_Forest_Lakeside_3.po#19
+EN: "A beautiful tree with white leaves."
+events_Ch1_Forest_Lakeside_3.po#20 [events.Ch1_Forest_Lakeside_3.misc_water.dlg.narrator]
+EN: "It's too far to jump."
+events_Ch1_Forest_Lakeside_3.po#21
+EN: "The river fades into obscurity."
+events_Ch1_Forest_Lakeside_3.po#22 [events.Ch1_Forest_Lakeside_3.move_cross_water_north.dlg.narrator]
+EN: "It's too far to jump."
+events_Ch1_Forest_Lakeside_3.po#23 [events.Ch1_Forest_Lakeside_3.move_cross_water_south.dlg.narrator]
+EN: "It's too far to jump."
+events_Ch1_Forest_Lakeside_3.po#24
+EN: "White leaves cover the ground."
+
+## FILE events_Ch1_Forest_Lakeside_North.po (61 entries)
+events_Ch1_Forest_Lakeside_North.po#0
+EN: "Empty the ${item:ch1.bucket_full}?"
+events_Ch1_Forest_Lakeside_North.po#1 [events.Ch1_Forest_Lakeside_North.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_North.po#2 [events.Ch1_Forest_Lakeside_North.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_North.po#3
+EN: "Empty the ${item:ch1.bucket_full_holy}?"
+events_Ch1_Forest_Lakeside_North.po#4 [events.Ch1_Forest_Lakeside_North.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full_holy}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_North.po#5 [events.Ch1_Forest_Lakeside_North.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full_holy}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_North.po#6
+EN: "Fill up the ${item:ch1.bucket}?"
+events_Ch1_Forest_Lakeside_North.po#7 [events.Ch1_Forest_Lakeside_North.item_bucket_on_water.choice.Fill up the ${item:ch1.bucket}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_North.po#8 [events.Ch1_Forest_Lakeside_North.item_bucket_on_water.choice.Fill up the ${item:ch1.bucket}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_North.po#9
+EN: "What to do?"
+events_Ch1_Forest_Lakeside_North.po#10
+EN: "Kill it here"
+events_Ch1_Forest_Lakeside_North.po#11
+EN: "Release it around this area"
+events_Ch1_Forest_Lakeside_North.po#12
+EN: "Do nothing"
+events_Ch1_Forest_Lakeside_North.po#13
+EN: "The crow shows no interest in it."
+events_Ch1_Forest_Lakeside_North.po#14
+EN: "Nobody seems to want you, little one."
+events_Ch1_Forest_Lakeside_North.po#15
+EN: "It refuses to leave the terrarium."
+events_Ch1_Forest_Lakeside_North.po#16
+EN: "He must not like lavender very much..."
+events_Ch1_Forest_Lakeside_North.po#17
+EN: "(Looks like it couldn't swim after all.)"
+events_Ch1_Forest_Lakeside_North.po#18
+EN: "(You can't place an incomplete doorknob...)"
+events_Ch1_Forest_Lakeside_North.po#19
+EN: "Lavender flowers are growing all over this place."
+events_Ch1_Forest_Lakeside_North.po#20
+EN: "Pretty..."
+events_Ch1_Forest_Lakeside_North.po#21
+EN: "Take ${item:ch1.forest_lavender}?"
+events_Ch1_Forest_Lakeside_North.po#22 [events.Ch1_Forest_Lakeside_North.misc_lavender.choice.Take ${item:ch1.forest_lavender}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_North.po#23 [events.Ch1_Forest_Lakeside_North.misc_lavender.choice.Take ${item:ch1.forest_lavender}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_North.po#24
+EN: "A crow standing on a log."
+events_Ch1_Forest_Lakeside_North.po#25
+EN: "It's completely unfazed by the rain..."
+events_Ch1_Forest_Lakeside_North.po#26
+EN: "A wooden log."
+events_Ch1_Forest_Lakeside_North.po#27
+EN: "I came from this direction. There's no reason to go back now."
+events_Ch1_Forest_Lakeside_North.po#28
+EN: "You can't see the other side of the lake from here."
+events_Ch1_Forest_Lakeside_North.po#29
+EN: "A small pond."
+events_Ch1_Forest_Lakeside_North.po#30
+EN: "The caterpillar has moved on. You should too."
+events_Ch1_Forest_Lakeside_North.po#31
+EN: "A door with two doorknobs."
+events_Ch1_Forest_Lakeside_North.po#32
+EN: "Take a closer look?"
+events_Ch1_Forest_Lakeside_North.po#33 [events.Ch1_Forest_Lakeside_North.move_door.choice.Take a closer look?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_North.po#34 [events.Ch1_Forest_Lakeside_North.move_door.choice.Take a closer look?]
+EN: "No"
+events_Ch1_Forest_Lakeside_North.po#35 [events.Ch1_Forest_Lakeside_North.pnc_door_facility.dlg.lacie]
+EN: "I placed my return doorknob. I shouldn't go anywhere else."
+events_Ch1_Forest_Lakeside_North.po#36
+EN: "A stairway?"
+events_Ch1_Forest_Lakeside_North.po#37
+EN: "It's so dark... I can't see anything..."
+events_Ch1_Forest_Lakeside_North.po#38
+EN: "Agh... my head..."
+events_Ch1_Forest_Lakeside_North.po#39
+EN: "What's going on...?"
+events_Ch1_Forest_Lakeside_North.po#40
+EN: "This doorknob won't even turn."
+events_Ch1_Forest_Lakeside_North.po#41 [events.Ch1_Forest_Lakeside_North.pnc_door_grave.dlg.lacie]
+EN: "I placed my return doorknob. I shouldn't go anywhere else."
+events_Ch1_Forest_Lakeside_North.po#42
+EN: "Hmm..."
+events_Ch1_Forest_Lakeside_North.po#43
+EN: "A strange door with two doorknobs... and empty slots to place more."
+events_Ch1_Forest_Lakeside_North.po#44
+EN: "Amazing... my ${item:ch1.doorknob_return} fits right in. It wasn't a scam after all..."
+events_Ch1_Forest_Lakeside_North.po#45
+EN: "Still... I'm not ready to go home yet, but I'm glad to have found this door."
+events_Ch1_Forest_Lakeside_North.po#46 [events.Ch1_Forest_Lakeside_North.pnc_door_library.dlg.lacie]
+EN: "I placed my return doorknob. I shouldn't go anywhere else."
+events_Ch1_Forest_Lakeside_North.po#47 [events.Ch1_Forest_Lakeside_North.pnc_door_moths.dlg.lacie]
+EN: "I placed my return doorknob. I shouldn't go anywhere else."
+events_Ch1_Forest_Lakeside_North.po#48 [events.Ch1_Forest_Lakeside_North.pnc_door_shop.dlg.lacie]
+EN: "I placed my return doorknob. I shouldn't go anywhere else."
+events_Ch1_Forest_Lakeside_North.po#49
+EN: "An empty slot."
+events_Ch1_Forest_Lakeside_North.po#50
+EN: "Place a doorknob?"
+events_Ch1_Forest_Lakeside_North.po#51
+EN: "Gray Doorknob"
+events_Ch1_Forest_Lakeside_North.po#52
+EN: "Doorknob With Eye"
+events_Ch1_Forest_Lakeside_North.po#53
+EN: "White Doorknob"
+events_Ch1_Forest_Lakeside_North.po#54
+EN: "Doorknob With Flower"
+events_Ch1_Forest_Lakeside_North.po#55
+EN: "Return Doorknob"
+events_Ch1_Forest_Lakeside_North.po#56
+EN: "Do not"
+events_Ch1_Forest_Lakeside_North.po#57
+EN: "Is it really time to go home...?"
+events_Ch1_Forest_Lakeside_North.po#58
+EN: "Are you sure that you want to place this doorknob?"
+events_Ch1_Forest_Lakeside_North.po#59 [events.Ch1_Forest_Lakeside_North.pnc_door_slot.choice.Are you sure that you want to place this doorknob?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_North.po#60 [events.Ch1_Forest_Lakeside_North.pnc_door_slot.choice.Are you sure that you want to place this doorknob?]
+EN: "No"
+
+## FILE events_Ch1_Forest_Lakeside_Temple.po (22 entries)
+events_Ch1_Forest_Lakeside_Temple.po#0
+EN: "What's happening?"
+events_Ch1_Forest_Lakeside_Temple.po#1
+EN: "What in the world happened here...?"
+events_Ch1_Forest_Lakeside_Temple.po#2
+EN: "It's too large to fit in there."
+events_Ch1_Forest_Lakeside_Temple.po#3
+EN: "Some pieces of old wood."
+events_Ch1_Forest_Lakeside_Temple.po#4
+EN: "They're too old to be useful."
+events_Ch1_Forest_Lakeside_Temple.po#5
+EN: "The floor in the shrine is unstable."
+events_Ch1_Forest_Lakeside_Temple.po#6
+EN: "There's a note here. It says:"
+events_Ch1_Forest_Lakeside_Temple.po#7
+EN: "\"The pipes get clogged sometimes."
+events_Ch1_Forest_Lakeside_Temple.po#8
+EN: "If that happens, just add:"
+events_Ch1_Forest_Lakeside_Temple.po#9
+EN: "-Some pink petals"
+events_Ch1_Forest_Lakeside_Temple.po#10
+EN: "-Some purple petals"
+events_Ch1_Forest_Lakeside_Temple.po#11
+EN: "-Some white petals"
+events_Ch1_Forest_Lakeside_Temple.po#12
+EN: "-A bit of black algae"
+events_Ch1_Forest_Lakeside_Temple.po#13
+EN: "-A bit of green algae"
+events_Ch1_Forest_Lakeside_Temple.po#14
+EN: "-A bit of blue algae"
+events_Ch1_Forest_Lakeside_Temple.po#15
+EN: "And that's it. Make sure you get the colors right, the little keeper is delicate.\""
+events_Ch1_Forest_Lakeside_Temple.po#16
+EN: "A shrine of some sorts."
+events_Ch1_Forest_Lakeside_Temple.po#17
+EN: "There's a bowl with a goldfish in it."
+events_Ch1_Forest_Lakeside_Temple.po#18
+EN: "Take the fish?"
+events_Ch1_Forest_Lakeside_Temple.po#19
+EN: "Yes"
+events_Ch1_Forest_Lakeside_Temple.po#20
+EN: "No"
+events_Ch1_Forest_Lakeside_Temple.po#21
+EN: "A window with a view of the water."
+
+## FILE events_Ch1_Forest_Lakeside_Tent_Exterior.po (13 entries)
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#0
+EN: "What to do?"
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#1
+EN: "Kill it here"
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#2
+EN: "Release it around this area"
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#3
+EN: "Do nothing"
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#4
+EN: "It's not wise to do that here."
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#5
+EN: "I don't think I should release it so close to them..."
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#6
+EN: "HEY! I'M WATCHING YOU!"
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#7
+EN: "IF YOU LET THAT SHIT FREE I'LL COME OUT AND KILL YOU BOTH MYSELF!!!"
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#8
+EN: "(...Sorry...)"
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#9
+EN: "A rudimentary lamp."
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#10
+EN: "A tent. Looks rather cozy."
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#11
+EN: "There's nothing particularly interesting about the backside of the tent."
+events_Ch1_Forest_Lakeside_Tent_Exterior.po#12
+EN: "Stay away!!!"
+
+## FILE events_Ch1_Forest_Lakeside_Tent_Interior.po (77 entries)
+events_Ch1_Forest_Lakeside_Tent_Interior.po#0
+EN: "Please hurry, or my sister will kill us both."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#1
+EN: "Here or outside is fine."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#2
+EN: "We really appreciate it."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#3
+EN: "Hurry the hell up already!"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#4
+EN: "What are you doing?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#5
+EN: "Don't babysit him, KILL HIM!"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#6
+EN: "Oh my god. The silence. It's so damn good."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#7
+EN: "Here you go, you earned it."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#8
+EN: "Not sure why you'd want this though."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#9
+EN: "Thanks."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#10
+EN: "Thank the cursed heavens it's gone."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#11
+EN: "Alright, I guess I'll just..."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#12
+EN: "Yes, kill it. Do it."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#13
+EN: "Quickly."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#14
+EN: "HUZZAH!!!!!"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#15
+EN: "Finally."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#16
+EN: "Dead dead dead!"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#17
+EN: "You'll kill him???"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#18
+EN: "I guess so."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#19
+EN: "THANK THE HEAVENS."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#20 [events.Ch1_Forest_Lakeside_Tent_Interior.event_take_caterpillar.dlg.ch1_terrarium]
+EN: "..."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#21
+EN: "You shut the hell up. You're dead meat, jerk."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#22
+EN: "Farewell, little brother. It has been a displeasure."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#23 [events.Ch1_Forest_Lakeside_Tent_Interior.event_take_caterpillar.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#24
+EN: "(What now...?)"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#25 [events.Ch1_Forest_Lakeside_Tent_Interior.event_take_caterpillar.choice.(What now...?)]
+EN: "Kill it here"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#26 [events.Ch1_Forest_Lakeside_Tent_Interior.event_take_caterpillar.choice.(What now...?)]
+EN: "Do not"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#27
+EN: "Why're you carrying a bucket?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#28 [events.Ch1_Forest_Lakeside_Tent_Interior.item_bucket_on_moth_girl.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#29
+EN: "(To be honest, I'm not so sure myself.)"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#30
+EN: "(Um...)"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#31 [events.Ch1_Forest_Lakeside_Tent_Interior.item_caterpillar.choice.(Um...)]
+EN: "Kill it here"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#32 [events.Ch1_Forest_Lakeside_Tent_Interior.item_caterpillar.choice.(Um...)]
+EN: "Do not"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#33
+EN: "What's taking so long?!"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#34
+EN: "...Damn. That was pretty metal."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#35
+EN: "It stinks though."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#36
+EN: "No take backs!"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#37
+EN: "Dang."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#38
+EN: "Huh... he's a lot quieter when he's with you."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#39
+EN: "Maybe he's anticipating his demise!?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#40
+EN: "Oh man, can't wait!!!"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#41 [events.Ch1_Forest_Lakeside_Tent_Interior.item_caterpillar_on_moth_girl.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#42
+EN: "I don't need to see him anymore."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#43
+EN: "Not ALIVE, at least."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#44 [events.Ch1_Forest_Lakeside_Tent_Interior.item_doorknob_on_moth_boy.dlg.lacie]
+EN: "Do you know where this leads?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#45
+EN: "No. We found that lying around when we were setting up camp."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#46
+EN: "I see..."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#47 [events.Ch1_Forest_Lakeside_Tent_Interior.item_doorknob_on_moth_girl.dlg.lacie]
+EN: "Do you know where this leads?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#48
+EN: "No idea."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#49
+EN: "Please, we already gave you the doorknob."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#50
+EN: "What more do you want?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#51
+EN: "Oh god..."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#52
+EN: "Please stop, I seriously can't stand that."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#53
+EN: "Get that shit away from me."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#54
+EN: "Hate that crap."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#55
+EN: "Alright alright geez!"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#56
+EN: "Just take the stupid doorknob and leave!"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#57
+EN: "That smells putrid..."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#58
+EN: "I guess I get to keep him...?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#59
+EN: "No thanks, I don't care for stones."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#60
+EN: "The heck would I need that for?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#61
+EN: "I don't know."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#62
+EN: "To give to Rune..?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#63
+EN: "Who the heck is Rune?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#64
+EN: "What in the world are you doing!?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#65
+EN: "Maybe she's deranged."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#66
+EN: "You said to kill it."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#67
+EN: "Yeah, so do it already!"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#68
+EN: "(Hmmm...)"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#69
+EN: "(I guess salt doesn't work on moths.)"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#70
+EN: "What. The. FUCK."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#71
+EN: "...Oh man..."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#72
+EN: "A fireplace."
+events_Ch1_Forest_Lakeside_Tent_Interior.po#73
+EN: "(There's no smoke...?)"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#74
+EN: "Take ${item:ch1.forest_caterpillar}?"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#75
+EN: "Yes"
+events_Ch1_Forest_Lakeside_Tent_Interior.po#76
+EN: "No"
+
+## FILE events_Ch1_Forest_Lakeside_Vista.po (16 entries)
+events_Ch1_Forest_Lakeside_Vista.po#0
+EN: "There's a paddle here."
+events_Ch1_Forest_Lakeside_Vista.po#1
+EN: "Take ${item:ch1.forest_paddles}?"
+events_Ch1_Forest_Lakeside_Vista.po#2 [events.Ch1_Forest_Lakeside_Vista.item_paddles_get.choice.Take ${item:ch1.forest_paddles}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_Vista.po#3 [events.Ch1_Forest_Lakeside_Vista.item_paddles_get.choice.Take ${item:ch1.forest_paddles}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_Vista.po#4
+EN: "The pier ends here."
+events_Ch1_Forest_Lakeside_Vista.po#5
+EN: "Some purple flowers."
+events_Ch1_Forest_Lakeside_Vista.po#6
+EN: "They're growing abundantly between these rocks."
+events_Ch1_Forest_Lakeside_Vista.po#7
+EN: "Take some ${item:ch1.lakeside_petals_purple}?"
+events_Ch1_Forest_Lakeside_Vista.po#8 [events.Ch1_Forest_Lakeside_Vista.misc_flowers.choice.Take some ${item:ch1.lakeside_petals_purple}?]
+EN: "Yes"
+events_Ch1_Forest_Lakeside_Vista.po#9 [events.Ch1_Forest_Lakeside_Vista.misc_flowers.choice.Take some ${item:ch1.lakeside_petals_purple}?]
+EN: "No"
+events_Ch1_Forest_Lakeside_Vista.po#10
+EN: "A large structure looms over the lake in the distance."
+events_Ch1_Forest_Lakeside_Vista.po#11
+EN: "What is that place..?"
+events_Ch1_Forest_Lakeside_Vista.po#12
+EN: "..."
+events_Ch1_Forest_Lakeside_Vista.po#13
+EN: "Hmm... I can't see the lighthouse from here."
+events_Ch1_Forest_Lakeside_Vista.po#14
+EN: "It might be beyond those trees."
+events_Ch1_Forest_Lakeside_Vista.po#15
+EN: "Oh well."
+
+## FILE events_Ch1_Forest_LockedSite.po (30 entries)
+events_Ch1_Forest_LockedSite.po#0 [events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_1.dlg.narrator]
+EN: "That doesn't seem like a good idea."
+events_Ch1_Forest_LockedSite.po#1 [events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_1.dlg.narrator]
+EN: "The hole is big enough."
+events_Ch1_Forest_LockedSite.po#2 [events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_1.dlg.narrator]
+EN: "There's no reason to go back."
+events_Ch1_Forest_LockedSite.po#3 [events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_2.dlg.narrator]
+EN: "That doesn't seem like a good idea."
+events_Ch1_Forest_LockedSite.po#4 [events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_2.dlg.narrator]
+EN: "The hole is big enough."
+events_Ch1_Forest_LockedSite.po#5 [events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_2.dlg.narrator]
+EN: "There's no reason to go back."
+events_Ch1_Forest_LockedSite.po#6 [events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_3.dlg.narrator]
+EN: "That doesn't seem like a good idea."
+events_Ch1_Forest_LockedSite.po#7
+EN: "There's no reason to do that."
+events_Ch1_Forest_LockedSite.po#8
+EN: "There's a gate nearby!"
+events_Ch1_Forest_LockedSite.po#9
+EN: "There's quite a bit of blood in this spot."
+events_Ch1_Forest_LockedSite.po#10
+EN: "Someone's remains. You can't tell whether they're human or not."
+events_Ch1_Forest_LockedSite.po#11 [events.Ch1_Forest_LockedSite.misc_fence_1.dlg.lacie]
+EN: "I'd rather not go back in there."
+events_Ch1_Forest_LockedSite.po#12 [events.Ch1_Forest_LockedSite.misc_fence_1.dlg.lacie]
+EN: "The grass is definitely greener on this side."
+events_Ch1_Forest_LockedSite.po#13 [events.Ch1_Forest_LockedSite.misc_fence_1.dlg.narrator]
+EN: "A fence blocks your path."
+events_Ch1_Forest_LockedSite.po#14 [events.Ch1_Forest_LockedSite.misc_fence_1.choice]
+EN: "Use ${item:ch1.forest_bolt_cutter}?"
+events_Ch1_Forest_LockedSite.po#15 [events.Ch1_Forest_LockedSite.misc_fence_1.choice.Use ${item:ch1.forest_bolt_cutter}?]
+EN: "Yes"
+events_Ch1_Forest_LockedSite.po#16 [events.Ch1_Forest_LockedSite.misc_fence_1.choice.Use ${item:ch1.forest_bolt_cutter}?]
+EN: "No"
+events_Ch1_Forest_LockedSite.po#17 [events.Ch1_Forest_LockedSite.misc_fence_2.dlg.lacie]
+EN: "I'd rather not go back in there."
+events_Ch1_Forest_LockedSite.po#18 [events.Ch1_Forest_LockedSite.misc_fence_2.dlg.lacie]
+EN: "The grass is definitely greener on this side."
+events_Ch1_Forest_LockedSite.po#19 [events.Ch1_Forest_LockedSite.misc_fence_2.dlg.narrator]
+EN: "A fence blocks your path."
+events_Ch1_Forest_LockedSite.po#20 [events.Ch1_Forest_LockedSite.misc_fence_2.choice]
+EN: "Use ${item:ch1.forest_bolt_cutter}?"
+events_Ch1_Forest_LockedSite.po#21 [events.Ch1_Forest_LockedSite.misc_fence_2.choice.Use ${item:ch1.forest_bolt_cutter}?]
+EN: "Yes"
+events_Ch1_Forest_LockedSite.po#22 [events.Ch1_Forest_LockedSite.misc_fence_2.choice.Use ${item:ch1.forest_bolt_cutter}?]
+EN: "No"
+events_Ch1_Forest_LockedSite.po#23 [events.Ch1_Forest_LockedSite.misc_fence_3.dlg.narrator]
+EN: "A fence blocks your path."
+events_Ch1_Forest_LockedSite.po#24
+EN: "A long fence."
+events_Ch1_Forest_LockedSite.po#25 [events.Ch1_Forest_LockedSite.misc_fence_door.dlg.narrator]
+EN: "That doesn't seem like a good idea."
+events_Ch1_Forest_LockedSite.po#26
+EN: "There's no way I'm going back in there."
+events_Ch1_Forest_LockedSite.po#27
+EN: "There's a note on the floor:"
+events_Ch1_Forest_LockedSite.po#28
+EN: "The petal trail ends here."
+events_Ch1_Forest_LockedSite.po#29
+EN: "They didn't make it to the exit..."
+
+## FILE events_Ch1_Forest_LockedSite_Entrance.po (34 entries)
+events_Ch1_Forest_LockedSite_Entrance.po#0 [events.Ch1_Forest_LockedSite_Entrance.item_boltcutter_on_fence.dlg.narrator]
+EN: "There's no reason to do that."
+events_Ch1_Forest_LockedSite_Entrance.po#1
+EN: "(Why damage the fence when I can just cut the chain that locks the gate...?)"
+events_Ch1_Forest_LockedSite_Entrance.po#2 [events.Ch1_Forest_LockedSite_Entrance.item_boltcutter_on_gate.dlg.narrator]
+EN: "There's no reason to do that."
+events_Ch1_Forest_LockedSite_Entrance.po#3
+EN: "It's a little too late for that."
+events_Ch1_Forest_LockedSite_Entrance.po#4
+EN: "I don't have all 3 keys yet..."
+events_Ch1_Forest_LockedSite_Entrance.po#5
+EN: "A gate locked with 3 padlocks."
+events_Ch1_Forest_LockedSite_Entrance.po#6
+EN: "The warning sign reads:"
+events_Ch1_Forest_LockedSite_Entrance.po#7
+EN: "\"NO TRESPASSING. RISK OF SERIOUS INJURY OR DEATH\"."
+events_Ch1_Forest_LockedSite_Entrance.po#8
+EN: "A fence blocks your path."
+events_Ch1_Forest_LockedSite_Entrance.po#9
+EN: "I could've probably climbed over it... if not for those spikes."
+events_Ch1_Forest_LockedSite_Entrance.po#10
+EN: "A lamppost."
+events_Ch1_Forest_LockedSite_Entrance.po#11
+EN: "I'm not confident in my ability to climb this and jump to the other side."
+events_Ch1_Forest_LockedSite_Entrance.po#12
+EN: "The note reads:"
+events_Ch1_Forest_LockedSite_Entrance.po#13
+EN: "\"Due to the recent primal incident, we ask residents stupid enough to go inside to close the gate behind you.\""
+events_Ch1_Forest_LockedSite_Entrance.po#14
+EN: "As expected, the back of the note is blank."
+events_Ch1_Forest_LockedSite_Entrance.po#15
+EN: "A statue that looks out of place."
+events_Ch1_Forest_LockedSite_Entrance.po#16
+EN: "A torn piece of paper seems to be stuck underneath. Take it?"
+events_Ch1_Forest_LockedSite_Entrance.po#17 [events.Ch1_Forest_LockedSite_Entrance.misc_statue.choice.A torn piece of paper seems to be stuck underneath. Take it?]
+EN: "Yes"
+events_Ch1_Forest_LockedSite_Entrance.po#18 [events.Ch1_Forest_LockedSite_Entrance.misc_statue.choice.A torn piece of paper seems to be stuck underneath. Take it?]
+EN: "No"
+events_Ch1_Forest_LockedSite_Entrance.po#19
+EN: "This path looks really dark and dangerous..."
+events_Ch1_Forest_LockedSite_Entrance.po#20
+EN: "I went through the trouble of opening that gate but..."
+events_Ch1_Forest_LockedSite_Entrance.po#21
+EN: "I don't think there's a reason to go in there."
+events_Ch1_Forest_LockedSite_Entrance.po#22
+EN: "I don't have any other sources of light..."
+events_Ch1_Forest_LockedSite_Entrance.po#23
+EN: "Should I just use my phone's flashlight? It may be too bright..."
+events_Ch1_Forest_LockedSite_Entrance.po#24 [events.Ch1_Forest_LockedSite_Entrance.move_enter.choice.Should I just use my phone's flashlight? It may be too bright...]
+EN: "Yes"
+events_Ch1_Forest_LockedSite_Entrance.po#25 [events.Ch1_Forest_LockedSite_Entrance.move_enter.choice.Should I just use my phone's flashlight? It may be too bright...]
+EN: "No"
+events_Ch1_Forest_LockedSite_Entrance.po#26
+EN: "I might not be able to come back after I go through here..."
+events_Ch1_Forest_LockedSite_Entrance.po#27
+EN: "Continue down this path?"
+events_Ch1_Forest_LockedSite_Entrance.po#28 [events.Ch1_Forest_LockedSite_Entrance.move_enter.choice.Continue down this path?]
+EN: "Yes"
+events_Ch1_Forest_LockedSite_Entrance.po#29 [events.Ch1_Forest_LockedSite_Entrance.move_enter.choice.Continue down this path?]
+EN: "No"
+events_Ch1_Forest_LockedSite_Entrance.po#30
+EN: "I don't think I can help Kozmo by going this way..."
+events_Ch1_Forest_LockedSite_Entrance.po#31
+EN: "Go in anyway?"
+events_Ch1_Forest_LockedSite_Entrance.po#32 [events.Ch1_Forest_LockedSite_Entrance.move_enter.choice.Go in anyway?]
+EN: "Yes"
+events_Ch1_Forest_LockedSite_Entrance.po#33 [events.Ch1_Forest_LockedSite_Entrance.move_enter.choice.Go in anyway?]
+EN: "No"
+
+## FILE events_Ch1_Forest_Path_1.po (10 entries)
+events_Ch1_Forest_Path_1.po#0
+EN: "The path looks like it should continue here, but it doesn't."
+events_Ch1_Forest_Path_1.po#1
+EN: "There's a sign that says [color=#8080FF]\"Daylight Gate\"[/color]. It points straight ahead."
+events_Ch1_Forest_Path_1.po#2
+EN: "The sign says [color=#8080FF]\"Daylight Gate\"[/color]."
+events_Ch1_Forest_Path_1.po#3
+EN: "It's pointing towards the trees."
+events_Ch1_Forest_Path_1.po#4
+EN: "It seems to be a bit loose. You could rotate it to match the other one..."
+events_Ch1_Forest_Path_1.po#5
+EN: "Let's do it"
+events_Ch1_Forest_Path_1.po#6
+EN: "Not my job"
+events_Ch1_Forest_Path_1.po#7
+EN: "It seems to be pointing in the correct direction now."
+events_Ch1_Forest_Path_1.po#8
+EN: "There's nothing here."
+events_Ch1_Forest_Path_1.po#9
+EN: "(Hmm... Could it be that the sign is pointing in the wrong direction?)"
+
+## FILE events_Ch1_Forest_Path_2.po (60 entries)
+events_Ch1_Forest_Path_2.po#0
+EN: "That entrance... wasn't there before."
+events_Ch1_Forest_Path_2.po#1
+EN: "Is it underground?"
+events_Ch1_Forest_Path_2.po#2
+EN: "There's another signpost here. It's loose, so it can be rotated."
+events_Ch1_Forest_Path_2.po#3
+EN: "Alright, I think I understand."
+events_Ch1_Forest_Path_2.po#4 [events.Ch1_Forest_Path_2.misc_sign_blue_1.choice]
+EN: "This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+events_Ch1_Forest_Path_2.po#5 [events.Ch1_Forest_Path_2.misc_sign_blue_1.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "North"
+events_Ch1_Forest_Path_2.po#6 [events.Ch1_Forest_Path_2.misc_sign_blue_1.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "South"
+events_Ch1_Forest_Path_2.po#7 [events.Ch1_Forest_Path_2.misc_sign_blue_1.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "West"
+events_Ch1_Forest_Path_2.po#8 [events.Ch1_Forest_Path_2.misc_sign_blue_1.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "East"
+events_Ch1_Forest_Path_2.po#9 [events.Ch1_Forest_Path_2.misc_sign_blue_1.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "Don't Rotate"
+events_Ch1_Forest_Path_2.po#10 [events.Ch1_Forest_Path_2.misc_sign_blue_2.choice]
+EN: "This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+events_Ch1_Forest_Path_2.po#11 [events.Ch1_Forest_Path_2.misc_sign_blue_2.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "North"
+events_Ch1_Forest_Path_2.po#12 [events.Ch1_Forest_Path_2.misc_sign_blue_2.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "South"
+events_Ch1_Forest_Path_2.po#13 [events.Ch1_Forest_Path_2.misc_sign_blue_2.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "West"
+events_Ch1_Forest_Path_2.po#14 [events.Ch1_Forest_Path_2.misc_sign_blue_2.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "East"
+events_Ch1_Forest_Path_2.po#15 [events.Ch1_Forest_Path_2.misc_sign_blue_2.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "Don't Rotate"
+events_Ch1_Forest_Path_2.po#16 [events.Ch1_Forest_Path_2.misc_sign_blue_3.choice]
+EN: "This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+events_Ch1_Forest_Path_2.po#17 [events.Ch1_Forest_Path_2.misc_sign_blue_3.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "North"
+events_Ch1_Forest_Path_2.po#18 [events.Ch1_Forest_Path_2.misc_sign_blue_3.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "South"
+events_Ch1_Forest_Path_2.po#19 [events.Ch1_Forest_Path_2.misc_sign_blue_3.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "West"
+events_Ch1_Forest_Path_2.po#20 [events.Ch1_Forest_Path_2.misc_sign_blue_3.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "East"
+events_Ch1_Forest_Path_2.po#21 [events.Ch1_Forest_Path_2.misc_sign_blue_3.choice.This sign says [color=#8080FF]"Daylight Gate"[/color]. Rotate it?]
+EN: "Don't Rotate"
+events_Ch1_Forest_Path_2.po#22
+EN: "This sign says [color=#8080FF]\"Daylight Gate\"[/color]."
+events_Ch1_Forest_Path_2.po#23
+EN: "It's fixed in place, so it cannot be rotated."
+events_Ch1_Forest_Path_2.po#24 [events.Ch1_Forest_Path_2.misc_sign_red_1.choice]
+EN: "This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+events_Ch1_Forest_Path_2.po#25 [events.Ch1_Forest_Path_2.misc_sign_red_1.choice.This sign says [color=#FF8080]"Secret"[/color]. Rotate it?]
+EN: "North"
+events_Ch1_Forest_Path_2.po#26 [events.Ch1_Forest_Path_2.misc_sign_red_1.choice.This sign says [color=#FF8080]"Secret"[/color]. Rotate it?]
+EN: "South"
+events_Ch1_Forest_Path_2.po#27 [events.Ch1_Forest_Path_2.misc_sign_red_1.choice.This sign says [color=#FF8080]"Secret"[/color]. Rotate it?]
+EN: "West"
+events_Ch1_Forest_Path_2.po#28 [events.Ch1_Forest_Path_2.misc_sign_red_1.choice.This sign says [color=#FF8080]"Secret"[/color]. Rotate it?]
+EN: "East"
+events_Ch1_Forest_Path_2.po#29 [events.Ch1_Forest_Path_2.misc_sign_red_1.choice.This sign says [color=#FF8080]"Secret"[/color]. Rotate it?]
+EN: "Don't Rotate"
+events_Ch1_Forest_Path_2.po#30 [events.Ch1_Forest_Path_2.misc_sign_red_2.choice]
+EN: "This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+events_Ch1_Forest_Path_2.po#31 [events.Ch1_Forest_Path_2.misc_sign_red_2.choice.This sign says [color=#FF8080]"Secret"[/color]. Rotate it?]
+EN: "North"
+events_Ch1_Forest_Path_2.po#32 [events.Ch1_Forest_Path_2.misc_sign_red_2.choice.This sign says [color=#FF8080]"Secret"[/color]. Rotate it?]
+EN: "South"
+events_Ch1_Forest_Path_2.po#33 [events.Ch1_Forest_Path_2.misc_sign_red_2.choice.This sign says [color=#FF8080]"Secret"[/color]. Rotate it?]
+EN: "West"
+events_Ch1_Forest_Path_2.po#34 [events.Ch1_Forest_Path_2.misc_sign_red_2.choice.This sign says [color=#FF8080]"Secret"[/color]. Rotate it?]
+EN: "East"
+events_Ch1_Forest_Path_2.po#35 [events.Ch1_Forest_Path_2.misc_sign_red_2.choice.This sign says [color=#FF8080]"Secret"[/color]. Rotate it?]
+EN: "Don't Rotate"
+events_Ch1_Forest_Path_2.po#36 [events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice]
+EN: "This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+events_Ch1_Forest_Path_2.po#37 [events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "North"
+events_Ch1_Forest_Path_2.po#38 [events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "South"
+events_Ch1_Forest_Path_2.po#39 [events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "West"
+events_Ch1_Forest_Path_2.po#40 [events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "East"
+events_Ch1_Forest_Path_2.po#41 [events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "Don't Rotate"
+events_Ch1_Forest_Path_2.po#42 [events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice]
+EN: "This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+events_Ch1_Forest_Path_2.po#43 [events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "North"
+events_Ch1_Forest_Path_2.po#44 [events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "South"
+events_Ch1_Forest_Path_2.po#45 [events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "West"
+events_Ch1_Forest_Path_2.po#46 [events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "East"
+events_Ch1_Forest_Path_2.po#47 [events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "Don't Rotate"
+events_Ch1_Forest_Path_2.po#48 [events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice]
+EN: "This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+events_Ch1_Forest_Path_2.po#49 [events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "North"
+events_Ch1_Forest_Path_2.po#50 [events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "South"
+events_Ch1_Forest_Path_2.po#51 [events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "West"
+events_Ch1_Forest_Path_2.po#52 [events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "East"
+events_Ch1_Forest_Path_2.po#53 [events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice.This sign says [color=#FFFF80]"Train Station Access"[/color]. Rotate it?]
+EN: "Don't Rotate"
+events_Ch1_Forest_Path_2.po#54 [events.Ch1_Forest_Path_2.move_secret_1.choice]
+EN: "A dark pathway through the trees. Enter?"
+events_Ch1_Forest_Path_2.po#55 [events.Ch1_Forest_Path_2.move_secret_1.choice.A dark pathway through the trees. Enter?]
+EN: "Yes"
+events_Ch1_Forest_Path_2.po#56 [events.Ch1_Forest_Path_2.move_secret_1.choice.A dark pathway through the trees. Enter?]
+EN: "No"
+events_Ch1_Forest_Path_2.po#57 [events.Ch1_Forest_Path_2.move_secret_2.choice]
+EN: "A dark pathway through the trees. Enter?"
+events_Ch1_Forest_Path_2.po#58 [events.Ch1_Forest_Path_2.move_secret_2.choice.A dark pathway through the trees. Enter?]
+EN: "Yes"
+events_Ch1_Forest_Path_2.po#59 [events.Ch1_Forest_Path_2.move_secret_2.choice.A dark pathway through the trees. Enter?]
+EN: "No"
+
+## FILE events_Ch1_Forest_Path_3.po (18 entries)
+events_Ch1_Forest_Path_3.po#0
+EN: "(You plugged in the cable using the adapter.)"
+events_Ch1_Forest_Path_3.po#1
+EN: "There's an electrical socket hiding behind the bush."
+events_Ch1_Forest_Path_3.po#2
+EN: "The plug and the socket don't match, so you can't plug it in."
+events_Ch1_Forest_Path_3.po#3
+EN: "I suppose I could try this adapter I found."
+events_Ch1_Forest_Path_3.po#4
+EN: "Do I need an adapter? That's so weird."
+events_Ch1_Forest_Path_3.po#5
+EN: "The campfire is plugged here."
+events_Ch1_Forest_Path_3.po#6
+EN: "The cable is plugged in."
+events_Ch1_Forest_Path_3.po#7
+EN: "\"Red's Treehouse\""
+events_Ch1_Forest_Path_3.po#8
+EN: "\"Treehouse\"... sheesh!"
+events_Ch1_Forest_Path_3.po#9
+EN: "...?"
+events_Ch1_Forest_Path_3.po#10
+EN: "The floor here is unusual..."
+events_Ch1_Forest_Path_3.po#11
+EN: "There's a key hidden here."
+events_Ch1_Forest_Path_3.po#12
+EN: "Take ${item:ch1.forest_lockedsite_key}?"
+events_Ch1_Forest_Path_3.po#13
+EN: "Yes"
+events_Ch1_Forest_Path_3.po#14
+EN: "No"
+events_Ch1_Forest_Path_3.po#15
+EN: "(You don't need that key, so it was discarded.)"
+events_Ch1_Forest_Path_3.po#16
+EN: "There's a note as well."
+events_Ch1_Forest_Path_3.po#17
+EN: "There's nothing else here."
+
+## FILE events_Ch1_Forest_Path_4.po (10 entries)
+events_Ch1_Forest_Path_4.po#0 [events.Ch1_Forest_Path_4.misc_tree.dlg.narrator]
+EN: "A red tree."
+events_Ch1_Forest_Path_4.po#1
+EN: "It stands out..."
+events_Ch1_Forest_Path_4.po#2
+EN: "Is there anything special about it?"
+events_Ch1_Forest_Path_4.po#3 [events.Ch1_Forest_Path_4.misc_tree_behind.dlg.narrator]
+EN: "A red tree."
+events_Ch1_Forest_Path_4.po#4
+EN: "Hmm? There's a paper with something stuck to it."
+events_Ch1_Forest_Path_4.po#5
+EN: "Take ${item:ch1.forest_lockedsite_key}?"
+events_Ch1_Forest_Path_4.po#6
+EN: "Yes"
+events_Ch1_Forest_Path_4.po#7
+EN: "No"
+events_Ch1_Forest_Path_4.po#8
+EN: "(You don't need that key, so it was discarded.)"
+events_Ch1_Forest_Path_4.po#9
+EN: "There's also a note taped to the tree."
+
+## FILE events_Ch1_Forest_Red.po (245 entries)
+events_Ch1_Forest_Red.po#0
+EN: "You made it!"
+events_Ch1_Forest_Red.po#1
+EN: "You must be really good at dodging spikes."
+events_Ch1_Forest_Red.po#2
+EN: "Thank you."
+events_Ch1_Forest_Red.po#3
+EN: "(He seems friendly...)"
+events_Ch1_Forest_Red.po#4
+EN: "I'm surprised you're talking to me... this much."
+events_Ch1_Forest_Red.po#5
+EN: "Talking is an important means of communication, no?"
+events_Ch1_Forest_Red.po#6
+EN: "Well yes... but-"
+events_Ch1_Forest_Red.po#7
+EN: "You talk as well!"
+events_Ch1_Forest_Red.po#8 [events.Ch1_Forest_Red.chr_rune.dlg.lacie]
+EN: "I do."
+events_Ch1_Forest_Red.po#9
+EN: "But you're... What exactly are you?"
+events_Ch1_Forest_Red.po#10
+EN: "My name is Rune and I like runes!"
+events_Ch1_Forest_Red.po#11
+EN: "Do you have any runes?"
+events_Ch1_Forest_Red.po#12
+EN: "(Do I have any runes?)"
+events_Ch1_Forest_Red.po#13 [events.Ch1_Forest_Red.chr_rune.choice.(Do I have any runes?)]
+EN: "Yes"
+events_Ch1_Forest_Red.po#14 [events.Ch1_Forest_Red.chr_rune.choice.(Do I have any runes?)]
+EN: "No"
+events_Ch1_Forest_Red.po#15
+EN: "Yes, I do."
+events_Ch1_Forest_Red.po#16
+EN: "Amazing! Please give them to me!"
+events_Ch1_Forest_Red.po#17
+EN: "I don't."
+events_Ch1_Forest_Red.po#18
+EN: "Is that so."
+events_Ch1_Forest_Red.po#19
+EN: "Are you lying?"
+events_Ch1_Forest_Red.po#20
+EN: "N-no... I don't have any runes."
+events_Ch1_Forest_Red.po#21
+EN: "Interesting."
+events_Ch1_Forest_Red.po#22
+EN: "Humans are quite peculiar."
+events_Ch1_Forest_Red.po#23 [events.Ch1_Forest_Red.chr_rune.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Red.po#24 [events.Ch1_Forest_Red.chr_rune.dlg.rune]
+EN: "..."
+events_Ch1_Forest_Red.po#25
+EN: "Well...!"
+events_Ch1_Forest_Red.po#26
+EN: "That's terrible!"
+events_Ch1_Forest_Red.po#27
+EN: "In the future, if you have any runes, please bring them to me!"
+events_Ch1_Forest_Red.po#28
+EN: "I will give you trinkets in exchange!"
+events_Ch1_Forest_Red.po#29
+EN: "Okay."
+events_Ch1_Forest_Red.po#30
+EN: "So... are you some kind of spirit?"
+events_Ch1_Forest_Red.po#31
+EN: "Not exactly!"
+events_Ch1_Forest_Red.po#32
+EN: "We've gone by many names in the past."
+events_Ch1_Forest_Red.po#33
+EN: "But humans often refer to us as \"demons\"."
+events_Ch1_Forest_Red.po#34
+EN: "What is your name?"
+events_Ch1_Forest_Red.po#35
+EN: "Lacie."
+events_Ch1_Forest_Red.po#36
+EN: "Miss Lacie!"
+events_Ch1_Forest_Red.po#37
+EN: "Rare to see a human around here! How exciting!"
+events_Ch1_Forest_Red.po#38
+EN: "You ARE human, aren't you?"
+events_Ch1_Forest_Red.po#39
+EN: "Yes. You can tell?"
+events_Ch1_Forest_Red.po#40
+EN: "A little bit."
+events_Ch1_Forest_Red.po#41
+EN: "A little bit?"
+events_Ch1_Forest_Red.po#42
+EN: "Some of us may have the appearance of a human, but it's easy to tell the difference with a real one!"
+events_Ch1_Forest_Red.po#43
+EN: "You however..."
+events_Ch1_Forest_Red.po#44
+EN: "...What about me?"
+events_Ch1_Forest_Red.po#45
+EN: "Even though you're a human, you smell a bit like..."
+events_Ch1_Forest_Red.po#46
+EN: "I can't speak of them, but... it's someone veeeery bad."
+events_Ch1_Forest_Red.po#47
+EN: "Who is it?"
+events_Ch1_Forest_Red.po#48
+EN: "It's 1000 years of bad luck to talk about it."
+events_Ch1_Forest_Red.po#49
+EN: "Please, I really need help."
+events_Ch1_Forest_Red.po#50
+EN: "Um..."
+events_Ch1_Forest_Red.po#51
+EN: "I know... that there's something off about me."
+events_Ch1_Forest_Red.po#52
+EN: "I did this ritual to find out what it is... and how to fix it."
+events_Ch1_Forest_Red.po#53
+EN: "I see."
+events_Ch1_Forest_Red.po#54
+EN: "For a moment I thought I might be possessed but..."
+events_Ch1_Forest_Red.po#55
+EN: "Ooh."
+events_Ch1_Forest_Red.po#56
+EN: "Nonsense, possessions are an outdated concept."
+events_Ch1_Forest_Red.po#57
+EN: "Then do you know what it could be?"
+events_Ch1_Forest_Red.po#58
+EN: "A curse!"
+events_Ch1_Forest_Red.po#59
+EN: "What?"
+events_Ch1_Forest_Red.po#60
+EN: "99 percent of illnesses here are curses!"
+events_Ch1_Forest_Red.po#61
+EN: "What's the other 1 percent?"
+events_Ch1_Forest_Red.po#62
+EN: "What a silly question, there is no 1 percent!"
+events_Ch1_Forest_Red.po#63
+EN: "...Oh..."
+events_Ch1_Forest_Red.po#64
+EN: "(So it's just 100 percent...?)"
+events_Ch1_Forest_Red.po#65
+EN: "Do you know how I can lift this curse?"
+events_Ch1_Forest_Red.po#66
+EN: "You should seek Red! Red lifts curses!"
+events_Ch1_Forest_Red.po#67
+EN: "How can I find Red?"
+events_Ch1_Forest_Red.po#68
+EN: "Incidentally, this is Red's treehouse."
+events_Ch1_Forest_Red.po#69
+EN: "This? But there's nobody in there."
+events_Ch1_Forest_Red.po#70 [events.Ch1_Forest_Red.chr_rune.dlg.rune]
+EN: "Indeed, Red hasn't been in there for a long time."
+events_Ch1_Forest_Red.po#71 [events.Ch1_Forest_Red.chr_rune.dlg.lacie]
+EN: "I see..."
+events_Ch1_Forest_Red.po#72
+EN: "Yeah, I saw the sign earlier."
+events_Ch1_Forest_Red.po#73
+EN: "I guess I should check it out."
+events_Ch1_Forest_Red.po#74
+EN: "Thank you, Rune."
+events_Ch1_Forest_Red.po#75
+EN: "You're welcome, Miss Lacie!"
+events_Ch1_Forest_Red.po#76
+EN: "Good luck, Miss Lacie!"
+events_Ch1_Forest_Red.po#77
+EN: "Hello again Miss Lacie!"
+events_Ch1_Forest_Red.po#78
+EN: "Red wasn't there."
+events_Ch1_Forest_Red.po#79
+EN: "Why didn't you tell me?"
+events_Ch1_Forest_Red.po#80
+EN: "You didn't ask."
+events_Ch1_Forest_Red.po#81
+EN: "That's true, I suppose."
+events_Ch1_Forest_Red.po#82
+EN: "Do you know of another way I could find Red?"
+events_Ch1_Forest_Red.po#83 [events.Ch1_Forest_Red.chr_rune.dlg.rune]
+EN: "I do."
+events_Ch1_Forest_Red.po#84
+EN: "...?"
+events_Ch1_Forest_Red.po#85
+EN: "Would you like to share it with me?"
+events_Ch1_Forest_Red.po#86
+EN: "Sure!"
+events_Ch1_Forest_Red.po#87
+EN: "There's a lighthouse to the north of the big tree. Red goes there a lot!"
+events_Ch1_Forest_Red.po#88
+EN: "Have you seen the big tree? It's very large, you can't miss it."
+events_Ch1_Forest_Red.po#89
+EN: "Yes, I have."
+events_Ch1_Forest_Red.po#90
+EN: "Well, you have to head north to reach the lighthouse, but it's quite a long walk."
+events_Ch1_Forest_Red.po#91
+EN: "It's right past the lake."
+events_Ch1_Forest_Red.po#92
+EN: "But... the only way to go north from here is to go through the locked site."
+events_Ch1_Forest_Red.po#93
+EN: "Locked site?"
+events_Ch1_Forest_Red.po#94
+EN: "Near the big tree there's a locked gate. If you go through there you'll be at the lake in no time."
+events_Ch1_Forest_Red.po#95
+EN: "But it's quite dangerous in there."
+events_Ch1_Forest_Red.po#96
+EN: "And you'll need a light. Since it's also very dark."
+events_Ch1_Forest_Red.po#97
+EN: "I see. Thank you for all of this information."
+events_Ch1_Forest_Red.po#98
+EN: "I expected...\"demons\" such as yourself to be more hostile."
+events_Ch1_Forest_Red.po#99
+EN: "That is a fair expectation!"
+events_Ch1_Forest_Red.po#100
+EN: "One that you should keep."
+events_Ch1_Forest_Red.po#101
+EN: "If anyone finds out you're human, they will kill you instantly."
+events_Ch1_Forest_Red.po#102
+EN: "Take care!"
+events_Ch1_Forest_Red.po#103
+EN: "So..."
+events_Ch1_Forest_Red.po#104
+EN: "Why aren't you hostile?"
+events_Ch1_Forest_Red.po#105
+EN: "Why do you collect runes?"
+events_Ch1_Forest_Red.po#106
+EN: "Red's treehouse?"
+events_Ch1_Forest_Red.po#107
+EN: "What will I find at the lighthouse?"
+events_Ch1_Forest_Red.po#108
+EN: "What is inside the locked site?"
+events_Ch1_Forest_Red.po#109
+EN: "Never mind"
+events_Ch1_Forest_Red.po#110
+EN: "How come you aren't hostile like other demons?"
+events_Ch1_Forest_Red.po#111
+EN: "I am simply well-fed."
+events_Ch1_Forest_Red.po#112
+EN: "As for runes, why do you collect them?"
+events_Ch1_Forest_Red.po#113
+EN: "I like runes!"
+events_Ch1_Forest_Red.po#114
+EN: "What are you doing with them?"
+events_Ch1_Forest_Red.po#115
+EN: "Liking them."
+events_Ch1_Forest_Red.po#116
+EN: "Is that why your name is Rune?"
+events_Ch1_Forest_Red.po#117
+EN: "I might have had another name once, but I don't recall."
+events_Ch1_Forest_Red.po#118
+EN: "Why do you call this place \"Red's treehouse\"? This house is not in a tree."
+events_Ch1_Forest_Red.po#119
+EN: "But the house is MADE of tree."
+events_Ch1_Forest_Red.po#120
+EN: "Do you mean wood?"
+events_Ch1_Forest_Red.po#121
+EN: "No...?"
+events_Ch1_Forest_Red.po#122
+EN: "You are so odd, Miss Lacie!"
+events_Ch1_Forest_Red.po#123
+EN: "Will I find Red at the lighthouse?"
+events_Ch1_Forest_Red.po#124
+EN: "Maybe. Red often goes there."
+events_Ch1_Forest_Red.po#125
+EN: "What if Red isn't there?"
+events_Ch1_Forest_Red.po#126
+EN: "The lighthouse owner is a friend of Red's, he'll know how to guide you!"
+events_Ch1_Forest_Red.po#127
+EN: "He will not eat you, don't worry!"
+events_Ch1_Forest_Red.po#128
+EN: "That's good."
+events_Ch1_Forest_Red.po#129
+EN: "What's behind that fence? In the locked site?"
+events_Ch1_Forest_Red.po#130
+EN: "Mainly just forest and...a monster."
+events_Ch1_Forest_Red.po#131
+EN: "A monster???"
+events_Ch1_Forest_Red.po#132
+EN: "It's okay, he won't kill you unless he sees you or hears you!"
+events_Ch1_Forest_Red.po#133
+EN: "It's very dark in there so you'll need a bit of light. If you hear him approaching, you should hide!"
+events_Ch1_Forest_Red.po#134
+EN: "That doesn't sound safe. Is it really the only way to the lighthouse?"
+events_Ch1_Forest_Red.po#135
+EN: "It's the only way I know of."
+events_Ch1_Forest_Red.po#136
+EN: "How did you cross the bridge to get all the way here?"
+events_Ch1_Forest_Red.po#137
+EN: "I walked."
+events_Ch1_Forest_Red.po#138
+EN: "But... You didn't set off any traps?"
+events_Ch1_Forest_Red.po#139
+EN: "I must have missed them."
+events_Ch1_Forest_Red.po#140
+EN: "Do you live here?"
+events_Ch1_Forest_Red.po#141
+EN: "Nope!"
+events_Ch1_Forest_Red.po#142
+EN: "I move around a lot."
+events_Ch1_Forest_Red.po#143
+EN: "Why did you come here to Red's treehouse?"
+events_Ch1_Forest_Red.po#144
+EN: "I'm looking for more runes!"
+events_Ch1_Forest_Red.po#145
+EN: "Rune is humming a tune."
+events_Ch1_Forest_Red.po#146
+EN: "It sounds very off-key."
+events_Ch1_Forest_Red.po#147
+EN: "An empty box with a crow on top."
+events_Ch1_Forest_Red.po#148
+EN: "This one decided to stay."
+events_Ch1_Forest_Red.po#149 [events.Ch1_Forest_Red.event_birdbox_save.dlg.narrator]
+EN: "This isn't the time for that."
+events_Ch1_Forest_Red.po#150
+EN: "That was a close one."
+events_Ch1_Forest_Red.po#151
+EN: "You almost had it!"
+events_Ch1_Forest_Red.po#152
+EN: "Will you be okay?"
+events_Ch1_Forest_Red.po#153
+EN: "Maybe not."
+events_Ch1_Forest_Red.po#154
+EN: "Ouch."
+events_Ch1_Forest_Red.po#155
+EN: "The trick is to not touch the spikes!"
+events_Ch1_Forest_Red.po#156
+EN: "Everyone dies there."
+events_Ch1_Forest_Red.po#157
+EN: "Oh well."
+events_Ch1_Forest_Red.po#158
+EN: "Try Again?"
+events_Ch1_Forest_Red.po#159
+EN: "Retry"
+events_Ch1_Forest_Red.po#160
+EN: "Skip"
+events_Ch1_Forest_Red.po#161
+EN: "Give Up"
+events_Ch1_Forest_Red.po#162
+EN: "What the... a trap?"
+events_Ch1_Forest_Red.po#163
+EN: "That was dangerous... why are there traps here?"
+events_Ch1_Forest_Red.po#164
+EN: "Ooh! An interesting character appears!"
+events_Ch1_Forest_Red.po#165
+EN: "(Someone's there?)"
+events_Ch1_Forest_Red.po#166
+EN: "Nobody has come in a long time!"
+events_Ch1_Forest_Red.po#167
+EN: "I hope you can make it over here!"
+events_Ch1_Forest_Red.po#168
+EN: "Almost there!"
+events_Ch1_Forest_Red.po#169
+EN: "Be careful not to die."
+events_Ch1_Forest_Red.po#170
+EN: "How much longer is this path?"
+events_Ch1_Forest_Red.po#171
+EN: "Only 'till you get here!"
+events_Ch1_Forest_Red.po#172 [events.Ch1_Forest_Red.event_rune_2.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Red.po#173
+EN: "Don't jump!"
+events_Ch1_Forest_Red.po#174
+EN: "You have so much to live for..."
+events_Ch1_Forest_Red.po#175
+EN: "...Eh?"
+events_Ch1_Forest_Red.po#176
+EN: "Oh! I wasn't..."
+events_Ch1_Forest_Red.po#177
+EN: "Be careful with the traps!"
+events_Ch1_Forest_Red.po#178
+EN: "There's more!?"
+events_Ch1_Forest_Red.po#179
+EN: "Good luck!"
+events_Ch1_Forest_Red.po#180 [events.Ch1_Forest_Red.event_rune_bridge_talk_2.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Red.po#181
+EN: "(I want to check out the house first...)"
+events_Ch1_Forest_Red.po#182
+EN: "Wow! Thank you! You can have something in return!"
+events_Ch1_Forest_Red.po#183
+EN: "What am I supposed to do with this?"
+events_Ch1_Forest_Red.po#184
+EN: "Dunno! Maybe it will come in handy."
+events_Ch1_Forest_Red.po#185
+EN: "Yay! Another one!"
+events_Ch1_Forest_Red.po#186
+EN: "Here's another trinket."
+events_Ch1_Forest_Red.po#187
+EN: "Wow... this actually looks useful."
+events_Ch1_Forest_Red.po#188
+EN: "Wow! You're amazing! Thank you!"
+events_Ch1_Forest_Red.po#189
+EN: "I gotta say, you have terrible manners!"
+events_Ch1_Forest_Red.po#190
+EN: "Uhm... I'm sorry."
+events_Ch1_Forest_Red.po#191
+EN: "Ignoring me like that, after I cheered for you to get here and everything!"
+events_Ch1_Forest_Red.po#192
+EN: "(You didn't exactly help though...)"
+events_Ch1_Forest_Red.po#193
+EN: "I was just curious about the house here."
+events_Ch1_Forest_Red.po#194
+EN: "Let's start over. What's your name?"
+events_Ch1_Forest_Red.po#195
+EN: "What should I do with this?"
+events_Ch1_Forest_Red.po#196
+EN: "I'm not sure!"
+events_Ch1_Forest_Red.po#197
+EN: "Maybe you could cut things that need cutting."
+events_Ch1_Forest_Red.po#198
+EN: "Isn't it nice? It's a bug net. For catching bugs."
+events_Ch1_Forest_Red.po#199
+EN: "There are other kinds of nets, but this one is for catching bugs."
+events_Ch1_Forest_Red.po#200
+EN: "This candle... is from the lighthouse!"
+events_Ch1_Forest_Red.po#201
+EN: "What? Really?"
+events_Ch1_Forest_Red.po#202
+EN: "(Did I just miss my chance to get to the lighthouse faster...?)"
+events_Ch1_Forest_Red.po#203
+EN: "Do you collect doorknobs, Miss Lacie?"
+events_Ch1_Forest_Red.po#204
+EN: "Personally I prefer runes, but to each their own!"
+events_Ch1_Forest_Red.po#205
+EN: "Alba sells nice fish!"
+events_Ch1_Forest_Red.po#206
+EN: "She also gives me runes sometimes, in exchange for coins."
+events_Ch1_Forest_Red.po#207
+EN: "She's a very nice person!"
+events_Ch1_Forest_Red.po#208
+EN: "How many coins does she charge you?"
+events_Ch1_Forest_Red.po#209
+EN: "Usually about 40 coins."
+events_Ch1_Forest_Red.po#210 [events.Ch1_Forest_Red.item_fish_on_rune.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Red.po#211
+EN: "Rune, I think she might be ripping you off."
+events_Ch1_Forest_Red.po#212
+EN: "Not a chance! I really love runes!"
+events_Ch1_Forest_Red.po#213
+EN: "An artist's inspiration!"
+events_Ch1_Forest_Red.po#214 [events.Ch1_Forest_Red.item_flower_on_rune.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Red.po#215
+EN: "I heard it can be quite valuable."
+events_Ch1_Forest_Red.po#216
+EN: "Artist's Inspiration"
+events_Ch1_Forest_Red.po#217
+EN: "Apparently, that's the flower's name."
+events_Ch1_Forest_Red.po#218
+EN: "Oh, that would make a nice container for something!"
+events_Ch1_Forest_Red.po#219
+EN: "Like what?"
+events_Ch1_Forest_Red.po#220
+EN: "I don't know."
+events_Ch1_Forest_Red.po#221
+EN: "Did you put fireflies inside?"
+events_Ch1_Forest_Red.po#222
+EN: "Genius!"
+events_Ch1_Forest_Red.po#223
+EN: "Pointy."
+events_Ch1_Forest_Red.po#224
+EN: "Pointy pointy."
+events_Ch1_Forest_Red.po#225 [events.Ch1_Forest_Red.item_scissors_on_rune.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Red.po#226
+EN: "Miss Lacie, that's a dangerous item!"
+events_Ch1_Forest_Red.po#227 [events.Ch1_Forest_Red.item_snack_2_on_rune.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Red.po#228
+EN: "I never thought you'd try to poison me this fast."
+events_Ch1_Forest_Red.po#229
+EN: "Sorry."
+events_Ch1_Forest_Red.po#230
+EN: "No thank you, I don't need to sleep!"
+events_Ch1_Forest_Red.po#231
+EN: "A bag filled with... garbage, probably."
+events_Ch1_Forest_Red.po#232
+EN: "It's tied too hard to check the contents."
+events_Ch1_Forest_Red.po#233
+EN: "A box with some birds trapped inside."
+events_Ch1_Forest_Red.po#234
+EN: "Open the box?"
+events_Ch1_Forest_Red.po#235 [events.Ch1_Forest_Red.misc_birdbox.choice.Open the box?]
+EN: "Yes"
+events_Ch1_Forest_Red.po#236 [events.Ch1_Forest_Red.misc_birdbox.choice.Open the box?]
+EN: "No"
+events_Ch1_Forest_Red.po#237 [events.Ch1_Forest_Red.misc_birdbox.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Red.po#238 [events.Ch1_Forest_Red.misc_birdbox.dlg.narrator]
+EN: "This isn't the time for that."
+events_Ch1_Forest_Red.po#239
+EN: "A strong lamp."
+events_Ch1_Forest_Red.po#240
+EN: "A small window. You can't see anything, so it may be fake."
+events_Ch1_Forest_Red.po#241
+EN: "Thin vertical windows."
+events_Ch1_Forest_Red.po#242
+EN: "I just got this far, let's take a look around."
+events_Ch1_Forest_Red.po#243
+EN: "I haven't finished talking to Rune..."
+events_Ch1_Forest_Red.po#244
+EN: "(Seems like there's nobody here...)"
+
+## FILE events_Ch1_Forest_Secret_1.po (6 entries)
+events_Ch1_Forest_Secret_1.po#0
+EN: "A swing set moves eerily, though there's no wind."
+events_Ch1_Forest_Secret_1.po#1
+EN: "There's something underneath..."
+events_Ch1_Forest_Secret_1.po#2
+EN: "Take ${item:ch1.doorknob_library_fragment}?"
+events_Ch1_Forest_Secret_1.po#3
+EN: "Yes"
+events_Ch1_Forest_Secret_1.po#4
+EN: "No"
+events_Ch1_Forest_Secret_1.po#5
+EN: "It stopped moving."
+
+## FILE events_Ch1_Forest_Secret_2.po (7 entries)
+events_Ch1_Forest_Secret_2.po#0
+EN: "It's a donation box. The label reads:"
+events_Ch1_Forest_Secret_2.po#1
+EN: "\"All proceeds go towards the construction of a bridge somewhere. We appreciate your donation!\""
+events_Ch1_Forest_Secret_2.po#2
+EN: "The lid is loose, and there's a single coin inside."
+events_Ch1_Forest_Secret_2.po#3
+EN: "Take the ${item:ch1.coin}?"
+events_Ch1_Forest_Secret_2.po#4
+EN: "Yes"
+events_Ch1_Forest_Secret_2.po#5
+EN: "No"
+events_Ch1_Forest_Secret_2.po#6
+EN: "The box is now empty."
+
+## FILE events_Ch1_Forest_Station_Interior_Hallway.po (13 entries)
+events_Ch1_Forest_Station_Interior_Hallway.po#0
+EN: "It's just a flipped version of the other one..."
+events_Ch1_Forest_Station_Interior_Hallway.po#1
+EN: "It's not strong enough to cut through this. It must be reinforced somehow."
+events_Ch1_Forest_Station_Interior_Hallway.po#2
+EN: "There's a pair of scissors here."
+events_Ch1_Forest_Station_Interior_Hallway.po#3
+EN: "Take ${item:ch1.scissors}?"
+events_Ch1_Forest_Station_Interior_Hallway.po#4 [events.Ch1_Forest_Station_Interior_Hallway.item_scissors_get.choice.Take ${item:ch1.scissors}?]
+EN: "Yes"
+events_Ch1_Forest_Station_Interior_Hallway.po#5 [events.Ch1_Forest_Station_Interior_Hallway.item_scissors_get.choice.Take ${item:ch1.scissors}?]
+EN: "No"
+events_Ch1_Forest_Station_Interior_Hallway.po#6
+EN: "You have a bad feeling about this. Are you sure?"
+events_Ch1_Forest_Station_Interior_Hallway.po#7 [events.Ch1_Forest_Station_Interior_Hallway.item_scissors_get.choice.You have a bad feeling about this. Are you sure?]
+EN: "Yes"
+events_Ch1_Forest_Station_Interior_Hallway.po#8 [events.Ch1_Forest_Station_Interior_Hallway.item_scissors_get.choice.You have a bad feeling about this. Are you sure?]
+EN: "No"
+events_Ch1_Forest_Station_Interior_Hallway.po#9
+EN: "These scissors can't cut through metal."
+events_Ch1_Forest_Station_Interior_Hallway.po#10 [events.Ch1_Forest_Station_Interior_Hallway.misc_painting_left.dlg.narrator]
+EN: "An abstract painting."
+events_Ch1_Forest_Station_Interior_Hallway.po#11 [events.Ch1_Forest_Station_Interior_Hallway.misc_painting_right.dlg.narrator]
+EN: "An abstract painting."
+events_Ch1_Forest_Station_Interior_Hallway.po#12
+EN: "An entrance to some sort of tunnel. It's locked and doesn't seem to have been opened in a while."
+
+## FILE events_Ch1_Forest_Station_Interior_Main.po (30 entries)
+events_Ch1_Forest_Station_Interior_Main.po#0
+EN: "..."
+events_Ch1_Forest_Station_Interior_Main.po#1
+EN: "There's no one behind the window."
+events_Ch1_Forest_Station_Interior_Main.po#2
+EN: "Ads. Don't acknowledge them."
+events_Ch1_Forest_Station_Interior_Main.po#3
+EN: "It says \"No cutting in line.\""
+events_Ch1_Forest_Station_Interior_Main.po#4
+EN: "Cutting in front of who? There's nobody here!"
+events_Ch1_Forest_Station_Interior_Main.po#5
+EN: "Looks like ticket prices."
+events_Ch1_Forest_Station_Interior_Main.po#6
+EN: "A regular ticket is 20 coins."
+events_Ch1_Forest_Station_Interior_Main.po#7
+EN: "...That's a lot of coins... for me at least."
+events_Ch1_Forest_Station_Interior_Main.po#8
+EN: "A number dispenser."
+events_Ch1_Forest_Station_Interior_Main.po#9
+EN: "It looks like the numbers ran out, though."
+events_Ch1_Forest_Station_Interior_Main.po#10
+EN: "A half-withered plant."
+events_Ch1_Forest_Station_Interior_Main.po#11
+EN: "A dead plant."
+events_Ch1_Forest_Station_Interior_Main.po#12
+EN: "A trash can."
+events_Ch1_Forest_Station_Interior_Main.po#13
+EN: "It's missing the pedal thingy, so you can't open it to check the contents."
+events_Ch1_Forest_Station_Interior_Main.po#14
+EN: "Touching the lid with your bare hands is out of the question."
+events_Ch1_Forest_Station_Interior_Main.po#15
+EN: "A coin-operated vending machine. It says \"OUT OF ORDER\"."
+events_Ch1_Forest_Station_Interior_Main.po#16
+EN: "Insert a coin anyways?"
+events_Ch1_Forest_Station_Interior_Main.po#17 [events.Ch1_Forest_Station_Interior_Main.misc_vendingmachine.choice.Insert a coin anyways?]
+EN: "Yes"
+events_Ch1_Forest_Station_Interior_Main.po#18 [events.Ch1_Forest_Station_Interior_Main.misc_vendingmachine.choice.Insert a coin anyways?]
+EN: "No"
+events_Ch1_Forest_Station_Interior_Main.po#19
+EN: "The machine took the coin, but nothing's happening."
+events_Ch1_Forest_Station_Interior_Main.po#20
+EN: "A coin-eating, evil vending machine."
+events_Ch1_Forest_Station_Interior_Main.po#21
+EN: "What should I do, put another coin?"
+events_Ch1_Forest_Station_Interior_Main.po#22
+EN: "This upsets me..."
+events_Ch1_Forest_Station_Interior_Main.po#23
+EN: "A coin-swallowing, useless vending machine."
+events_Ch1_Forest_Station_Interior_Main.po#24
+EN: "Kick it?"
+events_Ch1_Forest_Station_Interior_Main.po#25 [events.Ch1_Forest_Station_Interior_Main.misc_vendingmachine.choice.Kick it?]
+EN: "Yes"
+events_Ch1_Forest_Station_Interior_Main.po#26 [events.Ch1_Forest_Station_Interior_Main.misc_vendingmachine.choice.Kick it?]
+EN: "No"
+events_Ch1_Forest_Station_Interior_Main.po#27
+EN: "Today, violence was the answer."
+events_Ch1_Forest_Station_Interior_Main.po#28
+EN: "A broken vending machine."
+events_Ch1_Forest_Station_Interior_Main.po#29
+EN: "A coin-spitting vending machine that got what it deserved."
+
+## FILE events_Ch1_Forest_Station_Path.po (2 entries)
+events_Ch1_Forest_Station_Path.po#0
+EN: "Some posters with an eye crossed off."
+events_Ch1_Forest_Station_Path.po#1
+EN: "A poster with an eye."
+
+## FILE events_Ch1_Forest_Station_Platform.po (42 entries)
+events_Ch1_Forest_Station_Platform.po#0
+EN: "The train schedule is posted here. It seems the train is currently out of service."
+events_Ch1_Forest_Station_Platform.po#1
+EN: "I don't quite understand these locations..."
+events_Ch1_Forest_Station_Platform.po#2
+EN: "...but it seems this train loops around a really large area."
+events_Ch1_Forest_Station_Platform.po#3
+EN: "A map of the train stops is posted here."
+events_Ch1_Forest_Station_Platform.po#4
+EN: "The clock up there... makes no sense."
+events_Ch1_Forest_Station_Platform.po#5
+EN: "A sign warning passengers not to jump onto the train tracks."
+events_Ch1_Forest_Station_Platform.po#6
+EN: "Nah, that ship has already sailed."
+events_Ch1_Forest_Station_Platform.po#7
+EN: "Or should I say... that train has left the station?"
+events_Ch1_Forest_Station_Platform.po#8
+EN: "A \"missing person\" sign. The photo frame is empty."
+events_Ch1_Forest_Station_Platform.po#9
+EN: "The sign pointing towards the [color=#8080FF]Daylight Gate[/color] has been restored to its former glory."
+events_Ch1_Forest_Station_Platform.po#10
+EN: "This sign says [color=#8080FF]\"Daylight Gate\"[/color]."
+events_Ch1_Forest_Station_Platform.po#11
+EN: "It's fixed in place, so it cannot be rotated."
+events_Ch1_Forest_Station_Platform.po#12
+EN: "A wooden post."
+events_Ch1_Forest_Station_Platform.po#13
+EN: "Hm...? Wasn't there a sign here before...?"
+events_Ch1_Forest_Station_Platform.po#14
+EN: "A wooden post. The sign is missing."
+events_Ch1_Forest_Station_Platform.po#15
+EN: "A trash can. It's full of train tickets, pamphlets and such."
+events_Ch1_Forest_Station_Platform.po#16
+EN: "Sadly, the tickets seem to be used."
+events_Ch1_Forest_Station_Platform.po#17
+EN: "There's a coin, though."
+events_Ch1_Forest_Station_Platform.po#18
+EN: "A trash can."
+events_Ch1_Forest_Station_Platform.po#19
+EN: "It seems to be filled with non-burnable trash."
+events_Ch1_Forest_Station_Platform.po#20
+EN: "None of it is useful to you."
+events_Ch1_Forest_Station_Platform.po#21
+EN: "A coin-operated vending machine. It's filled with normal-looking snacks."
+events_Ch1_Forest_Station_Platform.po#22
+EN: "Buy something?"
+events_Ch1_Forest_Station_Platform.po#23
+EN: "Potato chips (1 coin)"
+events_Ch1_Forest_Station_Platform.po#24
+EN: "Do not buy"
+events_Ch1_Forest_Station_Platform.po#25
+EN: "You don't have enough coins..."
+events_Ch1_Forest_Station_Platform.po#26
+EN: "This... looks like a regular pack of chips."
+events_Ch1_Forest_Station_Platform.po#27
+EN: "Eat the ${item:ch1.forest_harmless_snack}?"
+events_Ch1_Forest_Station_Platform.po#28 [events.Ch1_Forest_Station_Platform.misc_vendingmachine.choice.Eat the ${item:ch1.forest_harmless_snack}?]
+EN: "Yes"
+events_Ch1_Forest_Station_Platform.po#29 [events.Ch1_Forest_Station_Platform.misc_vendingmachine.choice.Eat the ${item:ch1.forest_harmless_snack}?]
+EN: "No"
+events_Ch1_Forest_Station_Platform.po#30
+EN: "A large window. You can see an empty waiting room inside."
+events_Ch1_Forest_Station_Platform.po#31
+EN: "A large window. You can't see anything through it."
+events_Ch1_Forest_Station_Platform.po#32 [events.Ch1_Forest_Station_Platform.move_tracks_descend.dlg.narrator]
+EN: "There's no need to go back down."
+events_Ch1_Forest_Station_Platform.po#33 [events.Ch1_Forest_Station_Platform.move_tracks_descend.dlg.narrator]
+EN: "It's not a good idea to go down there."
+events_Ch1_Forest_Station_Platform.po#34 [events.Ch1_Forest_Station_Platform.move_tracks_descend.choice]
+EN: "Descend onto the train tracks?"
+events_Ch1_Forest_Station_Platform.po#35 [events.Ch1_Forest_Station_Platform.move_tracks_descend.choice.Descend onto the train tracks?]
+EN: "Yes"
+events_Ch1_Forest_Station_Platform.po#36 [events.Ch1_Forest_Station_Platform.move_tracks_descend.choice.Descend onto the train tracks?]
+EN: "No"
+events_Ch1_Forest_Station_Platform.po#37 [events.Ch1_Forest_Station_Platform.move_tracks_descend_2.dlg.narrator]
+EN: "There's no need to go back down."
+events_Ch1_Forest_Station_Platform.po#38 [events.Ch1_Forest_Station_Platform.move_tracks_descend_2.dlg.narrator]
+EN: "It's not a good idea to go down there."
+events_Ch1_Forest_Station_Platform.po#39 [events.Ch1_Forest_Station_Platform.move_tracks_descend_2.choice]
+EN: "Descend onto the train tracks?"
+events_Ch1_Forest_Station_Platform.po#40 [events.Ch1_Forest_Station_Platform.move_tracks_descend_2.choice.Descend onto the train tracks?]
+EN: "Yes"
+events_Ch1_Forest_Station_Platform.po#41 [events.Ch1_Forest_Station_Platform.move_tracks_descend_2.choice.Descend onto the train tracks?]
+EN: "No"
+
+## FILE events_Ch1_Forest_Station_Platform_On_Tracks.po (16 entries)
+events_Ch1_Forest_Station_Platform_On_Tracks.po#0 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend.choice]
+EN: "Climb back up?"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#1 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend.choice.Climb back up?]
+EN: "Yes"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#2 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend.choice.Climb back up?]
+EN: "No"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#3 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend_2.choice]
+EN: "Climb back up?"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#4 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend_2.choice.Climb back up?]
+EN: "Yes"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#5 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend_2.choice.Climb back up?]
+EN: "No"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#6 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_left.dlg.narrator]
+EN: "There's no need to go this way."
+events_Ch1_Forest_Station_Platform_On_Tracks.po#7 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_left.choice]
+EN: "Walk down the train tracks in this direction?"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#8 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_left.choice.Walk down the train tracks in this direction?]
+EN: "Yes"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#9 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_left.choice.Walk down the train tracks in this direction?]
+EN: "No"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#10
+EN: "Is it just me or the path is getting narrower...?"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#11
+EN: "Wait... no!!!"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#12 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_right.dlg.narrator]
+EN: "There's no need to go this way."
+events_Ch1_Forest_Station_Platform_On_Tracks.po#13 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_right.choice]
+EN: "Walk down the train tracks in this direction?"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#14 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_right.choice.Walk down the train tracks in this direction?]
+EN: "Yes"
+events_Ch1_Forest_Station_Platform_On_Tracks.po#15 [events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_right.choice.Walk down the train tracks in this direction?]
+EN: "No"
+
+## FILE events_Ch1_Forest_Station_Tracks.po (7 entries)
+events_Ch1_Forest_Station_Tracks.po#0
+EN: "It doesn't seem to be doing anything."
+events_Ch1_Forest_Station_Tracks.po#1
+EN: "The other tickets contain the same image."
+events_Ch1_Forest_Station_Tracks.po#2
+EN: "You take a number from the ticket dispenser."
+events_Ch1_Forest_Station_Tracks.po#3
+EN: "A potted plant sits dangerously in the middle of the tracks."
+events_Ch1_Forest_Station_Tracks.po#4
+EN: "The tracks end here."
+events_Ch1_Forest_Station_Tracks.po#5
+EN: "I'm not giving up just yet... I know I can solve this."
+events_Ch1_Forest_Station_Tracks.po#6
+EN: "The tickets from the dispenser probably contain a hint."
+
+## FILE events_Ch1_Forest_Station_Tracks_2.po (4 entries)
+events_Ch1_Forest_Station_Tracks_2.po#0
+EN: "There's a sign lying on the floor. It says [color=#8080FF]\"Daylight Gate\"[/color]."
+events_Ch1_Forest_Station_Tracks_2.po#1
+EN: "Pick up ${item:ch1.forest_station_sign}?"
+events_Ch1_Forest_Station_Tracks_2.po#2
+EN: "Yes"
+events_Ch1_Forest_Station_Tracks_2.po#3
+EN: "No"

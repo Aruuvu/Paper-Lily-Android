@@ -1,0 +1,17 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "A small field of white lilies."
+msgstr "Hamparan kecil bunga lili putih."
+
+msgid "A small golden music box."
+msgstr "Kotak musik emas kecil."
+
+msgid "Play it?"
+msgstr "Putar?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"

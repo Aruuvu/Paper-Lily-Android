@@ -1,0 +1,32 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's another large hole on the floor."
+msgstr "Ada lubang besar lain di lantai."
+
+msgid "Jump down?"
+msgstr "Lompat turun?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "..."
+msgstr "..."
+
+msgid "It's not like there's anywhere else to go."
+msgstr "Nggak ada tempat lain untuk pergi, kan."
+
+msgid "Wanna turn back?"
+msgstr "Mau berbalik?"
+
+msgid "No, the further away from those heads we go, the better."
+msgstr "Nggak, semakin jauh dari kepala-kepala itu, semakin baik."
+
+msgid "Okay."
+msgstr "Oke."
+
+msgid "I'm starting to doubt there's an exit, with how deep we've gone..."
+msgstr "Aku mulai ragu ada jalan keluar, sedalam ini kita sudah turun..."

@@ -1,0 +1,202 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Empty the ${item:ch1.bucket_full}?"
+msgstr "Kosongkan ${item:ch1.bucket_full}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Empty the ${item:ch1.bucket_full_holy}?"
+msgstr "Kosongkan ${item:ch1.bucket_full_holy}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full_holy}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full_holy}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Fill up the ${item:ch1.bucket}?"
+msgstr "Isi ${item:ch1.bucket}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.item_bucket_on_water.choice.Fill up the ${item:ch1.bucket}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.item_bucket_on_water.choice.Fill up the ${item:ch1.bucket}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "What to do?"
+msgstr "Apa yang harus dilakukan?"
+
+msgid "Kill it here"
+msgstr "Bunuh dia di sini"
+
+msgid "Release it around this area"
+msgstr "Lepaskan dia di sekitar area ini"
+
+msgid "Do nothing"
+msgstr "Jangan lakukan apa-apa"
+
+msgid "The crow shows no interest in it."
+msgstr "Gagak itu tidak menunjukkan minat padanya."
+
+msgid "Nobody seems to want you, little one."
+msgstr "Sepertinya tidak ada yang menginginkanmu, Kecil."
+
+msgid "It refuses to leave the terrarium."
+msgstr "Dia menolak keluar dari terarium."
+
+msgid "He must not like lavender very much..."
+msgstr "Dia pasti tidak terlalu suka lavendel..."
+
+msgid "(Looks like it couldn't swim after all.)"
+msgstr "(Ternyata dia memang tidak bisa berenang.)"
+
+msgid "(You can't place an incomplete doorknob...)"
+msgstr "(Kamu tidak bisa memasang gagang pintu yang belum lengkap...)"
+
+msgid "Lavender flowers are growing all over this place."
+msgstr "Bunga lavendel tumbuh di mana-mana di tempat ini."
+
+msgid "Pretty..."
+msgstr "Cantik..."
+
+msgid "Take ${item:ch1.forest_lavender}?"
+msgstr "Ambil ${item:ch1.forest_lavender}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.misc_lavender.choice.Take ${item:ch1.forest_lavender}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.misc_lavender.choice.Take ${item:ch1.forest_lavender}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A crow standing on a log."
+msgstr "Seekor gagak berdiri di atas batang kayu."
+
+msgid "It's completely unfazed by the rain..."
+msgstr "Dia sama sekali tidak terganggu oleh hujan..."
+
+msgid "A wooden log."
+msgstr "Sebatang kayu gelondongan."
+
+msgid "I came from this direction. There's no reason to go back now."
+msgstr "Aku datang dari arah ini. Tidak ada alasan untuk kembali sekarang."
+
+msgid "You can't see the other side of the lake from here."
+msgstr "Kamu tidak bisa melihat sisi lain danau dari sini."
+
+msgid "A small pond."
+msgstr "Sebuah kolam kecil."
+
+msgid "The caterpillar has moved on. You should too."
+msgstr "Ulat itu sudah pergi. Kamu juga sebaiknya begitu."
+
+msgid "A door with two doorknobs."
+msgstr "Sebuah pintu dengan dua gagang pintu."
+
+msgid "Take a closer look?"
+msgstr "Lihat lebih dekat?"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.move_door.choice.Take a closer look?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.move_door.choice.Take a closer look?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.pnc_door_facility.dlg.lacie"
+msgid "I placed my return doorknob. I shouldn't go anywhere else."
+msgstr "Aku sudah memasang gagang pintu pulangku. Aku sebaiknya tidak pergi ke mana-mana lagi."
+
+msgid "A stairway?"
+msgstr "Tangga?"
+
+msgid "It's so dark... I can't see anything..."
+msgstr "Gelap sekali... Aku tidak bisa melihat apa-apa..."
+
+msgid "Agh... my head..."
+msgstr "Agh... kepalaku..."
+
+msgid "What's going on...?"
+msgstr "Apa yang terjadi...?"
+
+msgid "This doorknob won't even turn."
+msgstr "Gagang pintu ini bahkan tidak bisa diputar."
+
+msgctxt "events.Ch1_Forest_Lakeside_North.pnc_door_grave.dlg.lacie"
+msgid "I placed my return doorknob. I shouldn't go anywhere else."
+msgstr "Aku sudah memasang gagang pintu pulangku. Aku sebaiknya tidak pergi ke mana-mana lagi."
+
+msgid "Hmm..."
+msgstr "Hmm..."
+
+msgid "A strange door with two doorknobs... and empty slots to place more."
+msgstr "Pintu aneh dengan dua gagang pintu... dan slot kosong untuk memasang lebih banyak lagi."
+
+msgid "Amazing... my ${item:ch1.doorknob_return} fits right in. It wasn't a scam after all..."
+msgstr "Luar biasa... ${item:ch1.doorknob_return} milikku pas sekali. Ternyata bukan penipuan..."
+
+msgid "Still... I'm not ready to go home yet, but I'm glad to have found this door."
+msgstr "Meski begitu... aku belum siap pulang, tapi aku senang menemukan pintu ini."
+
+msgctxt "events.Ch1_Forest_Lakeside_North.pnc_door_library.dlg.lacie"
+msgid "I placed my return doorknob. I shouldn't go anywhere else."
+msgstr "Aku sudah memasang gagang pintu pulangku. Aku sebaiknya tidak pergi ke mana-mana lagi."
+
+msgctxt "events.Ch1_Forest_Lakeside_North.pnc_door_moths.dlg.lacie"
+msgid "I placed my return doorknob. I shouldn't go anywhere else."
+msgstr "Aku sudah memasang gagang pintu pulangku. Aku sebaiknya tidak pergi ke mana-mana lagi."
+
+msgctxt "events.Ch1_Forest_Lakeside_North.pnc_door_shop.dlg.lacie"
+msgid "I placed my return doorknob. I shouldn't go anywhere else."
+msgstr "Aku sudah memasang gagang pintu pulangku. Aku sebaiknya tidak pergi ke mana-mana lagi."
+
+msgid "An empty slot."
+msgstr "Slot kosong."
+
+msgid "Place a doorknob?"
+msgstr "Pasang gagang pintu?"
+
+msgid "Gray Doorknob"
+msgstr "Gagang Pintu Abu-Abu"
+
+msgid "Doorknob With Eye"
+msgstr "Gagang Pintu Bermata"
+
+msgid "White Doorknob"
+msgstr "Gagang Pintu Putih"
+
+msgid "Doorknob With Flower"
+msgstr "Gagang Pintu Berbunga"
+
+msgid "Return Doorknob"
+msgstr "Gagang Pintu Pulang"
+
+msgid "Do not"
+msgstr "Jangan"
+
+msgid "Is it really time to go home...?"
+msgstr "Apa sudah waktunya pulang...?"
+
+msgid "Are you sure that you want to place this doorknob?"
+msgstr "Kamu yakin ingin memasang gagang pintu ini?"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.pnc_door_slot.choice.Are you sure that you want to place this doorknob?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_North.pnc_door_slot.choice.Are you sure that you want to place this doorknob?"
+msgid "No"
+msgstr "Tidak"

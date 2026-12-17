@@ -1,0 +1,41 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Interestingly, there's no keyhole on this side."
+msgstr "Menariknya, tidak ada lubang kunci di sisi ini."
+
+msgid "A paper slip with some rules and regulations."
+msgstr "Secarik kertas berisi peraturan."
+
+msgid "\"No running in the hallways.\nNo screaming during recess.\nNo escaping, ever.\""
+msgstr "\"Dilarang berlari di lorong.\nDilarang berteriak saat istirahat.\nDilarang melarikan diri, selamanya.\""
+
+msgid "\"Classroom 4-A\""
+msgstr "\"Ruang Kelas 4-A\""
+
+msgid "\"Classroom 56-W\""
+msgstr "\"Ruang Kelas 56-W\""
+
+msgid "It's too dark to see anything on the other side."
+msgstr "Terlalu gelap untuk melihat apa pun di sisi lain."
+
+msgid "Huh? What's this?"
+msgstr "Hah? Apa ini?"
+
+msgid "Am I back at the school already?"
+msgstr "Apa aku sudah kembali di sekolah?"
+
+msgid "Let's have some fun, shall we? Entertain me for a while, and in return you get..."
+msgstr "Ayo bersenang-senang, ya? Hibur aku sebentar, dan sebagai imbalannya kamu dapat..."
+
+msgid "Nothing."
+msgstr "Tidak dapat apa-apa."
+
+msgid "Huh?"
+msgstr "Hah?"
+
+msgid "Who's talking...?"
+msgstr "Siapa yang bicara...?"
+
+msgid "The door won't open. It seems to be locked."
+msgstr "Pintunya tidak mau terbuka. Sepertinya terkunci."

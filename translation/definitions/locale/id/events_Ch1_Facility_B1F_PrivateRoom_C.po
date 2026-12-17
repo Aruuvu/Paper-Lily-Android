@@ -1,0 +1,71 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The silhouette of a large clock is reflected here."
+msgstr "Siluet jam besar terpantul di sini."
+
+msgid "A large window shaped like a clock towers above you."
+msgstr "Jendela besar berbentuk jam menjulang di atasmu."
+
+msgid "The time is set to 12:00."
+msgstr "Waktunya menunjukkan pukul 12:00."
+
+msgid "There you are!"
+msgstr "Di situ rupanya kamu!"
+
+msgid "How'd you get in there?"
+msgstr "Bagaimana kamu bisa masuk ke sana?"
+
+msgid "I got zapped, like there's something keeping me out."
+msgstr "Aku tersetrum, seperti ada sesuatu yang menahanku di luar."
+
+msgid "Really?"
+msgstr "Sungguh?"
+
+msgid "You didn't even notice me gone!?"
+msgstr "Kamu bahkan nggak sadar aku hilang!?"
+
+msgid "...."
+msgstr "...."
+
+msgid "No."
+msgstr "Nggak."
+
+msgid "Cold..."
+msgstr "Dingin..."
+
+msgid "So what was in there anyway?"
+msgstr "Jadi, apa yang ada di dalam sana?"
+
+msgid "Anything fun?"
+msgstr "Ada yang seru?"
+
+msgid "Yes, very fun."
+msgstr "Ya, seru banget."
+
+msgid "What? Really??"
+msgstr "Apa? Sungguh??"
+
+msgid "What was it?"
+msgstr "Apa itu?"
+
+msgid "I can't tell you."
+msgstr "Aku nggak bisa memberitahumu."
+
+msgid "Huh?!"
+msgstr "Hah?!"
+
+msgid "Why not??"
+msgstr "Kenapa nggak??"
+
+msgid "Because it's more fun that way."
+msgstr "Karena begini lebih seru."
+
+msgid "No way, don't do me dirty like this!"
+msgstr "Nggak bisa, jangan jahat begitu padaku!"
+
+msgid "..."
+msgstr "..."
+
+msgid "(It's strange though. Why wasn't he able to enter?)"
+msgstr "(Tapi aneh. Kenapa dia nggak bisa masuk?)"

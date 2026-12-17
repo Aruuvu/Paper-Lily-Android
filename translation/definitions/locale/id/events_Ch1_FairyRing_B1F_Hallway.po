@@ -1,0 +1,373 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "(Oh... I know where this is)."
+msgstr "(Oh... aku tahu ini di mana)."
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_artist.dlg.aoi"
+msgid "This must be under that weird fella's house."
+msgstr "Ini pasti di bawah rumah orang aneh itu."
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_artist.dlg.aoi"
+msgid "You know, the sculptor?"
+msgstr "Kamu tahu, si pemahat?"
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_artist.dlg.lacie"
+msgid "Yeah."
+msgstr "Iya."
+
+msgid "I think artists are really impressive!"
+msgstr "Menurutku seniman itu keren banget!"
+
+msgid "(What's this..?)"
+msgstr "(Apa ini..?)"
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_artist.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Not really."
+msgstr "Nggak juga."
+
+msgid "Oh, it's a cranky old artist."
+msgstr "Oh, dia seniman tua yang pemarah."
+
+msgid "I've never spoken to him because he's in a bad mood when he's tired."
+msgstr "Aku belum pernah ngobrol dengannya karena dia bad mood kalau lagi capek."
+
+msgid "...And he's almost always tired."
+msgstr "...Dan dia hampir selalu capek."
+
+msgid "But I think artists are really impressive!"
+msgstr "Tapi menurutku seniman itu keren banget!"
+
+msgid "Sculpting is really hard..."
+msgstr "Memahat itu susah banget..."
+
+msgid "Especially hands..."
+msgstr "Apalagi tangan..."
+
+msgid "I can't seem to get my hands right..."
+msgstr "Aku nggak pernah bisa bikin tangan dengan benar..."
+
+msgid "(Oh, that explains...)"
+msgstr "(Oh, pantas saja...)"
+
+msgid "(Huh... the path is open now.)"
+msgstr "(Hah... jalannya sekarang terbuka.)"
+
+msgid "We need to walk slowly... and uh... keep an eye out."
+msgstr "Kita harus jalan pelan-pelan... dan uh... waspada."
+
+msgid "Keep an eye out for what?"
+msgstr "Waspada terhadap apa?"
+
+msgid "For... fairies."
+msgstr "Terhadap... peri."
+
+msgid "Don't you know what this place is!?"
+msgstr "Kamu nggak tahu ini tempat apa!?"
+
+msgid "Lacie, don't you know what this place is!?"
+msgstr "Lacie, kamu nggak tahu ini tempat apa!?"
+
+msgid "...No, not really."
+msgstr "...Nggak, nggak tahu."
+
+msgid "...!"
+msgstr "...!"
+
+msgid "This is the inside of a fairy ring!"
+msgstr "Ini bagian dalam lingkaran peri!"
+
+msgid "Lacie, this is the inside of a fairy ring!"
+msgstr "Lacie, ini bagian dalam lingkaran peri!"
+
+msgid "Um..."
+msgstr "Um..."
+
+msgid "...The mushroom circle from outside?"
+msgstr "...Lingkaran jamur di luar itu?"
+
+msgid "Yep. That's a fairy ring."
+msgstr "Iya. Itu lingkaran peri."
+
+msgid "So this place is..."
+msgstr "Jadi tempat ini..."
+
+msgid "Underneath that circle?"
+msgstr "Di bawah lingkaran itu?"
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_intro.dlg.aoi"
+msgid "Yeah."
+msgstr "Iya."
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_intro.dlg.lacie"
+msgid "Oh."
+msgstr "Oh."
+
+msgid "Can you tell me more?"
+msgstr "Bisa ceritakan lebih banyak?"
+
+msgid "Let's see... I only know the things everyone talks about."
+msgstr "Coba kuingat... aku cuma tahu yang sering dibicarakan orang."
+
+msgid "For one, fairies live in fairy rings, and they're really nasty."
+msgstr "Pertama, peri tinggal di lingkaran peri, dan mereka jahat banget."
+
+msgid "(Fairies...)"
+msgstr "(Peri...)"
+
+msgid "They look nasty too, they have this egg-shaped head that's separated from their body, and they're white, and they have big teeth! And some don't have eyes!"
+msgstr "Penampilannya juga menyeramkan, kepala mereka bentuknya seperti telur dan terpisah dari badannya, warnanya putih, dan giginya besar-besar! Dan ada yang nggak punya mata!"
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_intro.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "But even without the fairies, winding up inside of a fairy ring is..."
+msgstr "Tapi bahkan tanpa peri pun, terdampar di dalam lingkaran peri itu..."
+
+msgid "Well, they say you get stuck here for 7 years."
+msgstr "Yah, katanya kamu akan terjebak di sini selama 7 tahun."
+
+msgid "But nobody has ever escaped because they usually just die before that."
+msgstr "Tapi belum pernah ada yang berhasil keluar karena biasanya mereka mati sebelum itu."
+
+msgid "Oh god this is horrible, we're not gonna escape!"
+msgstr "Ya ampun, ini mengerikan, kita nggak akan bisa keluar!"
+
+msgid "Even if we somehow make it 7 years, that's only a myth!"
+msgstr "Kalaupun kita entah bagaimana bertahan 7 tahun, itu cuma mitos!"
+
+msgid "Maybe it's meant to instill hope in the poor souls that end up here!"
+msgstr "Mungkin itu cuma untuk memberi harapan palsu pada jiwa-jiwa malang yang berakhir di sini!"
+
+msgid "LIKE US! THIS IS A DEAD END!!!"
+msgstr "SEPERTI KITA! INI JALAN BUNTU!!!"
+
+msgid "Aoi."
+msgstr "Aoi."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Cut it off."
+msgstr "Hentikan."
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_intro.dlg.aoi"
+msgid "..."
+msgstr "..."
+
+msgid "Sorry."
+msgstr "Maaf."
+
+msgid "Are the fairies dangerous?"
+msgstr "Apa perinya berbahaya?"
+
+msgid "Yeah..."
+msgstr "Iya..."
+
+msgid "...But everything is dangerous."
+msgstr "...Tapi semuanya berbahaya."
+
+msgid "The floor here is also slowly digesting us."
+msgstr "Lantai di sini juga pelan-pelan mencerna kita."
+
+msgid "I guess you don't feel it because you have shoes, hehe..."
+msgstr "Kamu mungkin nggak merasakannya karena kamu pakai sepatu, hehe..."
+
+msgid "I only have socks, so it's already eating away at them..."
+msgstr "Aku cuma pakai kaus kaki, jadi lantainya sudah mulai menggerogotinya..."
+
+msgid "(Should I offer Aoi my shoes?)"
+msgstr "(Haruskah kutawarkan sepatuku ke Aoi?)"
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_intro.choice.(Should I offer Aoi my shoes?)"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_intro.choice.(Should I offer Aoi my shoes?)"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Would you like my shoes?"
+msgstr "Kamu mau pakai sepatuku?"
+
+msgid "Whaaat? You're offering me your own shoes?!?"
+msgstr "Apaaa? Kamu menawarkan sepatumu sendiri?!?"
+
+msgid "That's so nice of you!"
+msgstr "Kamu baik banget!"
+
+msgid "That's so nice, Lacie!"
+msgstr "Kamu baik banget, Lacie!"
+
+msgid "But no, I'll be alright. I'll just remake my feet if they start being unusable."
+msgstr "Tapi nggak usah, aku akan baik-baik saja. Aku tinggal membuat ulang kakiku kalau sudah nggak bisa dipakai."
+
+msgid "It just burns but that's okay, I'm used to burns."
+msgstr "Rasanya cuma terbakar, tapi nggak apa-apa, aku sudah terbiasa terbakar."
+
+msgid "...I'm used to burns..."
+msgstr "...Aku sudah terbiasa terbakar..."
+
+msgid "Um... okay."
+msgstr "Um... oke."
+
+msgid "(Best not...)"
+msgstr "(Sebaiknya jangan...)"
+
+msgid "(Who knows what this floor will do to my feet...)"
+msgstr "(Siapa tahu lantai ini akan melakukan apa ke kakiku...)"
+
+msgid "(This person is not human, so they will probably be fine.)"
+msgstr "(Orang ini bukan manusia, jadi dia mungkin akan baik-baik saja.)"
+
+msgid "A large skeleton of an unknown creature."
+msgstr "Kerangka besar makhluk tak dikenal."
+
+msgid "Hm...?"
+msgstr "Hm...?"
+
+msgid "What died here...?"
+msgstr "Apa yang mati di sini...?"
+
+msgid "Something big!"
+msgstr "Sesuatu yang besar!"
+
+msgid "Oh!"
+msgstr "Oh!"
+
+msgid "A dragon!"
+msgstr "Naga!"
+
+msgid "(A dragon...!?)"
+msgstr "(Naga...!?)"
+
+msgid "Was I right?!"
+msgstr "Aku benar nggak?!"
+
+msgid "Huh? How should I know?"
+msgstr "Hah? Mana aku tahu?"
+
+msgid "Aw..."
+msgstr "Yah..."
+
+msgid "A large skeleton of a dragon."
+msgstr "Kerangka besar seekor naga."
+
+msgid "(Do dragons really exist in this place...?)"
+msgstr "(Apa naga benar-benar ada di tempat ini...?)"
+
+msgid "Isn't it so cool that humans have dragons in their world?"
+msgstr "Bukankah keren manusia punya naga di dunia mereka?"
+
+msgid "I'd like dragons here too."
+msgstr "Aku juga ingin ada naga di sini."
+
+msgid "(Never mind.)"
+msgstr "(Lupakan saja.)"
+
+msgid "A large skeleton of something other than a dragon."
+msgstr "Kerangka besar sesuatu yang bukan naga."
+
+msgid "We sure are walking a lot."
+msgstr "Kita sudah jalan jauh banget, ya."
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_walk_1.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "My feet don't hurt, or anything. Don't worry!"
+msgstr "Kakiku nggak sakit, kok. Jangan khawatir!"
+
+msgid "I bet there's no way out..."
+msgstr "Kayaknya nggak ada jalan keluar..."
+
+msgid "Hmm..."
+msgstr "Hmm..."
+
+msgid "There's always a way."
+msgstr "Selalu ada jalan."
+
+msgid "(Right...?)"
+msgstr "(Benarkah...?)"
+
+msgid "Whoa."
+msgstr "Wah."
+
+msgid "I like that!"
+msgstr "Aku suka itu!"
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.event_walk_1.dlg.aoi"
+msgid "..."
+msgstr "..."
+
+msgid "The path ends here."
+msgstr "Jalannya berakhir di sini."
+
+msgid "Huh...? Is there really nowhere to go from here...?"
+msgstr "Hah...? Apa benar-benar nggak ada tempat lain untuk pergi dari sini...?"
+
+msgid "A large bone."
+msgstr "Sebuah tulang besar."
+
+msgid "A broken street lamp."
+msgstr "Lampu jalan yang rusak."
+
+msgid "Blue mushrooms are lining the floor."
+msgstr "Jamur biru berjajar di lantai."
+
+msgid "A bunch of rubble."
+msgstr "Setumpuk puing."
+
+msgid "A piece of a sculpture."
+msgstr "Sepotong patung."
+
+msgid "A strangely-shaped pot."
+msgstr "Pot berbentuk aneh."
+
+msgid "There's a large hole on the floor."
+msgstr "Ada lubang besar di lantai."
+
+msgid "(It's deep... and dark.)"
+msgstr "(Dalam... dan gelap.)"
+
+msgid "It doesn't seem very smart to try going down there."
+msgstr "Kayaknya nggak bijak mencoba turun ke sana."
+
+msgid "I feel like there has to be a better option than going down this hole..."
+msgstr "Rasanya pasti ada pilihan yang lebih baik daripada turun ke lubang ini..."
+
+msgid "(We checked everywhere else but...)"
+msgstr "(Kita sudah memeriksa semua tempat lain, tapi...)"
+
+msgid "(If I go down there... it will be impossible to come back up...)"
+msgstr "(Kalau aku turun ke sana... mustahil untuk naik lagi...)"
+
+msgid "Go down the hole?"
+msgstr "Turun ke lubang?"
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.move_hole.choice.Go down the hole?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_FairyRing_B1F_Hallway.move_hole.choice.Go down the hole?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "...Sigh, here we go."
+msgstr "...Huh, ayo kita pergi."
+
+msgid "Wanna turn back?"
+msgstr "Mau berbalik?"
+
+msgid "There's nowhere else to go, so we might as well explore whatever's down there."
+msgstr "Nggak ada tempat lain untuk pergi, jadi sekalian saja kita jelajahi apa pun yang ada di bawah sana."
+
+msgid "Okay."
+msgstr "Oke."
+
+msgid "Going deeper down to find an exit... this isn't very smart, is it?"
+msgstr "Turun lebih dalam untuk mencari jalan keluar... ini nggak terlalu bijak, ya?"

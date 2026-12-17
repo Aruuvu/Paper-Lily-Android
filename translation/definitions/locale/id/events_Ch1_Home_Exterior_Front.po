@@ -1,0 +1,175 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The front door."
+msgstr "Pintu depan."
+
+msgid "I need to paint a red symbol here..."
+msgstr "Aku harus menggambar simbol merah di sini..."
+
+msgid "The front door. There's still no red symbol painted on it."
+msgstr "Pintu depan. Masih belum ada simbol merah yang dilukis di sana."
+
+msgid "Go inside?"
+msgstr "Masuk?"
+
+msgctxt "events.Ch1_Home_Exterior_Front.event_paint_needed.choice.Go inside?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_Exterior_Front.event_paint_needed.choice.Go inside?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "(You filled up the bird food bowl inside.)"
+msgstr "(Kamu mengisi mangkuk makanan burung di dalamnya.)"
+
+msgid "I don't know if I can feed it directly... Let's fill the bird feeder instead."
+msgstr "Aku tidak tahu apa aku bisa memberinya makan langsung... Isi tempat makan burungnya saja."
+
+msgid "The bird food goes in the bird house."
+msgstr "Makanan burungnya ditaruh di rumah burung."
+
+msgid "Let's try it..."
+msgstr "Coba saja..."
+
+msgid "Oh... oh no... lipstick on wood doesn't work at all."
+msgstr "Oh... oh tidak... lipstik di kayu tidak bekerja sama sekali."
+
+msgid "This thing is also completely ruined."
+msgstr "Benda ini juga benar-benar rusak."
+
+msgid "I hope mother won't get angry..."
+msgstr "Kuharap Ibu tidak marah..."
+
+msgid "...Nah. I'll get rid of it and pretend it never existed."
+msgstr "...Ah, sudahlah. Aku akan membuangnya dan berpura-pura benda ini tidak pernah ada."
+
+msgctxt "events.Ch1_Home_Exterior_Front.item_lipstick_on_door.dlg.narrator"
+msgid "It's already done."
+msgstr "Sudah selesai."
+
+msgid "Time to draw..."
+msgstr "Waktunya menggambar..."
+
+msgid "What a strange symbol..."
+msgstr "Simbol yang aneh..."
+
+msgid "Now the house will be even more cursed than it already was."
+msgstr "Sekarang rumah ini akan lebih terkutuk daripada sebelumnya."
+
+msgctxt "events.Ch1_Home_Exterior_Front.item_paint_on_door.dlg.narrator"
+msgid "It's already done."
+msgstr "Sudah selesai."
+
+msgid "I already salted the other door, that should be good enough."
+msgstr "Aku sudah menaburkan garam di pintu yang lain, itu seharusnya cukup."
+
+msgid "The salt probably goes on the inner door, not here."
+msgstr "Garamnya mungkin ditaruh di pintu bagian dalam, bukan di sini."
+
+msgid "That wouldn't be good for the birds."
+msgstr "Itu tidak akan baik untuk burung-burungnya."
+
+msgctxt "events.Ch1_Home_Exterior_Front.item_salt_on_door.dlg.lacie"
+msgid "The salt goes on the inside only..."
+msgstr "Garamnya hanya ditaruh di dalam..."
+
+msgid "Also, I'll clean up the drawing tomorrow, since it's not in the instructions."
+msgstr "Selain itu, aku akan membersihkan gambarnya besok, karena itu tidak ada di petunjuk."
+
+msgctxt "events.Ch1_Home_Exterior_Front.item_salt_on_garage_door.dlg.lacie"
+msgid "The salt goes on the inside only..."
+msgstr "Garamnya hanya ditaruh di dalam..."
+
+msgid "The gates probably don't need salt."
+msgstr "Gerbangnya mungkin tidak perlu garam."
+
+msgid "A birdhouse."
+msgstr "Rumah burung."
+
+msgid "We don't get many birds, but I leave food here for them in case."
+msgstr "Kami tidak kedatangan banyak burung, tapi aku meninggalkan makanan di sini untuk mereka kalau-kalau."
+
+msgid "Where did I put that bag..?"
+msgstr "Di mana aku menaruh tas itu..?"
+
+msgid "Various red and blue flowers."
+msgstr "Berbagai bunga merah dan biru."
+
+msgid "Bright blue flowers."
+msgstr "Bunga biru cerah."
+
+msgid "These lamps turn on automatically at night."
+msgstr "Lampu-lampu ini menyala otomatis di malam hari."
+
+msgid "These lamps turn off automatically during the day."
+msgstr "Lampu-lampu ini mati otomatis di siang hari."
+
+msgid "The curtains prevent you from looking in."
+msgstr "Gordennya mencegahmu melihat ke dalam."
+
+msgid "The garage door. It requires a remote control to open from the outside."
+msgstr "Pintu garasi. Pintu ini memerlukan remote untuk dibuka dari luar."
+
+msgid "A sturdy black gate meant for cars."
+msgstr "Gerbang hitam kokoh yang dibuat untuk mobil."
+
+msgid "A small lamppost."
+msgstr "Tiang lampu kecil."
+
+msgid "The neighbor's front yard is on the other side."
+msgstr "Halaman depan tetangga ada di sisi lain."
+
+msgid "I shouldn't stare... and give them another reason to dislike me."
+msgstr "Aku tidak boleh menatap... dan memberi mereka alasan lain untuk membenciku."
+
+msgid "A crow keeps watch in front of your house."
+msgstr "Seekor gagak berjaga di depan rumahmu."
+
+msgid "Maybe it's waiting for some food?"
+msgstr "Mungkin ia menunggu makanan?"
+
+msgid "I brought the bird food with me, I just have to fill up the feeder."
+msgstr "Aku membawa makanan burungnya, aku tinggal mengisi tempat makannya."
+
+msgid "The feeder is full, but it doesn't seem to care..."
+msgstr "Tempat makannya penuh, tapi ia sepertinya tidak peduli..."
+
+msgid "A large tree."
+msgstr "Pohon besar."
+
+msgid "Its leaves look nice in fall."
+msgstr "Daun-daunnya terlihat bagus di musim gugur."
+
+msgid "A small tree."
+msgstr "Pohon kecil."
+
+msgid "I'd rather go inside right now."
+msgstr "Aku lebih baik masuk sekarang."
+
+msgid "The front gate."
+msgstr "Gerbang depan."
+
+msgid "I don't want to go back outside..."
+msgstr "Aku tidak mau kembali ke luar..."
+
+msgid "Get on the bus?"
+msgstr "Naik bus?"
+
+msgctxt "events.Ch1_Home_Exterior_Front.move_exit.choice.Get on the bus?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_Exterior_Front.move_exit.choice.Get on the bus?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "The bus isn't here yet."
+msgstr "Busnya belum datang."
+
+msgid "The bus isn't here so... Let's just clean up."
+msgstr "Busnya belum datang, jadi... Beres-beres saja."
+
+msgid "Where to?"
+msgstr "Ke mana?"

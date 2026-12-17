@@ -1,0 +1,217 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Maybe I'll explore somewhere else first."
+msgstr "Mungkin aku jelajahi tempat lain dulu."
+
+msgid "There we go."
+msgstr "Nah, beres."
+
+msgctxt "events.Prologue_Classroom_2.item_candles_on_desks_bottom.dlg.narrator"
+msgid "Candles are already set here."
+msgstr "Lilin sudah dipasang di sini."
+
+msgctxt "events.Prologue_Classroom_2.item_candles_on_desks_bottom.dlg.narrator"
+msgid "It's not time for that yet."
+msgstr "Belum waktunya untuk itu."
+
+msgctxt "events.Prologue_Classroom_2.item_candles_on_desks_top.dlg.narrator"
+msgid "Candles are already set here."
+msgstr "Lilin sudah dipasang di sini."
+
+msgctxt "events.Prologue_Classroom_2.item_candles_on_desks_top.dlg.narrator"
+msgid "It's not time for that yet."
+msgstr "Belum waktunya untuk itu."
+
+msgid "The path is already drawn."
+msgstr "Jalurnya sudah digambar."
+
+msgid "Not yet. I'd rather make sure I have everything I need first."
+msgstr "Belum. Aku lebih baik memastikan sudah punya semua yang kubutuhkan dulu."
+
+msgid "Not yet. I want to finish preparing the classrooms first."
+msgstr "Belum. Aku ingin selesai menyiapkan kelas-kelasnya dulu."
+
+msgid "Some broken chalk."
+msgstr "Beberapa kapur yang patah."
+
+msgctxt "events.Prologue_Classroom_2.item_chalk_get.choice"
+msgid "Take it?"
+msgstr "Ambil?"
+
+msgctxt "events.Prologue_Classroom_2.item_chalk_get.choice.Take it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Classroom_2.item_chalk_get.choice.Take it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "I'd rather not get into anymore trouble than I already am."
+msgstr "Aku lebih baik nggak menambah masalah dari yang sudah kualami."
+
+msgid "This should do the trick."
+msgstr "Ini seharusnya berhasil."
+
+msgid "Perfect!"
+msgstr "Sempurna!"
+
+msgid "Totally. Nobody will even notice."
+msgstr "Banget. Nggak akan ada yang sadar."
+
+msgid "Let's do this."
+msgstr "Ayo lakukan ini."
+
+msgid "Not yet."
+msgstr "Belum."
+
+msgctxt "events.Prologue_Classroom_2.item_lighter_on_candles_bottom.dlg.narrator"
+msgid "The candles are already lit."
+msgstr "Lilinnya sudah menyala."
+
+msgctxt "events.Prologue_Classroom_2.item_lighter_on_candles_bottom.dlg.narrator"
+msgid "Burning the school down is not part of the ritual."
+msgstr "Membakar sekolah bukan bagian dari ritual."
+
+msgctxt "events.Prologue_Classroom_2.item_lighter_on_candles_top.dlg.narrator"
+msgid "The candles are already lit."
+msgstr "Lilinnya sudah menyala."
+
+msgctxt "events.Prologue_Classroom_2.item_lighter_on_candles_top.dlg.narrator"
+msgid "Burning the school down is not part of the ritual."
+msgstr "Membakar sekolah bukan bagian dari ritual."
+
+msgid "It's already done."
+msgstr "Sudah selesai."
+
+msgid "This isn't the time for that."
+msgstr "Ini bukan waktunya untuk itu."
+
+msgid "A geography textbook."
+msgstr "Buku pelajaran geografi."
+
+msgid "Some textbooks you don't care about."
+msgstr "Beberapa buku pelajaran yang nggak kamu pedulikan."
+
+msgid "A clean chalkboard."
+msgstr "Papan tulis yang bersih."
+
+msgctxt "events.Prologue_Classroom_2.misc_desk_bottom.dlg.narrator"
+msgid "A wooden desk."
+msgstr "Meja kayu."
+
+msgctxt "events.Prologue_Classroom_2.misc_desk_bottom.dlg.narrator"
+msgid "The candle burns warmly."
+msgstr "Lilinnya menyala dengan hangat."
+
+msgctxt "events.Prologue_Classroom_2.misc_desk_bottom.dlg.narrator"
+msgid "The candle is unlit."
+msgstr "Lilinnya belum menyala."
+
+msgctxt "events.Prologue_Classroom_2.misc_desk_top.dlg.narrator"
+msgid "A wooden desk."
+msgstr "Meja kayu."
+
+msgctxt "events.Prologue_Classroom_2.misc_desk_top.dlg.narrator"
+msgid "The candle burns warmly."
+msgstr "Lilinnya menyala dengan hangat."
+
+msgctxt "events.Prologue_Classroom_2.misc_desk_top.dlg.narrator"
+msgid "The candle is unlit."
+msgstr "Lilinnya belum menyala."
+
+msgid "A model of Earth. It's fun to spin it."
+msgstr "Model Bumi. Seru memutarnya."
+
+msgid "A paper slip with a list of regulations."
+msgstr "Secarik kertas berisi daftar peraturan."
+
+msgid "No one reads these, why do they bother?"
+msgstr "Nggak ada yang membaca ini, kenapa mereka repot-repot?"
+
+msgid "Some classroom attendance sheets and schedules."
+msgstr "Beberapa lembar absensi kelas dan jadwal."
+
+msgid "A happy green plant."
+msgstr "Tanaman hijau yang bahagia."
+
+msgid "The plant is no longer happy."
+msgstr "Tanamannya nggak lagi bahagia."
+
+msgid "The teacher's podium."
+msgstr "Podium guru."
+
+msgid "There's a useless history book as well."
+msgstr "Ada juga buku sejarah yang nggak berguna."
+
+msgid "Some boring textbooks."
+msgstr "Beberapa buku pelajaran yang membosankan."
+
+msgid "Some very thick, school-related books."
+msgstr "Beberapa buku yang sangat tebal, berhubungan dengan sekolah."
+
+msgid "Some books and... chalk."
+msgstr "Beberapa buku dan... kapur."
+
+msgctxt "events.Prologue_Classroom_2.misc_shelf2b.choice"
+msgid "Take it?"
+msgstr "Ambil?"
+
+msgctxt "events.Prologue_Classroom_2.misc_shelf2b.choice.Take it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Classroom_2.misc_shelf2b.choice.Take it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's nothing else of use."
+msgstr "Nggak ada lagi yang berguna."
+
+msgid "A trash can. You feel uninclined to dig through it."
+msgstr "Tempat sampah. Kamu nggak berminat mengaisnya."
+
+msgctxt "events.Prologue_Classroom_2.misc_window1.dlg.narrator"
+msgid "The curtains should stay closed."
+msgstr "Gordennya harus tetap tertutup."
+
+msgid "Uh-oh. The curtains here are missing."
+msgstr "Uh-oh. Gorden di sini hilang."
+
+msgid "According to the ritual instructions, I need to black out all the rooms..."
+msgstr "Menurut petunjuk ritual, aku harus membuat semua ruangan gelap total..."
+
+msgid "But where will I find new curtains...?"
+msgstr "Tapi di mana aku bisa menemukan gorden baru...?"
+
+msgid "Maybe the theater club has some curtains I can borrow?"
+msgstr "Mungkin klub teater punya gorden yang bisa kupinjam?"
+
+msgid "Yeah, it does."
+msgstr "Ya, punya."
+
+msgid "I hope these curtains will work."
+msgstr "Semoga gorden ini bisa dipakai."
+
+msgid "I replaced the missing curtains. No need to mess with it anymore."
+msgstr "Aku sudah mengganti gorden yang hilang. Nggak perlu mengutak-atiknya lagi."
+
+msgid "I need to block the light from this window."
+msgstr "Aku harus menghalangi cahaya dari jendela ini."
+
+msgctxt "events.Prologue_Classroom_2.misc_window3.dlg.narrator"
+msgid "The curtains should stay closed."
+msgstr "Gordennya harus tetap tertutup."
+
+msgid "Should I sort the desks in this classroom now?"
+msgstr "Haruskah aku merapikan meja di kelas ini sekarang?"
+
+msgctxt "events.Prologue_Classroom_2.move_enter.choice.Should I sort the desks in this classroom now?"
+msgid "Yes"
+msgstr "Ya"
+
+msgid "Not yet"
+msgstr "Belum"
+
+msgid "Let's get started."
+msgstr "Ayo mulai."

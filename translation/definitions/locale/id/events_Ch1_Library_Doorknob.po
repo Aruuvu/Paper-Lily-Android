@@ -1,0 +1,95 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Dozens of books are neatly organized on the shelves."
+msgstr "Puluhan buku tertata rapi di rak."
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_1.choice"
+msgid "An untitled book stands out. Read a passage?"
+msgstr "Sebuah buku tanpa judul menonjol. Baca satu bagian?"
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_1.choice.An untitled book stands out. Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_1.choice.An untitled book stands out. Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Variations of rituals ______carefully documented ______ recipient."
+msgstr "Variasi ritual ______didokumentasikan dengan cermat ______ penerima."
+
+msgid "Any human that enters ______ by way of a ritual is carefully tracked."
+msgstr "Setiap manusia yang masuk ______ melalui ritual dilacak dengan cermat."
+
+msgid "No accounts of humans infiltrating by their own means exist, _________ easily detected."
+msgstr "Tidak ada catatan manusia menyusup dengan caranya sendiri, _________ mudah terdeteksi."
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_2.choice"
+msgid "An untitled book stands out. Read a passage?"
+msgstr "Sebuah buku tanpa judul menonjol. Baca satu bagian?"
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_2.choice.An untitled book stands out. Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_2.choice.An untitled book stands out. Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Average recorded survival time of humans following ritual rules: 15 minutes."
+msgstr "Rata-rata waktu bertahan hidup manusia yang tercatat setelah mengikuti aturan ritual: 15 menit."
+
+msgid "Average survival time ________ breaching ritual rules: 140 minutes."
+msgstr "Rata-rata waktu bertahan hidup ________ melanggar aturan ritual: 140 menit."
+
+msgid "Average rate of adherence to the ritual rules: 98.31%"
+msgstr "Rata-rata tingkat kepatuhan terhadap aturan ritual: 98,31%"
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_3.choice"
+msgid "An untitled book stands out. Read a passage?"
+msgstr "Sebuah buku tanpa judul menonjol. Baca satu bagian?"
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_3.choice.An untitled book stands out. Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_3.choice.An untitled book stands out. Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Demons can pick up on a human's soul from at least five meters away."
+msgstr "Iblis dapat mendeteksi jiwa manusia dari jarak setidaknya lima meter."
+
+msgid "Exceptions exist ___________ as well as the elderly or the sick; they are less perceivable and less satiating."
+msgstr "Pengecualian ada ___________ serta lansia atau orang sakit; mereka lebih sulit dirasakan dan kurang mengenyangkan."
+
+msgid "Due to these factors, their value is considered to be negligible."
+msgstr "Karena faktor-faktor ini, nilai mereka dianggap tidak berarti."
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_4.choice"
+msgid "An untitled book stands out. Read a passage?"
+msgstr "Sebuah buku tanpa judul menonjol. Baca satu bagian?"
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_4.choice.An untitled book stands out. Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Library_Doorknob.misc_books_4.choice.An untitled book stands out. Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Demons won't hesitate to kill and consume ______"
+msgstr "Iblis tidak akan ragu membunuh dan memakan ______"
+
+msgid "_____'s regulations don't allow free consumption of souls ________ must be reported."
+msgstr "Peraturan _____ tidak mengizinkan konsumsi jiwa secara bebas ________ harus dilaporkan."
+
+msgid "Any demand ________ through the appropriate channels."
+msgstr "Setiap permintaan ________ melalui saluran yang sesuai."
+
+msgid "White grass is growing on the floor. It's soft to the touch."
+msgstr "Rumput putih tumbuh di lantai. Lembut saat disentuh."
+
+msgid "You can spot some faint shapes in the window."
+msgstr "Kamu bisa melihat beberapa bentuk samar di jendela."

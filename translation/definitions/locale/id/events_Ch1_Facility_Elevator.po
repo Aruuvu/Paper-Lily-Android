@@ -1,0 +1,38 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "A floor indicator."
+msgstr "Indikator lantai."
+
+msgid "The elevator has no power, so the indicator lights are off."
+msgstr "Liftnya nggak punya daya, jadi lampu indikatornya mati."
+
+msgid "Where to?"
+msgstr "Mau ke mana?"
+
+msgid "B1F"
+msgstr "B1F"
+
+msgid "B2F"
+msgstr "B2F"
+
+msgid "B3F"
+msgstr "B3F"
+
+msgid "B4F"
+msgstr "B4F"
+
+msgid "Never mind"
+msgstr "Tidak jadi"
+
+msgid "Nothing happens."
+msgstr "Nggak terjadi apa-apa."
+
+msgid "The button is not responding."
+msgstr "Tombolnya nggak merespons."
+
+msgid "An emblem that looks like an eye of some sort."
+msgstr "Lambang yang kelihatan seperti semacam mata."
+
+msgid "The doors are stuck..."
+msgstr "Pintunya macet..."

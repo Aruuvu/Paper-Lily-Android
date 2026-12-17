@@ -1,0 +1,50 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Are you sure you'll be okay?"
+msgstr "Kamu yakin kamu akan baik-baik saja?"
+
+msgid "Yeah for sure!"
+msgstr "Ya, yakin!"
+
+msgid "Tip top shape."
+msgstr "Sehat walafiat."
+
+msgid "..."
+msgstr "..."
+
+msgid "Take your time."
+msgstr "Santai saja, nggak usah buru-buru."
+
+msgid "I mean... it's not like I'm bleeding out or anything."
+msgstr "Maksudku... bukannya aku kehabisan darah atau apa."
+
+msgid "(I need to find an exit fast.)"
+msgstr "(Aku harus cepat menemukan jalan keluar.)"
+
+msgid "Sai is not moving."
+msgstr "Sai tidak bergerak."
+
+msgid "She's back..... She's back."
+msgstr "Dia kembali..... Dia kembali."
+
+msgid "She's singing in my ears....."
+msgstr "Dia bernyanyi di telingaku....."
+
+msgid "Singing all the time....."
+msgstr "Bernyanyi terus....."
+
+msgid "Humming..."
+msgstr "Bersenandung..."
+
+msgid "Burning..."
+msgstr "Terbakar..."
+
+msgid "Oh no... burning...."
+msgstr "Oh tidak... terbakar...."
+
+msgid "Hahahahaha....."
+msgstr "Hahahahaha....."
+
+msgid "Burning."
+msgstr "Terbakar."

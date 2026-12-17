@@ -1,0 +1,34 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgctxt "events.Ch1_Forest_Path_4.misc_tree.dlg.narrator"
+msgid "A red tree."
+msgstr "Pohon merah."
+
+msgid "It stands out..."
+msgstr "Pohon itu mencolok..."
+
+msgid "Is there anything special about it?"
+msgstr "Apa ada yang istimewa darinya?"
+
+msgctxt "events.Ch1_Forest_Path_4.misc_tree_behind.dlg.narrator"
+msgid "A red tree."
+msgstr "Pohon merah."
+
+msgid "Hmm? There's a paper with something stuck to it."
+msgstr "Hmm? Ada kertas dengan sesuatu yang menempel padanya."
+
+msgid "Take ${item:ch1.forest_lockedsite_key}?"
+msgstr "Ambil ${item:ch1.forest_lockedsite_key}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "(You don't need that key, so it was discarded.)"
+msgstr "(Kamu tidak membutuhkan kunci itu, jadi kunci itu dibuang.)"
+
+msgid "There's also a note taped to the tree."
+msgstr "Ada juga catatan yang ditempel di pohon itu."

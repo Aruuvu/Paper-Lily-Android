@@ -1,0 +1,8 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "An X you drew with chalk."
+msgstr "Tanda X yang kamu gambar dengan kapur."
+
+msgid "Please work..."
+msgstr "Semoga berhasil..."

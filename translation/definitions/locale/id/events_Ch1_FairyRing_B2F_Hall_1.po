@@ -1,0 +1,106 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Hm? What's that?"
+msgstr "Hm? Apa itu?"
+
+msgid "Oh that? It's a fairy head."
+msgstr "Oh, itu? Itu kepala peri."
+
+msgid "A... head? Is the rest of the fairy just buried?"
+msgstr "Kepala...? Apa sisa badan perinya terkubur?"
+
+msgid "No, it's probably roaming around somewhere."
+msgstr "Nggak, badannya mungkin berkeliaran di suatu tempat."
+
+msgid "But the heads are dangerous too, be careful."
+msgstr "Tapi kepalanya juga berbahaya, hati-hati."
+
+msgid "There's another one..."
+msgstr "Ada satu lagi..."
+
+msgid "But... this one definitely has eyes, doesn't it?"
+msgstr "Tapi... yang ini jelas punya mata, kan?"
+
+msgid "Maybe they're nostrils."
+msgstr "Mungkin itu lubang hidung."
+
+msgid "Wha- nostrils?"
+msgstr "Ap- lubang hidung?"
+
+msgid "Could that be?"
+msgstr "Apa mungkin begitu?"
+
+msgid "They're eyes"
+msgstr "Itu mata"
+
+msgid "They're nostrils"
+msgstr "Itu lubang hidung"
+
+msgid "(That's ridiculous.)"
+msgstr "(Itu konyol.)"
+
+msgid "I suppose I hadn't thought of it that way..."
+msgstr "Kayaknya aku belum pernah memikirkannya seperti itu..."
+
+msgid "(Anyways... how will we pass without it seeing us?)"
+msgstr "(Pokoknya... bagaimana kita lewat tanpa terlihat olehnya?)"
+
+msgid "Now there's a bunch of them..."
+msgstr "Sekarang ada banyak..."
+
+msgid "This is going to be a thing, isn't it."
+msgstr "Ini akan jadi hal yang terus-terusan, ya."
+
+msgid "Wanna turn back?"
+msgstr "Mau berbalik?"
+
+msgid "Wait, I can try to visualize a solution..."
+msgstr "Tunggu, aku bisa mencoba membayangkan solusinya..."
+
+msgid "Visualize solution?"
+msgstr "Membayangkan solusi?"
+
+msgid "Yes, please"
+msgstr "Ya, tolong"
+
+msgid "I don't need it"
+msgstr "Aku nggak butuh"
+
+msgid "It's probably something like that."
+msgstr "Kayaknya kurang lebih seperti itu."
+
+msgid "Wow! Amazing!"
+msgstr "Wah! Hebat!"
+
+msgid "Okay..."
+msgstr "Oke..."
+
+msgid "A fairy head. It only has a mouth."
+msgstr "Kepala peri. Ia hanya punya mulut."
+
+msgid "It only has a mouth... is that why it can't see me even though I'm this close?"
+msgstr "Ia hanya punya mulut... apa itu sebabnya ia nggak bisa melihatku padahal aku sedekat ini?"
+
+msgid "A fairy head. It only has nostrils."
+msgstr "Kepala peri. Ia hanya punya lubang hidung."
+
+msgid "A fairy head. It only has eyes."
+msgstr "Kepala peri. Ia hanya punya mata."
+
+msgid "It seems like this one can only see to the sides..."
+msgstr "Kayaknya yang ini hanya bisa melihat ke samping..."
+
+msgctxt "events.Ch1_FairyRing_B2F_Hall_1.misc_plant_1.dlg.narrator"
+msgid "A small plant. It seems to block the fairy's view."
+msgstr "Tanaman kecil. Kayaknya tanaman ini menghalangi pandangan peri itu."
+
+msgid "This thing... does it block the head's view?"
+msgstr "Benda ini... apa menghalangi pandangan kepala itu?"
+
+msgctxt "events.Ch1_FairyRing_B2F_Hall_1.misc_plant_2.dlg.narrator"
+msgid "A small plant. It seems to block the fairy's view."
+msgstr "Tanaman kecil. Kayaknya tanaman ini menghalangi pandangan peri itu."
+
+msgid "As long as these black plant things are there, it should be possible to go around."
+msgstr "Selama tanaman hitam ini ada, harusnya kita bisa memutar melewatinya."

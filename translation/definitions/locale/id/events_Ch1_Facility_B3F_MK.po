@@ -1,0 +1,42 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "A house?"
+msgstr "Rumah?"
+
+msgid "Why's there a house so deep underground?"
+msgstr "Kenapa ada rumah sedalam ini di bawah tanah?"
+
+msgctxt "events.Ch1_Facility_B3F_MK.event_first_time.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Oh!"
+msgstr "Oh!"
+
+msgid "Maybe someone lives here."
+msgstr "Mungkin ada yang tinggal di sini."
+
+msgid "But if there's an entrance to a house down here, maybe there's also an exit on the other side."
+msgstr "Tapi kalau ada pintu masuk rumah di bawah sini, mungkin ada juga pintu keluar di sisi lain."
+
+msgid "Don't you think?"
+msgstr "Bukankah begitu?"
+
+msgid "Well, no way to go but forward."
+msgstr "Yah, nggak ada jalan selain maju."
+
+msgid "A mailbox. It's empty."
+msgstr "Kotak surat. Kosong."
+
+msgid "You can't see anything through the window."
+msgstr "Kamu nggak bisa melihat apa pun lewat jendela."
+
+msgid "A solid wall has appeared where the hallway was."
+msgstr "Dinding kokoh muncul di tempat lorong tadi berada."
+
+msgid "Huh...? What?"
+msgstr "Hah...? Apa?"
+
+msgid "We're getting trapped deeper and deeper... I really hope we find that door soon."
+msgstr "Kita terjebak semakin dalam... Aku benar-benar berharap kita segera menemukan pintu itu."

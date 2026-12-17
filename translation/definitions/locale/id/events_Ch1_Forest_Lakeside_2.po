@@ -1,0 +1,112 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Empty the ${item:ch1.bucket_full}?"
+msgstr "Kosongkan ${item:ch1.bucket_full}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Empty the ${item:ch1.bucket_full_holy}?"
+msgstr "Kosongkan ${item:ch1.bucket_full_holy}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full_holy}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.item_bucket_already_full.choice.Empty the ${item:ch1.bucket_full_holy}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "The faucet isn't working."
+msgstr "Kerannya tidak berfungsi."
+
+msgid "Fill up the ${item:ch1.bucket}?"
+msgstr "Isi ${item:ch1.bucket}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.item_bucket_on_water.choice.Fill up the ${item:ch1.bucket}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.item_bucket_on_water.choice.Fill up the ${item:ch1.bucket}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's a boat paddle here."
+msgstr "Ada dayung perahu di sini."
+
+msgid "Take ${item:ch1.forest_paddles}?"
+msgstr "Ambil ${item:ch1.forest_paddles}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.item_paddles_get.choice.Take ${item:ch1.forest_paddles}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.item_paddles_get.choice.Take ${item:ch1.forest_paddles}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "I don't think this is where I'm supposed to put them..."
+msgstr "Kurasa bukan di sini tempatku meletakkannya..."
+
+msgid "The note said something about a \"little keeper\"...?"
+msgstr "Catatan itu menyebutkan sesuatu tentang \"penjaga kecil\"...?"
+
+msgid "There's a faucet coming out of the water."
+msgstr "Ada keran yang muncul dari air."
+
+msgid "Turn it on?"
+msgstr "Nyalakan?"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.misc_faucet.choice.Turn it on?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.misc_faucet.choice.Turn it on?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Nothing is coming out of the faucet."
+msgstr "Tidak ada yang keluar dari keran."
+
+msgid "The water flows freely from the faucet."
+msgstr "Air mengalir bebas dari keran."
+
+msgid "Something's floating near the stream..."
+msgstr "Ada sesuatu yang mengapung di dekat aliran air..."
+
+msgid "Take ${item:ch1.doorknob_library_fragment}?"
+msgstr "Ambil ${item:ch1.doorknob_library_fragment}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.misc_faucet.choice.Take ${item:ch1.doorknob_library_fragment}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.misc_faucet.choice.Take ${item:ch1.doorknob_library_fragment}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Pink water lilies can be seen."
+msgstr "Teratai air merah muda terlihat di sana."
+
+msgid "Take some ${item:ch1.lakeside_petals_pink}?"
+msgstr "Ambil beberapa ${item:ch1.lakeside_petals_pink}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.misc_flowers.choice.Take some ${item:ch1.lakeside_petals_pink}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_2.misc_flowers.choice.Take some ${item:ch1.lakeside_petals_pink}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A structure housing a lamp."
+msgstr "Sebuah bangunan kecil tempat lampu."
+
+msgid "The water is calm."
+msgstr "Airnya tenang."

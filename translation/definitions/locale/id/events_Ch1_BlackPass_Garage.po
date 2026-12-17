@@ -1,0 +1,60 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "It's here!"
+msgstr "Ada di sini!"
+
+msgid "What was that...?"
+msgstr "Apa itu tadi...?"
+
+msgid "It's not here."
+msgstr "Tidak ada di sini."
+
+msgctxt "events.Ch1_BlackPass_Garage.event_roll.dlg.narrator"
+msgid "Nothing else of interest."
+msgstr "Tidak ada hal menarik lainnya."
+
+msgid "The garage door is missing. It's just a wall here."
+msgstr "Pintu garasinya tidak ada. Di sini hanya dinding."
+
+msgid "There's nothing else to do here."
+msgstr "Tidak ada lagi yang bisa dilakukan di sini."
+
+msgctxt "events.Ch1_BlackPass_Garage.misc_wardrobe_10.dlg.narrator"
+msgid "Nothing else of interest."
+msgstr "Tidak ada hal menarik lainnya."
+
+msgctxt "events.Ch1_BlackPass_Garage.misc_wardrobe_2.dlg.narrator"
+msgid "Nothing else of interest."
+msgstr "Tidak ada hal menarik lainnya."
+
+msgctxt "events.Ch1_BlackPass_Garage.misc_wardrobe_3.dlg.narrator"
+msgid "Nothing else of interest."
+msgstr "Tidak ada hal menarik lainnya."
+
+msgctxt "events.Ch1_BlackPass_Garage.misc_wardrobe_4.dlg.narrator"
+msgid "Nothing else of interest."
+msgstr "Tidak ada hal menarik lainnya."
+
+msgctxt "events.Ch1_BlackPass_Garage.misc_wardrobe_5.dlg.narrator"
+msgid "Nothing else of interest."
+msgstr "Tidak ada hal menarik lainnya."
+
+msgctxt "events.Ch1_BlackPass_Garage.misc_wardrobe_6.dlg.narrator"
+msgid "Nothing else of interest."
+msgstr "Tidak ada hal menarik lainnya."
+
+msgctxt "events.Ch1_BlackPass_Garage.misc_wardrobe_7.dlg.narrator"
+msgid "Nothing else of interest."
+msgstr "Tidak ada hal menarik lainnya."
+
+msgctxt "events.Ch1_BlackPass_Garage.misc_wardrobe_8.dlg.narrator"
+msgid "Nothing else of interest."
+msgstr "Tidak ada hal menarik lainnya."
+
+msgctxt "events.Ch1_BlackPass_Garage.misc_wardrobe_9.dlg.narrator"
+msgid "Nothing else of interest."
+msgstr "Tidak ada hal menarik lainnya."
+
+msgid "It won't open!"
+msgstr "Tidak bisa dibuka!"

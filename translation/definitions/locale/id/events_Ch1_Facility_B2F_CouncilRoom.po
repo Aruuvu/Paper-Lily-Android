@@ -1,0 +1,92 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Wow."
+msgstr "Wow."
+
+msgid "Is this a meeting room or something...?"
+msgstr "Apa ini ruang rapat atau semacamnya...?"
+
+msgid "What do you think they held meetings about?"
+msgstr "Menurutmu mereka rapat tentang apa?"
+
+msgid "Wait..."
+msgstr "Tunggu..."
+
+msgid "Who do you think held meetings?"
+msgstr "Menurutmu siapa yang mengadakan rapat?"
+
+msgid "Looks like a room where you plot world domination."
+msgstr "Kelihatannya seperti ruangan tempat merencanakan penguasaan dunia."
+
+msgid "Think those windows lead anywhere?"
+msgstr "Menurutmu jendela-jendela itu mengarah ke suatu tempat?"
+
+msgid "..."
+msgstr "..."
+
+msgid "You okay?"
+msgstr "Kamu baik-baik saja?"
+
+msgid "Yes. I just have this persistent headache following me around."
+msgstr "Ya. Aku cuma punya sakit kepala terus-menerus yang mengikutiku ke mana-mana."
+
+msgid "Oh. That sucks."
+msgstr "Oh. Menyebalkan."
+
+msgid "A chair. It's nailed to the ground."
+msgstr "Kursi. Kursi itu dipaku ke lantai."
+
+msgid "There's some sort of clothing hanging from the chair. You can't see very well."
+msgstr "Ada semacam pakaian tergantung di kursi itu. Kamu tidak bisa melihatnya dengan jelas."
+
+msgid "There's a coat hanging from the chair."
+msgstr "Ada mantel tergantung di kursi itu."
+
+msgid "Put it on"
+msgstr "Pakai"
+
+msgid "Check the pockets"
+msgstr "Periksa sakunya"
+
+msgid "Don't touch it"
+msgstr "Jangan sentuh"
+
+msgid "There's a note in one of the pockets:"
+msgstr "Ada catatan di salah satu sakunya:"
+
+msgid "${img:stamp_council} MEETING 221 NOTES"
+msgstr "${img:stamp_council} CATATAN RAPAT 221"
+
+msgid "\"...members are growing increasingly restless....\""
+msgstr "\"...para anggota semakin gelisah....\""
+
+msgid "\"...expressing disapproval for Lilith...\""
+msgstr "\"...menyatakan ketidaksetujuan terhadap Lilith...\""
+
+msgid "\"...might be planning to oust her...\""
+msgstr "\"...mungkin berencana menggulingkannya...\""
+
+msgid "\"...could get ugly really fast...\""
+msgstr "\"...bisa jadi buruk dengan sangat cepat...\""
+
+msgid "A round table."
+msgstr "Meja bundar."
+
+msgid "(It almost looks like... an eye?)"
+msgstr "(Hampir kelihatan seperti... mata?)"
+
+msgid "There's a valve handle on the desk."
+msgstr "Ada gagang katup di meja."
+
+msgid "Take ${item:ch1.facility_handle_pentagon}?"
+msgstr "Ambil ${item:ch1.facility_handle_pentagon}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "A bright, imposing window."
+msgstr "Jendela yang terang dan megah."

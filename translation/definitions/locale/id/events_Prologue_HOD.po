@@ -1,0 +1,204 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "That's strange."
+msgstr "Aneh."
+
+msgid "Have I already passed through here?"
+msgstr "Apa aku sudah pernah lewat sini?"
+
+msgctxt "events.Prologue_HOD.event_kat_explore_1.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "I have."
+msgstr "Sudah."
+
+msgid "Hmm..."
+msgstr "Hmm..."
+
+msgid "There must be something I missed."
+msgstr "Pasti ada sesuatu yang kulewatkan."
+
+msgid "Um... am I lost? I don't remember this hallway being so long before."
+msgstr "Um... apa aku tersesat? Aku tidak ingat lorong ini sepanjang ini sebelumnya."
+
+msgid "Uh-oh... The hairpin is bent badly."
+msgstr "Uh-oh... Jepit rambutnya bengkok parah."
+
+msgid "I don't think it can take much more of this."
+msgstr "Kurasa jepit ini tidak akan tahan lebih lama lagi."
+
+msgid "The hairpin broke."
+msgstr "Jepit rambutnya patah."
+
+msgid "The door unlocked!"
+msgstr "Pintunya tidak terkunci lagi!"
+
+msgid "Before proceeding through the door, do you wish to save your progress?"
+msgstr "Sebelum melewati pintu, apa kamu ingin menyimpan progresmu?"
+
+msgctxt "events.Prologue_HOD.event_move_to_hallway.choice.Before proceeding through the door, do you wish to save your progress?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_HOD.event_move_to_hallway.choice.Before proceeding through the door, do you wish to save your progress?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "The lock looks really sturdy."
+msgstr "Kuncinya kelihatan sangat kokoh."
+
+msgid "Should I try to pick it?"
+msgstr "Haruskah aku mencoba membobolnya?"
+
+msgctxt "events.Prologue_HOD.item_hairpin_on_door3.choice.Should I try to pick it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_HOD.item_hairpin_on_door3.choice.Should I try to pick it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's a key hanging from a hook."
+msgstr "Ada kunci tergantung di kait."
+
+msgid "Take Key?"
+msgstr "Ambil Kunci?"
+
+msgctxt "events.Prologue_HOD.item_key_get.choice.Take Key?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_HOD.item_key_get.choice.Take Key?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's nothing left."
+msgstr "Tidak ada yang tersisa."
+
+msgid "The key fits!"
+msgstr "Kuncinya cocok!"
+
+msgid "I don't suppose I could burn these planks down...?"
+msgstr "Kurasa aku tidak bisa membakar papan-papan ini...?"
+
+msgid "Ugh, it's no use. I'll run out of fuel before they even warm up."
+msgstr "Ugh, percuma. Bahan bakarku akan habis sebelum papan-papannya sempat hangat."
+
+msgid "There's no point in that."
+msgstr "Tidak ada gunanya."
+
+msgid "Hm... This is a closed space."
+msgstr "Hm... Ini ruang tertutup."
+
+msgid "If this turns out to be flammable, it could get really dangerous."
+msgstr "Kalau ini ternyata mudah terbakar, bisa sangat berbahaya."
+
+msgid "I really shouldn't."
+msgstr "Aku benar-benar tidak seharusnya melakukannya."
+
+msgid "This door has no keyhole."
+msgstr "Pintu ini tidak punya lubang kunci."
+
+msgid "This key doesn't fit here."
+msgstr "Kunci ini tidak cocok di sini."
+
+msgid "A black substance drips down from here."
+msgstr "Zat hitam menetes dari sini."
+
+msgid "Where is this stuff coming from?"
+msgstr "Dari mana benda ini berasal?"
+
+msgid "A black substance drips down from above."
+msgstr "Zat hitam menetes dari atas."
+
+msgid "Whatever it is, it looks disgusting."
+msgstr "Apa pun itu, kelihatannya menjijikkan."
+
+msgid "A large amount of a black substance has accumulated under the stairs."
+msgstr "Zat hitam dalam jumlah besar terkumpul di bawah tangga."
+
+msgid "This stuff makes me uneasy... What if it comes alive or something?"
+msgstr "Benda ini membuatku gelisah... Bagaimana kalau benda ini hidup atau semacamnya?"
+
+msgid "The way these mirrors are set on the walls is almost comforting."
+msgstr "Cara cermin-cermin ini terpasang di dinding hampir terasa menenangkan."
+
+msgid "But staring into mirrors in a place like this..."
+msgstr "Tapi menatap cermin di tempat seperti ini..."
+
+msgid "It's almost like I'm asking to be jump-scared."
+msgstr "Rasanya seperti aku meminta dikagetkan."
+
+msgid "Multiple reflections stare back at you."
+msgstr "Banyak bayangan menatap balik padamu."
+
+msgid "Nonsensical pipes run all over the place."
+msgstr "Pipa-pipa tidak masuk akal membentang ke mana-mana."
+
+msgid "They are warm to the touch. Is this some sort of heating?"
+msgstr "Pipa-pipanya hangat saat disentuh. Apa ini semacam pemanas?"
+
+msgctxt "events.Prologue_HOD.move_door1.dlg.narrator"
+msgid "A door with an odd pattern."
+msgstr "Pintu dengan pola aneh."
+
+msgctxt "events.Prologue_HOD.move_door1.dlg.kat"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgctxt "events.Prologue_HOD.move_door2.dlg.narrator"
+msgid "A door with an odd pattern."
+msgstr "Pintu dengan pola aneh."
+
+msgid "It's very locked."
+msgstr "Terkunci rapat."
+
+msgid "This door is open..."
+msgstr "Pintu ini terbuka..."
+
+msgid "Wasn't it boarded up...?"
+msgstr "Bukankah tadi pintu ini dipapan...?"
+
+msgctxt "events.Prologue_HOD.move_door2.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "Everything else is locked... I have no other choice but to go in..."
+msgstr "Semua yang lain terkunci... Aku tidak punya pilihan selain masuk..."
+
+msgid "A fairly normal-looking door."
+msgstr "Pintu yang kelihatannya cukup normal."
+
+msgctxt "events.Prologue_HOD.move_door3.dlg.kat"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgid "There's nothing here."
+msgstr "Tidak ada apa-apa di sini."
+
+msgid "A small door with an odd pattern."
+msgstr "Pintu kecil dengan pola aneh."
+
+msgctxt "events.Prologue_HOD.move_door4.dlg.kat"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgid "A door with a glossy finish."
+msgstr "Pintu dengan lapisan akhir mengilap."
+
+msgid "You can see yourself in it."
+msgstr "Kamu bisa melihat dirimu di pintu itu."
+
+msgctxt "events.Prologue_HOD.move_door5.dlg.kat"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgctxt "events.Prologue_HOD.move_door6.dlg.narrator"
+msgid "A door with an odd pattern."
+msgstr "Pintu dengan pola aneh."
+
+msgctxt "events.Prologue_HOD.move_door6.dlg.kat"
+msgid "It's locked."
+msgstr "Terkunci."

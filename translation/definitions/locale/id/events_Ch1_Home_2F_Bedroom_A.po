@@ -1,0 +1,306 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "As I thought... the internet is not working."
+msgstr "Sudah kuduga... internetnya tidak berfungsi."
+
+msgid "Thankfully, I saved that post as a PDF."
+msgstr "Untungnya, aku menyimpan postingan itu sebagai PDF."
+
+msgid "\"What to do if you mess up bus ritual\""
+msgstr "\"Apa yang harus dilakukan kalau kamu mengacaukan ritual bus\""
+
+msgid "[color=green]spikyTrap2, 1 year ago[/color]\ni was about to do the bus ritual, and saw that there are no clues about what to do if the bus doesnt come or something"
+msgstr "[color=green]spikyTrap2, 1 tahun yang lalu[/color]\naku mau melakukan ritual bus, dan kulihat tidak ada petunjuk tentang apa yang harus dilakukan kalau busnya tidak datang atau semacamnya"
+
+msgid "someone here said that leaving a ritual half-done can be rly bad, so i'm just asking to be safe"
+msgstr "katanya ada yang bilang meninggalkan ritual setengah jalan bisa bahaya banget, jadi aku tanya saja biar aman"
+
+msgid "[color=green]miko_baby, 1 year ago[/color]\nI don't guarantee this will work, as I haven't personally tried the bus ritual. But! My family works at a shrine so I have some experience with banishing spirits. The steps should be:"
+msgstr "[color=green]miko_baby, 1 tahun yang lalu[/color]\nAku tidak menjamin ini akan berhasil, karena aku sendiri belum pernah mencoba ritual bus. Tapi! Keluargaku bekerja di kuil, jadi aku punya sedikit pengalaman mengusir roh. Langkah-langkahnya seharusnya:"
+
+msgid "1) Untie the red string or thread or whatever you used from the phone.\n2) Take a whole bunch of salt, any salt, and pour it in front of any exit doors of your home (indoors)."
+msgstr "1) Lepaskan tali atau benang merah, atau apa pun yang kamu pakai, dari telepon.\n2) Ambil garam yang banyak, garam apa saja, dan tuangkan di depan pintu keluar rumahmu (di sisi dalam)."
+
+msgid "Make sure to pour salt on EVERY exit (windows aren't necessary though).\nThat's all! Hope this helps!"
+msgstr "Pastikan menuangkan garam di SETIAP pintu keluar (jendela tidak perlu).\nItu saja! Semoga membantu!"
+
+msgid "[color=green]spikyTrap2, 1 year ago[/color]\nthanks!"
+msgstr "[color=green]spikyTrap2, 1 tahun yang lalu[/color]\nmakasih!"
+
+msgid "[User marked this thread as solved]"
+msgstr "[Pengguna menandai utas ini sebagai selesai]"
+
+msgid "In other words, remove the red string from the phone and scatter salt in front of the front door, the back door and the garage door."
+msgstr "Dengan kata lain, lepaskan tali merah dari telepon dan taburkan garam di depan pintu depan, pintu belakang, dan pintu garasi."
+
+msgid "It sounds a little weak for a ritual but... it's better than nothing."
+msgstr "Kedengarannya agak lemah untuk sebuah ritual, tapi... lebih baik daripada tidak sama sekali."
+
+msgid "I'd rather not change right now..."
+msgstr "Aku lagi tidak mau ganti baju sekarang..."
+
+msgid "My digital alarm clock."
+msgstr "Jam alarm digitalku."
+
+msgid "I'm so used to pushing snooze on this thing-"
+msgstr "Aku sudah terbiasa menekan tombol snooze di benda ini-"
+
+msgid "I hope I don't do it again out of reflex and ruin the ritual."
+msgstr "Semoga aku tidak melakukannya lagi karena refleks dan merusak ritualnya."
+
+msgid "Set it for midnight?"
+msgstr "Atur untuk tengah malam?"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.misc_alarmclock.choice.Set it for midnight?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.misc_alarmclock.choice.Set it for midnight?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "It's done."
+msgstr "Sudah beres."
+
+msgid "It's set to ring at midnight."
+msgstr "Sudah diatur untuk berbunyi tengah malam."
+
+msgid "My bed."
+msgstr "Tempat tidurku."
+
+msgid "Go to sleep?"
+msgstr "Tidur?"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.misc_bed.choice.Go to sleep?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.misc_bed.choice.Go to sleep?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's something I need to tell Hiro first."
+msgstr "Ada yang harus kukatakan dulu ke Hiro."
+
+msgid "I should take the stuff I left by the window, or I'm going to forget it here."
+msgstr "Aku harus mengambil barang yang kutinggalkan di dekat jendela, atau aku akan melupakannya di sini."
+
+msgid "I need to finish cleaning up the ritual first..."
+msgstr "Aku harus menyelesaikan beres-beres ritualnya dulu..."
+
+msgid "A book on the occult."
+msgstr "Buku tentang okultisme."
+
+msgid "Read a passage?"
+msgstr "Baca satu bagian?"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.misc_book.choice.Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.misc_book.choice.Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "\"Salt is important when dealing with demons. For best results, a handful must be thrown at the target.\""
+msgstr "\"Garam penting saat berhadapan dengan iblis. Untuk hasil terbaik, segenggam harus dilemparkan ke target.\""
+
+msgid "A bookshelf with school related books."
+msgstr "Rak buku dengan buku-buku pelajaran sekolah."
+
+msgid "Manga and other non-academic stuff gets to go in the bottom compartment."
+msgstr "Manga dan barang nonakademik lainnya masuk ke kompartemen bawah."
+
+msgid "Blue... Pink... Looks like I don't have any red markers."
+msgstr "Biru... Merah muda... Kayaknya aku tidak punya spidol merah."
+
+msgid "Maybe in my parents' room?"
+msgstr "Mungkin di kamar orang tuaku?"
+
+msgid "Maybe downstairs?"
+msgstr "Mungkin di lantai bawah?"
+
+msgid "My computer chair."
+msgstr "Kursi komputerku."
+
+msgid "The instructions are simple enough. No need to check again."
+msgstr "Petunjuknya cukup sederhana. Tidak perlu memeriksa lagi."
+
+msgid "Sit at the computer?"
+msgstr "Duduk di depan komputer?"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.misc_computer.choice.Sit at the computer?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.misc_computer.choice.Sit at the computer?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A gaming console."
+msgstr "Konsol game."
+
+msgid "There's no time for games right now."
+msgstr "Sekarang tidak ada waktu untuk bermain game."
+
+msgid "My computer. It's always on."
+msgstr "Komputerku. Selalu menyala."
+
+msgid "My desk."
+msgstr "Mejaku."
+
+msgid "The mugs pile up here. The drawers contain school papers."
+msgstr "Mug-mug menumpuk di sini. Lacinya berisi kertas-kertas sekolah."
+
+msgid "Leftover orange juice."
+msgstr "Sisa jus jeruk."
+
+msgid "It's too warm to drink now."
+msgstr "Sudah terlalu hangat untuk diminum sekarang."
+
+msgid "Some blank paper."
+msgstr "Beberapa kertas kosong."
+
+msgid "I doodle sometimes."
+msgstr "Aku kadang menggambar coretan."
+
+msgid "A plant."
+msgstr "Tanaman."
+
+msgid "The best plant in this house."
+msgstr "Tanaman terbaik di rumah ini."
+
+msgid "Some cute posters."
+msgstr "Beberapa poster lucu."
+
+msgid "A fancy glass table."
+msgstr "Meja kaca yang mewah."
+
+msgid "An overflowing trash can."
+msgstr "Tempat sampah yang meluap."
+
+msgid "Since you're the one who filled it up, there's no point in emptying it."
+msgstr "Karena kamulah yang mengisinya, tidak ada gunanya mengosongkannya."
+
+msgid "My trash can."
+msgstr "Tempat sampahku."
+
+msgid "A TV."
+msgstr "TV."
+
+msgid "This TV is solely used to dock the game console."
+msgstr "TV ini hanya dipakai untuk menyambungkan konsol game."
+
+msgid "It's too dark to see right now."
+msgstr "Sekarang terlalu gelap untuk melihat."
+
+msgid "A window."
+msgstr "Jendela."
+
+msgid "A cozy gaming space by the window."
+msgstr "Ruang bermain game yang nyaman di dekat jendela."
+
+msgid "..."
+msgstr "..."
+
+msgid "Various bows and hair decorations."
+msgstr "Berbagai pita dan hiasan rambut."
+
+msgid "There's some red ribbon here."
+msgstr "Ada pita merah di sini."
+
+msgid "Take ${item:ch1.ribbon}?"
+msgstr "Ambil ${item:ch1.ribbon}?"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bows.choice.Take ${item:ch1.ribbon}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bows.choice.Take ${item:ch1.ribbon}?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_1.dlg.lacie"
+msgid "Some clothes I got as a gift. It's not time to open them yet."
+msgstr "Beberapa pakaian yang kudapat sebagai hadiah. Belum waktunya dibuka."
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_1.dlg.narrator"
+msgid "Some clothes."
+msgstr "Beberapa pakaian."
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_2.dlg.lacie"
+msgid "Some clothes I got as a gift. It's not time to open them yet."
+msgstr "Beberapa pakaian yang kudapat sebagai hadiah. Belum waktunya dibuka."
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_2.dlg.narrator"
+msgid "Some clothes."
+msgstr "Beberapa pakaian."
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_3.dlg.lacie"
+msgid "Some clothes I got as a gift. It's not time to open them yet."
+msgstr "Beberapa pakaian yang kudapat sebagai hadiah. Belum waktunya dibuka."
+
+msgctxt "events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_3.dlg.narrator"
+msgid "Some clothes."
+msgstr "Beberapa pakaian."
+
+msgid "A calendar. It's still stuck in March, 6 months ago."
+msgstr "Kalender. Masih tertahan di bulan Maret, 6 bulan yang lalu."
+
+msgid "Is there even a point in turning the pages?"
+msgstr "Apa ada gunanya membalik halamannya?"
+
+msgid "The year is more or less over anyways."
+msgstr "Lagipula tahun ini kurang lebih sudah selesai."
+
+msgid "Lacie's diary."
+msgstr "Buku harian Lacie."
+
+msgid "I don't feel like going through it right now."
+msgstr "Aku lagi tidak ingin membacanya sekarang."
+
+msgid "I should take all of this with me."
+msgstr "Aku harus membawa semua ini bersamaku."
+
+msgid "My notebook, to organize my thoughts..."
+msgstr "Buku catatanku, untuk menata pikiranku..."
+
+msgid "...the rune for the ritual..."
+msgstr "...rune untuk ritualnya..."
+
+msgid "...salt, for self defense..."
+msgstr "...garam, untuk membela diri..."
+
+msgid "...and finally, this thing."
+msgstr "...dan terakhir, benda ini."
+
+msgid "If the information I got is accurate, then this is my ticket back home."
+msgstr "Kalau informasi yang kudapat akurat, ini tiketku untuk pulang."
+
+msgid "(You placed the letter and to-do list into the notebook.)"
+msgstr "(Kamu memasukkan surat dan Daftar Keinginan ke dalam buku catatan.)"
+
+msgid "A happy little green plant."
+msgstr "Tanaman hijau kecil yang ceria."
+
+msgid "It doesn't need a lot of watering, thankfully..."
+msgstr "Untungnya, tanaman ini tidak perlu sering disiram..."
+
+msgid "Your TamaGhost™."
+msgstr "TamaGhost™-mu."
+
+msgid "I already fed it today."
+msgstr "Aku sudah memberinya makan hari ini."
+
+msgid "(You fed your TamaGhost™)."
+msgstr "(Kamu memberi makan TamaGhost™-mu)."
+
+msgid "An umbrella."
+msgstr "Payung."
+
+msgid "It's nice outside."
+msgstr "Di luar cuacanya bagus."
+
+msgid "But not nice enough to want to go back out."
+msgstr "Tapi tidak cukup bagus sampai aku ingin keluar lagi."

@@ -1,0 +1,1 @@
+NEWLINE core.po#121 EN="Attention!\n\nYou're about to view unofficial translations. These translations are\nnot developed by Leef 6010 and we take no responsibility for their accuracy.\n\nProceed?" ID='Perhatian!\n\nKamu akan melihat terjemahan tidak resmi. Terjemahan ini tidak dibuat oleh Leef 6010 dan kami tidak bertanggung jawab atas keakuratannya.\n\nLanjutkan?'

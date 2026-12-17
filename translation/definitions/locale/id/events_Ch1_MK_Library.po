@@ -1,0 +1,217 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The key fits!"
+msgstr "Kuncinya pas!"
+
+msgid "You don't know how to use it..."
+msgstr "Kamu nggak tahu cara pakainya..."
+
+msgctxt "events.Ch1_MK_Library.misc_bookpile_large.dlg.narrator"
+msgid "A pile of books."
+msgstr "Tumpukan buku."
+
+msgid "A pile of books, taller than you."
+msgstr "Tumpukan buku, lebih tinggi darimu."
+
+msgctxt "events.Ch1_MK_Library.misc_bookpile_massive.dlg.narrator"
+msgid "A pile of books."
+msgstr "Tumpukan buku."
+
+msgid "A massive pile of books. If they fell on you, it would hurt."
+msgstr "Tumpukan buku yang sangat besar. Kalau jatuh menimpamu, pasti sakit."
+
+msgctxt "events.Ch1_MK_Library.misc_bookpile_small.dlg.narrator"
+msgid "A pile of books."
+msgstr "Tumpukan buku."
+
+msgid "A pile of books, shorter than you."
+msgstr "Tumpukan buku, lebih pendek darimu."
+
+msgid "A bookshelf housing hundreds of books."
+msgstr "Rak buku yang menampung ratusan buku."
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_3.dlg.narrator"
+msgid "One of them stands out."
+msgstr "Salah satunya mencolok."
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_3.choice"
+msgid "Read a passage?"
+msgstr "Baca satu bagian?"
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_3.choice.Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_3.choice.Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "I don't think you should be testing on her anymore."
+msgstr "Menurutku kamu nggak seharusnya mengujinya lagi."
+
+msgid "Her powers hold potential, I wish to entertain this idea a little longer."
+msgstr "Kekuatannya punya potensi, aku ingin mempertimbangkan gagasan ini sedikit lebih lama."
+
+msgid "She's incapable of any sort of coherent thought."
+msgstr "Dia nggak mampu berpikir koheren sama sekali."
+
+msgid "We're just wasting souls on her."
+msgstr "Kita cuma membuang-buang jiwa untuknya."
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_5.dlg.narrator"
+msgid "One of them stands out."
+msgstr "Salah satunya mencolok."
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_5.choice"
+msgid "Read a passage?"
+msgstr "Baca satu bagian?"
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_5.choice.Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_5.choice.Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_5.dlg.narrator"
+msgid "..."
+msgstr "..."
+
+msgid "I don't know why I've decided to talk to you."
+msgstr "Aku nggak tahu kenapa aku memutuskan bicara padamu."
+
+msgid "Maybe it's because you look really pitiful."
+msgstr "Mungkin karena kamu kelihatan sangat menyedihkan."
+
+msgid "You're so worthless that no matter what tests they put you through, you fail them all."
+msgstr "Kamu begitu nggak berguna sampai apa pun tes yang mereka berikan padamu, kamu gagal semuanya."
+
+msgid "If I had just left you alone that day. You wouldn't be wasting all of our time."
+msgstr "Kalau saja aku membiarkanmu sendiri hari itu. Kamu nggak akan membuang-buang waktu kita semua."
+
+msgid "You wouldn't be wasting your own time here."
+msgstr "Kamu nggak akan membuang-buang waktumu sendiri di sini."
+
+msgid "Tomorrow, Glen will discontinue your tests."
+msgstr "Besok, Glen akan menghentikan tes-tesmu."
+
+msgid "You better thank me. I'm the one who told him to."
+msgstr "Kamu sebaiknya berterima kasih padaku. Akulah yang menyuruhnya."
+
+msgid "I'm just sick of seeing you."
+msgstr "Aku cuma muak melihatmu."
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_6.dlg.narrator"
+msgid "One of them stands out."
+msgstr "Salah satunya mencolok."
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_6.choice"
+msgid "Read a passage?"
+msgstr "Baca satu bagian?"
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_6.choice.Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_6.choice.Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "The 36th experiment has failed as well."
+msgstr "Eksperimen ke-36 juga gagal."
+
+msgid "I'm TELLING YOU, she's practically just a used tissue."
+msgstr "SUDAH KUBILANG, dia praktis cuma tisu bekas."
+
+msgid "Useless, USELESS demon. WE'RE WASTING OUR TIME!"
+msgstr "Iblis nggak berguna, NGGAK BERGUNA. KITA MEMBUANG-BUANG WAKTU!"
+
+msgid "Calm down. I can't work when you're so noisy."
+msgstr "Tenanglah. Aku nggak bisa bekerja kalau kamu berisik begitu."
+
+msgid "Go play with your other dolls."
+msgstr "Pergi main dengan boneka-bonekamu yang lain."
+
+msgid "Maybe I WILL."
+msgstr "Mungkin AKU AKAN melakukannya."
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_8.dlg.narrator"
+msgid "One of them stands out."
+msgstr "Salah satunya mencolok."
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_8.choice"
+msgid "Read a passage?"
+msgstr "Baca satu bagian?"
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_8.choice.Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Library.misc_bookshelf_8.choice.Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Are you upset?"
+msgstr "Kamu kesal?"
+
+msgid "No, of course not."
+msgstr "Nggak, tentu saja nggak."
+
+msgid "You look like you're deep in thought."
+msgstr "Kamu kelihatan sedang berpikir dalam."
+
+msgid "You are the one who did this to her, after all."
+msgstr "Bagaimanapun, kamulah yang melakukan ini padanya."
+
+msgid "Glen, back off."
+msgstr "Glen, mundur."
+
+msgid "Heh."
+msgstr "Heh."
+
+msgid "If I'm correct, you're getting yourself into a messy situation."
+msgstr "Kalau aku benar, kamu sedang menyeret dirimu ke situasi yang berantakan."
+
+msgid "I'll be fine."
+msgstr "Aku akan baik-baik saja."
+
+msgid "A large couch."
+msgstr "Sofa besar."
+
+msgid "Maybe we should take a rest."
+msgstr "Mungkin kita harus istirahat."
+
+msgid "You just rested."
+msgstr "Kamu baru saja istirahat."
+
+msgid "In the cage."
+msgstr "Di kandang."
+
+msgid "That wasn't rest, it was uncomfortable!"
+msgstr "Itu bukan istirahat, itu nggak nyaman!"
+
+msgctxt "events.Ch1_MK_Library.misc_couch.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "There's something inside the lamp."
+msgstr "Ada sesuatu di dalam lampu."
+
+msgid "Reach for it?"
+msgstr "Raih itu?"
+
+msgctxt "events.Ch1_MK_Library.misc_goldeneye.choice.Reach for it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Library.misc_goldeneye.choice.Reach for it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's a eyeball inside the lamp, but you no longer need it."
+msgstr "Ada bola mata di dalam lampu, tapi kamu nggak membutuhkannya lagi."
+
+msgid "A reading table."
+msgstr "Meja baca."

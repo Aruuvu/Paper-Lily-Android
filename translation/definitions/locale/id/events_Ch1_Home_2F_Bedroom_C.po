@@ -1,0 +1,93 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There are colored thread rolls inside."
+msgstr "Di dalamnya ada gulungan benang berwarna."
+
+msgid "The red thread may be useful."
+msgstr "Benang merahnya mungkin berguna."
+
+msgid "Take ${item:ch1.thread}?"
+msgstr "Ambil ${item:ch1.thread}?"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_C.ch1_item_thread_get.choice.Take ${item:ch1.thread}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_C.ch1_item_thread_get.choice.Take ${item:ch1.thread}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "My parents' bed."
+msgstr "Tempat tidur orang tuaku."
+
+msgid "A bookshelf with complicated books."
+msgstr "Rak buku dengan buku-buku rumit."
+
+msgid "Black... Black... No red markers here."
+msgstr "Hitam... Hitam... Tidak ada spidol merah di sini."
+
+msgid "Maybe in my room?"
+msgstr "Mungkin di kamarku?"
+
+msgid "Maybe downstairs?"
+msgstr "Mungkin di lantai bawah?"
+
+msgid "A classic alarm clock."
+msgstr "Jam alarm klasik."
+
+msgid "Father doesn't trust the alarm app."
+msgstr "Ayah tidak percaya aplikasi alarm."
+
+msgid "A computer chair."
+msgstr "Kursi komputer."
+
+msgid "A computer chair. Yours is better."
+msgstr "Kursi komputer. Punyamu lebih bagus."
+
+msgid "An older computer."
+msgstr "Komputer model lama."
+
+msgid "It's mostly for spreadsheets, so you can't game on it."
+msgstr "Kebanyakan untuk spreadsheet, jadi kamu tidak bisa bermain game di komputer itu."
+
+msgid "A plant."
+msgstr "Tanaman."
+
+msgid "A plant. We have several like this one."
+msgstr "Tanaman. Kami punya beberapa yang seperti ini."
+
+msgid "A sewing kit."
+msgstr "Perlengkapan menjahit."
+
+msgid "A shelf with nothing of interest."
+msgstr "Rak tanpa apa pun yang menarik."
+
+msgid "The wardrobe. It doesn't close well anymore."
+msgstr "Lemari pakaian. Sudah tidak bisa tertutup dengan baik."
+
+msgid "Something is written on the door:"
+msgstr "Ada tulisan di pintunya:"
+
+msgid "\"The wardrobe is stuffy, isn't it? You almost can't breathe in there."
+msgstr "\"Lemari pakaian itu pengap, ya? Kamu hampir tidak bisa bernapas di sana."
+
+msgid "You almost stopped breathing. Take a deep breath, Lacie.\""
+msgstr "Kamu hampir berhenti bernapas. Tarik napas dalam-dalam, Lacie.\""
+
+msgid "Open it?"
+msgstr "Buka?"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_C.misc_wardrobe.choice.Open it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_2F_Bedroom_C.misc_wardrobe.choice.Open it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A cold breeze blows from inside."
+msgstr "Angin dingin berhembus dari dalam."
+
+msgid "There's a few clothes inside."
+msgstr "Ada beberapa pakaian di dalam."

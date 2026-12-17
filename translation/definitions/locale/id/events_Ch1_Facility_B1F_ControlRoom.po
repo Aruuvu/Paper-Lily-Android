@@ -1,0 +1,457 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Hm...? Not working...?"
+msgstr "Hm...? Nggak berfungsi...?"
+
+msgid "Those two thingies look burnt."
+msgstr "Dua benda itu kelihatan terbakar."
+
+msgid "Ah, there's two blown fuses. No wonder."
+msgstr "Ah, ada dua sekering putus. Pantas saja."
+
+msgid "Let's throw this damaged fuse away."
+msgstr "Ayo buang sekering rusak ini."
+
+msgid "Why? Just use it as a zero or something."
+msgstr "Kenapa? Pakai saja sebagai nol atau semacamnya."
+
+msgid "No... that's really not how fuses work."
+msgstr "Nggak... sekering benar-benar nggak bekerja seperti itu."
+
+msgid "A broken fuse won't complete the circuit."
+msgstr "Sekering yang rusak nggak akan menyambungkan rangkaiannya."
+
+msgid "I see... so it's zero if you remove it?"
+msgstr "Begitu... jadi nol kalau dicabut?"
+
+msgid "No... that's just... it also won't complete the circuit. You can't make a zero."
+msgstr "Nggak... itu cuma... itu juga nggak akan menyambungkan rangkaiannya. Kamu nggak bisa membuat nol."
+
+msgid "Just... leave this to me, okay?"
+msgstr "Serahkan saja ini padaku, oke?"
+
+msgid "Roger!"
+msgstr "Siap!"
+
+msgid "You hear something unlocking in the distance."
+msgstr "Kamu mendengar sesuatu terbuka di kejauhan."
+
+msgid "What? I didn't hear anything."
+msgstr "Apa? Aku nggak dengar apa-apa."
+
+msgid "...You're breaking my immersion."
+msgstr "...Kamu merusak penghayatanku."
+
+msgid "What in the world was that?"
+msgstr "Apa-apaan itu tadi?"
+
+msgid "Can't say I didn't warn you."
+msgstr "Jangan bilang aku nggak memperingatkanmu."
+
+msgid "Wait."
+msgstr "Tunggu."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Taking that one out might be a really bad idea."
+msgstr "Mengambil yang itu mungkin ide yang sangat buruk."
+
+msgid "I saw some doors like that before. I don't think we wanna open them."
+msgstr "Aku pernah melihat pintu seperti itu sebelumnya. Kayaknya kita nggak mau membukanya."
+
+msgid "I see..."
+msgstr "Begitu..."
+
+msgid "(Maybe there's a better way?)"
+msgstr "(Mungkin ada cara yang lebih baik?)"
+
+msgid "Do you think the elevator works now?"
+msgstr "Menurutmu liftnya berfungsi sekarang?"
+
+msgid "Ah, that's satisfying."
+msgstr "Ah, memuaskan sekali."
+
+msgid "Good job!"
+msgstr "Kerja bagus!"
+
+msgid "That sounded pretty big."
+msgstr "Kedengarannya cukup besar."
+
+msgid "Let's check the water level."
+msgstr "Ayo periksa ketinggian airnya."
+
+msgid "There's already a handle there."
+msgstr "Sudah ada gagangnya di sana."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.event_handle_on_wrong_valve.dlg.narrator"
+msgid "You try to fit the handle in the slot..."
+msgstr "Kamu mencoba memasang gagang itu ke slotnya..."
+
+msgid "But it doesn't fit."
+msgstr "Tapi tidak pas."
+
+msgid "The lights... ah... not nice."
+msgstr "Lampunya... ah... nggak enak."
+
+msgid "Why doesn't this work?"
+msgstr "Kenapa ini nggak berfungsi?"
+
+msgid "We probably need to fill all four slots."
+msgstr "Kita mungkin perlu mengisi keempat slotnya."
+
+msgid "Otherwise the thing inside won't make contact."
+msgstr "Kalau tidak, benda di dalamnya nggak akan tersambung."
+
+msgid "Right, contact."
+msgstr "Benar, tersambung."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.item_handle_1_on_valve_1.dlg.narrator"
+msgid "You place the handle in the slot."
+msgstr "Kamu menempatkan gagang itu ke slotnya."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.item_handle_1_on_valve_4.dlg.narrator"
+msgid "You try to fit the handle in the slot..."
+msgstr "Kamu mencoba memasang gagang itu ke slotnya..."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.item_handle_1_on_valve_4.dlg.narrator"
+msgid "The handle fits!"
+msgstr "Gagangnya pas!"
+
+msgid "Of course, a diamond is just a rotated square."
+msgstr "Tentu saja, belah ketupat cuma persegi yang diputar."
+
+msgid "Yep."
+msgstr "Yup."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.item_handle_2_on_valve_2.dlg.narrator"
+msgid "You place the handle in the slot."
+msgstr "Kamu menempatkan gagang itu ke slotnya."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.item_handle_3_on_valve_2.dlg.narrator"
+msgid "You try to fit the handle in the slot..."
+msgstr "Kamu mencoba memasang gagang itu ke slotnya..."
+
+msgid "What are you doing? Those shapes don't match."
+msgstr "Apa yang kamu lakukan? Bentuknya nggak cocok."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.item_handle_3_on_valve_2.dlg.narrator"
+msgid "The handle fits!"
+msgstr "Gagangnya pas!"
+
+msgid "...Huh."
+msgstr "...Hah."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.item_handle_3_on_valve_3.dlg.narrator"
+msgid "You place the handle in the slot."
+msgstr "Kamu menempatkan gagang itu ke slotnya."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.item_handle_4_on_valve_1.dlg.narrator"
+msgid "You try to fit the handle in the slot..."
+msgstr "Kamu mencoba memasang gagang itu ke slotnya..."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.item_handle_4_on_valve_1.dlg.narrator"
+msgid "The handle fits!"
+msgstr "Gagangnya pas!"
+
+msgid "Are you switching them around...?"
+msgstr "Kamu menukar-nukarnya...?"
+
+msgid "I'm just trying things."
+msgstr "Aku cuma mencoba-coba."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.item_handle_4_on_valve_4.dlg.narrator"
+msgid "You place the handle in the slot."
+msgstr "Kamu menempatkan gagang itu ke slotnya."
+
+msgid "A heavy barrel. It can't be moved."
+msgstr "Drum berat. Tidak bisa digerakkan."
+
+msgid "There's a valve handle and a key on the barrel."
+msgstr "Ada gagang katup dan kunci di atas drum itu."
+
+msgid "Take ${item:ch1.facility_handle_square} and ${item:ch1.facility_key_archives}?"
+msgstr "Ambil ${item:ch1.facility_handle_square} dan ${item:ch1.facility_key_archives}?"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_barrel_1.choice.Take ${item:ch1.facility_handle_square} and ${item:ch1.facility_key_archives}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_barrel_1.choice.Take ${item:ch1.facility_handle_square} and ${item:ch1.facility_key_archives}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Some sort of machine."
+msgstr "Semacam mesin."
+
+msgid "It's whirring loudly."
+msgstr "Mesin itu berdengung keras."
+
+msgid "Some large lockers. You could probably fit inside."
+msgstr "Loker besar. Kamu mungkin bisa muat di dalamnya."
+
+msgid "There's something in here..."
+msgstr "Ada sesuatu di sini..."
+
+msgid "There's nothing else of use."
+msgstr "Tidak ada lagi yang berguna."
+
+msgid "A large machine attached to some pipes."
+msgstr "Mesin besar yang terhubung ke beberapa pipa."
+
+msgid "There's a note here:"
+msgstr "Ada catatan di sini:"
+
+msgid "\"In Case of Emergency - Drain and Flood System"
+msgstr "\"Dalam Keadaan Darurat - Sistem Pengurasan dan Pembanjiran"
+
+msgid "In order for the draining system to work, the correct fuse must first be in place."
+msgstr "Agar sistem pengurasan berfungsi, sekering yang tepat harus terpasang terlebih dahulu."
+
+msgid "Rotate all 4 valve handles, this will activate the flood."
+msgstr "Putar keempat gagang katup, ini akan mengaktifkan banjir."
+
+msgid "It is irreversible, so don't do this without notifying the-\""
+msgstr "Ini tidak bisa dibatalkan, jadi jangan lakukan ini tanpa memberi tahu-\""
+
+msgid "...The rest of the note is torn off."
+msgstr "...Sisa catatannya robek."
+
+msgid "Looks like an electrical panel."
+msgstr "Kelihatannya seperti panel listrik."
+
+msgid "Take a closer look?"
+msgstr "Lihat lebih dekat?"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_panel.choice.Take a closer look?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_panel.choice.Take a closer look?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A slot to place a valve wheel. The indentation has a square shape."
+msgstr "Slot untuk memasang roda katup. Cekungannya berbentuk persegi."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.choice"
+msgid "Turn it?"
+msgstr "Putar?"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.choice.Turn it?"
+msgid "Turn the wheel"
+msgstr "Putar rodanya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.choice.Turn it?"
+msgid "Remove the wheel"
+msgstr "Lepas rodanya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.choice.Turn it?"
+msgid "Do nothing"
+msgstr "Jangan lakukan apa-apa"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.dlg.narrator"
+msgid "The wheel won't turn."
+msgstr "Rodanya tidak mau berputar."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.dlg.narrator"
+msgid "It won't turn anymore."
+msgstr "Rodanya tidak bisa berputar lagi."
+
+msgid "A slot to place a valve wheel. The indentation has a pentagon shape."
+msgstr "Slot untuk memasang roda katup. Cekungannya berbentuk segi lima."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.choice"
+msgid "Turn it?"
+msgstr "Putar?"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.choice.Turn it?"
+msgid "Turn the wheel"
+msgstr "Putar rodanya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.choice.Turn it?"
+msgid "Remove the wheel"
+msgstr "Lepas rodanya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.choice.Turn it?"
+msgid "Do nothing"
+msgstr "Jangan lakukan apa-apa"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.dlg.narrator"
+msgid "The wheel won't turn."
+msgstr "Rodanya tidak mau berputar."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.dlg.narrator"
+msgid "It won't turn anymore."
+msgstr "Rodanya tidak bisa berputar lagi."
+
+msgid "A slot to place a valve wheel. The indentation has a star shape."
+msgstr "Slot untuk memasang roda katup. Cekungannya berbentuk bintang."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.choice"
+msgid "Turn it?"
+msgstr "Putar?"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.choice.Turn it?"
+msgid "Turn the wheel"
+msgstr "Putar rodanya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.choice.Turn it?"
+msgid "Remove the wheel"
+msgstr "Lepas rodanya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.choice.Turn it?"
+msgid "Do nothing"
+msgstr "Jangan lakukan apa-apa"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.dlg.narrator"
+msgid "The wheel won't turn."
+msgstr "Rodanya tidak mau berputar."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.dlg.narrator"
+msgid "It won't turn anymore."
+msgstr "Rodanya tidak bisa berputar lagi."
+
+msgid "A slot to place a valve wheel. The indentation has a diamond shape."
+msgstr "Slot untuk memasang roda katup. Cekungannya berbentuk belah ketupat."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.choice"
+msgid "Turn it?"
+msgstr "Putar?"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.choice.Turn it?"
+msgid "Turn the wheel"
+msgstr "Putar rodanya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.choice.Turn it?"
+msgid "Remove the wheel"
+msgstr "Lepas rodanya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.choice.Turn it?"
+msgid "Do nothing"
+msgstr "Jangan lakukan apa-apa"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.dlg.narrator"
+msgid "The wheel won't turn."
+msgstr "Rodanya tidak mau berputar."
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.dlg.narrator"
+msgid "It won't turn anymore."
+msgstr "Rodanya tidak bisa berputar lagi."
+
+msgid "Looks like the large gate we saw earlier..."
+msgstr "Kelihatannya seperti gerbang besar yang kita lihat tadi..."
+
+msgid "Doors?"
+msgstr "Pintu?"
+
+msgid "This is probably an elevator."
+msgstr "Ini mungkin lift."
+
+msgid "Lights."
+msgstr "Lampu."
+
+msgid "Water?"
+msgstr "Air?"
+
+msgid "An empty slot where a fuse may fit."
+msgstr "Slot kosong tempat sekering mungkin pas."
+
+msgid "(Looks like I have to rearrange the fuses to match the display.)"
+msgstr "(Kelihatannya aku harus mengatur ulang sekeringnya agar cocok dengan tampilannya.)"
+
+msgid "An empty fuse slot."
+msgstr "Slot sekering kosong."
+
+msgid "Place a fuse?"
+msgstr "Pasang sekering?"
+
+msgid "Place fuse no.5"
+msgstr "Pasang sekering no.5"
+
+msgid "Place fuse no.10"
+msgstr "Pasang sekering no.10"
+
+msgid "Place fuse no.15"
+msgstr "Pasang sekering no.15"
+
+msgid "Place fuse no.20"
+msgstr "Pasang sekering no.20"
+
+msgid "Place fuse no.25"
+msgstr "Pasang sekering no.25"
+
+msgid "Place fuse no.40"
+msgstr "Pasang sekering no.40"
+
+msgid "Do not"
+msgstr "Jangan"
+
+msgid "It's a spider!"
+msgstr "Ada laba-laba!"
+
+msgid "I see that."
+msgstr "Aku lihat."
+
+msgid "Are you scared of spiders?"
+msgstr "Kamu takut laba-laba?"
+
+msgid "Not really."
+msgstr "Nggak juga."
+
+msgid "So, what, if you see a spider in your house you just LEAVE it there?!"
+msgstr "Jadi, kalau kamu lihat laba-laba di rumahmu, kamu BIARKAN saja di sana?!"
+
+msgid "That's crazy."
+msgstr "Gila."
+
+msgid "What else should I be doing?"
+msgstr "Memangnya aku harus apa lagi?"
+
+msgid "I don't know, most people kill it with a shoe or something."
+msgstr "Nggak tahu, kebanyakan orang membunuhnya pakai sepatu atau semacamnya."
+
+msgid "Why?"
+msgstr "Kenapa?"
+
+msgid "I dunno, they crawl and stuff. They're creepy."
+msgstr "Nggak tahu, mereka merayap dan semacamnya. Mereka menyeramkan."
+
+msgid "Why should it die for something that isn't its fault?"
+msgstr "Kenapa dia harus mati karena sesuatu yang bukan salahnya?"
+
+msgid "..."
+msgstr "..."
+
+msgid "That's fair."
+msgstr "Benar juga."
+
+msgid "Just so you know, I don't kill spiders."
+msgstr "Asal kamu tahu, aku nggak membunuh laba-laba."
+
+msgid "I see."
+msgstr "Begitu."
+
+msgid "I used to, but now I just put them outside."
+msgstr "Dulu iya, tapi sekarang aku cuma menaruh mereka di luar."
+
+msgid "Great."
+msgstr "Bagus."
+
+msgid "A spider hangs from here."
+msgstr "Laba-laba bergelantungan dari sini."
+
+msgid "A spider sits here."
+msgstr "Laba-laba duduk di sini."
+
+msgid "Take out the fuse?"
+msgstr "Cabut sekeringnya?"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.pnc_fusebox_takefuse.choice.Take out the fuse?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B1F_ControlRoom.pnc_fusebox_takefuse.choice.Take out the fuse?"
+msgid "No"
+msgstr "Tidak"

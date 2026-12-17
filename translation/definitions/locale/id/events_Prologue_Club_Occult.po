@@ -1,0 +1,1268 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "What are you looking at?"
+msgstr "Lihat-lihat apa kamu?"
+
+msgid "Get out of my face."
+msgstr "Jauh-jauh dari mukaku."
+
+msgid "My seat is on the second row from the front, in class 3-C."
+msgstr "Tempat dudukku di baris kedua dari depan, di kelas 3-C."
+
+msgid "Maybe you don't suck as much as I thought."
+msgstr "Mungkin kamu nggak seburuk yang kukira."
+
+msgid "I'm surprised you even gave it back. Maybe I misjudged you."
+msgstr "Aku kaget kamu benar-benar mengembalikannya. Mungkin aku salah menilaimu."
+
+msgid "I bet you think you're SO funny. We have other plans for the night anyway."
+msgstr "Kamu pasti merasa dirimu LUCU banget. Lagi pula, kami punya rencana lain malam ini."
+
+msgid "Whatever you say!"
+msgstr "Terserah kamu deh!"
+
+msgid "Don't talk to me anymore. I won't forget this."
+msgstr "Jangan bicara denganku lagi. Aku nggak akan melupakan ini."
+
+msgid "Good luck with your game."
+msgstr "Semoga berhasil dengan permainanmu."
+
+msgid "(She's really concentrated on fixing her ribbon. Best not to disturb her.)"
+msgstr "(Dia serius banget membetulkan pitanya. Lebih baik jangan diganggu.)"
+
+msgid "(She's angrily fidgeting with her ribbon. Best not to bother her anymore.)"
+msgstr "(Dia mengutak-atik pitanya dengan kesal. Lebih baik jangan diganggu lagi.)"
+
+msgid "It's good to finally make some new friends."
+msgstr "Senang akhirnya bisa dapat teman baru."
+
+msgid "Are you leaving this here?"
+msgstr "Kamu mau meninggalkan ini di sini?"
+
+msgid "Why not? I'll pick it up before going home."
+msgstr "Kenapa nggak? Nanti kuambil sebelum pulang."
+
+msgid "May I look through it?"
+msgstr "Boleh aku lihat isinya?"
+
+msgid "No...?"
+msgstr "Nggak...?"
+
+msgid "Ok, let's see..."
+msgstr "Oke, coba kulihat..."
+
+msgid "Um... why is there lettuce in your bag?"
+msgstr "Um... kenapa ada selada di tasmu?"
+
+msgid "Wha- WHAT DID I JUST SAY!?"
+msgstr "Ap—APA YANG BARU SAJA KUBILANG!?"
+
+msgid "So... why is there lettuce in your bag?"
+msgstr "Jadi... kenapa ada selada di tasmu?"
+
+msgid "My mom asked me to pick it up on the way home, okay?"
+msgstr "Ibuku memintaku membelinya dalam perjalanan pulang, oke?"
+
+msgid "God!"
+msgstr "Ya ampun!"
+
+msgid "Fine, fine..."
+msgstr "Iya, iya..."
+
+msgid "You put the lettuce back."
+msgstr "Kamu mengembalikan seladanya."
+
+msgid "It's Saki's bag."
+msgstr "Ini tas Saki."
+
+msgid "Saki's bag is gone."
+msgstr "Tas Saki hilang."
+
+msgid "What? Where is my bag?"
+msgstr "Apa? Di mana tasku?"
+
+msgid "Is someone else here with us?"
+msgstr "Ada orang lain di sini bersama kita?"
+
+msgctxt "events.Prologue_Club_Occult.event_bag_with_girls.dlg.prologue_girl2"
+msgid "This isn't good..."
+msgstr "Ini nggak bagus..."
+
+msgid "Hopefully it was just the janitor and you can get it back on Monday."
+msgstr "Semoga cuma petugas kebersihan yang mengambilnya dan kamu bisa mendapatkannya lagi hari Senin."
+
+msgctxt "events.Prologue_Club_Occult.event_bag_with_girls.dlg.prologue_girl1"
+msgid "Uuugh..."
+msgstr "Uuugh..."
+
+msgid "Isn't this stuffed crow just so cool?"
+msgstr "Gagak awetan ini keren banget, kan?"
+
+msgid "Oh no."
+msgstr "Oh tidak."
+
+msgid "...So you're that type, huh?"
+msgstr "...Jadi kamu tipe yang seperti itu, ya?"
+
+msgid "It was an accident! And what is that supposed to mean anyways!?"
+msgstr "Itu nggak sengaja! Dan maksudmu apa, coba!?"
+
+msgctxt "events.Prologue_Club_Occult.event_break_crow.dlg.prologue_girl2"
+msgid "This isn't good..."
+msgstr "Ini nggak bagus..."
+
+msgid "It's okay, you can just apologize next week."
+msgstr "Nggak apa-apa, kamu bisa minta maaf minggu depan."
+
+msgid "Yeah, it's okay. It was probably the only valuable thing in this room anyways."
+msgstr "Iya, nggak apa-apa. Lagipula itu mungkin satu-satunya barang berharga di ruangan ini."
+
+msgctxt "events.Prologue_Club_Occult.event_break_crow.dlg.prologue_girl1"
+msgid "Uuugh..."
+msgstr "Uuugh..."
+
+msgid "Say, what ARE you doing here? Visiting the school at night is hardly normal no matter what you're looking for."
+msgstr "Ngomong-ngomong, kamu sebenarnya ngapain di sini? Datang ke sekolah malam-malam itu nggak normal, apa pun yang kamu cari."
+
+msgid "I could ask you the same question."
+msgstr "Aku juga bisa menanyakan hal yang sama padamu."
+
+msgid "You already know what we were doing."
+msgstr "Kamu sudah tahu apa yang tadi kami lakukan."
+
+msgid "Key word: \"were\"."
+msgstr "Kata kuncinya: \"tadi\"."
+
+msgid "Truth is, I'm doing the same thing as you girls... But it's spookier than your game."
+msgstr "Sebenarnya, aku melakukan hal yang sama seperti kalian... Tapi ini lebih seram daripada permainan kalian."
+
+msgid "A game? Can we join in?"
+msgstr "Permainan? Boleh kami ikut?"
+
+msgid "I thought you had plans for the night?"
+msgstr "Bukannya kalian punya rencana malam ini?"
+
+msgctxt "events.Prologue_Club_Occult.event_conversation_1.dlg.prologue_girl2"
+msgid "..."
+msgstr "..."
+
+msgid "We can probably spare an hour or two."
+msgstr "Kami mungkin bisa meluangkan satu atau dua jam."
+
+msgid "In any case, it's a one-person ritual, so you can't join me on it."
+msgstr "Bagaimanapun, ini ritual untuk satu orang, jadi kalian nggak bisa ikut."
+
+msgid "Figures."
+msgstr "Sudah kuduga."
+
+msgid "If you like this kind of occult stuff, why aren't you in the club?"
+msgstr "Kalau kamu suka hal-hal okultisme begini, kenapa kamu nggak masuk klubnya?"
+
+msgid "Only nerds join this club."
+msgstr "Cuma anak kutu buku yang masuk klub ini."
+
+msgid "That's not entirely false..."
+msgstr "Itu nggak sepenuhnya salah..."
+
+msgid "You didn't bring any other games? Not even a deck of cards?"
+msgstr "Kalian nggak membawa permainan lain? Kartu pun nggak?"
+
+msgid "No, not really."
+msgstr "Nggak, nggak ada."
+
+msgid "We didn't anticipate someone ruining our game."
+msgstr "Kami nggak menyangka akan ada yang merusak permainan kami."
+
+msgid "Fair enough."
+msgstr "Ya, masuk akal."
+
+msgid "So, how did you get in here?"
+msgstr "Jadi, bagaimana kalian bisa masuk ke sini?"
+
+msgid "We got a key from someone."
+msgstr "Kami dapat kunci dari seseorang."
+
+msgid "*I* got a key from someone."
+msgstr "*Aku* yang dapat kunci dari seseorang."
+
+msgid "...*She* got a key from someone."
+msgstr "...*Dia* yang dapat kunci dari seseorang."
+
+msgid "Couldn't you just have joined the club?"
+msgstr "Bukannya kamu bisa saja masuk klubnya?"
+
+msgid "Why? Is that what you did? Join the club just for the key?"
+msgstr "Kenapa? Itu yang kamu lakukan? Masuk klub cuma demi kuncinya?"
+
+msgid "...This conversation isn't going as planned."
+msgstr "...Pembicaraan ini nggak berjalan sesuai rencana."
+
+msgid "What were you looking for earlier?"
+msgstr "Tadi kamu mencari apa?"
+
+msgid "Materials for the ritual."
+msgstr "Bahan-bahan untuk ritualnya."
+
+msgid "Shouldn't you have gathered them ahead of time?"
+msgstr "Bukannya seharusnya kamu mengumpulkannya dari jauh-jauh hari?"
+
+msgid "Now that's boring. Do you also do your homework ahead of time?"
+msgstr "Itu membosankan. Kamu juga mengerjakan PR jauh-jauh hari?"
+
+msgctxt "events.Prologue_Club_Occult.event_conversation_5.dlg.prologue_girl2"
+msgid "..."
+msgstr "..."
+
+msgid "I don't know what to say to that."
+msgstr "Aku nggak tahu harus bilang apa soal itu."
+
+msgid "Will you at least tell us more about your game?"
+msgstr "Setidaknya ceritakan lebih banyak soal permainanmu?"
+
+msgid "I'll let you know how it went on Monday."
+msgstr "Nanti kukabari hari Senin bagaimana hasilnya."
+
+msgid "If it's anything like the rest I tried, it won't really do anything."
+msgstr "Kalau seperti yang lain yang pernah kucoba, hasilnya nggak akan terjadi apa-apa."
+
+msgid "What's with all the chit chat? Are we suddenly friends or something?"
+msgstr "Kenapa ngobrol terus? Kita tiba-tiba jadi teman atau bagaimana?"
+
+msgctxt "events.Prologue_Club_Occult.event_conversation_6.dlg.prologue_girl2"
+msgid "..."
+msgstr "..."
+
+msgid "She's alright, I guess."
+msgstr "Dia lumayan oke, kurasa."
+
+msgid "But she ruined our night!"
+msgstr "Tapi dia merusak malam kita!"
+
+msgid "Sorry about that..."
+msgstr "Maaf soal itu..."
+
+msgctxt "events.Prologue_Club_Occult.event_conversation_6.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgid "Well... alright, fine."
+msgstr "Yah... ya sudah, baiklah."
+
+msgid "She means \"apology accepted\"."
+msgstr "Maksudnya \"permintaan maaf diterima\"."
+
+msgid "Nice to meet you then, I'm Kat."
+msgstr "Kalau begitu senang berkenalan, aku Kat."
+
+msgid "We KNOW."
+msgstr "Kami TAHU."
+
+msgid "I'm Juli. This is Saki, and this is Kaya."
+msgstr "Aku Juli. Ini Saki, dan ini Kaya."
+
+msgid "Nice to meet you."
+msgstr "Senang berkenalan."
+
+msgid "You know, you're quite the celebrity among third year students."
+msgstr "Kamu tahu, kamu cukup terkenal di antara siswa kelas tiga."
+
+msgid "...for all the wrong reasons."
+msgstr "...karena hal-hal yang nggak bagus."
+
+msgid "You should hang out at 3-C sometime."
+msgstr "Kamu harus main ke 3-C kapan-kapan."
+
+msgid "Do you um... need help with that ribbon?"
+msgstr "Kamu um... butuh bantuan dengan pita itu?"
+
+msgid "Ah... no... I'm just fidgeting..."
+msgstr "Ah... nggak... aku cuma iseng mengutak-atiknya..."
+
+msgid "Got it."
+msgstr "Oke."
+
+msgid "Don't mind Saki. She's not the bitch she pretends to be."
+msgstr "Jangan pedulikan Saki. Aslinya dia nggak sebrengsek itu, cuma pura-pura."
+
+msgid "We will probably go home soon."
+msgstr "Kita mungkin akan pulang sebentar lagi."
+
+msgid "Well... at least I got what I needed."
+msgstr "Yah... setidaknya aku dapat yang kubutuhkan."
+
+msgid "That's cute!"
+msgstr "Itu lucu!"
+
+msgid "Thank you very much."
+msgstr "Terima kasih banyak."
+
+msgid "Is that supposed to be you...?"
+msgstr "Itu gambar dirimu...?"
+
+msgid "Please never draw a portrait of me."
+msgstr "Tolong jangan pernah menggambar potretku."
+
+msgid "Wasn't planning to."
+msgstr "Nggak berencana juga."
+
+msgid "Kindergarten called, they want their drawing skills back."
+msgstr "TK menelepon, mereka minta kemampuan menggambarmu dikembalikan."
+
+msgid "This is my depiction of a child's depiction of a house."
+msgstr "Ini gambarku tentang gambar rumah buatan anak kecil."
+
+msgid "I expected a bit better from you..."
+msgstr "Kukira kamu akan sedikit lebih baik dari ini..."
+
+msgid "I didn't."
+msgstr "Aku nggak."
+
+msgid "Draw something on the chalkboard?"
+msgstr "Menggambar sesuatu di papan tulis?"
+
+msgctxt "events.Prologue_Club_Occult.event_draw_on_chalkboard.choice.Draw something on the chalkboard?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Occult.event_draw_on_chalkboard.choice.Draw something on the chalkboard?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "What should I draw?"
+msgstr "Aku harus menggambar apa?"
+
+msgid "A flower"
+msgstr "Bunga"
+
+msgid "A self-portrait"
+msgstr "Potret diri"
+
+msgid "A house"
+msgstr "Rumah"
+
+msgid "A butt"
+msgstr "Bokong"
+
+msgid "Don't draw"
+msgstr "Jangan menggambar"
+
+msgid "It's done!"
+msgstr "Selesai!"
+
+msgid "This was the most pointless thing you've done today."
+msgstr "Ini hal paling nggak berguna yang kamu lakukan hari ini."
+
+msgid "My masterpiece is already perfect, no need for modifications."
+msgstr "Mahakaryaku sudah sempurna, nggak perlu diubah-ubah."
+
+msgid "It's too dark for that."
+msgstr "Terlalu gelap untuk itu."
+
+msgid "Say, are any of you members of the theater club?"
+msgstr "Ngomong-ngomong, apa ada di antara kalian yang anggota klub teater?"
+
+msgid "Not really."
+msgstr "Nggak juga."
+
+msgid "Not really?"
+msgstr "Nggak juga?"
+
+msgid "Not me."
+msgstr "Bukan aku."
+
+msgid "Who wants to know?"
+msgstr "Siapa yang mau tahu?"
+
+msgid "Well, there's a talent agent waiting outside. He's only interested in teenage girls with a passion for roleplaying, though."
+msgstr "Yah, ada pencari bakat menunggu di luar. Tapi dia cuma tertarik pada gadis remaja yang suka bermain peran."
+
+msgid "What is it that you want?"
+msgstr "Kamu sebenarnya mau apa?"
+
+msgid "I just need to borrow something from your club room. You have the key with you, don't you?"
+msgstr "Aku cuma perlu meminjam sesuatu dari ruang klub kalian. Kuncinya ada padamu, kan?"
+
+msgid "Hmmm..."
+msgstr "Hmmm..."
+
+msgid "Fine, you can have it... If you can do me a favor first."
+msgstr "Baiklah, boleh kamu ambil... Kalau kamu mau membantuku dulu."
+
+msgid "I'll do you a favor: I'll conveniently forget to tell the principal that you three broke into the school at night. Deal?"
+msgstr "Aku akan membantumu: aku akan pura-pura lupa memberi tahu kepala sekolah bahwa kalian bertiga membobol sekolah malam-malam. Setuju?"
+
+msgid "Aren't you trespassing too?"
+msgstr "Bukannya kamu juga masuk tanpa izin?"
+
+msgid "So, what's the favor you need?"
+msgstr "Jadi, bantuan apa yang kamu butuhkan?"
+
+msgid "Get my notebook. It's in classroom 3-C, under my desk."
+msgstr "Ambilkan buku catatanku. Ada di kelas 3-C, di bawah mejaku."
+
+msgid "Ponytail's Notebook"
+msgstr "Buku Catatan Kuncir"
+
+msgid "A red notebook that the girl with the ponytail forgot. She probably wants it back."
+msgstr "Buku catatan merah yang dilupakan gadis berkuncir kuda itu. Dia mungkin ingin buku itu kembali."
+
+msgid "Should I get the notebook for her?"
+msgstr "Haruskah kuambilkan buku catatan itu untuknya?"
+
+msgid "Alright, I'll do it"
+msgstr "Baiklah, akan kulakukan"
+
+msgid "Forget it"
+msgstr "Lupakan saja"
+
+msgid "You will?"
+msgstr "Kamu mau?"
+
+msgid "Then, when you find it, please don't look through it."
+msgstr "Kalau begitu, saat menemukannya, tolong jangan lihat isinya."
+
+msgid "Sure, sure."
+msgstr "Iya, iya."
+
+msgid "Of course, of course."
+msgstr "Tentu, tentu."
+
+msgid "Good luck finding another key to the club room."
+msgstr "Semoga berhasil mencari kunci lain ke ruang klub."
+
+msgid "We'll see about that."
+msgstr "Kita lihat saja nanti."
+
+msgid "You mean this one?"
+msgstr "Maksudmu yang ini?"
+
+msgctxt "events.Prologue_Club_Occult.event_key_request.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgid "How did you-?"
+msgstr "Bagaimana kamu—?"
+
+msgid "Yes, that's the one."
+msgstr "Iya, yang itu."
+
+msgid "Here's the key. I expect it back at some point."
+msgstr "Ini kuncinya. Kuharap nanti dikembalikan."
+
+msgid "Happy to help."
+msgstr "Senang bisa membantu."
+
+msgid "Well, you brought my notebook so..."
+msgstr "Yah, kamu sudah membawakan buku catatanku, jadi..."
+
+msgid "Here you go, I guess. Please don't break anything."
+msgstr "Ini, ambillah. Tolong jangan merusak apa pun."
+
+msgid "And don't forget to bring it back to me."
+msgstr "Dan jangan lupa kembalikan padaku."
+
+msgctxt "events.Prologue_Club_Occult.event_key_request.dlg.kat"
+msgid "Thanks!"
+msgstr "Makasih!"
+
+msgid "There's a bunch of useless trash in here..."
+msgstr "Ada banyak sampah nggak berguna di sini..."
+
+msgid "Aha! This little box may be it."
+msgstr "Aha! Kotak kecil ini mungkin yang kucari."
+
+msgid "There's three runes... but the ritual didn't mention a specific one."
+msgstr "Ada tiga rune... tapi ritualnya nggak menyebutkan rune tertentu."
+
+msgid "Which one should I take?"
+msgstr "Aku harus mengambil yang mana?"
+
+msgctxt "events.Prologue_Club_Occult.event_open_box.choice.Which one should I take?"
+msgid "The weird C"
+msgstr "C yang aneh itu"
+
+msgctxt "events.Prologue_Club_Occult.event_open_box.choice.Which one should I take?"
+msgid "The weird B"
+msgstr "B yang aneh itu"
+
+msgctxt "events.Prologue_Club_Occult.event_open_box.choice.Which one should I take?"
+msgid "The weird O"
+msgstr "O yang aneh itu"
+
+msgid "What's that?"
+msgstr "Apa itu?"
+
+msgid "A rune. The ritual calls for it."
+msgstr "Rune. Ritualnya membutuhkan ini."
+
+msgid "What does it do?"
+msgstr "Fungsinya apa?"
+
+msgid "No idea."
+msgstr "Nggak tahu."
+
+msgid "How is this any less childish than the game we were playing...?"
+msgstr "Apanya yang nggak sekekanak-kanakan permainan yang kami mainkan...?"
+
+msgid "There's a golden envelope in the drawer."
+msgstr "Ada amplop emas di laci."
+
+msgid "These are the instructions for the ritual I'm doing."
+msgstr "Ini petunjuk ritual yang kulakukan."
+
+msgid "Thankfully, I shortened them when I wrote my notes."
+msgstr "Untungnya, aku sudah menyingkatnya saat menulis catatanku."
+
+msgid "Read the full ritual rules?"
+msgstr "Baca aturan ritual selengkapnya?"
+
+msgctxt "events.Prologue_Club_Occult.event_read_letter.choice.Read the full ritual rules?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Occult.event_read_letter.choice.Read the full ritual rules?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "You must play alone."
+msgstr "Kamu harus bermain sendiri."
+
+msgid "Requirements:"
+msgstr "Syarat:"
+
+msgid "- 3 dark, adjacent rooms\n- 12 candles\n- A lighter or matches"
+msgstr "- 3 ruangan gelap yang bersebelahan\n- 12 lilin\n- Korek api atau korek batang"
+
+msgid "- A rune\n- A tuft of human hair\n- White chalk or white paint"
+msgstr "- Sebuah rune\n- Sejumput rambut manusia\n- Kapur putih atau cat putih"
+
+msgid "Preparations:"
+msgstr "Persiapan:"
+
+msgid "Start after the sun has set.\nAll 3 rooms must be pitch black; turn off all the lights, draw the curtains, and close the doors."
+msgstr "Mulai setelah matahari terbenam.\nKetiga ruangan harus gelap gulita; matikan semua lampu, tutup gorden, dan tutup pintunya."
+
+msgid "Using the chalk or paint, draw a path going through the 3 rooms. This path will serve to connect your current location to your destination."
+msgstr "Dengan kapur atau cat, gambarlah jalur yang melewati ketiga ruangan. Jalur ini akan menghubungkan lokasimu saat ini dengan tujuanmu."
+
+msgid "In the middle room, place 6 candles on each side of the drawn path, parallel to it."
+msgstr "Di ruangan tengah, letakkan 6 lilin di setiap sisi jalur yang digambar, sejajar dengannya."
+
+msgid "Instructions:"
+msgstr "Petunjuk:"
+
+msgid "Light each of the candles and let them burn for at least 5 minutes. From this point, you can no longer abort the ritual."
+msgstr "Nyalakan setiap lilin dan biarkan menyala setidaknya 5 menit. Mulai titik ini, kamu tidak bisa lagi membatalkan ritualnya."
+
+msgid "After the 5 minutes have passed, burn the tuft of hair on one of the candles.\nProceed to blow out all the candles one by one."
+msgstr "Setelah 5 menit berlalu, bakar sejumput rambut itu di salah satu lilin.\nLalu tiuplah semua lilin satu per satu."
+
+msgid "When the last candle is put out, quickly close your eyes and count to 100."
+msgstr "Saat lilin terakhir padam, segera pejamkan matamu dan hitung sampai 100."
+
+msgid "Open your eyes."
+msgstr "Buka matamu."
+
+msgid "To Remember:"
+msgstr "Yang Harus Diingat:"
+
+msgid "You must always close the door behind you. Leaving it open may attract unwanted attention."
+msgstr "Kamu harus selalu menutup pintu di belakangmu. Membiarkannya terbuka bisa menarik perhatian yang tidak diinginkan."
+
+msgid "Do NOT let the rune out of your possession. It is your only protection."
+msgstr "JANGAN biarkan rune lepas dari genggamanmu. Itu satu-satunya perlindunganmu."
+
+msgid "Do NOT bring any weapons with you. If you arm yourself, so will they."
+msgstr "JANGAN membawa senjata apa pun. Jika kamu mempersenjatai dirimu, mereka juga akan melakukannya."
+
+msgid "Should anything be heard or felt while you count to 100, it must be ignored."
+msgstr "Apa pun yang terdengar atau terasa saat kamu menghitung sampai 100 harus diabaikan."
+
+msgid "Do NOT open your eyes."
+msgstr "JANGAN buka matamu."
+
+msgid "Do NOT turn on the lights."
+msgstr "JANGAN nyalakan lampu."
+
+msgid "Do NOT move."
+msgstr "JANGAN bergerak."
+
+msgid "It is normal to feel like you are not alone. You won't be."
+msgstr "Wajar jika kamu merasa tidak sendirian. Kamu memang tidak akan sendirian."
+
+msgctxt "events.Prologue_Club_Occult.event_read_letter.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "There's no need to read it again."
+msgstr "Nggak perlu membacanya lagi."
+
+msgid "Is that the ritual we're doing right now?"
+msgstr "Apa itu ritual yang sedang kita lakukan sekarang?"
+
+msgid "Yeah."
+msgstr "Iya."
+
+msgid "I wonder if anyone else tried it..."
+msgstr "Aku penasaran apa ada orang lain yang pernah mencobanya..."
+
+msgid "Probably not. It was sealed when I got to it."
+msgstr "Mungkin nggak. Amplopnya masih tersegel saat sampai padaku."
+
+msgid "That's weird. Did they think it was cursed?"
+msgstr "Aneh. Apa mereka mengira itu terkutuk?"
+
+msgid "Maybe. I should probably glue it back later."
+msgstr "Mungkin. Nanti sebaiknya kulem lagi."
+
+msgid "Kat."
+msgstr "Kat."
+
+msgid "Hm?"
+msgstr "Hm?"
+
+msgid "Just decide already!"
+msgstr "Cepat putuskan!"
+
+msgid "This window doesn't need any curtains."
+msgstr "Jendela ini nggak butuh gorden."
+
+msgid "Ugh, you disgust me!"
+msgstr "Ugh, kamu menjijikkan!"
+
+msgid "Why are you holding that like some sort of sick trophy? What is wrong with you!?"
+msgstr "Kenapa kamu memegangnya seperti trofi orang sakit jiwa begitu? Ada apa denganmu!?"
+
+msgid "Leave me alone, please."
+msgstr "Tolong, biarin aku sendiri."
+
+msgid "(It's too late to put it back...)"
+msgstr "(Sudah terlambat untuk mengembalikannya...)"
+
+msgid "Are you done with it?"
+msgstr "Kamu sudah selesai memakainya?"
+
+msgid "Yeah, thanks."
+msgstr "Iya, makasih."
+
+msgid "Gee, thanks."
+msgstr "Wah, makasih ya."
+
+msgid "(I can't give it back yet, I haven't even used it!)"
+msgstr "(Aku belum bisa mengembalikannya, aku bahkan belum memakainya!)"
+
+msgctxt "events.Prologue_Club_Occult.item_key_on_girl1.dlg.prologue_girl1"
+msgid "...?"
+msgstr "...?"
+
+msgid "Uhh... why do you have that?"
+msgstr "Uhh... kenapa kamu punya itu?"
+
+msgid "Well, thanks for returning it, I guess?"
+msgstr "Yah, makasih sudah mengembalikannya, kurasa?"
+
+msgid "Let me guess. Returning my notebook was too much for you, so you just took the key instead."
+msgstr "Biar kutebak. Mengembalikan buku catatanku terlalu berat untukmu, jadi kamu mengambil kuncinya saja."
+
+msgid "Well, at least you brought it back, I suppose."
+msgstr "Yah, setidaknya kamu mengembalikannya, kurasa."
+
+msgid "Oh wow. You just took that?"
+msgstr "Oh wow. Kamu mengambilnya begitu saja?"
+
+msgid "You're a real bitch Kat, you know that?"
+msgstr "Kamu benar-benar brengsek, Kat, tahu nggak?"
+
+msgid "...of course you had it all along."
+msgstr "...tentu saja kuncinya ada padamu selama ini."
+
+msgid "Now I feel like an idiot for worrying. Hope you enjoyed my key."
+msgstr "Sekarang aku merasa seperti orang bodoh karena khawatir. Semoga kamu puas pakai kunciku."
+
+msgid "That won't accomplish anything good."
+msgstr "Itu nggak akan menghasilkan apa pun yang baik."
+
+msgid "(I feel like setting her on fire but... I'll control myself.)"
+msgstr "(Rasanya ingin membakarnya, tapi... aku akan menahan diri.)"
+
+msgctxt "events.Prologue_Club_Occult.item_lighter_on_girl1.dlg.prologue_girl1"
+msgid "What?"
+msgstr "Apa?"
+
+msgctxt "events.Prologue_Club_Occult.item_lighter_on_girl1.dlg.kat"
+msgid "What?"
+msgstr "Apa?"
+
+msgctxt "events.Prologue_Club_Occult.item_lighter_on_girl1.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Prologue_Club_Occult.item_lighter_on_girl1.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "(She really isn't that bad.)"
+msgstr "(Dia sebenarnya nggak seburuk itu.)"
+
+msgid "(It would be a shame to set such pretty hair on fire.)"
+msgstr "(Sayang sekali kalau rambut secantik itu dibakar.)"
+
+msgctxt "events.Prologue_Club_Occult.item_lighter_on_girl3.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "(Nah...)"
+msgstr "(Nggak usah deh...)"
+
+msgid "Is this your notebook?"
+msgstr "Ini buku catatanmu?"
+
+msgid "Yeah, that's it. I hope you didn't look through it."
+msgstr "Iya, itu dia. Kuharap kamu nggak melihat isinya."
+
+msgid "Nope. Your secrets are safe."
+msgstr "Nggak kok. Rahasiamu aman."
+
+msgid "Alright."
+msgstr "Baiklah."
+
+msgid "Nope. Your math is safe."
+msgstr "Nggak kok. Matematikamu aman."
+
+msgid "Of course you looked. Hope you at least solved some of the exercises."
+msgstr "Tentu saja kamu melihatnya. Semoga setidaknya kamu menyelesaikan beberapa soalnya."
+
+msgctxt "events.Prologue_Club_Occult.item_notebook_on_girl1.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "What? Did you really think I'd leave my personal journal in your hands?"
+msgstr "Apa? Kamu benar-benar mengira aku akan meninggalkan jurnal pribadiku di tanganmu?"
+
+msgid "Well, a promise is a promise anyways."
+msgstr "Yah, janji tetap janji."
+
+msgid "Here's the key. Bring it back when you're done with it."
+msgstr "Ini kuncinya. Kembalikan saat kamu selesai memakainya."
+
+msgctxt "events.Prologue_Club_Occult.item_notebook_on_girl1.dlg.kat"
+msgid "Thanks!"
+msgstr "Makasih!"
+
+msgid "Yeah, that's it. But, you don't need the key anymore, do you?"
+msgstr "Iya, itu dia. Tapi, kamu nggak butuh kuncinya lagi, kan?"
+
+msgid "Why did you bother stealing it if you were gonna get me the notebook either way?"
+msgstr "Kenapa repot-repot mencurinya kalau kamu toh akan mengambilkan buku catatanku?"
+
+msgid "Sigh... whatever. Thanks, weirdo."
+msgstr "Haa... terserahlah. Makasih, orang aneh."
+
+msgid "*gasp*"
+msgstr "*terkesiap*"
+
+msgid "I uh... I don't seem to have the key with me."
+msgstr "Aku uh... sepertinya kuncinya nggak ada padaku."
+
+msgid "I could've sworn I had it... I'm sorry. I promise to let you use it tomorrow!"
+msgstr "Padahal aku yakin tadi ada... Maaf. Aku janji akan membiarkanmu memakainya besok!"
+
+msgid "It's fine! Don't worry about it!"
+msgstr "Nggak apa-apa! Jangan khawatir!"
+
+msgid "Do you seriously think I'll give you the key after what you did?"
+msgstr "Kamu serius mengira aku akan memberimu kunci setelah apa yang kamu lakukan?"
+
+msgid "...Yes?"
+msgstr "...Iya?"
+
+msgid "Piss off, Kat. And give me that!"
+msgstr "Minggat, Kat. Siniin itu!"
+
+msgid "You don't even care? Whatever. Give me that!"
+msgstr "Kamu bahkan nggak peduli? Terserahlah. Berikan itu padaku!"
+
+msgctxt "events.Prologue_Club_Occult.item_notebook_on_girl1.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgid "You come here, you ruin our game, you cut our hair, you steal my things and now you just bring me this?"
+msgstr "Kamu datang ke sini, merusak permainan kami, memotong rambut kami, mencuri barangku, dan sekarang kamu cuma membawakan ini?"
+
+msgid "I have no words left for you, you little sociopath."
+msgstr "Aku sudah nggak punya kata-kata lagi untukmu, sosiopat kecil."
+
+msgid "Does this happen to be yours?"
+msgstr "Apa ini milikmu?"
+
+msgid "Huh? Why do you have that? Are you going through my stuff now?"
+msgstr "Hah? Kenapa kamu punya itu? Kamu menggeledah barang-barangku sekarang?"
+
+msgid "Nah... I just had a feeling."
+msgstr "Nggak... aku cuma punya firasat."
+
+msgid "Your feeling is right. May I have my notebook back?"
+msgstr "Firasatmu benar. Boleh kuminta kembali buku catatanku?"
+
+msgid "Here you go."
+msgstr "Ini, ambillah."
+
+msgid "Are you kidding me? First the hair and now blackmail?"
+msgstr "Kamu bercanda? Pertama rambut, sekarang pemerasan?"
+
+msgid "I don't care what you want, and I don't care why you have my notebook."
+msgstr "Aku nggak peduli apa yang kamu mau, dan aku nggak peduli kenapa buku catatanku ada padamu."
+
+msgid "Give it back or I'll get the teacher to beat your ass tomorrow morning!"
+msgstr "Kembalikan, atau akan kuminta guru menghajarmu besok pagi!"
+
+msgid "Geez... Stuff it. I don't want your stupid notebook."
+msgstr "Ya ampun... Diamlah. Aku nggak mau buku catatan bodohmu."
+
+msgctxt "events.Prologue_Club_Occult.item_notebook_on_girl2.dlg.kat"
+msgid "Hey, is this yours?"
+msgstr "Hei, ini milikmu?"
+
+msgid "Um..."
+msgstr "Um..."
+
+msgctxt "events.Prologue_Club_Occult.item_notebook_on_girl2.dlg.prologue_girl1"
+msgid "Wait, can I see that...?"
+msgstr "Tunggu, boleh kulihat itu...?"
+
+msgid "For the love of... give me that!"
+msgstr "Demi... berikan itu padaku!"
+
+msgctxt "events.Prologue_Club_Occult.item_notebook_on_girl2.dlg.prologue_girl1"
+msgid "What are you doing...? Please bring that here."
+msgstr "Kamu ngapain...? Tolong bawa itu ke sini."
+
+msgctxt "events.Prologue_Club_Occult.item_notebook_on_girl3.dlg.kat"
+msgid "Hey, is this yours?"
+msgstr "Hei, ini milikmu?"
+
+msgid "Uhh..."
+msgstr "Uhh..."
+
+msgctxt "events.Prologue_Club_Occult.item_notebook_on_girl3.dlg.prologue_girl1"
+msgid "Wait, can I see that...?"
+msgstr "Tunggu, boleh kulihat itu...?"
+
+msgid "For the love of... bring that here!"
+msgstr "Demi... bawa itu ke sini!"
+
+msgctxt "events.Prologue_Club_Occult.item_notebook_on_girl3.dlg.prologue_girl1"
+msgid "What are you doing...? Please bring that here."
+msgstr "Kamu ngapain...? Tolong bawa itu ke sini."
+
+msgid "Finally, let's cut this open."
+msgstr "Akhirnya, ayo kita buka ini dengan memotongnya."
+
+msgid "(Nothing else needs cutting here.)"
+msgstr "(Nggak ada lagi yang perlu dipotong di sini.)"
+
+msgid "...!"
+msgstr "...!"
+
+msgid "Did you just...?"
+msgstr "Kamu baru saja...?"
+
+msgid "Oh. My. God."
+msgstr "Oh. Ya. Ampun."
+
+msgid "WHAT HAVE YOU DONE!?"
+msgstr "APA YANG KAMU LAKUKAN!?"
+
+msgid "GET THE HELL OUT!!!"
+msgstr "PERGI DARI SINI!!!"
+
+msgid "Get away from me!"
+msgstr "Menjauh dariku!"
+
+msgid "(I already got all the hair I need, no need to be petty.)"
+msgstr "(Aku sudah dapat semua rambut yang kubutuhkan, nggak perlu jahat.)"
+
+msgid "(Nah... she's fine.)"
+msgstr "(Nggak usah... dia baik-baik saja.)"
+
+msgid "...!?"
+msgstr "...!?"
+
+msgid "What in the actual hell..."
+msgstr "Apa-apaan ini sebenarnya..."
+
+msgid "Are you kidding me right now!?"
+msgstr "Kamu bercanda sekarang!?"
+
+msgid "Oh no..."
+msgstr "Oh tidak..."
+
+msgid "DON'T TOUCH HER! GET OUT OF HERE!"
+msgstr "JANGAN SENTUH DIA! PERGI DARI SINI!"
+
+msgid "Don't you dare..."
+msgstr "Jangan berani-berani..."
+
+msgid "(I don't need to do that. Plus, I kinda like her hair - it's a pretty color.)"
+msgstr "(Aku nggak perlu melakukan itu. Lagipula, aku agak suka rambutnya—warnanya cantik.)"
+
+msgid "(I don't wanna ruin her hair.)"
+msgstr "(Aku nggak mau merusak rambutnya.)"
+
+msgctxt "events.Prologue_Club_Occult.item_scissors_on_girl3.dlg.prologue_girl3"
+msgid "...?"
+msgstr "...?"
+
+msgid "WHAT THE HELL ARE YOU DOING TO HER!?"
+msgstr "APA YANG KAMU LAKUKAN PADANYA!?"
+
+msgid "She cut... her hair..."
+msgstr "Dia memotong... rambutnya..."
+
+msgid "Why...?"
+msgstr "Kenapa...?"
+
+msgid "GET OUT RIGHT THIS SECOND!!!"
+msgstr "PERGI SEKARANG JUGA!!!"
+
+msgid "Kat, if you touch me with those scissors..."
+msgstr "Kat, kalau kamu menyentuhku dengan gunting itu..."
+
+msgid "I'll make you swallow them."
+msgstr "Akan kubuat kamu menelannya."
+
+msgid "(She looks like she's asking for it, but I already have all the hair I need.)"
+msgstr "(Dia kelihatan seperti memintanya, tapi aku sudah punya semua rambut yang kubutuhkan.)"
+
+msgid "(She doesn't deserve it, I think.)"
+msgstr "(Dia nggak pantas mendapatkannya, kurasa.)"
+
+msgid "It's a school bag."
+msgstr "Ini tas sekolah."
+
+msgid "There's something shiny inside."
+msgstr "Ada sesuatu yang mengkilap di dalamnya."
+
+msgid "Do you need something?"
+msgstr "Kamu butuh sesuatu?"
+
+msgid "Maybe later."
+msgstr "Mungkin nanti."
+
+msgid "(What if I accidentally push the bag off the chair?)"
+msgstr "(Bagaimana kalau aku nggak sengaja mendorong tasnya dari kursi?)"
+
+msgid "Push the bag?"
+msgstr "Dorong tasnya?"
+
+msgctxt "events.Prologue_Club_Occult.misc_bag.choice.Push the bag?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Occult.misc_bag.choice.Push the bag?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "What the-!"
+msgstr "Apa—!"
+
+msgid "I'm so sorry! Oh dear me, let me pick that up for you!"
+msgstr "Aku minta maaf banget! Ya ampun, biar kuambilkan untukmu!"
+
+msgctxt "events.Prologue_Club_Occult.misc_bag.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgid "I'll be out of your hair now!"
+msgstr "Aku nggak akan mengganggumu lagi sekarang!"
+
+msgid "(No need to mess with it anymore.)"
+msgstr "(Nggak perlu mengutak-atiknya lagi.)"
+
+msgid "An empty chair with no bag on it."
+msgstr "Kursi kosong tanpa tas di atasnya."
+
+msgctxt "events.Prologue_Club_Occult.misc_bag.dlg.narrator"
+msgid "An empty chair."
+msgstr "Kursi kosong."
+
+msgid "It's the box for the game the girls were playing."
+msgstr "Ini kotak permainan yang tadi dimainkan para gadis itu."
+
+msgid "It says \"Wiji Game Board - for 2 to 4 players. Get answers from beyond!\"."
+msgstr "Tulisannya \"Papan Permainan Wiji - untuk 2 sampai 4 pemain. Dapatkan jawaban dari alam lain!\"."
+
+msgid "\"WARNING: We take no responsibility for any adverse effects playing this game could cause to you or your loved ones.\""
+msgstr "\"PERINGATAN: Kami tidak bertanggung jawab atas efek buruk apa pun yang mungkin ditimbulkan permainan ini padamu atau orang-orang tersayangmu.\""
+
+msgid "Such as disappointment, I presume?"
+msgstr "Seperti kekecewaan, kurasa?"
+
+msgid "The disappointment was your fault, though..."
+msgstr "Kekecewaannya salahmu, sih..."
+
+msgid "A thick purple book."
+msgstr "Buku ungu yang tebal."
+
+msgid "(A spellbook? It looks weird. And it also looks fake.)"
+msgstr "(Buku mantra? Kelihatannya aneh. Dan juga kelihatan palsu.)"
+
+msgid "There's a book entitled \"Creepy Cryptids and where to find them\"."
+msgstr "Ada buku berjudul \"Kriptid Menyeramkan dan di Mana Menemukannya\"."
+
+msgid "There's a book entitled \"The truth behind mermaids exposed\"."
+msgstr "Ada buku berjudul \"Kebenaran di Balik Putri Duyung Terungkap\"."
+
+msgid "There's a book entitled \"Magic Circles for simpletons\"."
+msgstr "Ada buku berjudul \"Lingkaran Sihir untuk Orang Bodoh\"."
+
+msgid "Cardboard boxes marked with a symbol. They're sealed with tape."
+msgstr "Kotak kardus bertanda sebuah simbol. Kotak-kotak itu disegel dengan lakban."
+
+msgid "(The runes my friend mentioned may be in here, but I need a way to open it.)"
+msgstr "(Rune yang disebutkan temanku mungkin ada di sini, tapi aku butuh cara untuk membukanya.)"
+
+msgid "(I need a way to open this, I'm not going to carry the entire box around.)"
+msgstr "(Aku butuh cara membuka ini, aku nggak akan membawa seluruh kotaknya berkeliling.)"
+
+msgid "(There are two runes left in the box, but I only need one for the ritual.)"
+msgstr "(Masih ada dua rune di kotak, tapi aku cuma butuh satu untuk ritualnya.)"
+
+msgid "(But maybe I picked the wrong one...)"
+msgstr "(Tapi mungkin aku memilih yang salah...)"
+
+msgid "Switch my rune"
+msgstr "Tukar runeku"
+
+msgid "Do nothing"
+msgstr "Jangan lakukan apa-apa"
+
+msgid "Which one then?"
+msgstr "Yang mana kalau begitu?"
+
+msgctxt "events.Prologue_Club_Occult.misc_boxes.choice.Which one then?"
+msgid "The weird C"
+msgstr "C yang aneh itu"
+
+msgctxt "events.Prologue_Club_Occult.misc_boxes.choice.Which one then?"
+msgid "The weird B"
+msgstr "B yang aneh itu"
+
+msgctxt "events.Prologue_Club_Occult.misc_boxes.choice.Which one then?"
+msgid "The weird O"
+msgstr "O yang aneh itu"
+
+msgid "Just take everything"
+msgstr "Ambil semuanya saja"
+
+msgid "Well, it doesn't say I CAN'T have more than one."
+msgstr "Yah, nggak tertulis aku NGGAK BOLEH punya lebih dari satu."
+
+msgid "If only there were four..."
+msgstr "Kalau saja ada empat..."
+
+msgid "We could get one each. Not that they do anything."
+msgstr "Kita bisa dapat satu-satu. Bukan berarti rune itu berguna, sih."
+
+msgid "There's nothing else of use."
+msgstr "Nggak ada lagi yang berguna."
+
+msgid "I need to get this open..."
+msgstr "Aku harus membuka ini..."
+
+msgid "Um... ever heard of nails?"
+msgstr "Um... pernah dengar kuku?"
+
+msgid "Well..."
+msgstr "Yah..."
+
+msgid "Ugh, step aside."
+msgstr "Ugh, minggir."
+
+msgid "Tada!"
+msgstr "Tada!"
+
+msgid "Saki is so practical..."
+msgstr "Saki praktis banget..."
+
+msgid "Man... is this your idea of fun?"
+msgstr "Aduh... ini caramu bersenang-senang?"
+
+msgid "What do you mean?"
+msgstr "Maksudmu?"
+
+msgid "It doesn't matter. Now let's see..."
+msgstr "Nggak penting. Sekarang coba kulihat..."
+
+msgid "A clean chalkboard."
+msgstr "Papan tulis yang bersih."
+
+msgid "My fabulous masterpiece is displayed here."
+msgstr "Mahakaryaku yang luar biasa dipajang di sini."
+
+msgid "There's some chalk here."
+msgstr "Ada kapur di sini."
+
+msgid "Take Chalk?"
+msgstr "Ambil Kapur?"
+
+msgctxt "events.Prologue_Club_Occult.misc_chalkboard.choice.Take Chalk?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Occult.misc_chalkboard.choice.Take Chalk?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "But it's too dark to see now."
+msgstr "Tapi sekarang terlalu gelap untuk melihat."
+
+msgid "A stuffed crow."
+msgstr "Gagak awetan."
+
+msgid "(An interesting choice of decoration...)"
+msgstr "(Pilihan dekorasi yang menarik...)"
+
+msgid "It's messed up now."
+msgstr "Sekarang sudah rusak."
+
+msgid "A crystal ball resting on a cushion."
+msgstr "Bola kristal yang diletakkan di atas bantal."
+
+msgid "(Wow, that cheap plastic exterior really makes it look authentic.)"
+msgstr "(Wow, lapisan plastik murahan itu benar-benar membuatnya kelihatan asli.)"
+
+msgid "This drawer won't open."
+msgstr "Laci ini nggak mau terbuka."
+
+msgid "(I don't see a keyhole, so it must be stuck somehow.)"
+msgstr "(Aku nggak melihat lubang kunci, jadi pasti tersangkut entah bagaimana.)"
+
+msgid "There's nothing of use here."
+msgstr "Nggak ada yang berguna di sini."
+
+msgid "Don't even bother sitting with us after you ruined our night."
+msgstr "Jangan harap bisa duduk bersama kami setelah kamu merusak malam kami."
+
+msgid "Can't you read the room? We don't want you around. Leave!"
+msgstr "Kamu nggak bisa membaca situasi? Kami nggak mau kamu di sekitar sini. Pergi!"
+
+msgctxt "events.Prologue_Club_Occult.misc_empty_chair.dlg.narrator"
+msgid "An empty chair."
+msgstr "Kursi kosong."
+
+msgid "An empty chair. Sit down?"
+msgstr "Kursi kosong. Duduk?"
+
+msgctxt "events.Prologue_Club_Occult.misc_empty_chair.choice.An empty chair. Sit down?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Occult.misc_empty_chair.choice.An empty chair. Sit down?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "The girls are gone."
+msgstr "Para gadis itu sudah pergi."
+
+msgctxt "events.Prologue_Club_Occult.misc_girl_gone.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Prologue_Club_Occult.misc_girl_gone.dlg.narrator"
+msgid "An empty chair."
+msgstr "Kursi kosong."
+
+msgid "A spherical model of the Earth. Red crosses mark certain locations."
+msgstr "Model bola Bumi. Tanda silang merah menandai lokasi-lokasi tertentu."
+
+msgid "Some books and jars filled with.... something."
+msgstr "Beberapa buku dan toples berisi.... sesuatu."
+
+msgid "There's no need to mess with the lights anymore."
+msgstr "Nggak perlu mengutak-atik lampu lagi."
+
+msgid "The light switch isn't working."
+msgstr "Sakelar lampunya nggak berfungsi."
+
+msgid "Some small plants. Their quiet existence fascinates you."
+msgstr "Beberapa tanaman kecil. Keberadaan mereka yang tenang membuatmu terpesona."
+
+msgid "The drawer underneath is empty."
+msgstr "Laci di bawahnya kosong."
+
+msgid "Suspicious news articles and posters representing magic circles."
+msgstr "Artikel berita mencurigakan dan poster-poster bergambar lingkaran sihir."
+
+msgid "An expensive-looking radio."
+msgstr "Radio yang kelihatan mahal."
+
+msgid "Turn it on?"
+msgstr "Nyalakan?"
+
+msgctxt "events.Prologue_Club_Occult.misc_radio.choice.Turn it on?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Occult.misc_radio.choice.Turn it on?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "What are you even doing?"
+msgstr "Kamu sebenarnya ngapain?"
+
+msgid "Just looking around."
+msgstr "Cuma lihat-lihat."
+
+msgid "No need to turn it on again."
+msgstr "Nggak perlu menyalakannya lagi."
+
+msgid "It has no power."
+msgstr "Nggak ada dayanya."
+
+msgid "A trash can. It seems to be full."
+msgstr "Tempat sampah. Kelihatannya penuh."
+
+msgid "There's a certain level of desperation needed for someone to dig through the trash. You're not at that level."
+msgstr "Ada tingkat keputusasaan tertentu yang dibutuhkan seseorang untuk mengobrak-abrik sampah. Kamu belum sampai tingkat itu."
+
+msgid "A cool breeze blows in from outside."
+msgstr "Angin sejuk bertiup dari luar."
+
+msgid "Close the window?"
+msgstr "Tutup jendelanya?"
+
+msgctxt "events.Prologue_Club_Occult.misc_window.choice.Close the window?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Occult.misc_window.choice.Close the window?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Open the window?"
+msgstr "Buka jendelanya?"
+
+msgctxt "events.Prologue_Club_Occult.misc_window.choice.Open the window?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Occult.misc_window.choice.Open the window?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "...Huh?"
+msgstr "...Hah?"
+
+msgid "I can't seem to open it..."
+msgstr "Aku nggak bisa membukanya..."
+
+msgid "Are you trying to freak us out on purpose?"
+msgstr "Kamu sengaja mencoba menakut-nakuti kami?"
+
+msgid "(These curtains are very thin. I don't think they would work.)"
+msgstr "(Gorden ini sangat tipis. Kurasa nggak akan berguna.)"
+
+msgid "(Better read my notes to make sure I'm not forgetting anything in this room before leaving.)"
+msgstr "(Lebih baik baca catatanku untuk memastikan aku nggak melupakan apa pun di ruangan ini sebelum pergi.)"

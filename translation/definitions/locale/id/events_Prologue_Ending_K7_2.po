@@ -1,0 +1,203 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "It's already unlocked."
+msgstr "Sudah terbuka kuncinya."
+
+msgid "...but there's nothing inside."
+msgstr "...tapi nggak ada apa-apa di dalamnya."
+
+msgid "There's some schematics for some sort of machine you don't really understand."
+msgstr "Ada skema semacam mesin yang nggak benar-benar kamu pahami."
+
+msgid "What's that?"
+msgstr "Apa itu?"
+
+msgid "Not a clue... but I'm taking it."
+msgstr "Nggak tahu... tapi akan kuambil."
+
+msgid "There's some official-looking documents here."
+msgstr "Ada dokumen-dokumen yang kelihatan resmi di sini."
+
+msgid "Read them?"
+msgstr "Baca?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "${img:stamp_council} MEETING 176 NOTES"
+msgstr "${img:stamp_council} CATATAN PERTEMUAN 176"
+
+msgid "\"...disagreements on the distribution of the....\""
+msgstr "\"...ketidaksepakatan soal pembagian....\""
+
+msgid "\"...is still not participating in our...\""
+msgstr "\"...masih tidak ikut serta dalam ... kami\""
+
+msgid "\"...the secondary duty of guardians...\""
+msgstr "\"...tugas kedua para penjaga...\""
+
+msgid "\"...collection of stones from every...\""
+msgstr "\"...pengumpulan batu dari setiap...\""
+
+msgid "The document continues making little sense for several pages."
+msgstr "Dokumennya terus nggak masuk akal selama beberapa halaman."
+
+msgctxt "events.Prologue_Ending_K7_2.event_read_documents.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "What the hell am I reading?"
+msgstr "Apa-apaan yang kubaca ini?"
+
+msgid "There's nothing else of interest."
+msgstr "Nggak ada lagi yang menarik."
+
+msgid "The hairpin doesn't fit into this lock."
+msgstr "Jepit rambutnya nggak muat di kunci ini."
+
+msgctxt "events.Prologue_Ending_K7_2.item_locker_key_on_locker_0.dlg.narrator"
+msgid "The key fits!"
+msgstr "Kuncinya pas!"
+
+msgctxt "events.Prologue_Ending_K7_2.item_locker_key_on_locker_1.dlg.narrator"
+msgid "The key fits!"
+msgstr "Kuncinya pas!"
+
+msgctxt "events.Prologue_Ending_K7_2.item_locker_key_on_locker_2.dlg.narrator"
+msgid "The key fits!"
+msgstr "Kuncinya pas!"
+
+msgctxt "events.Prologue_Ending_K7_2.item_locker_key_on_locker_3.dlg.narrator"
+msgid "The key fits!"
+msgstr "Kuncinya pas!"
+
+msgctxt "events.Prologue_Ending_K7_2.item_locker_key_on_locker_4.dlg.narrator"
+msgid "The key fits!"
+msgstr "Kuncinya pas!"
+
+msgctxt "events.Prologue_Ending_K7_2.item_locker_key_on_locker_5.dlg.narrator"
+msgid "The key fits!"
+msgstr "Kuncinya pas!"
+
+msgid "They're already open."
+msgstr "Kotak-kotak itu sudah terbuka."
+
+msgid "Despite your best efforts, you can't seem to cut through it with your scissors."
+msgstr "Meskipun sudah berusaha sekuat tenaga, kamu sepertinya nggak bisa memotongnya dengan guntingmu."
+
+msgid "The box contains an assortment of differently sized blue cans."
+msgstr "Kotak itu berisi bermacam-macam kaleng biru dengan ukuran berbeda."
+
+msgid "A pile of boxes."
+msgstr "Tumpukan kotak."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_boxes.dlg.narrator"
+msgid "They seem to be stuck together."
+msgstr "Kotak-kotak itu sepertinya saling menempel."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_0.dlg.narrator"
+msgid "A large locker."
+msgstr "Loker besar."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_0.dlg.narrator"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_1.dlg.narrator"
+msgid "A large locker."
+msgstr "Loker besar."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_1.dlg.narrator"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_1.dlg.narrator"
+msgid "It's empty."
+msgstr "Kosong."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_2.dlg.narrator"
+msgid "A large locker."
+msgstr "Loker besar."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_2.dlg.narrator"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_2.dlg.narrator"
+msgid "It's empty."
+msgstr "Kosong."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_3.dlg.narrator"
+msgid "A large locker."
+msgstr "Loker besar."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_3.dlg.narrator"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_3.dlg.narrator"
+msgid "It's empty."
+msgstr "Kosong."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_4.dlg.narrator"
+msgid "A large locker."
+msgstr "Loker besar."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_4.dlg.narrator"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_4.dlg.narrator"
+msgid "It's empty."
+msgstr "Kosong."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_5.dlg.narrator"
+msgid "A large locker."
+msgstr "Loker besar."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_5.dlg.narrator"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_locker_5.dlg.narrator"
+msgid "It's empty."
+msgstr "Kosong."
+
+msgid "A trash can."
+msgstr "Tempat sampah."
+
+msgid "Some black goo can be seen at the bottom."
+msgstr "Ada lendir hitam terlihat di dasarnya."
+
+msgid "A pile of trash cans."
+msgstr "Tumpukan tempat sampah."
+
+msgctxt "events.Prologue_Ending_K7_2.misc_trashcans.dlg.narrator"
+msgid "They seem to be stuck together."
+msgstr "Tempat-tempat sampah itu sepertinya saling menempel."
+
+msgid "So... maybe the ritual worked?"
+msgstr "Jadi... mungkin ritualnya berhasil?"
+
+msgid "But the ritual wasn't finished."
+msgstr "Tapi ritualnya belum selesai."
+
+msgid "Which means either the school has a bunch of cursed-looking rooms and a dark secret, or this isn't the school anymore."
+msgstr "Artinya entah sekolah ini punya banyak ruangan yang kelihatan terkutuk dan rahasia gelap, atau ini bukan sekolah lagi."
+
+msgid "If it's not the school, then what is it?"
+msgstr "Kalau bukan sekolah, lalu apa ini?"
+
+msgid "No idea."
+msgstr "Nggak tahu."
+
+msgctxt "events.Prologue_Ending_K7_2.move_enter.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgid "In any case, it doesn't feel too dangerous, so let's continue."
+msgstr "Bagaimanapun, tempat ini nggak terasa terlalu berbahaya, jadi ayo lanjut."

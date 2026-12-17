@@ -1,0 +1,1 @@
+package android.view; public class Gravity{public static final int LEFT=3,RIGHT=5,TOP=48,BOTTOM=80;}

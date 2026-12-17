@@ -1,0 +1,298 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "It makes me happy to see you carry your cellphone around."
+msgstr "Aku senang melihatmu membawa ponselmu ke mana-mana."
+
+msgid "Because you're the one that got it for me?"
+msgstr "Karena kamulah yang membelikannya untukku?"
+
+msgid "That, but also..."
+msgstr "Itu, tapi juga..."
+
+msgid "...how to put this..."
+msgstr "...gimana ya bilangnya..."
+
+msgid "It would be easy to forget it in a drawer if you don't have much use for it."
+msgstr "Gampang saja melupakannya di laci kalau kamu tidak terlalu membutuhkannya."
+
+msgid "...At the very least, it makes for a good flashlight."
+msgstr "...Setidaknya, ponsel ini bisa jadi senter yang bagus."
+
+msgid "Right! What matters is that you carry it with you."
+msgstr "Benar! Yang penting kamu membawanya bersamamu."
+
+msgid "Yeah."
+msgstr "Iya."
+
+msgid "You already have my number."
+msgstr "Kamu sudah punya nomorku."
+
+msgid "Or are you showing me your wallpaper?"
+msgstr "Atau kamu mau menunjukkan wallpaper-mu?"
+
+msgid "Look."
+msgstr "Lihat."
+
+msgid "What's this?"
+msgstr "Apa ini?"
+
+msgid "Apparently, it's my ticket back home."
+msgstr "Katanya, ini tiketku untuk pulang."
+
+msgid "Really?"
+msgstr "Serius?"
+
+msgid "If this ritual ends up working..."
+msgstr "Kalau ritual ini berhasil..."
+
+msgid "(...And this doorknob isn't just some online scam...)"
+msgstr "(...Dan gagang pintu ini bukan cuma penipuan online...)"
+
+msgid "Then supposedly I can use this on a special door and it'll take me back home."
+msgstr "Katanya aku bisa memakai ini di pintu khusus dan itu akan membawaku pulang."
+
+msgid "Really?!"
+msgstr "Serius?!"
+
+msgid "Yeah, well, I wasn't going to do this ritual without a plan."
+msgstr "Iya, yah, aku tidak akan melakukan ritual ini tanpa rencana."
+
+msgid "Thank goodness."
+msgstr "Syukurlah."
+
+msgid "All of my pestering worked."
+msgstr "Semua desakanku berhasil."
+
+msgid "Don't lose it!!"
+msgstr "Jangan sampai hilang!!"
+
+msgid "Of course."
+msgstr "Tentu saja."
+
+msgid "(This should reassure him a bit.)"
+msgstr "(Ini seharusnya sedikit menenangkannya.)"
+
+msgid "(Reassurance complete. No need to bring this back up.)"
+msgstr "(Menenangkan selesai. Tidak perlu membahas ini lagi.)"
+
+msgid "Are you going to try on makeup?"
+msgstr "Kamu mau mencoba makeup?"
+
+msgid "Or maybe..."
+msgstr "Atau mungkin..."
+
+msgid "You want to put it on me???"
+msgstr "Kamu mau memakaikannya padaku???"
+
+msgid "...I was just showing you..."
+msgstr "...Aku cuma menunjukkannya padamu..."
+
+msgid "Oh..."
+msgstr "Oh..."
+
+msgid "You sound almost... disappointed?"
+msgstr "Kedengarannya kamu hampir... kecewa?"
+
+msgid "Do you need help putting lipstick on?"
+msgstr "Kamu butuh bantuan memakai lipstik?"
+
+msgid "I-I'm not using it!"
+msgstr "A-aku tidak memakainya!"
+
+msgid "You do know that you're supposed to do that while the person is asleep, right?"
+msgstr "Kamu tahu kan, itu seharusnya dilakukan saat orangnya tidur?"
+
+msgid "You seemed so concentrated, I thought I could pull it off."
+msgstr "Kamu terlihat sangat fokus, kukira aku bisa melakukannya."
+
+msgid "I think I'll be locking my room tonight..."
+msgstr "Kayaknya aku akan mengunci kamarku malam ini..."
+
+msgid "Drawing on Hiro's face will have to wait."
+msgstr "Menggambar di wajah Hiro harus menunggu."
+
+msgid "Lace, I don't know what you're planning with that,"
+msgstr "Lace, aku tidak tahu apa rencanamu dengan itu,"
+
+msgid "but it's gonna be really hard to wash off."
+msgstr "tapi itu akan sangat sulit dicuci."
+
+msgid "Yeah... I'm aware."
+msgstr "Iya... aku tahu."
+
+msgid "Um... do you need me to get up?"
+msgstr "Um... kamu perlu aku bangun?"
+
+msgid "Are you painting this bench?"
+msgstr "Kamu mau mengecat bangku ini?"
+
+msgid "N-no... sorry."
+msgstr "E-enggak... maaf."
+
+msgid "Okay, turn around."
+msgstr "Oke, berbaliklah."
+
+msgid "...Huh?"
+msgstr "...Hah?"
+
+msgid "You don't want me to tie your hair with the ribbon?"
+msgstr "Kamu tidak mau aku mengikat rambutmu dengan pita itu?"
+
+msgid "Oh! I forgot we used to do that."
+msgstr "Oh! Aku lupa kita dulu sering melakukannya."
+
+msgid "But I need it for something else, so no."
+msgstr "Tapi aku membutuhkannya untuk hal lain, jadi tidak."
+
+msgid "Bummer!"
+msgstr "Yah, sayang sekali!"
+
+msgid "Tying your hair will have to wait."
+msgstr "Mengikat rambutmu harus menunggu."
+
+msgid "...This is...?"
+msgstr "...Ini...?"
+
+msgid "A rune, for the ritual."
+msgstr "Rune, untuk ritualnya."
+
+msgid "Oh... It's just a rock with a greek letter?"
+msgstr "Oh... Ini cuma batu dengan huruf Yunani?"
+
+msgid "It's not greek, but yeah, more or less."
+msgstr "Itu bukan huruf Yunani, tapi iya, kurang lebih."
+
+msgid "Interesting."
+msgstr "Menarik."
+
+msgid "No reason to show him again."
+msgstr "Tidak ada alasan untuk menunjukkannya lagi padanya."
+
+msgid "The salt goes on the inside only..."
+msgstr "Garamnya hanya ditaruh di dalam..."
+
+msgid "Oh...? Lacie is learning to cook?"
+msgstr "Oh...? Lacie belajar memasak?"
+
+msgid "No, not yet."
+msgstr "Belum."
+
+msgid "Aww... It could've been fun!"
+msgstr "Yah... Itu bisa jadi menyenangkan!"
+
+msgid "Maybe some other time."
+msgstr "Mungkin lain kali."
+
+msgid "Hiro needs no further seasoning."
+msgstr "Hiro tidak perlu bumbu tambahan."
+
+msgid "My shoelaces! It's going to take ages to lace those back!"
+msgstr "Tali sepatuku! Bakal lama sekali memasangnya lagi!"
+
+msgid "I'm sorry, it's necessary."
+msgstr "Maaf, ini perlu."
+
+msgid "Those are my favorite, please don't lose them."
+msgstr "Itu favoritku, tolong jangan hilangkan."
+
+msgid "Lucky shoes? Or lucky shoelaces?"
+msgstr "Sepatu keberuntungan? Atau tali sepatu keberuntungan?"
+
+msgid "Lucky nothing if you lose them!!"
+msgstr "Tidak ada yang beruntung kalau kamu menghilangkannya!!"
+
+msgid "I'll be careful!"
+msgstr "Aku akan hati-hati!"
+
+msgid "Here, take a look at them one last time."
+msgstr "Nih, lihat untuk terakhir kalinya."
+
+msgid "Whaaat?"
+msgstr "Apaaa?"
+
+msgid "I have to burn them for the ritual."
+msgstr "Aku harus membakarnya untuk ritual."
+
+msgid "Can't you use different ones?"
+msgstr "Tidak bisa pakai yang lain?"
+
+msgid "They have to be red, and worn by a dummy."
+msgstr "Harus berwarna merah, dan dipakai oleh orang bodoh."
+
+msgid "There's no way it says that..."
+msgstr "Tidak mungkin tulisannya begitu..."
+
+msgid "Let's not tease him anymore."
+msgstr "Jangan menggodanya lagi."
+
+msgid "Are you learning how to sew?"
+msgstr "Kamu belajar menjahit?"
+
+msgid "Not this year."
+msgstr "Tidak tahun ini."
+
+msgid "I have a hole on this sweater you can practice on, you know."
+msgstr "Aku punya lubang di sweter ini yang bisa kamu pakai untuk latihan, lho."
+
+msgid "And risk damaging the kitty pattern even further?"
+msgstr "Dan mengambil risiko merusak pola kucingnya lebih parah?"
+
+msgid "I believe in you!"
+msgstr "Aku percaya padamu!"
+
+msgid "Make me a new sweater or something."
+msgstr "Buatkan aku sweter baru atau semacamnya."
+
+msgid "This isn't yarn..."
+msgstr "Ini bukan benang wol..."
+
+msgid "Hiro isn't here."
+msgstr "Hiro tidak ada di sini."
+
+msgid "A nice bench, isolated from the public gaze."
+msgstr "Bangku yang bagus, terisolasi dari pandangan publik."
+
+msgid "A bush."
+msgstr "Semak."
+
+msgid "A nice chair."
+msgstr "Kursi yang bagus."
+
+msgid "Some pretty flowers are lined up on the sides."
+msgstr "Beberapa bunga cantik berjajar di sisi-sisinya."
+
+msgid "A pond surrounded by flowers."
+msgstr "Kolam yang dikelilingi bunga."
+
+msgid "I wish we had frogs here."
+msgstr "Kuharap ada katak di sini."
+
+msgid "Lamps that look a lot nicer at night."
+msgstr "Lampu yang terlihat jauh lebih bagus di malam hari."
+
+msgid "Another nice plant."
+msgstr "Tanaman bagus lainnya."
+
+msgid "Some pretty flowers."
+msgstr "Beberapa bunga cantik."
+
+msgid "A potted plant. This one is called Jacques."
+msgstr "Tanaman pot. Yang ini namanya Jacques."
+
+msgctxt "events.Ch1_Home_Exterior_Back.misc_pottedplant_2.dlg.narrator"
+msgid "A potted plant."
+msgstr "Tanaman pot."
+
+msgid "A potted plant. This one is called Lucardo."
+msgstr "Tanaman pot. Yang ini namanya Lucardo."
+
+msgctxt "events.Ch1_Home_Exterior_Back.misc_pottedplant_3.dlg.narrator"
+msgid "A potted plant."
+msgstr "Tanaman pot."
+
+msgid "A nice table."
+msgstr "Meja yang bagus."
+
+msgid "A tree."
+msgstr "Pohon."

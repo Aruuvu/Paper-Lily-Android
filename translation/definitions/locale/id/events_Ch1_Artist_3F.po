@@ -1,0 +1,75 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Um... okay..."
+msgstr "Um... oke..."
+
+msgid "A realistic sculpture of a man with a candle for a head."
+msgstr "Patung realistis seorang pria dengan lilin sebagai kepala."
+
+msgid "(What should I do?)"
+msgstr "(Aku harus apa?)"
+
+msgid "Touch it"
+msgstr "Sentuh"
+
+msgid "Take the candle"
+msgstr "Ambil lilinnya"
+
+msgid "Blow out the candle"
+msgstr "Tiup lilinnya sampai padam"
+
+msgid "Do nothing"
+msgstr "Jangan lakukan apa-apa"
+
+msgid "The statue feels like stone, just as you would expect."
+msgstr "Patung itu terasa seperti batu, seperti yang kamu duga."
+
+msgid "Are you sure?"
+msgstr "Kamu yakin?"
+
+msgctxt "events.Ch1_Artist_3F.misc_candleman.choice.Are you sure?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Artist_3F.misc_candleman.choice.Are you sure?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Leftovers of what was once a sculpture."
+msgstr "Sisa-sisa dari yang dulunya sebuah patung."
+
+msgid "The candle man is gone."
+msgstr "Pria lilin itu sudah tidak ada."
+
+msgid "It's hard to tell what it says from this side."
+msgstr "Sulit membaca tulisannya dari sisi ini."
+
+msgid "It reads: \"Exhibit closed indefinitely. If you have complaints, please direct them back to where they came from.\""
+msgstr "Tulisannya: \"Pameran ditutup tanpa batas waktu. Kalau ada keluhan, silakan arahkan kembali ke tempat asal keluhan itu.\""
+
+msgid "The sculpture is either broken or unfinished. You can't really tell."
+msgstr "Patungnya rusak atau belum selesai. Sulit membedakannya."
+
+msgid "A tall vase."
+msgstr "Vas tinggi."
+
+msgid "Reach inside?"
+msgstr "Raih ke dalam?"
+
+msgctxt "events.Ch1_Artist_3F.misc_vase.choice.Reach inside?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Artist_3F.misc_vase.choice.Reach inside?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "..."
+msgstr "..."
+
+msgid "...tired..."
+msgstr "...lelah..."
+
+msgid "...so....tired...."
+msgstr "...lelah... sekali...."

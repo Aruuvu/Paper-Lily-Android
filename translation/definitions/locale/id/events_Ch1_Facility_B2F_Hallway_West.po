@@ -1,0 +1,81 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "I don't have the brain power for this right now."
+msgstr "Otakku nggak sanggup memikirkan ini sekarang."
+
+msgid "You know... I could just jump over those boxes and get you the thingy."
+msgstr "Tahu nggak... aku bisa saja melompati kotak-kotak itu dan mengambilkan benda kecil itu untukmu."
+
+msgid "Still not interested?"
+msgstr "Masih nggak tertarik?"
+
+msgid "Ask Sai to get the shiny?"
+msgstr "Minta Sai mengambil benda berkilau itu?"
+
+msgctxt "events.Ch1_Facility_B2F_Hallway_West.event_react_fail_puzzle.choice.Ask Sai to get the shiny?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Hallway_West.event_react_fail_puzzle.choice.Ask Sai to get the shiny?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Alright... knock yourself out."
+msgstr "Oke... silakan saja."
+
+msgid "Be right back!"
+msgstr "Sebentar, aku kembali!"
+
+msgid "Moments later..."
+msgstr "Beberapa saat kemudian..."
+
+msgid "Easy peasy."
+msgstr "Gampang banget."
+
+msgid "Still not interested."
+msgstr "Tetap nggak tertarik."
+
+msgid "No, I want to do it myself."
+msgstr "Nggak, aku mau melakukannya sendiri."
+
+msgid "The key fits!"
+msgstr "Kuncinya cocok!"
+
+msgid "Nothing happens."
+msgstr "Nggak terjadi apa-apa."
+
+msgid "An elevator door."
+msgstr "Pintu lift."
+
+msgid "There's a massive gap on the floor. You can't reach the door."
+msgstr "Ada celah besar di lantai. Kamu nggak bisa mencapai pintunya."
+
+msgid "The plank allows you to cross freely."
+msgstr "Dengan papan itu, kamu bisa menyeberang dengan leluasa."
+
+msgid "I've seen another hole that could use a plank like this..."
+msgstr "Aku pernah melihat lubang lain yang bisa memakai papan seperti ini..."
+
+msgid "Move the plank to the other hole?"
+msgstr "Pindahkan papan ke lubang satunya?"
+
+msgctxt "events.Ch1_Facility_B2F_Hallway_West.misc_unreachable_door.choice.Move the plank to the other hole?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Hallway_West.misc_unreachable_door.choice.Move the plank to the other hole?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Uugh... This is really heavy..."
+msgstr "Uugh... Ini berat banget..."
+
+msgid "Hey, let me carry that."
+msgstr "Hei, biar aku yang membawanya."
+
+msgid "Since you removed the plank, you can't cross anymore."
+msgstr "Karena papannya kamu pindahkan, kamu nggak bisa menyeberang lagi."
+
+msgid "It's locked."
+msgstr "Terkunci."

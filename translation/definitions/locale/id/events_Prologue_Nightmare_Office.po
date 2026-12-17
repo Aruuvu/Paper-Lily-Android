@@ -1,0 +1,106 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's no keyhole on the door."
+msgstr "Tidak ada lubang kunci di pintu."
+
+msgid "The bookshelf towers over your small figure."
+msgstr "Rak buku menjulang di atas sosok kecilmu."
+
+msgid "The bookshelf has always felt too large for comfort."
+msgstr "Rak buku itu selalu terasa terlalu besar hingga tidak nyaman."
+
+msgid "The bookshelf is filled with hard to read books."
+msgstr "Rak buku itu penuh buku yang sulit dibaca."
+
+msgid "The bookshelf has books with titles you can't even pronounce."
+msgstr "Rak buku itu berisi buku-buku dengan judul yang bahkan tidak bisa kamu ucapkan."
+
+msgid "A pile of science books."
+msgstr "Tumpukan buku sains."
+
+msgid "A pile of science books. Many pages are bookmarked."
+msgstr "Tumpukan buku sains. Banyak halamannya diberi penanda."
+
+msgid "Books on out-of-body experiences."
+msgstr "Buku-buku tentang pengalaman keluar dari tubuh."
+
+msgid "A pile of books. The top one is called \"Depictions of psychological trauma in research patients.\""
+msgstr "Tumpukan buku. Yang paling atas berjudul \"Penggambaran trauma psikologis pada pasien penelitian.\""
+
+msgid "A pile of anatomy textbooks."
+msgstr "Tumpukan buku teks anatomi."
+
+msgid "What the hell."
+msgstr "Apa-apaan."
+
+msgid "Was that...?"
+msgstr "Apa itu tadi...?"
+
+msgid "Was that...!?"
+msgstr "Apa itu tadi...!?"
+
+msgid "No. It wasn't."
+msgstr "Tidak. Bukan."
+
+msgid "It's just an empty couch."
+msgstr "Itu cuma sofa kosong."
+
+msgid "A familiar desk."
+msgstr "Meja yang terasa akrab."
+
+msgid "______val of souls from_____avel below the_____ot follow instructions____velope______."
+msgstr "______val of souls from_____avel below the_____ot follow instructions____velope______."
+
+msgid "It's too hazy to read."
+msgstr "Terlalu kabur untuk dibaca."
+
+msgid "A story book and a photo of someone."
+msgstr "Buku cerita dan foto seseorang."
+
+msgid "Some books on physiological changes in humans in specific environments."
+msgstr "Beberapa buku tentang perubahan fisiologis pada manusia di lingkungan tertentu."
+
+msgid "There's also a notebook filled with rough scribbles and notes."
+msgstr "Ada juga buku catatan berisi coretan kasar dan catatan."
+
+msgid "A painting of a vague memory."
+msgstr "Lukisan tentang ingatan yang samar."
+
+msgctxt "events.Prologue_Nightmare_Office.misc_painting_2.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "A trashcan filled with blank pieces of paper."
+msgstr "Tempat sampah penuh potongan kertas kosong."
+
+msgid "...!"
+msgstr "...!"
+
+msgid "Just what is this place..."
+msgstr "Tempat apa sebenarnya ini..."
+
+msgid "Not interested, huh?"
+msgstr "Tidak tertarik, ya?"
+
+msgid "So? What do you think? I can see everything that's in your head."
+msgstr "Jadi? Bagaimana menurutmu? Aku bisa melihat semua yang ada di kepalamu."
+
+msgctxt "events.Prologue_Nightmare_Office.move_next.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "You really should make an effort to be more lively."
+msgstr "Kamu benar-benar harus berusaha lebih hidup."
+
+msgid "You only have until I decide I'm done playing around with you, you know?"
+msgstr "Kamu hanya punya waktu sampai aku memutuskan selesai bermain-main denganmu, tahu?"
+
+msgid "And then..."
+msgstr "Dan kemudian..."
+
+msgid "...snap."
+msgstr "...krek."
+
+msgid "The door you came through won't open anymore."
+msgstr "Pintu yang kamu lewati untuk masuk tidak mau terbuka lagi."

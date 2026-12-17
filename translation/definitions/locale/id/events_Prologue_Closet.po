@@ -1,0 +1,220 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "It's already unlocked."
+msgstr "Sudah terbuka kuncinya."
+
+msgid "The box contains various empty notebooks, textbooks and... chalk."
+msgstr "Kotaknya berisi berbagai buku catatan kosong, buku pelajaran dan... kapur."
+
+msgid "Take chalk?"
+msgstr "Ambil kapur?"
+
+msgctxt "events.Prologue_Closet.event_check_boxes2.choice.Take chalk?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Closet.event_check_boxes2.choice.Take chalk?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Prologue_Closet.event_check_boxes2.dlg.narrator"
+msgid "There's nothing else of interest."
+msgstr "Nggak ada lagi yang menarik."
+
+msgid "There's some dusty documents that catch your eye."
+msgstr "Ada beberapa dokumen berdebu yang menarik perhatianmu."
+
+msgid "Read them?"
+msgstr "Baca?"
+
+msgctxt "events.Prologue_Closet.event_read_letter.choice.Read them?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Closet.event_read_letter.choice.Read them?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "..."
+msgstr "..."
+
+msgid "It's a... lawsuit?"
+msgstr "Ini... gugatan?"
+
+msgid "What's that doing in a place like this?"
+msgstr "Kenapa itu ada di tempat seperti ini?"
+
+msgid "I heard about that from my dad."
+msgstr "Aku dengar soal itu dari ayahku."
+
+msgid "Supposedly someone sued the school because of their daughter's disappearance."
+msgstr "Katanya seseorang menggugat sekolah karena anak perempuannya hilang."
+
+msgid "Oh, the 2nd year girl?"
+msgstr "Oh, gadis kelas 2 itu?"
+
+msgid "I heard something happened, but I didn't know the school was involved."
+msgstr "Aku dengar sesuatu terjadi, tapi aku nggak tahu sekolah terlibat."
+
+msgid "I don't know either."
+msgstr "Aku juga nggak tahu."
+
+msgid "But she was last seen at school, so her family was convinced that something happened here and it was covered up."
+msgstr "Tapi dia terakhir terlihat di sekolah, jadi keluarganya yakin sesuatu terjadi di sini dan ditutup-tutupi."
+
+msgid "There's definitely an odd history of disappearances in this town."
+msgstr "Kota ini memang punya sejarah hilangnya orang yang aneh."
+
+msgid "When I graduate, I'm out of here."
+msgstr "Saat lulus nanti, aku pergi dari sini."
+
+msgid "The hairpin doesn't fit into this lock."
+msgstr "Jepit rambutnya nggak muat di kunci ini."
+
+msgid "The key fits!"
+msgstr "Kuncinya pas!"
+
+msgid "The boxes are already open."
+msgstr "Kotak-kotaknya sudah terbuka."
+
+msgid "Boxes filled with rags and other cleaning supplies."
+msgstr "Kotak-kotak berisi kain lap dan perlengkapan bersih-bersih lainnya."
+
+msgid "A sealed box."
+msgstr "Kotak yang tersegel."
+
+msgid "Some boxes filled with random objects."
+msgstr "Beberapa kotak berisi benda-benda acak."
+
+msgid "This is the lost and found box!"
+msgstr "Ini kotak barang temuan!"
+
+msgid "Really?"
+msgstr "Serius?"
+
+msgid "Look, I found my old shoe."
+msgstr "Lihat, aku menemukan sepatu lamaku."
+
+msgid "A shoe...?"
+msgstr "Sepatu...?"
+
+msgid "I lost it years ago."
+msgstr "Aku menghilangkannya bertahun-tahun lalu."
+
+msgid "How do you lose one shoe?"
+msgstr "Gimana caranya kamu kehilangan satu sepatu?"
+
+msgid "It just disappeared."
+msgstr "Sepatunya hilang begitu saja."
+
+msgid "Oh! My lighter!"
+msgstr "Oh! Korek apiku!"
+
+msgid "Don't you already have a lighter?"
+msgstr "Bukannya kamu sudah punya korek api?"
+
+msgid "This is my old one."
+msgstr "Ini yang lama."
+
+msgid "You lost a lighter in the school?"
+msgstr "Kamu menghilangkan korek api di sekolah?"
+
+msgid "No, they confiscated it."
+msgstr "Nggak, mereka menyitanya."
+
+msgid "Figures. Lighters can be dangerous."
+msgstr "Pantas saja. Korek api bisa berbahaya."
+
+msgid "Only in the wrong hands."
+msgstr "Hanya di tangan yang salah."
+
+msgid "And yours aren't?"
+msgstr "Dan tanganmu bukan?"
+
+msgid "You shouldn't bring lighters to school..."
+msgstr "Kamu nggak seharusnya membawa korek api ke sekolah..."
+
+msgctxt "events.Prologue_Closet.misc_boxes3.dlg.narrator"
+msgid "There's nothing else of interest."
+msgstr "Nggak ada lagi yang menarik."
+
+msgid "Some used brooms."
+msgstr "Beberapa sapu bekas."
+
+msgid "A calendar and information sheet for the cleaning staff."
+msgstr "Kalender dan lembar informasi untuk staf kebersihan."
+
+msgid "A cleaning cart."
+msgstr "Troli kebersihan."
+
+msgid "It could use some cleaning."
+msgstr "Troli itu perlu dibersihkan juga."
+
+msgid "A dusty lamp. The light bulb is missing."
+msgstr "Lampu berdebu. Bohlamnya hilang."
+
+msgid "Well that's ominous."
+msgstr "Wah, itu pertanda buruk."
+
+msgid "A little darkness won't hurt anybody."
+msgstr "Sedikit kegelapan nggak akan menyakiti siapa pun."
+
+msgid "...Probably."
+msgstr "...Mungkin."
+
+msgid "It doesn't work."
+msgstr "Nggak berfungsi."
+
+msgid "A large locker that could probably fit a person."
+msgstr "Loker besar yang mungkin bisa memuat seseorang."
+
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgid "Lots of cleaning supplies. It smells weird."
+msgstr "Banyak perlengkapan bersih-bersih. Baunya aneh."
+
+msgid "Lots of school supplies."
+msgstr "Banyak perlengkapan sekolah."
+
+msgid "Books and paints line the shelves."
+msgstr "Buku dan cat berjajar di rak."
+
+msgid "There's a small key on one of the shelves."
+msgstr "Ada kunci kecil di salah satu rak."
+
+msgid "Take it?"
+msgstr "Ambil?"
+
+msgctxt "events.Prologue_Closet.misc_shelf3.choice.Take it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Closet.misc_shelf3.choice.Take it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A trash can, even in a place like this."
+msgstr "Tempat sampah, bahkan di tempat seperti ini."
+
+msgid "Why would there be a trash can in a supply closet?"
+msgstr "Kenapa ada tempat sampah di gudang perlengkapan?"
+
+msgid "Maybe it's a spare?"
+msgstr "Mungkin ini cadangan?"
+
+msgid "It's... so dark."
+msgstr "Ini... gelap sekali."
+
+msgid "Come on Ponytail, don't chicken out on me now."
+msgstr "Ayolah Kuncir, jangan pengecut sekarang."
+
+msgid "Don't call me that."
+msgstr "Jangan panggil aku begitu."
+
+msgid "You have a ponytail, don't you?"
+msgstr "Kamu punya kuncir kuda, kan?"
+
+msgid "I have a name too."
+msgstr "Aku juga punya nama."

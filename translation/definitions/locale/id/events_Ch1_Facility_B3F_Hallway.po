@@ -1,0 +1,23 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "A heavy-looking door."
+msgstr "Pintu yang kelihatan berat."
+
+msgid "Are we underwater...?"
+msgstr "Apa kita di bawah air...?"
+
+msgid "Looks like it."
+msgstr "Kelihatannya begitu."
+
+msgid "The other side seems flooded."
+msgstr "Sisi lainnya tampaknya terendam banjir."
+
+msgid "Nothing happens."
+msgstr "Nggak terjadi apa-apa."
+
+msgid "An elevator door."
+msgstr "Pintu lift."
+
+msgid "There are stairs that go further down, but it's completely flooded."
+msgstr "Ada tangga yang turun lebih jauh, tapi sepenuhnya terendam."

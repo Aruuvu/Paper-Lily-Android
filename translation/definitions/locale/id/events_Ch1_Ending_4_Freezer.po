@@ -1,0 +1,46 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgctxt "events.Ch1_Ending_4_Freezer.misc_fridge_3.dlg.narrator"
+msgid "A large door with a metallic handle."
+msgstr "Pintu besar dengan gagang logam."
+
+msgid "Open it?"
+msgstr "Buka?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "Frozen inside, you see..."
+msgstr "Beku di dalamnya, kamu melihat..."
+
+msgid "...Fingers!"
+msgstr "...Jari!"
+
+msgid "Wait... arms...? Are these... human arms...?"
+msgstr "Tunggu... lengan...? Apa ini... lengan manusia...?"
+
+msgid "Neatly stacked inside the fridge, there's fifty or so arms of different sizes, cut off from their bodies."
+msgstr "Tertumpuk rapi di dalam kulkas, ada sekitar lima puluh lengan dengan ukuran berbeda, terpotong dari tubuhnya."
+
+msgid "Both left and right arms can be seen."
+msgstr "Lengan kiri dan kanan bisa terlihat."
+
+msgid "....."
+msgstr "....."
+
+msgid "The arms prevent you from closing the door."
+msgstr "Lengan-lengan itu mencegahmu menutup pintunya."
+
+msgctxt "events.Ch1_Ending_4_Freezer.misc_fridge_noopen.dlg.narrator"
+msgid "A large door with a metallic handle."
+msgstr "Pintu besar dengan gagang logam."
+
+msgid "It won't open."
+msgstr "Tidak bisa dibuka."
+
+msgid "Better not to open it."
+msgstr "Sebaiknya jangan dibuka."

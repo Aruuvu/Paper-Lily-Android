@@ -1,0 +1,54 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The room where you were locked in is directly under you."
+msgstr "Ruangan tempat kamu dikunci berada tepat di bawahmu."
+
+msgid "You can see Sai from here. He doesn't seem to be doing anything."
+msgstr "Kamu bisa melihat Sai dari sini. Ia sepertinya tidak melakukan apa-apa."
+
+msgid "Empty bird cages."
+msgstr "Sangkar burung kosong."
+
+msgid "There seems to be something strange inside the cage."
+msgstr "Sepertinya ada sesuatu yang aneh di dalam sangkar."
+
+msgid "Try to get ${item:ch1.mk_hand_mirror}?"
+msgstr "Coba ambil ${item:ch1.mk_hand_mirror}?"
+
+msgctxt "events.Ch1_MK_B1F_Cages.misc_cage_mirror.choice.Try to get ${item:ch1.mk_hand_mirror}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_B1F_Cages.misc_cage_mirror.choice.Try to get ${item:ch1.mk_hand_mirror}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's nothing else in there."
+msgstr "Tidak ada apa-apa lagi di sana."
+
+msgid "The painting lady is gone."
+msgstr "Wanita di lukisan itu hilang."
+
+msgid "A painting of a lady."
+msgstr "Lukisan seorang wanita."
+
+msgid "Her golden eye stands out..."
+msgstr "Mata emasnya menonjol..."
+
+msgid "Pull it out?"
+msgstr "Cabut?"
+
+msgctxt "events.Ch1_MK_B1F_Cages.misc_painting.choice.Pull it out?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_B1F_Cages.misc_painting.choice.Pull it out?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "(You don't need an extra eye, so you discarded it.)"
+msgstr "(Kamu tidak butuh mata tambahan, jadi kamu membuangnya.)"
+
+msgid "Some abstract paintings."
+msgstr "Beberapa lukisan abstrak."

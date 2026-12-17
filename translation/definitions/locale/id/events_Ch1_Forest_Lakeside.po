@@ -1,0 +1,227 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "....."
+msgstr "....."
+
+msgid "Let's get rid of some items..."
+msgstr "Ayo buang beberapa barang..."
+
+msgid "(You got rid of some items.)"
+msgstr "(Kamu membuang beberapa barang.)"
+
+msgid "There's a bucket here."
+msgstr "Ada ember di sini."
+
+msgid "Take ${item:ch1.bucket}?"
+msgstr "Ambil ${item:ch1.bucket}?"
+
+msgctxt "events.Ch1_Forest_Lakeside.item_bucket_get.choice.Take ${item:ch1.bucket}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside.item_bucket_get.choice.Take ${item:ch1.bucket}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There are easier ways to fill a bucket with water."
+msgstr "Ada cara yang lebih mudah untuk mengisi ember dengan air."
+
+msgid "It doesn't want to go in there..."
+msgstr "Dia tidak mau masuk ke sana..."
+
+msgid "The fish is long dead. Putting it in water won't change that."
+msgstr "Ikan itu sudah lama mati. Memasukkannya ke air tidak akan mengubah apa pun."
+
+msgid "The monster swims away after being splashed."
+msgstr "Monster itu berenang pergi setelah disiram."
+
+msgid "That won't accomplish anything."
+msgstr "Itu tidak akan menghasilkan apa-apa."
+
+msgid "I thought it hated water...?"
+msgstr "Kupikir dia benci air...?"
+
+msgid "Well, no... it's clearly swimming in the water just fine."
+msgstr "Yah, tidak... jelas dia berenang di air dengan baik-baik saja."
+
+msgid "Maybe it's some different kind of water."
+msgstr "Mungkin ini jenis air yang berbeda."
+
+msgid "The monster stares at you without moving from its spot."
+msgstr "Monster itu menatapmu tanpa bergerak dari tempatnya."
+
+msgid "No... what if something lives down there?"
+msgstr "Tidak... bagaimana kalau ada sesuatu yang hidup di bawah sana?"
+
+msgid "I wouldn't want to drown it."
+msgstr "Aku tidak mau menenggelamkannya."
+
+msgid "A boat that has seen better days."
+msgstr "Sebuah perahu yang sudah melewati masa jayanya."
+
+msgid "It could probably take you north."
+msgstr "Perahu ini mungkin bisa membawamu ke utara."
+
+msgid "Ideally, I'd like to have two paddles."
+msgstr "Kalau bisa, aku ingin punya dua dayung."
+
+msgid "I can't take it anywhere without paddles."
+msgstr "Aku tidak bisa membawanya ke mana pun tanpa dayung."
+
+msgid "Also..."
+msgstr "Selain itu..."
+
+msgid "(What should I do?)"
+msgstr "(Apa yang harus kulakukan?)"
+
+msgid "Get on the boat"
+msgstr "Naik perahu"
+
+msgid "Do not"
+msgstr "Jangan"
+
+msgid "What the heck is that thing...?"
+msgstr "Apa-apaan makhluk itu...?"
+
+msgid "(Maybe I shouldn't get on while it's there...)"
+msgstr "(Mungkin aku sebaiknya tidak naik selagi dia ada di sana...)"
+
+msgid "A puddle of what looks like blood."
+msgstr "Genangan yang kelihatannya seperti darah."
+
+msgid "Did this thing just turn into blood...?"
+msgstr "Apa makhluk ini baru saja berubah jadi darah...?"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_burrow.dlg.narrator"
+msgid "A small burrow."
+msgstr "Lubang kecil."
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_burrow.choice"
+msgid "Reach inside?"
+msgstr "Masukkan tangan ke dalam?"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_burrow.choice.Reach inside?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_burrow.choice.Reach inside?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "You can't feel anything special."
+msgstr "Kamu tidak merasakan sesuatu yang istimewa."
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_burrow_2.dlg.narrator"
+msgid "A small burrow."
+msgstr "Lubang kecil."
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_burrow_2.choice"
+msgid "Reach inside?"
+msgstr "Masukkan tangan ke dalam?"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_burrow_2.choice.Reach inside?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_burrow_2.choice.Reach inside?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A cage attached to a tree."
+msgstr "Sebuah sangkar yang terpasang di pohon."
+
+msgid "It looks like I could put something inside."
+msgstr "Kelihatannya aku bisa memasukkan sesuatu ke dalamnya."
+
+msgid "A bunny stares at you from inside."
+msgstr "Seekor kelinci menatapmu dari dalam."
+
+msgid "The 5-coin fish rests inside. It's not even grilled."
+msgstr "Ikan 5 koin itu ada di dalam. Bahkan belum dipanggang."
+
+msgid "A pack of chips is inside."
+msgstr "Sebungkus keripik ada di dalam."
+
+msgid "A chocolate bar is inside."
+msgstr "Sebatang cokelat ada di dalam."
+
+msgid "(Take it back?)"
+msgstr "(Ambil kembali?)"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_cage.choice.(Take it back?)"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_cage.choice.(Take it back?)"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's no need to push the cage into the water anymore."
+msgstr "Tidak perlu lagi mendorong sangkar itu ke air."
+
+msgid "(Push the cage into the water?)"
+msgstr "(Dorong sangkar itu ke air?)"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_cage.choice.(Push the cage into the water?)"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_cage.choice.(Push the cage into the water?)"
+msgid "No"
+msgstr "Tidak"
+
+msgid "(The monster seems to like what you put inside the cage.)"
+msgstr "(Monster itu sepertinya menyukai apa yang kamu masukkan ke dalam sangkar.)"
+
+msgid "The cage is in the water."
+msgstr "Sangkar itu ada di air."
+
+msgid "No need to mess with it anymore."
+msgstr "Tidak perlu mengutak-atiknya lagi."
+
+msgid "(Pull it back up?)"
+msgstr "(Tarik kembali ke atas?)"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_cage_cord.choice.(Pull it back up?)"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_cage_cord.choice.(Pull it back up?)"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A fishing rod."
+msgstr "Sebuah pancing."
+
+msgid "Try it?"
+msgstr "Coba?"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_fishingrod.choice.Try it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside.misc_fishingrod.choice.Try it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A structure housing a lamp."
+msgstr "Sebuah bangunan kecil tempat lampu."
+
+msgid "A crow standing on a rock."
+msgstr "Seekor gagak berdiri di atas batu."
+
+msgid "Is it waiting to take the boat?"
+msgstr "Apa dia sedang menunggu untuk naik perahu?"
+
+msgid "Colorful logs sticking out of the water."
+msgstr "Batang-batang kayu warna-warni mencuat dari air."
+
+msgid "Despite your best efforts, you can't read the note from this side of the tree."
+msgstr "Seberapa keras pun kamu berusaha, kamu tidak bisa membaca catatan itu dari sisi pohon ini."
+
+msgid "A note is attached to the tree. It says:"
+msgstr "Sebuah catatan terpasang di pohon. Isinya:"
+
+msgid "\"THE MONSTER\nLOVES MEAT\nHATES WATER\""
+msgstr "\"MONSTER ITU\nSUKA DAGING\nBENCI AIR\""

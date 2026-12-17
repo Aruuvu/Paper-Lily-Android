@@ -1,0 +1,187 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "This is a demo.\nIt might not properly represent the quality of the final product."
+msgstr "Ini adalah demo.\nVersi ini mungkin tidak sepenuhnya mewakili kualitas produk akhirnya."
+
+msgid "This game may contain flashing lights and effects,\nas well as depictions of violence and strong language."
+msgstr "Game ini mungkin mengandung cahaya dan efek yang berkedip,\nserta penggambaran kekerasan dan bahasa yang kasar."
+
+msgid "Video Creators and Streamers"
+msgstr "Kreator Video dan Streamer"
+
+msgid "Commenters and Reviewers"
+msgstr "Pemberi Komentar dan Pengulas"
+
+msgid "Our Families and Friends"
+msgstr "Keluarga dan Teman-Teman Kami"
+
+msgid "Additional Thanks"
+msgstr "Terima Kasih Tambahan"
+
+msgid "To our fans for waiting patiently"
+msgstr "Untuk para penggemar kami yang menunggu dengan sabar"
+
+msgid "To Kaiyo's mom and dad for their unwavering support"
+msgstr "Untuk ayah dan ibu Kaiyo atas dukungan mereka yang tak tergoyahkan"
+
+msgid "To those who sent an encouraging email"
+msgstr "Untuk mereka yang mengirim email penyemangat"
+
+msgid "And to You!"
+msgstr "Dan untuk Kamu!"
+
+msgid "Thank you for playing..."
+msgstr "Terima kasih sudah bermain..."
+
+msgid "See you in Chapter 2!"
+msgstr "Sampai jumpa di Bab 2!"
+
+msgid "Miss Knives Original Design"
+msgstr "Desain Asli Miss Knives"
+
+msgid "Miss Knives Contest Winners"
+msgstr "Pemenang Kontes Miss Knives"
+
+msgid "Cabbage Masters"
+msgstr "Para Master Kubis"
+
+msgid "Note from the devs:\nCongratulations for getting this far in the Paper Lily story!\nThank you so much for your support and enthusiasm for this little world we created. Please don't hesitate to leave a review if you have the time, it helps immensely.\n\nWe're still only two idiots making this game, so if you want to support future development please consider purchasing the supporter pack!"
+msgstr "Catatan dari para dev:\nSelamat sudah sejauh ini di cerita Paper Lily!\nTerima kasih banyak atas dukungan dan antusiasme kalian untuk dunia kecil yang kami buat ini. Kalau ada waktu, jangan ragu untuk meninggalkan ulasan, itu sangat membantu.\n\nKami cuma dua orang bodoh yang membuat game ini, jadi kalau kalian ingin mendukung pengembangan selanjutnya, pertimbangkan untuk membeli supporter pack!"
+
+msgid "True End 1-1 - Against All Odds"
+msgstr "Akhir Sejati 1-1 - Melawan Segala Rintangan"
+
+msgid "Change into uniform"
+msgstr "Ganti ke seragam"
+
+msgid "Change into indoor clothes"
+msgstr "Ganti ke pakaian rumah"
+
+msgid "Don't change"
+msgstr "Jangan ganti"
+
+msgid "Things to do"
+msgstr "Yang harus dilakukan"
+
+msgid "(before I die)"
+msgstr "(sebelum aku mati)"
+
+msgid "- Go out"
+msgstr "- Keluar rumah"
+
+msgid "- Eat the meal mom left me"
+msgstr "- Makan masakan Ibu"
+
+msgid "- Fill up the bird feeder"
+msgstr "- Isi tempat makan burung"
+
+msgid "- Feed my Tamaghost"
+msgstr "- Beri makan Tamaghostku"
+
+msgid "- Say goodbye to Hiro"
+msgstr "- Berpamitan dengan Hiro"
+
+msgid "A coffee and a flan"
+msgstr "Kopi dan flan"
+
+msgid "A coffee and macarons"
+msgstr "Kopi dan macaron"
+
+msgid "A coffee and an eclair"
+msgstr "Kopi dan eclair"
+
+msgid "A tea and a flan"
+msgstr "Teh dan flan"
+
+msgid "A tea and macarons"
+msgstr "Teh dan macaron"
+
+msgid "A tea and an eclair"
+msgstr "Teh dan eclair"
+
+msgid "A milkshake and a flan"
+msgstr "Milkshake dan flan"
+
+msgid "A milkshake and macarons"
+msgstr "Milkshake dan macaron"
+
+msgid "A milkshake and an eclair"
+msgstr "Milkshake dan eclair"
+
+msgid "???"
+msgstr "???"
+
+msgid "Girl A"
+msgstr "Gadis A"
+
+msgid "Girl B"
+msgstr "Gadis B"
+
+msgid "Man"
+msgstr "Pria"
+
+msgid "Lady"
+msgstr "Wanita"
+
+msgid "Child"
+msgstr "Anak"
+
+msgctxt "misc.characters.npc_f"
+msgid "Mother"
+msgstr "Ibu"
+
+msgid "Student"
+msgstr "Murid"
+
+msgid "Bully"
+msgstr "Perundung"
+
+msgid "Everyone"
+msgstr "Semua Orang"
+
+msgctxt "misc.characters.mother"
+msgid "Mother"
+msgstr "Ibu"
+
+msgid "Father"
+msgstr "Ayah"
+
+msgid "Neighbor"
+msgstr "Tetangga"
+
+msgid "Long-Faced Monster"
+msgstr "Monster Berwajah Panjang"
+
+msgid "One-Eyed Monster"
+msgstr "Monster Bermata Satu"
+
+msgid "Doctor?"
+msgstr "Dokter?"
+
+msgid "Voice 1"
+msgstr "Suara 1"
+
+msgid "Voice 2"
+msgstr "Suara 2"
+
+msgid "Voice 3"
+msgstr "Suara 3"
+
+msgid "Prisoner"
+msgstr "Tahanan"
+
+msgid "Miss Knives (Young)"
+msgstr "Miss Knives (Muda)"
+
+msgid "Iris"
+msgstr "Iris"
+
+msgid "Boy 1"
+msgstr "Anak Laki-laki 1"
+
+msgid "Boy 2"
+msgstr "Anak Laki-laki 2"
+
+msgid "Boy 3"
+msgstr "Anak Laki-laki 3"

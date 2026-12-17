@@ -1,0 +1,23 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "It doesn't seem to be doing anything."
+msgstr "Sepertinya benda itu tidak melakukan apa-apa."
+
+msgid "The other tickets contain the same image."
+msgstr "Tiket-tiket lain berisi gambar yang sama."
+
+msgid "You take a number from the ticket dispenser."
+msgstr "Kamu mengambil nomor dari mesin tiket."
+
+msgid "A potted plant sits dangerously in the middle of the tracks."
+msgstr "Tanaman pot duduk berbahaya di tengah rel."
+
+msgid "The tracks end here."
+msgstr "Relnya berakhir di sini."
+
+msgid "I'm not giving up just yet... I know I can solve this."
+msgstr "Aku belum menyerah... Aku tahu aku bisa memecahkan ini."
+
+msgid "The tickets from the dispenser probably contain a hint."
+msgstr "Tiket dari mesin itu mungkin berisi petunjuk."

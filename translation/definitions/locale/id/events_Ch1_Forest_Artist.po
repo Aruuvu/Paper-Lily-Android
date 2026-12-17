@@ -1,0 +1,83 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "These flowers seem to belong here... but..."
+msgstr "Bunga-bunga ini kayaknya memang tempatnya di sini... tapi..."
+
+msgid "It would serve no purpose to plant them."
+msgstr "Nggak ada gunanya menanamnya."
+
+msgid "That would be terrible."
+msgstr "Itu akan mengerikan."
+
+msgid "A large pile of rubble."
+msgstr "Tumpukan besar puing."
+
+msgid "What is this material? Clay?"
+msgstr "Bahan apa ini? Tanah liat?"
+
+msgid "There's nothing else of interest."
+msgstr "Nggak ada hal menarik lainnya."
+
+msgid "Seems like someone has dug here recently."
+msgstr "Kayaknya seseorang baru saja menggali di sini."
+
+msgid "Check it out?"
+msgstr "Periksa?"
+
+msgctxt "events.Ch1_Forest_Artist.misc_flowerbed.choice.Check it out?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Artist.misc_flowerbed.choice.Check it out?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A set of colorful flowers."
+msgstr "Sekelompok bunga warna-warni."
+
+msgid "A cactus among a set of colorful flowers."
+msgstr "Sebuah kaktus di antara sekelompok bunga warna-warni."
+
+msgid "There seems to be something hidden inside the pot."
+msgstr "Kayaknya ada sesuatu yang tersembunyi di dalam pot."
+
+msgid "Take ${item:ch1.forest_lockedsite_key}?"
+msgstr "Ambil ${item:ch1.forest_lockedsite_key}?"
+
+msgctxt "events.Ch1_Forest_Artist.misc_flowers_cactus.choice.Take ${item:ch1.forest_lockedsite_key}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Artist.misc_flowers_cactus.choice.Take ${item:ch1.forest_lockedsite_key}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "(You don't need that key, so it was discarded.)"
+msgstr "(Kamu nggak membutuhkan kunci itu, jadi kunci itu dibuang.)"
+
+msgid "There's also a note under the pot."
+msgstr "Ada juga catatan di bawah pot."
+
+msgid "An artistic pot."
+msgstr "Pot artistik."
+
+msgid "This could work for Kozmo."
+msgstr "Ini bisa dipakai untuk Kozmo."
+
+msgid "Take ${item:ch1.forest_pot}?"
+msgstr "Ambil ${item:ch1.forest_pot}?"
+
+msgctxt "events.Ch1_Forest_Artist.misc_pot.choice.Take ${item:ch1.forest_pot}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Artist.misc_pot.choice.Take ${item:ch1.forest_pot}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A strange looking... vase? In the shape of a... hand?"
+msgstr "Vas yang terlihat aneh...? Berbentuk... tangan?"
+
+msgid "A pile of rubble."
+msgstr "Setumpuk puing."

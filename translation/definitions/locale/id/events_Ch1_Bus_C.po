@@ -1,0 +1,29 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's curtains where the driver should be."
+msgstr "Ada gorden di tempat sopir seharusnya berada."
+
+msgid "Take a look behind the curtains?"
+msgstr "Lihat ke balik gorden?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's no one there, just an empty driver's seat."
+msgstr "Tidak ada siapa-siapa di sana, hanya kursi sopir yang kosong."
+
+msgid "There's nobody behind the curtains."
+msgstr "Tidak ada siapa-siapa di balik gorden."
+
+msgid "My seat."
+msgstr "Kursiku."
+
+msgid "It's too dark to see out the window."
+msgstr "Terlalu gelap untuk melihat keluar jendela."
+
+msgid "Uhm... where am I?"
+msgstr "Uhm... aku di mana?"

@@ -1,0 +1,23 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "(The street is clearly looping. There's little point in running around like this.)"
+msgstr "(Jalan ini jelas berulang terus. Nggak ada gunanya berlari-lari seperti ini.)"
+
+msgid "A bus stop sign."
+msgstr "Papan tanda halte bus."
+
+msgid "The schedule is empty. It's likely that there's no next bus coming."
+msgstr "Jadwalnya kosong. Kemungkinan nggak akan ada bus berikutnya yang datang."
+
+msgid "A lamppost that makes this feel like a safe spot."
+msgstr "Tiang lampu yang membuat tempat ini terasa aman."
+
+msgid "A crow standing on a rock."
+msgstr "Seekor gagak berdiri di atas batu."
+
+msgid "It doesn't seem bothered by my presence."
+msgstr "Kayaknya ia nggak terganggu oleh kehadiranku."
+
+msgid "A trash can. It's overflowing with emptiness."
+msgstr "Tempat sampah. Penuh dengan kehampaan."

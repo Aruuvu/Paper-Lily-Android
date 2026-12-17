@@ -1,0 +1,359 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The flower sank into the water."
+msgstr "Bunga itu tenggelam ke dalam air."
+
+msgid "Pity."
+msgstr "Sayang sekali."
+
+msgid "You thought that would work?"
+msgstr "Kamu pikir itu akan berhasil?"
+
+msgid "You should be more careful about the decisions you make."
+msgstr "Kamu harus lebih berhati-hati dalam mengambil keputusan."
+
+msgid "The solution may seem obvious, but..."
+msgstr "Solusinya mungkin terlihat jelas, tapi..."
+
+msgid "THERE IS ALWAYS ANOTHER WAY"
+msgstr "SELALU ADA CARA LAIN"
+
+msgid "You may not notice it right away, but your actions will have an impact sooner or later."
+msgstr "Kamu mungkin tidak langsung menyadarinya, tapi tindakanmu cepat atau lambat akan berdampak."
+
+msgid "You may not even remember what you did to cause it."
+msgstr "Kamu bahkan mungkin tidak ingat apa yang kamu lakukan hingga menyebabkan hal itu."
+
+msgid "Sadly, regret is always in the shadow of choice."
+msgstr "Sayangnya, penyesalan selalu berada dalam bayang-bayang pilihan."
+
+msgid "Also, you know very well this isn't your home."
+msgstr "Lagipula, kamu tahu betul ini bukan rumahmu."
+
+msgid "So why do you mess with things that don't belong to you?"
+msgstr "Jadi kenapa kamu mengutak-atik barang yang bukan milikmu?"
+
+msgid "YOU'RE NOT WELCOME HERE"
+msgstr "KAMU TIDAK DITERIMA DI SINI"
+
+msgid "Look."
+msgstr "Lihat."
+
+msgid "This is the result of your actions."
+msgstr "Ini hasil dari tindakanmu."
+
+msgid "The result of your expectations."
+msgstr "Hasil dari harapanmu."
+
+msgid "Things are not always what they seem."
+msgstr "Sesuatu tidak selalu seperti kelihatannya."
+
+msgid "What do you think?"
+msgstr "Bagaimana menurutmu?"
+
+msgid "Does this still look like a flower to you?"
+msgstr "Apa ini masih terlihat seperti bunga bagimu?"
+
+msgid "You're not prepared to deal with the truth."
+msgstr "Kamu belum siap menghadapi kebenaran."
+
+msgid "Are you?"
+msgstr "Ya, kan?"
+
+msgid "I can't stop you from coming here."
+msgstr "Aku tidak bisa mencegahmu datang ke sini."
+
+msgid "But if you're foolish enough to cross my path,"
+msgstr "Tapi kalau kamu cukup bodoh untuk menghalangi jalanku,"
+
+msgid "I'LL KILL YOU MYSELF"
+msgstr "AKU SENDIRI YANG AKAN MEMBUNUHMU"
+
+msgctxt "events.Prologue_Garden.event_bad_solution.dlg.narrator"
+msgid "...such is the way of our world."
+msgstr "...begitulah cara dunia kami bekerja."
+
+msgid "..."
+msgstr "..."
+
+msgid "The door opened!"
+msgstr "Pintunya terbuka!"
+
+msgid "Fascinating."
+msgstr "Menarik."
+
+msgid "You've done the opposite of what I expected."
+msgstr "Kamu melakukan kebalikan dari yang kuharapkan."
+
+msgid "A delightful surprise."
+msgstr "Kejutan yang menyenangkan."
+
+msgid "How did you know, I wonder?"
+msgstr "Aku penasaran, bagaimana kamu bisa tahu?"
+
+msgid "Perhaps you're different."
+msgstr "Mungkin kamu berbeda."
+
+msgid "Or perhaps..."
+msgstr "Atau mungkin..."
+
+msgid "...you cheated?"
+msgstr "...kamu curang?"
+
+msgid "How odd."
+msgstr "Aneh sekali."
+
+msgid "Regardless, I advise you not to mess with things that don't belong to you."
+msgstr "Bagaimanapun, kusarankan jangan mengutak-atik barang yang bukan milikmu."
+
+msgid "It's not safe for you."
+msgstr "Itu tidak aman untukmu."
+
+msgid "As you already know, in this place..."
+msgstr "Seperti yang sudah kamu tahu, di tempat ini..."
+
+msgid "THINGS ARE NOT ALWAYS WHAT THEY SEEM"
+msgstr "SESUATU TIDAK SELALU SEPERTI KELIHATANNYA"
+
+msgid "The answers you're looking for are not yours to take,"
+msgstr "Jawaban yang kamu cari bukan milikmu untuk diambil,"
+
+msgid "You're not ready to learn the truth..."
+msgstr "Kamu belum siap mengetahui kebenaran..."
+
+msgid "...and the truth is not willing to be learned by you."
+msgstr "...dan kebenaran pun tidak bersedia diketahui olehmu."
+
+msgid "I can't stop you from coming."
+msgstr "Aku tidak bisa mencegahmu datang."
+
+msgid "Just know that if you do,"
+msgstr "Ketahuilah, kalau kamu datang,"
+
+msgid "YOU WILL BE KILLED"
+msgstr "KAMU AKAN DIBUNUH"
+
+msgctxt "events.Prologue_Garden.event_good_solution.dlg.narrator"
+msgid "...such is the way of our world."
+msgstr "...begitulah cara dunia kami bekerja."
+
+msgid "The building ahead seems locked somehow."
+msgstr "Bangunan di depan tampaknya terkunci entah bagaimana."
+
+msgid "There's a white flower on the ground."
+msgstr "Ada bunga putih di tanah."
+
+msgid "Take Flower?"
+msgstr "Ambil Bunga?"
+
+msgctxt "events.Prologue_Garden.item_bad_flower_get.choice.Take Flower?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Garden.item_bad_flower_get.choice.Take Flower?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Prologue_Garden.item_bad_flower_on_vase1.dlg.narrator"
+msgid "There's already a flower there."
+msgstr "Sudah ada bunga di sana."
+
+msgctxt "events.Prologue_Garden.item_bad_flower_on_vase2.dlg.narrator"
+msgid "There's already a flower there."
+msgstr "Sudah ada bunga di sana."
+
+msgctxt "events.Prologue_Garden.item_bad_flower_on_vase3.dlg.narrator"
+msgid "There's already a flower there."
+msgstr "Sudah ada bunga di sana."
+
+msgctxt "events.Prologue_Garden.item_bad_flower_on_vase4.dlg.narrator"
+msgid "There's already a flower there."
+msgstr "Sudah ada bunga di sana."
+
+msgctxt "events.Prologue_Garden.item_flower_on_vase1.dlg.narrator"
+msgid "The light turned green."
+msgstr "Lampunya berubah hijau."
+
+msgctxt "events.Prologue_Garden.item_flower_on_vase1.dlg.narrator"
+msgid "There's already a flower there."
+msgstr "Sudah ada bunga di sana."
+
+msgctxt "events.Prologue_Garden.item_flower_on_vase2.dlg.narrator"
+msgid "The light turned green."
+msgstr "Lampunya berubah hijau."
+
+msgctxt "events.Prologue_Garden.item_flower_on_vase2.dlg.narrator"
+msgid "There's already a flower there."
+msgstr "Sudah ada bunga di sana."
+
+msgctxt "events.Prologue_Garden.item_flower_on_vase3.dlg.narrator"
+msgid "The light turned green."
+msgstr "Lampunya berubah hijau."
+
+msgctxt "events.Prologue_Garden.item_flower_on_vase3.dlg.narrator"
+msgid "There's already a flower there."
+msgstr "Sudah ada bunga di sana."
+
+msgctxt "events.Prologue_Garden.item_flower_on_vase4.dlg.narrator"
+msgid "The light turned green."
+msgstr "Lampunya berubah hijau."
+
+msgctxt "events.Prologue_Garden.item_flower_on_vase4.dlg.narrator"
+msgid "There's already a flower there."
+msgstr "Sudah ada bunga di sana."
+
+msgid "A door with 4 colored lights."
+msgstr "Pintu dengan 4 lampu berwarna."
+
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgid "A small building adorned with flowers."
+msgstr "Bangunan kecil yang dihiasi bunga."
+
+msgid "A tree with pink flowers."
+msgstr "Pohon berbunga merah muda."
+
+msgctxt "events.Prologue_Garden.misc_vase1.dlg.narrator"
+msgid "A big flower vase with a white flower in it."
+msgstr "Vas bunga besar berisi bunga putih."
+
+msgctxt "events.Prologue_Garden.misc_vase1.choice"
+msgid "Take out the flower?"
+msgstr "Keluarkan bunganya?"
+
+msgctxt "events.Prologue_Garden.misc_vase1.choice.Take out the flower?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Garden.misc_vase1.choice.Take out the flower?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Prologue_Garden.misc_vase1.dlg.narrator"
+msgid "The green light turned red."
+msgstr "Lampu hijau berubah merah."
+
+msgctxt "events.Prologue_Garden.misc_vase1.choice"
+msgid "Put the flower back in?"
+msgstr "Masukkan bunganya kembali?"
+
+msgctxt "events.Prologue_Garden.misc_vase1.choice.Put the flower back in?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Garden.misc_vase1.choice.Put the flower back in?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Prologue_Garden.misc_vase1.dlg.narrator"
+msgid "The light turned back green."
+msgstr "Lampunya kembali hijau."
+
+msgctxt "events.Prologue_Garden.misc_vase1.dlg.narrator"
+msgid "A big flower vase. The flower is missing."
+msgstr "Vas bunga besar. Bunganya hilang."
+
+msgctxt "events.Prologue_Garden.misc_vase2.dlg.narrator"
+msgid "A big flower vase with a white flower in it."
+msgstr "Vas bunga besar berisi bunga putih."
+
+msgctxt "events.Prologue_Garden.misc_vase2.choice"
+msgid "Take out the flower?"
+msgstr "Keluarkan bunganya?"
+
+msgctxt "events.Prologue_Garden.misc_vase2.choice.Take out the flower?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Garden.misc_vase2.choice.Take out the flower?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Prologue_Garden.misc_vase2.dlg.narrator"
+msgid "The green light turned red."
+msgstr "Lampu hijau berubah merah."
+
+msgctxt "events.Prologue_Garden.misc_vase2.choice"
+msgid "Put the flower back in?"
+msgstr "Masukkan bunganya kembali?"
+
+msgctxt "events.Prologue_Garden.misc_vase2.choice.Put the flower back in?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Garden.misc_vase2.choice.Put the flower back in?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Prologue_Garden.misc_vase2.dlg.narrator"
+msgid "The light turned back green."
+msgstr "Lampunya kembali hijau."
+
+msgctxt "events.Prologue_Garden.misc_vase2.dlg.narrator"
+msgid "A big flower vase. The flower is missing."
+msgstr "Vas bunga besar. Bunganya hilang."
+
+msgctxt "events.Prologue_Garden.misc_vase3.dlg.narrator"
+msgid "A big flower vase with a white flower in it."
+msgstr "Vas bunga besar berisi bunga putih."
+
+msgctxt "events.Prologue_Garden.misc_vase3.choice"
+msgid "Take out the flower?"
+msgstr "Keluarkan bunganya?"
+
+msgctxt "events.Prologue_Garden.misc_vase3.choice.Take out the flower?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Garden.misc_vase3.choice.Take out the flower?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Prologue_Garden.misc_vase3.dlg.narrator"
+msgid "The green light turned red."
+msgstr "Lampu hijau berubah merah."
+
+msgctxt "events.Prologue_Garden.misc_vase3.choice"
+msgid "Put the flower back in?"
+msgstr "Masukkan bunganya kembali?"
+
+msgctxt "events.Prologue_Garden.misc_vase3.choice.Put the flower back in?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Garden.misc_vase3.choice.Put the flower back in?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Prologue_Garden.misc_vase3.dlg.narrator"
+msgid "The light turned back green."
+msgstr "Lampunya kembali hijau."
+
+msgctxt "events.Prologue_Garden.misc_vase3.dlg.narrator"
+msgid "A big flower vase. The flower is missing."
+msgstr "Vas bunga besar. Bunganya hilang."
+
+msgid "A big flower vase. Unlike the others, this one has no flower."
+msgstr "Vas bunga besar. Berbeda dari yang lain, yang ini tidak ada bunganya."
+
+msgid "A big flower vase. I placed a flower inside."
+msgstr "Vas bunga besar. Aku menaruh bunga di dalamnya."
+
+msgid "Take it out?"
+msgstr "Keluarkan?"
+
+msgctxt "events.Prologue_Garden.misc_vase4.choice.Take it out?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Garden.misc_vase4.choice.Take it out?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "The light turned back red."
+msgstr "Lampunya kembali merah."
+
+msgid "Some large windows. You can't see what's inside."
+msgstr "Jendela-jendela besar. Kamu tidak bisa melihat apa yang ada di dalam."

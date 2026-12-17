@@ -1,0 +1,243 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Please hurry, or my sister will kill us both."
+msgstr "Tolong cepat, atau kakakku akan membunuh kita berdua."
+
+msgid "Here or outside is fine."
+msgstr "Di sini atau di luar juga boleh."
+
+msgid "We really appreciate it."
+msgstr "Kami sangat menghargainya."
+
+msgid "Hurry the hell up already!"
+msgstr "Cepatlah, sialan!"
+
+msgid "What are you doing?"
+msgstr "Apa yang kamu lakukan?"
+
+msgid "Don't babysit him, KILL HIM!"
+msgstr "Jangan mengasuhnya, BUNUH DIA!"
+
+msgid "Oh my god. The silence. It's so damn good."
+msgstr "Ya Tuhan. Keheningan ini. Enak sekali, sialan."
+
+msgid "Here you go, you earned it."
+msgstr "Ini, kamu pantas mendapatkannya."
+
+msgid "Not sure why you'd want this though."
+msgstr "Entah kenapa kamu menginginkan ini, sih."
+
+msgid "Thanks."
+msgstr "Makasih."
+
+msgid "Thank the cursed heavens it's gone."
+msgstr "Syukurlah, dia sudah pergi."
+
+msgid "Alright, I guess I'll just..."
+msgstr "Baiklah, kurasa aku akan..."
+
+msgid "Yes, kill it. Do it."
+msgstr "Ya, bunuh dia. Lakukan."
+
+msgid "Quickly."
+msgstr "Cepat."
+
+msgid "HUZZAH!!!!!"
+msgstr "HORE!!!!!"
+
+msgid "Finally."
+msgstr "Akhirnya."
+
+msgid "Dead dead dead!"
+msgstr "Mati mati mati!"
+
+msgid "You'll kill him???"
+msgstr "Kamu akan membunuhnya???"
+
+msgid "I guess so."
+msgstr "Kurasa begitu."
+
+msgid "THANK THE HEAVENS."
+msgstr "SYUKURLAH."
+
+msgctxt "events.Ch1_Forest_Lakeside_Tent_Interior.event_take_caterpillar.dlg.ch1_terrarium"
+msgid "..."
+msgstr "..."
+
+msgid "You shut the hell up. You're dead meat, jerk."
+msgstr "Diam kau. Habis kau, bajingan."
+
+msgid "Farewell, little brother. It has been a displeasure."
+msgstr "Selamat tinggal, adik kecil. Bertemu denganmu sungguh tidak menyenangkan."
+
+msgctxt "events.Ch1_Forest_Lakeside_Tent_Interior.event_take_caterpillar.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "(What now...?)"
+msgstr "(Sekarang apa...?)"
+
+msgctxt "events.Ch1_Forest_Lakeside_Tent_Interior.event_take_caterpillar.choice.(What now...?)"
+msgid "Kill it here"
+msgstr "Bunuh dia di sini"
+
+msgctxt "events.Ch1_Forest_Lakeside_Tent_Interior.event_take_caterpillar.choice.(What now...?)"
+msgid "Do not"
+msgstr "Jangan"
+
+msgid "Why're you carrying a bucket?"
+msgstr "Kenapa kamu membawa ember?"
+
+msgctxt "events.Ch1_Forest_Lakeside_Tent_Interior.item_bucket_on_moth_girl.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "(To be honest, I'm not so sure myself.)"
+msgstr "(Sejujurnya, aku sendiri juga tidak yakin.)"
+
+msgid "(Um...)"
+msgstr "(Um...)"
+
+msgctxt "events.Ch1_Forest_Lakeside_Tent_Interior.item_caterpillar.choice.(Um...)"
+msgid "Kill it here"
+msgstr "Bunuh dia di sini"
+
+msgctxt "events.Ch1_Forest_Lakeside_Tent_Interior.item_caterpillar.choice.(Um...)"
+msgid "Do not"
+msgstr "Jangan"
+
+msgid "What's taking so long?!"
+msgstr "Kenapa lama sekali?!"
+
+msgid "...Damn. That was pretty metal."
+msgstr "...Sial. Itu tadi lumayan metal."
+
+msgid "It stinks though."
+msgstr "Tapi baunya busuk."
+
+msgid "No take backs!"
+msgstr "Tidak bisa dibatalkan!"
+
+msgid "Dang."
+msgstr "Sial."
+
+msgid "Huh... he's a lot quieter when he's with you."
+msgstr "Huh... dia jauh lebih tenang saat bersamamu."
+
+msgid "Maybe he's anticipating his demise!?"
+msgstr "Mungkin dia sedang menantikan ajalnya!?"
+
+msgid "Oh man, can't wait!!!"
+msgstr "Astaga, tidak sabar!!!"
+
+msgctxt "events.Ch1_Forest_Lakeside_Tent_Interior.item_caterpillar_on_moth_girl.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "I don't need to see him anymore."
+msgstr "Aku tidak perlu melihatnya lagi."
+
+msgid "Not ALIVE, at least."
+msgstr "Setidaknya, tidak dalam keadaan HIDUP."
+
+msgctxt "events.Ch1_Forest_Lakeside_Tent_Interior.item_doorknob_on_moth_boy.dlg.lacie"
+msgid "Do you know where this leads?"
+msgstr "Kamu tahu ini menuju ke mana?"
+
+msgid "No. We found that lying around when we were setting up camp."
+msgstr "Tidak. Kami menemukannya tergeletak saat mendirikan kemah."
+
+msgid "I see..."
+msgstr "Begitu..."
+
+msgctxt "events.Ch1_Forest_Lakeside_Tent_Interior.item_doorknob_on_moth_girl.dlg.lacie"
+msgid "Do you know where this leads?"
+msgstr "Kamu tahu ini menuju ke mana?"
+
+msgid "No idea."
+msgstr "Tidak tahu."
+
+msgid "Please, we already gave you the doorknob."
+msgstr "Tolong, kami sudah memberimu gagang pintu itu."
+
+msgid "What more do you want?"
+msgstr "Apa lagi yang kamu mau?"
+
+msgid "Oh god..."
+msgstr "Ya Tuhan..."
+
+msgid "Please stop, I seriously can't stand that."
+msgstr "Tolong berhenti, aku benar-benar tidak tahan dengan itu."
+
+msgid "Get that shit away from me."
+msgstr "Jauhkan benda sialan itu dariku."
+
+msgid "Hate that crap."
+msgstr "Benci benda menjijikkan itu."
+
+msgid "Alright alright geez!"
+msgstr "Baiklah, baiklah, astaga!"
+
+msgid "Just take the stupid doorknob and leave!"
+msgstr "Ambil saja gagang pintu bodoh itu dan pergi!"
+
+msgid "That smells putrid..."
+msgstr "Baunya busuk sekali..."
+
+msgid "I guess I get to keep him...?"
+msgstr "Kurasa aku boleh menyimpannya...?"
+
+msgid "No thanks, I don't care for stones."
+msgstr "Nggak, makasih, aku nggak tertarik sama batu."
+
+msgid "The heck would I need that for?"
+msgstr "Buat apa aku butuh itu, sialan?"
+
+msgid "I don't know."
+msgstr "Aku tidak tahu."
+
+msgid "To give to Rune..?"
+msgstr "Untuk diberikan ke Rune..?"
+
+msgid "Who the heck is Rune?"
+msgstr "Siapa sih Rune itu?"
+
+msgid "What in the world are you doing!?"
+msgstr "Apa sebenarnya yang kamu lakukan!?"
+
+msgid "Maybe she's deranged."
+msgstr "Mungkin dia gila."
+
+msgid "You said to kill it."
+msgstr "Kamu bilang bunuh dia."
+
+msgid "Yeah, so do it already!"
+msgstr "Ya, jadi lakukan saja!"
+
+msgid "(Hmmm...)"
+msgstr "(Hmmm...)"
+
+msgid "(I guess salt doesn't work on moths.)"
+msgstr "(Kurasa garam tidak mempan pada ngengat.)"
+
+msgid "What. The. FUCK."
+msgstr "Apa. Apaan. SIALAN."
+
+msgid "...Oh man..."
+msgstr "...Astaga..."
+
+msgid "A fireplace."
+msgstr "Perapian."
+
+msgid "(There's no smoke...?)"
+msgstr "(Tidak ada asap...?)"
+
+msgid "Take ${item:ch1.forest_caterpillar}?"
+msgstr "Ambil ${item:ch1.forest_caterpillar}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"

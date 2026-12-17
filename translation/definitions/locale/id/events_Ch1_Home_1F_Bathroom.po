@@ -1,0 +1,23 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Assorted bathroom supplies."
+msgstr "Perlengkapan kamar mandi bermacam-macam."
+
+msgid "Various toiletries are stored here."
+msgstr "Berbagai perlengkapan mandi disimpan di sini."
+
+msgid "Your reflection stares back at you."
+msgstr "Bayanganmu menatap balik ke arahmu."
+
+msgid "Properly stocked toilet paper."
+msgstr "Tisu toilet tersedia dengan cukup."
+
+msgid "Toilet paper."
+msgstr "Tisu toilet."
+
+msgid "A trash can."
+msgstr "Tempat sampah."
+
+msgid "Empty, as it should be."
+msgstr "Kosong, sebagaimana mestinya."

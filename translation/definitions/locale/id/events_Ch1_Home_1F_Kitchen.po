@@ -1,0 +1,206 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Remove the red string?"
+msgstr "Lepaskan tali merahnya?"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.event_remove_ribbon.choice.Remove the red string?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.event_remove_ribbon.choice.Remove the red string?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "This is the cable I need to tie a red string to."
+msgstr "Ini kabel tempat aku harus mengikatkan tali merah."
+
+msgid "This is the cable you should tie a red string to."
+msgstr "Ini kabel tempat kamu harus mengikatkan tali merah."
+
+msgid "Some bird food."
+msgstr "Sedikit makanan burung."
+
+msgid "Take ${item:ch1.bird_food}?"
+msgstr "Ambil ${item:ch1.bird_food}?"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.item_birdfood_get.choice.Take ${item:ch1.bird_food}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.item_birdfood_get.choice.Take ${item:ch1.bird_food}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Is a bunny rabbit knot fine...?"
+msgstr "Apa simpul kupu-kupu nggak apa-apa...?"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_counter.dlg.narrator"
+msgid "Nothing of interest."
+msgstr "Tidak ada yang menarik."
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_counter_2.dlg.narrator"
+msgid "Nothing of interest."
+msgstr "Tidak ada yang menarik."
+
+msgid "Drawers filled with miscellaneous items unfit for a kitchen."
+msgstr "Laci-laci berisi barang-barang macam-macam yang tidak pantas ada di dapur."
+
+msgid "A landline phone."
+msgstr "Telepon rumah."
+
+msgid "Dial a number?"
+msgstr "Tekan nomor telepon?"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_cupboard2.choice.Dial a number?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_cupboard2.choice.Dial a number?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A red string can be seen hanging from its cord."
+msgstr "Tali merah terlihat tergantung di kabelnya."
+
+msgid "The phone is ringing. Pick up?"
+msgstr "Teleponnya berdering. Angkat?"
+
+msgid "Pick up the phone"
+msgstr "Angkat teleponnya"
+
+msgid "Ignore it"
+msgstr "Abaikan saja"
+
+msgid "Looks like I just missed it..."
+msgstr "Kayaknya aku baru saja melewatkannya..."
+
+msgid "A large cupboard. There's nothing inside."
+msgstr "Lemari besar. Tidak ada apa-apa di dalamnya."
+
+msgid "A rice cooker."
+msgstr "Penanak nasi."
+
+msgid "Various kitchen tools are stored in the drawers underneath."
+msgstr "Berbagai peralatan dapur disimpan di laci-laci di bawahnya."
+
+msgid "Cutlery is stored in this drawer."
+msgstr "Peralatan makan disimpan di laci ini."
+
+msgid "Checking the contents of the fridge calms you down."
+msgstr "Memeriksa isi kulkas membuatmu tenang."
+
+msgid "Do you want to have the leftovers mother left for you?"
+msgstr "Mau makan makanan sisa yang ditinggalkan Ibu untukmu?"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_fridge.choice.Do you want to have the leftovers mother left for you?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_fridge.choice.Do you want to have the leftovers mother left for you?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "...for a last meal, it kind of sucked."
+msgstr "...untuk makanan terakhir, rasanya lumayan mengecewakan."
+
+msgid "Nothing new has materialized since the last time you checked."
+msgstr "Tidak ada yang baru muncul sejak terakhir kali kamu memeriksa."
+
+msgid "There's no time for snacks right now."
+msgstr "Sekarang tidak ada waktu untuk camilan."
+
+msgid "A bowl full of fresh fruit."
+msgstr "Semangkuk buah segar."
+
+msgid "The microwave emanates an aura of familiarity."
+msgstr "Microwave-nya memancarkan aura yang terasa akrab."
+
+msgid "A microwave oven."
+msgstr "Oven microwave."
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_note.dlg.narrator"
+msgid "A note from your mother."
+msgstr "Catatan dari ibumu."
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_note.choice"
+msgid "Read it?"
+msgstr "Baca?"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_note.choice.Read it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_note.choice.Read it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "\"Your dad and I will be back on Monday."
+msgstr "\"Ayahmu dan Ibu akan pulang hari Senin."
+
+msgid "There's food in the fridge, make sure to heat it up."
+msgstr "Ada makanan di kulkas, jangan lupa panaskan dulu."
+
+msgid "Call us at (195)-224#1 if there's any problem."
+msgstr "Telepon kami di (195)-224#1 kalau ada masalah."
+
+msgid "- Mom\""
+msgstr "- Ibu\""
+
+msgid "The letter is gone."
+msgstr "Suratnya hilang."
+
+msgid "Didyousee?Didyouseeit?Yousawit.Youpretendedyoudidnt.Yousawit.Didyoupretend?Whydidyoupretend?Yousawallofit."
+msgstr "Apakaulihat?Apakaulihatitu?Kaumelihatnya.Kaupurapuratidakmelihat.Kaumelihatnya.Apakauberpurapura?Kenapakauberpurapura?Kaumelihatsemuanya."
+
+msgid "Butyouforgotsomething.Doyouknowwhatyouforgot?Youforgotsomethingthere.Backthen.Don'tworry.Itookcareofit.Shetookcareofit.Shetakescareofiteverytime."
+msgstr "Tapikaumelupakansesuatu.Apakautahuapayangkaulupakan?Kaumelupakansesuatudisana.Waktuitu.Jangankhawatir.Sudahkuurusi.Diasudahmengurusnya.Diaselalumengurusnya."
+
+msgid "A note from someone."
+msgstr "Catatan dari seseorang."
+
+msgid "\"_____ Ritual. What you'll need: Candles, a knife, a chunk of meat, a hiding place, an accomplice, a victim..."
+msgstr "\"_____ Ritual. Yang kamu butuhkan: Lilin, pisau, sepotong daging, tempat persembunyian, kaki tangan, korban..."
+
+msgid "Wait... was that really how it went?\""
+msgstr "Tunggu... memang begitu bunyinya?\""
+
+msgid "The oven. You hardly ever use it."
+msgstr "Ovennya. Kamu hampir tidak pernah memakainya."
+
+msgid "A tall, green plant."
+msgstr "Tanaman hijau yang tinggi."
+
+msgid "A very clean sink."
+msgstr "Wastafel yang sangat bersih."
+
+msgid "Turn on the tap?"
+msgstr "Nyalakan kerannya?"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_sink.choice.Turn on the tap?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_sink.choice.Turn on the tap?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Turn off the tap?"
+msgstr "Matikan kerannya?"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_sink.choice.Turn off the tap?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Kitchen.misc_sink.choice.Turn off the tap?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A dining table. You sometimes eat here."
+msgstr "Meja makan. Kamu kadang makan di sini."
+
+msgid "A toaster."
+msgstr "Pemanggang roti."
+
+msgid "A trash can with nothing but the memory of bad kitchen smells."
+msgstr "Tempat sampah yang hanya menyisakan kenangan bau dapur yang tidak enak."

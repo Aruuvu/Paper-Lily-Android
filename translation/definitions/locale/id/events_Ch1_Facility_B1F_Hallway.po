@@ -1,0 +1,86 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's something in there...!"
+msgstr "Ada sesuatu di dalam sana...!"
+
+msgid "Now is probably not a good time to go inside."
+msgstr "Sekarang mungkin bukan waktu yang tepat untuk masuk."
+
+msgid "Take ${item:ch1.bucket}?"
+msgstr "Ambil ${item:ch1.bucket}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "Cool, a bucket."
+msgstr "Keren, ember."
+
+msgid "You can do lots of things with that."
+msgstr "Kamu bisa melakukan banyak hal dengan itu."
+
+msgid "Like...?"
+msgstr "Seperti...?"
+
+msgid "Hmmm..."
+msgstr "Hmmm..."
+
+msgid "We could try removing all the water with it."
+msgstr "Kita bisa mencoba membuang semua airnya pakai itu."
+
+msgctxt "events.Ch1_Facility_B1F_Hallway.misc_bucket.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "You could wear it as a hat...?"
+msgstr "Kamu bisa memakainya sebagai topi...?"
+
+msgid "A broken terrarium."
+msgstr "Terarium rusak."
+
+msgid "This looks like the box I was carrying the caterpillar in..."
+msgstr "Ini kelihatan seperti kotak yang kupakai untuk membawa ulat itu..."
+
+msgid "Large windows."
+msgstr "Jendela besar."
+
+msgid "You can vaguely see some machinery inside."
+msgstr "Kamu samar-samar bisa melihat mesin di dalamnya."
+
+msgid "You can see something lurking inside."
+msgstr "Kamu bisa melihat sesuatu bersembunyi di dalamnya."
+
+msgctxt "events.Ch1_Facility_B1F_Hallway.move_exit.dlg.narrator"
+msgid "There's a door here, but it won't open."
+msgstr "Ada pintu di sini, tapi tidak bisa dibuka."
+
+msgid "This is the door to the surface."
+msgstr "Ini pintu menuju permukaan."
+
+msgid "...Huh? It's locked?"
+msgstr "...Hah? Terkunci?"
+
+msgid "Are we trapped after all?"
+msgstr "Apa kita benar-benar terjebak?"
+
+msgid "It can't be, I just came through here... Do we need a key?"
+msgstr "Nggak mungkin, aku baru saja lewat sini... Apa kita butuh kunci?"
+
+msgid "There's no keyhole."
+msgstr "Tidak ada lubang kuncinya."
+
+msgid "Huh... good eye."
+msgstr "Hah... mata yang jeli."
+
+msgid "We'll just have to do as Rune said and go deeper down."
+msgstr "Kita harus mengikuti kata Rune dan pergi lebih dalam ke bawah."
+
+msgctxt "events.Ch1_Facility_B1F_Hallway.move_exit_sai.dlg.narrator"
+msgid "There's a door here, but it won't open."
+msgstr "Ada pintu di sini, tapi tidak bisa dibuka."
+
+msgid "There's a crack in the wall."
+msgstr "Ada retakan di dinding."

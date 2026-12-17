@@ -1,0 +1,1395 @@
+# Batch 08a
+# Batch 08 files: events_Ch1_Garden_ExitRitual.po, events_Ch1_Global.po
+
+
+## FILE events_Ch1_Garden_ExitRitual.po (19 entries)
+events_Ch1_Garden_ExitRitual.po#0
+EN: "This is not a good place to release it."
+events_Ch1_Garden_ExitRitual.po#1
+EN: "There's nothing special behind the door."
+events_Ch1_Garden_ExitRitual.po#2
+EN: "The door frame is about 15 centimeters thick."
+events_Ch1_Garden_ExitRitual.po#3
+EN: "Alright then..."
+events_Ch1_Garden_ExitRitual.po#4
+EN: "First, to take the real lily from the vase..."
+events_Ch1_Garden_ExitRitual.po#5
+EN: "Now... to make a paper lily from my letter..."
+events_Ch1_Garden_ExitRitual.po#6
+EN: "And finally, to place it where the lily was."
+events_Ch1_Garden_ExitRitual.po#7
+EN: "It seems like it worked."
+events_Ch1_Garden_ExitRitual.po#8
+EN: "You don't seem very impressed."
+events_Ch1_Garden_ExitRitual.po#9
+EN: "I suppose with everything that's happened so far, this is just another puzzle."
+events_Ch1_Garden_ExitRitual.po#10
+EN: "A puzzle, huh..."
+events_Ch1_Garden_ExitRitual.po#11
+EN: "I guess it's time to go home..."
+events_Ch1_Garden_ExitRitual.po#12
+EN: "The paper lily is in place."
+events_Ch1_Garden_ExitRitual.po#13
+EN: "(If I leave through here, the door might close...)"
+events_Ch1_Garden_ExitRitual.po#14
+EN: "The door is open. A white light is coming through."
+events_Ch1_Garden_ExitRitual.po#15
+EN: "Go through the door?"
+events_Ch1_Garden_ExitRitual.po#16
+EN: "Yes"
+events_Ch1_Garden_ExitRitual.po#17
+EN: "No"
+events_Ch1_Garden_ExitRitual.po#18
+EN: "The door is locked."
+
+## FILE events_Ch1_Global.po (1350 entries)
+events_Ch1_Global.po#0 [events.Global.ch1_death_mk_pt1.choice]
+EN: "Try Again?"
+events_Ch1_Global.po#1 [events.Global.ch1_death_mk_pt1.choice.Try Again?]
+EN: "Retry"
+events_Ch1_Global.po#2 [events.Global.ch1_death_mk_pt1.choice.Try Again?]
+EN: "Skip"
+events_Ch1_Global.po#3 [events.Global.ch1_death_mk_pt1.choice.Try Again?]
+EN: "Give Up"
+events_Ch1_Global.po#4 [events.Global.ch1_death_mk_pt2.choice]
+EN: "Try Again?"
+events_Ch1_Global.po#5 [events.Global.ch1_death_mk_pt2.choice.Try Again?]
+EN: "Retry"
+events_Ch1_Global.po#6 [events.Global.ch1_death_mk_pt2.choice.Try Again?]
+EN: "Skip"
+events_Ch1_Global.po#7 [events.Global.ch1_death_mk_pt2.choice.Try Again?]
+EN: "Give Up"
+events_Ch1_Global.po#8 [events.Global.ch1_death_mk_pt3.choice]
+EN: "Try Again?"
+events_Ch1_Global.po#9 [events.Global.ch1_death_mk_pt3.choice.Try Again?]
+EN: "Retry"
+events_Ch1_Global.po#10 [events.Global.ch1_death_mk_pt3.choice.Try Again?]
+EN: "Skip"
+events_Ch1_Global.po#11 [events.Global.ch1_death_mk_pt3.choice.Try Again?]
+EN: "Give Up"
+events_Ch1_Global.po#12
+EN: "Well... this is it."
+events_Ch1_Global.po#13
+EN: "So uh... see you on the other side?"
+events_Ch1_Global.po#14 [events.Global.ch1_ending_1_1.dlg.sai]
+EN: "Yeah."
+events_Ch1_Global.po#15 [events.Global.ch1_ending_1_1.dlg.sai]
+EN: "..."
+events_Ch1_Global.po#16
+EN: "See ya."
+events_Ch1_Global.po#17
+EN: "Ha! That's way too big on you."
+events_Ch1_Global.po#18
+EN: "It's... cozy, I suppose."
+events_Ch1_Global.po#19
+EN: "(I wonder who wore this.)"
+events_Ch1_Global.po#20 [events.Global.ch1_ending_1_10.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#21
+EN: "H-Hey! What's wrong!?"
+events_Ch1_Global.po#22
+EN: "Wake up!"
+events_Ch1_Global.po#23
+EN: "What the hell!?"
+events_Ch1_Global.po#24
+EN: "Hey, wake up! Hey!"
+events_Ch1_Global.po#25 [events.Global.ch1_ending_1_10.dlg.sai]
+EN: ".........."
+events_Ch1_Global.po#26
+EN: "Damn it."
+events_Ch1_Global.po#27
+EN: "Dead End 1-10 - Sensory Overload"
+events_Ch1_Global.po#28
+EN: "Um... What was that?"
+events_Ch1_Global.po#29
+EN: "It sounded like splashing water..."
+events_Ch1_Global.po#30
+EN: "But that's impossible... I thought we drained the water?"
+events_Ch1_Global.po#31
+EN: "Could it be that the lower levels are still flooded?"
+events_Ch1_Global.po#32
+EN: "Could the B4F be flooded?"
+events_Ch1_Global.po#33
+EN: "Hey, you don't think we could just press the button and go back up, right?"
+events_Ch1_Global.po#34 [events.Global.ch1_ending_1_11.dlg.lacie]
+EN: "No."
+events_Ch1_Global.po#35 [events.Global.ch1_ending_1_11.dlg.sai]
+EN: "Sooo..."
+events_Ch1_Global.po#36
+EN: "This doesn't bode well."
+events_Ch1_Global.po#37
+EN: "No shit, it doesn't bode at all!"
+events_Ch1_Global.po#38
+EN: "It's fine, elevators always have an emergency exit."
+events_Ch1_Global.po#39
+EN: "Somewhere."
+events_Ch1_Global.po#40
+EN: "What now?"
+events_Ch1_Global.po#41
+EN: "I'm not sure... do you see anything?"
+events_Ch1_Global.po#42
+EN: "Like what?"
+events_Ch1_Global.po#43
+EN: "Like... an exit? Something that could be opened?"
+events_Ch1_Global.po#44 [events.Global.ch1_ending_1_11.dlg.sai]
+EN: "Hmmm..."
+events_Ch1_Global.po#45
+EN: "I don't know."
+events_Ch1_Global.po#46
+EN: "Then... we might actually die here."
+events_Ch1_Global.po#47
+EN: "Hey... don't say things like that..."
+events_Ch1_Global.po#48
+EN: "Let me think for a second."
+events_Ch1_Global.po#49 [events.Global.ch1_ending_1_11.dlg.sai]
+EN: "Okay."
+events_Ch1_Global.po#50
+EN: "Any ideas yet?"
+events_Ch1_Global.po#51
+EN: "It's possible that there's an exit on the ceiling."
+events_Ch1_Global.po#52
+EN: "But we can't reach it yet..."
+events_Ch1_Global.po#53
+EN: "If we wait until the elevator fills up with water, maybe we can float up and open it."
+events_Ch1_Global.po#54
+EN: "That's smart!"
+events_Ch1_Global.po#55 [events.Global.ch1_ending_1_11.dlg.sai]
+EN: "..."
+events_Ch1_Global.po#56
+EN: "So we just wait?"
+events_Ch1_Global.po#57
+EN: "That's the idea."
+events_Ch1_Global.po#58
+EN: "Man... it's cold..."
+events_Ch1_Global.po#59 [events.Global.ch1_ending_1_11.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#60
+EN: "Can you check the ceiling now?"
+events_Ch1_Global.po#61
+EN: "Some of the panels should come off."
+events_Ch1_Global.po#62
+EN: "Roger."
+events_Ch1_Global.po#63
+EN: "No dice."
+events_Ch1_Global.po#64
+EN: "...What?"
+events_Ch1_Global.po#65
+EN: "They won't even budge."
+events_Ch1_Global.po#66
+EN: "...Are you sure?"
+events_Ch1_Global.po#67
+EN: "Yeah, I punched them as hard as I could."
+events_Ch1_Global.po#68 [events.Global.ch1_ending_1_11.dlg.lacie]
+EN: "....."
+events_Ch1_Global.po#69
+EN: "So... what's next?"
+events_Ch1_Global.po#70
+EN: "...There's nothing next, is there..."
+events_Ch1_Global.po#71
+EN: "At that point, my mind went blank."
+events_Ch1_Global.po#72
+EN: "The fear of actually dying suddenly took over me."
+events_Ch1_Global.po#73
+EN: "And drowning... was probably the worst way to go."
+events_Ch1_Global.po#74
+EN: "What happened after that..."
+events_Ch1_Global.po#75
+EN: "It's best forgotten."
+events_Ch1_Global.po#76
+EN: "Dead End 1-11 - Deep Sea Misadventure"
+events_Ch1_Global.po#77
+EN: "Dead End 1-12 - What's At Stake"
+events_Ch1_Global.po#78
+EN: "Was that toy always there?"
+events_Ch1_Global.po#79
+EN: "What is it, a bear or something?"
+events_Ch1_Global.po#80
+EN: "It's a rabbit."
+events_Ch1_Global.po#81
+EN: "...Or that's what I think it's trying to be."
+events_Ch1_Global.po#82
+EN: "It's an abomination."
+events_Ch1_Global.po#83
+EN: "It's got no legs!"
+events_Ch1_Global.po#84
+EN: "Hey...um..."
+events_Ch1_Global.po#85
+EN: "...And it's all mismatched!"
+events_Ch1_Global.po#86
+EN: "I don't think you should touch-"
+events_Ch1_Global.po#87
+EN: "There you are! Finish cleanin' yet?"
+events_Ch1_Global.po#88
+EN: "The hell you got in your mouth?"
+events_Ch1_Global.po#89
+EN: "Spit it out!"
+events_Ch1_Global.po#90
+EN: "Don't make me say it twice."
+events_Ch1_Global.po#91
+EN: "Good girl!"
+events_Ch1_Global.po#92
+EN: "Ugh... the hell is this thing?"
+events_Ch1_Global.po#93
+EN: "Can't even tell anymore, you always make such a mess out of your food."
+events_Ch1_Global.po#94
+EN: "I can't eat this crap, you can have it back."
+events_Ch1_Global.po#95
+EN: "But hurry up, or I'm leaving without you!"
+events_Ch1_Global.po#96
+EN: "Hell, this place still gives me the creeps."
+events_Ch1_Global.po#97
+EN: "Dead End 1-13 - Stuffed Animal"
+events_Ch1_Global.po#98
+EN: "I hope the reversal works..."
+events_Ch1_Global.po#99
+EN: "Please work... please work..."
+events_Ch1_Global.po#100
+EN: "Please work..."
+events_Ch1_Global.po#101 [events.Global.ch1_ending_1_2.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#102 [events.Global.ch1_ending_1_2.dlg.lacie]
+EN: "...!?"
+events_Ch1_Global.po#103
+EN: "I feel like I'm hearing things..."
+events_Ch1_Global.po#104
+EN: "...! H-Hiro...?!"
+events_Ch1_Global.po#105
+EN: "Dead End 1-2 - Salt is for Cooking"
+events_Ch1_Global.po#106
+EN: "I kept walking endlessly through the black space in my mind."
+events_Ch1_Global.po#107
+EN: "I wasn't worried. I've been here dozens of times."
+events_Ch1_Global.po#108
+EN: "This is just a dream. I always wake up."
+events_Ch1_Global.po#109 [events.Global.ch1_ending_1_3.dlg.lacie]
+EN: "So I kept walking."
+events_Ch1_Global.po#110
+EN: "(It's been a while since I started walking.)"
+events_Ch1_Global.po#111
+EN: "(I have no way of keeping track of time though...)"
+events_Ch1_Global.po#112
+EN: "(But even if I don't manage to find the way back...)"
+events_Ch1_Global.po#113
+EN: "Something in the real world will wake me up, right?"
+events_Ch1_Global.po#114
+EN: "I looked down at my hands. But I couldn't see them. I couldn't see anything in any direction."
+events_Ch1_Global.po#115 [events.Global.ch1_ending_1_3.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#116
+EN: "(How long has it been?)"
+events_Ch1_Global.po#117
+EN: "I've been walking for such a long time..."
+events_Ch1_Global.po#118
+EN: "(I haven't gotten hungry or thirsty. I'm not sleepy and my legs aren't even tired.)"
+events_Ch1_Global.po#119
+EN: "But the sensory deprivation... is really starting to get to me."
+events_Ch1_Global.po#120
+EN: "But I wasn't going to get anywhere unless I moved."
+events_Ch1_Global.po#121
+EN: "I decided to stop walking for a while."
+events_Ch1_Global.po#122
+EN: "It just seemed pointless."
+events_Ch1_Global.po#123
+EN: "It was like an invisible treadmill, as far as the eye could see."
+events_Ch1_Global.po#124
+EN: "Except that the eye couldn't see anything."
+events_Ch1_Global.po#125
+EN: "Ahh... will someone wake me up already?"
+events_Ch1_Global.po#126
+EN: "This is pointless..."
+events_Ch1_Global.po#127
+EN: "But standing still was even more pointless."
+events_Ch1_Global.po#128
+EN: "...This... I can't deal with this anymore... I want to wake up!"
+events_Ch1_Global.po#129
+EN: "What kind of torture is this? There's no sounds, no colors, no smell...!"
+events_Ch1_Global.po#130
+EN: "Even if I pinch myself... I can't feel pain either..."
+events_Ch1_Global.po#131
+EN: "I'm going"
+events_Ch1_Global.po#132
+EN: "${br:1}${sp:8}to go"
+events_Ch1_Global.po#133
+EN: "${br:2}${sp:16}insane anyways"
+events_Ch1_Global.po#134
+EN: "...so I kept walking."
+events_Ch1_Global.po#135
+EN: "HELP!!! HEEEELP!!!"
+events_Ch1_Global.po#136
+EN: "SOMEONE GET ME OUT OF HERE! WAKE ME UP!!!"
+events_Ch1_Global.po#137
+EN: "I DON'T WANT TO STAY HERE FOREVER!!!"
+events_Ch1_Global.po#138
+EN: "PLEASE! I'D RATHER DIE!!!"
+events_Ch1_Global.po#139
+EN: "I can't... stand it anymore...!"
+events_Ch1_Global.po#140
+EN: "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+events_Ch1_Global.po#141
+EN: "...An exit?"
+events_Ch1_Global.po#142
+EN: "Crap, it woke up."
+events_Ch1_Global.po#143 [events.Global.ch1_ending_1_4.dlg.chara1]
+EN: "..."
+events_Ch1_Global.po#144
+EN: "Hurry, knock it out or something!"
+events_Ch1_Global.po#145
+EN: "(!!... Wh-what happened...)"
+events_Ch1_Global.po#146
+EN: "(My chest...)"
+events_Ch1_Global.po#147
+EN: "You idiot, you hit it too hard."
+events_Ch1_Global.po#148 [events.Global.ch1_ending_1_4.dlg.chara1]
+EN: "....."
+events_Ch1_Global.po#149
+EN: "I know it's alive, but there's a hole in it now!"
+events_Ch1_Global.po#150
+EN: "(Hole...? What...?)"
+events_Ch1_Global.po#151
+EN: "(I need to...)"
+events_Ch1_Global.po#152
+EN: "Scream"
+events_Ch1_Global.po#153
+EN: "Do not"
+events_Ch1_Global.po#154
+EN: "H-he... *cough*"
+events_Ch1_Global.po#155
+EN: "You try to scream, but your voice isn't coming out. Your lungs might be damaged."
+events_Ch1_Global.po#156
+EN: "(It hurts...)"
+events_Ch1_Global.po#157
+EN: "If it dies before extraction, the boss will get mad at us."
+events_Ch1_Global.po#158 [events.Global.ch1_ending_1_4.dlg.chara1]
+EN: ".........."
+events_Ch1_Global.po#159
+EN: "You're right, he might just kill us off. Shit, crap."
+events_Ch1_Global.po#160
+EN: "Lets just bring it quickly."
+events_Ch1_Global.po#161
+EN: "Fine, I'll do it."
+events_Ch1_Global.po#162
+EN: "Ugh... it's dripping all over. This is so annoying."
+events_Ch1_Global.po#163
+EN: "Why is it bleeding? I thought we were clear on this."
+events_Ch1_Global.po#164
+EN: "I'm really sorry, it was awake. The driver must have messed up, and..."
+events_Ch1_Global.po#165
+EN: "The driver didn't make this hole."
+events_Ch1_Global.po#166
+EN: "Sorry, we didn't want it to run, so..."
+events_Ch1_Global.po#167
+EN: "Enough. With so few subjects as of late, you can't be snacking on them. I'll be reporting this to Glen."
+events_Ch1_Global.po#168
+EN: "Gaah... what luck..."
+events_Ch1_Global.po#169
+EN: "Really now? \"It's young so it's probably fine?\""
+events_Ch1_Global.po#170
+EN: "That's especially why you can't mess with it."
+events_Ch1_Global.po#171
+EN: "(Voices...)"
+events_Ch1_Global.po#172 [events.Global.ch1_ending_1_4.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#173
+EN: "Turn it over."
+events_Ch1_Global.po#174
+EN: "At least the hands are fine."
+events_Ch1_Global.po#175
+EN: "Hand me the tools."
+events_Ch1_Global.po#176
+EN: "Right away."
+events_Ch1_Global.po#177
+EN: "Good... It's still breathing."
+events_Ch1_Global.po#178
+EN: "(Is that... a doctor...?)"
+events_Ch1_Global.po#179
+EN: "(What's... going on...?)"
+events_Ch1_Global.po#180
+EN: "Let's get this over with."
+events_Ch1_Global.po#181
+EN: "Dead End 1-4 - Carried Away"
+events_Ch1_Global.po#182 [events.Global.ch1_ending_1_5.dlg.lacie]
+EN: "Hm..."
+events_Ch1_Global.po#183
+EN: "Should I really eat this?"
+events_Ch1_Global.po#184
+EN: "I didn't get to have my flan earlier today..."
+events_Ch1_Global.po#185
+EN: "I didn't get to have my macarons earlier today..."
+events_Ch1_Global.po#186
+EN: "I didn't get to have my eclair earlier today..."
+events_Ch1_Global.po#187
+EN: "And mom's leftovers were kind of stale..."
+events_Ch1_Global.po#188
+EN: "So I'm not that hungry, but... maybe I should make sure to keep my energy up."
+events_Ch1_Global.po#189 [events.Global.ch1_ending_1_5.dlg.lacie]
+EN: "Okay."
+events_Ch1_Global.po#190
+EN: "As I thought, these are just classic potato chips."
+events_Ch1_Global.po#191
+EN: "That's good, I guess."
+events_Ch1_Global.po#192 [events.Global.ch1_ending_1_5.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#193 [events.Global.ch1_ending_1_5.dlg.lacie]
+EN: "Hm?"
+events_Ch1_Global.po#194
+EN: "The list of ingredients is nonsense."
+events_Ch1_Global.po#195
+EN: "What did I just eat?"
+events_Ch1_Global.po#196
+EN: "\"Attention: Will promptly put you to sleep. May occasionally cause hallucinations and headache.\""
+events_Ch1_Global.po#197
+EN: "(...This is bad!)"
+events_Ch1_Global.po#198
+EN: "(If I'm going to fall asleep, I need to find somewhere safe!)"
+events_Ch1_Global.po#199
+EN: "(Uhm...)"
+events_Ch1_Global.po#200
+EN: "(Oh no...)"
+events_Ch1_Global.po#201
+EN: "(I feel really dizzy...)"
+events_Ch1_Global.po#202
+EN: "(This isn't good...)"
+events_Ch1_Global.po#203
+EN: "That was the most peaceful sleep I had ever had."
+events_Ch1_Global.po#204
+EN: "For the longest time, I've been having nightmares where I wake up in that dark place filled with bad memories."
+events_Ch1_Global.po#205
+EN: "Even though I'm used to it by now, it gets really tiring."
+events_Ch1_Global.po#206
+EN: "I often wake up feeling like I didn't get much sleep at all."
+events_Ch1_Global.po#207
+EN: "But this time, I didn't dream of anything."
+events_Ch1_Global.po#208
+EN: "What's that sound?"
+events_Ch1_Global.po#209
+EN: "!?"
+events_Ch1_Global.po#210
+EN: "It hurts..."
+events_Ch1_Global.po#211
+EN: "What's happening!?"
+events_Ch1_Global.po#212
+EN: "(N-no...)"
+events_Ch1_Global.po#213
+EN: "(Is this a hallucination?!)"
+events_Ch1_Global.po#214
+EN: "*Pant...pant*"
+events_Ch1_Global.po#215
+EN: "(No... the pain... is too much...)"
+events_Ch1_Global.po#216
+EN: "(This is... real...)"
+events_Ch1_Global.po#217
+EN: "(I....can't...move...)"
+events_Ch1_Global.po#218
+EN: "H-h...."
+events_Ch1_Global.po#219
+EN: "H-...H-hel..p...."
+events_Ch1_Global.po#220
+EN: "*Cough*"
+events_Ch1_Global.po#221
+EN: "(I can't... breathe...)"
+events_Ch1_Global.po#222
+EN: "(It hurts.....)"
+events_Ch1_Global.po#223
+EN: "(Please.....)"
+events_Ch1_Global.po#224
+EN: "(I don't..... want... to be awake...)"
+events_Ch1_Global.po#225
+EN: "(It..... hurts.....)"
+events_Ch1_Global.po#226
+EN: "Dead End 1-5 - Become Snack"
+events_Ch1_Global.po#227
+EN: "Dead End 1-6 - Ground Swallow Me Up"
+events_Ch1_Global.po#228
+EN: "It's..."
+events_Ch1_Global.po#229
+EN: "...perfection."
+events_Ch1_Global.po#230
+EN: "So avant-garde."
+events_Ch1_Global.po#231
+EN: "Truly timeless."
+events_Ch1_Global.po#232
+EN: "...Should I reopen the gallery after all?"
+events_Ch1_Global.po#233
+EN: "Dead End 1-7 - Mortal Immortalized"
+events_Ch1_Global.po#234
+EN: "Dead End 1-8 - Part of Your World"
+events_Ch1_Global.po#235
+EN: "W-what?"
+events_Ch1_Global.po#236
+EN: "...How could this happen? It wasn't that long..."
+events_Ch1_Global.po#237
+EN: "Is this... is this really him?"
+events_Ch1_Global.po#238
+EN: "Maybe I should get out of here, it's probably dangerous."
+events_Ch1_Global.po#239
+EN: "What's that?"
+events_Ch1_Global.po#240
+EN: "Th-this is...!"
+events_Ch1_Global.po#241
+EN: "Dead End 1-9 - Doubt"
+events_Ch1_Global.po#242
+EN: "I feel like I didn't accomplish anything..."
+events_Ch1_Global.po#243
+EN: "I hope that this door actually takes me home, at the very least."
+events_Ch1_Global.po#244
+EN: "As I was crossing the door, I couldn't help but feel like something was wrong."
+events_Ch1_Global.po#245
+EN: "Am I making the right choice?"
+events_Ch1_Global.po#246 [events.Global.ch1_ending_fake_exit.dlg.narrator]
+EN: "No..."
+events_Ch1_Global.po#247
+EN: "It's not time yet."
+events_Ch1_Global.po#248
+EN: "This place... again."
+events_Ch1_Global.po#249
+EN: "I guess I really did fall asleep...?"
+events_Ch1_Global.po#250
+EN: "(Sometimes I wake up here after falling asleep.)"
+events_Ch1_Global.po#251
+EN: "(I have this dream a lot...)"
+events_Ch1_Global.po#252
+EN: "(...But it seems I can't leave until I see it through to the end.)"
+events_Ch1_Global.po#253
+EN: "Wha- Again?"
+events_Ch1_Global.po#254
+EN: "This is ridiculous, I was just here a few minutes ago."
+events_Ch1_Global.po#255
+EN: "I need to get this over with quickly, so I can get off the bus."
+events_Ch1_Global.po#256
+EN: "...Huh? Did I pass out?"
+events_Ch1_Global.po#257
+EN: "That's not good..."
+events_Ch1_Global.po#258
+EN: "My head hurts..."
+events_Ch1_Global.po#259
+EN: "Wasn't I going down some stairs? I hope I didn't fall and break my neck."
+events_Ch1_Global.po#260
+EN: "That would be a terrible ending..."
+events_Ch1_Global.po#261
+EN: "Well... I'm really screwed now."
+events_Ch1_Global.po#262
+EN: "Even if I wake up from here... what can I even do?"
+events_Ch1_Global.po#263
+EN: "(Let's see...)"
+events_Ch1_Global.po#264
+EN: "(A monster just put me in a cage and will probably eat me... or something.)"
+events_Ch1_Global.po#265
+EN: "(Even so, it's not like I can stay here. This place is useless.)"
+events_Ch1_Global.po#266
+EN: "(Let's just find the exit and see what happens.)"
+events_Ch1_Global.po#267
+EN: "I- I don't feel so good..."
+events_Ch1_Global.po#268
+EN: "...What happened?"
+events_Ch1_Global.po#269
+EN: "Ah... looks like I got the knife somehow."
+events_Ch1_Global.po#270
+EN: "I finished setting up the ritual."
+events_Ch1_Global.po#271 [events.Global.ch1_event_brotherbeforesleep.dlg.hiro]
+EN: "I see."
+events_Ch1_Global.po#272 [events.Global.ch1_event_brotherbeforesleep.dlg.hiro]
+EN: "Um..."
+events_Ch1_Global.po#273 [events.Global.ch1_event_brotherbeforesleep.dlg.lacie]
+EN: "...?"
+events_Ch1_Global.po#274
+EN: "Is there really nothing I can do to make you change your mind about doing this ritual?"
+events_Ch1_Global.po#275
+EN: "Hiro..."
+events_Ch1_Global.po#276
+EN: "I know! I know. I know I said I'd stop but..."
+events_Ch1_Global.po#277 [events.Global.ch1_event_brotherbeforesleep.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#278
+EN: "I'm just worried."
+events_Ch1_Global.po#279
+EN: "I'll be fine, and..."
+events_Ch1_Global.po#280
+EN: "...I'll see you tomorrow."
+events_Ch1_Global.po#281 [events.Global.ch1_event_brotherbeforesleep.dlg.hiro]
+EN: "..."
+events_Ch1_Global.po#282
+EN: "...Alright."
+events_Ch1_Global.po#283
+EN: "So... I wanted to ask again."
+events_Ch1_Global.po#284
+EN: "Just in case, would you mind not being in the house tonight?"
+events_Ch1_Global.po#285
+EN: "Understood."
+events_Ch1_Global.po#286
+EN: "I don't think anything bad would happen, but just in case?"
+events_Ch1_Global.po#287
+EN: "Got it. Don't worry, I made some plans so I'll be out late tonight."
+events_Ch1_Global.po#288
+EN: "Okay. Just don't be here before 12:30."
+events_Ch1_Global.po#289
+EN: "Don't worry so much! 12:31, on the dot."
+events_Ch1_Global.po#290
+EN: "Really though. Take care of yourself, make sure you get back in one piece."
+events_Ch1_Global.po#291
+EN: "I mean it, be safe."
+events_Ch1_Global.po#292 [events.Global.ch1_event_brotherbeforesleep.dlg.lacie]
+EN: "Okay."
+events_Ch1_Global.po#293
+EN: "(Ah... it figures. I can't say goodbye to him properly after that. Oh well...)"
+events_Ch1_Global.po#294
+EN: "(Why did I have to say I'll see him tomorrow...)"
+events_Ch1_Global.po#295
+EN: "(It's Hiro.)"
+events_Ch1_Global.po#296
+EN: "(I wonder what he's reading.)"
+events_Ch1_Global.po#297
+EN: "(I probably shouldn't bother him...)"
+events_Ch1_Global.po#298
+EN: "(He's always so nice to me, but I'm sure he needs a break sometimes...)"
+events_Ch1_Global.po#299 [events.Global.ch1_event_brotherbench.dlg.hiro]
+EN: "..."
+events_Ch1_Global.po#300
+EN: "I have a stalker."
+events_Ch1_Global.po#301
+EN: "Ah, no, I was just passing through."
+events_Ch1_Global.po#302
+EN: "Sit, sit!"
+events_Ch1_Global.po#303
+EN: "Um... okay."
+events_Ch1_Global.po#304
+EN: "Listen to this:"
+events_Ch1_Global.po#305
+EN: "One for sorrow,\nTwo for mirth"
+events_Ch1_Global.po#306
+EN: "Three for a funeral,\nFour for birth"
+events_Ch1_Global.po#307
+EN: "Five for heaven,\nSix for hell"
+events_Ch1_Global.po#308
+EN: "Seven for the devil, his own self."
+events_Ch1_Global.po#309
+EN: "Spooky huh?"
+events_Ch1_Global.po#310
+EN: "Do you know what it is?"
+events_Ch1_Global.po#311
+EN: "A poem...?"
+events_Ch1_Global.po#312
+EN: "Yeah, about counting magpies."
+events_Ch1_Global.po#313
+EN: "They're kind of like crows, but cuter."
+events_Ch1_Global.po#314 [events.Global.ch1_event_brotherbench.dlg.lacie]
+EN: "Huh."
+events_Ch1_Global.po#315
+EN: "Supposedly the number of magpies that you see determines your fate."
+events_Ch1_Global.po#316
+EN: "But there's so many variations to the rhyme..."
+events_Ch1_Global.po#317
+EN: "How can you properly predict your fate?"
+events_Ch1_Global.po#318
+EN: "I'm not sure I believe in fate."
+events_Ch1_Global.po#319
+EN: "It can be nice to believe in something."
+events_Ch1_Global.po#320
+EN: "Hmm... I believe in..."
+events_Ch1_Global.po#321 [events.Global.ch1_event_brotherbench.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#322
+EN: "Flan."
+events_Ch1_Global.po#323
+EN: "Macarons."
+events_Ch1_Global.po#324
+EN: "Chocolate eclairs."
+events_Ch1_Global.po#325
+EN: "I thought you would say something like that."
+events_Ch1_Global.po#326
+EN: "I believe in..."
+events_Ch1_Global.po#327
+EN: "...Lacie!"
+events_Ch1_Global.po#328
+EN: "I believe you can achieve your dreams!"
+events_Ch1_Global.po#329
+EN: "Then I'll try to believe, too."
+events_Ch1_Global.po#330
+EN: "Don't hesitate to talk to me if you want."
+events_Ch1_Global.po#331
+EN: "You never bother me, okay?"
+events_Ch1_Global.po#332 [events.Global.ch1_event_brotherbench.dlg.lacie]
+EN: "Okay."
+events_Ch1_Global.po#333
+EN: "(Hiro... you're too cheesy.)"
+events_Ch1_Global.po#334
+EN: "(...but thanks.)"
+events_Ch1_Global.po#335
+EN: "What is that book anyway?"
+events_Ch1_Global.po#336
+EN: "Legends and nursery rhymes, that sort of thing."
+events_Ch1_Global.po#337
+EN: "I got it at the book store down the street."
+events_Ch1_Global.po#338
+EN: "Is it any good?"
+events_Ch1_Global.po#339
+EN: "Sure! You might enjoy them. They're not all creepy."
+events_Ch1_Global.po#340
+EN: "There's a legend that says the heart of a witch can grant any wish!"
+events_Ch1_Global.po#341
+EN: "Hmm... Sounds like there must be a catch."
+events_Ch1_Global.po#342
+EN: "Maybe. I haven't finished it yet."
+events_Ch1_Global.po#343
+EN: "You don't usually read fiction."
+events_Ch1_Global.po#344
+EN: "Ahh guilty!"
+events_Ch1_Global.po#345
+EN: "I'm too impatient with long stories. I like skipping to the end to see what happens."
+events_Ch1_Global.po#346
+EN: "Doesn't that spoil the fun?"
+events_Ch1_Global.po#347
+EN: "Well Lace, you might like solving puzzles and mysteries before they get revealed..."
+events_Ch1_Global.po#348
+EN: "But I like it when the answers are served neatly on a platter."
+events_Ch1_Global.po#349
+EN: "With extra cheese."
+events_Ch1_Global.po#350
+EN: "Yes, I'm aware of the cheese."
+events_Ch1_Global.po#351
+EN: "How's the ritual going?"
+events_Ch1_Global.po#352
+EN: "It's... going."
+events_Ch1_Global.po#353
+EN: "Are you nervous? Do you think it'll work?"
+events_Ch1_Global.po#354
+EN: "Kind of..."
+events_Ch1_Global.po#355
+EN: "If it worked... it wouldn't be the strangest thing that's happened to me."
+events_Ch1_Global.po#356
+EN: "You're right about that..."
+events_Ch1_Global.po#357
+EN: "Oh hey, remember mother left some food in the fridge."
+events_Ch1_Global.po#358
+EN: "Don't eat it cold though, you always eat things cold!"
+events_Ch1_Global.po#359
+EN: "See, that's why you're so small. You don't get proper nutrition!"
+events_Ch1_Global.po#360
+EN: "First, I already ate it."
+events_Ch1_Global.po#361
+EN: "Second, I am not small."
+events_Ch1_Global.po#362
+EN: "I am not small."
+events_Ch1_Global.po#363
+EN: "You're TINY!"
+events_Ch1_Global.po#364
+EN: "Be safe out there Lace."
+events_Ch1_Global.po#365
+EN: "Always put your safety first before anything else."
+events_Ch1_Global.po#366
+EN: "Mhmm, you've said this 30 times already."
+events_Ch1_Global.po#367
+EN: "Only 30?"
+events_Ch1_Global.po#368
+EN: "Hiro seems focused on his book."
+events_Ch1_Global.po#369
+EN: "(You can't seem to say goodbye to him...)"
+events_Ch1_Global.po#370
+EN: "By the way..."
+events_Ch1_Global.po#371
+EN: "I think I'll go straight to my room..."
+events_Ch1_Global.po#372
+EN: "Lacie!!!"
+events_Ch1_Global.po#373
+EN: "Hiro...!"
+events_Ch1_Global.po#374
+EN: "You scared me..."
+events_Ch1_Global.po#375 [events.Global.ch1_event_brothertalk.dlg.hiro]
+EN: "..."
+events_Ch1_Global.po#376 [events.Global.ch1_event_brothertalk.dlg.lacie]
+EN: "What?"
+events_Ch1_Global.po#377
+EN: "Did you go out?"
+events_Ch1_Global.po#378
+EN: "I did... Just for a little bit."
+events_Ch1_Global.po#379
+EN: "Seriously?"
+events_Ch1_Global.po#380
+EN: "Yeah, I grabbed-"
+events_Ch1_Global.po#381
+EN: "Woooaah you went OUTSIDE!?"
+events_Ch1_Global.po#382
+EN: "Into the world??"
+events_Ch1_Global.po#383
+EN: "That's incredible! I'm so proud!"
+events_Ch1_Global.po#384
+EN: "A week ago you weren't even opening the front door!"
+events_Ch1_Global.po#385
+EN: "She finally went outside! The tides are shifting! History is being made!"
+events_Ch1_Global.po#386
+EN: "Next you'll be going to the market, then back to school..."
+events_Ch1_Global.po#387
+EN: "You'll make so many friends, it's gonna be amazing!!"
+events_Ch1_Global.po#388
+EN: "I really... think you're exaggerating..."
+events_Ch1_Global.po#389
+EN: "No waaay! You've been cooped up for so long!"
+events_Ch1_Global.po#390
+EN: "It hasn't been that long..."
+events_Ch1_Global.po#391
+EN: "Now that you've mastered that, we can go for an ice cream."
+events_Ch1_Global.po#392
+EN: "Together!"
+events_Ch1_Global.po#393
+EN: "No way... It didn't actually go that well today..."
+events_Ch1_Global.po#394
+EN: "I messed up my order... and... I left really fast."
+events_Ch1_Global.po#395
+EN: "Then I'll order for you!"
+events_Ch1_Global.po#396
+EN: "I'll do it until you can order on your own. It will get better!"
+events_Ch1_Global.po#397
+EN: "It won't... unless I fix the root cause of the problem."
+events_Ch1_Global.po#398
+EN: "You mean... you're still doing the ritual?"
+events_Ch1_Global.po#399 [events.Global.ch1_event_brothertalk.dlg.lacie]
+EN: "Yes."
+events_Ch1_Global.po#400
+EN: "I see..."
+events_Ch1_Global.po#401
+EN: "Well, I won't object anymore, just be wise."
+events_Ch1_Global.po#402
+EN: "I'll be outside if you need me."
+events_Ch1_Global.po#403
+EN: "In any case... this ritual is a bust. I need to clean up now."
+events_Ch1_Global.po#404
+EN: "The consequences for leaving things mid-ritual can be pretty dire, or so I read."
+events_Ch1_Global.po#405
+EN: "I left the instructions to undo the ritual at the PC."
+events_Ch1_Global.po#406
+EN: "This should be far enough... It doesn't look like they will chase me."
+events_Ch1_Global.po#407
+EN: "This... isn't the kind of place I expected."
+events_Ch1_Global.po#408
+EN: "Another stop?"
+events_Ch1_Global.po#409 [events.Global.ch1_event_busgetoff.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#410
+EN: "I made it to a forest... now what...?"
+events_Ch1_Global.po#411
+EN: "I think... I messed up. The bus wasn't there..."
+events_Ch1_Global.po#412
+EN: "Did I take too long? Or was it the phone call?"
+events_Ch1_Global.po#413
+EN: "I guess I'll try again, some other day."
+events_Ch1_Global.po#414
+EN: "(You hear the bus take off.)"
+events_Ch1_Global.po#415
+EN: "I couldn't do it."
+events_Ch1_Global.po#416
+EN: "The bus was right there but..."
+events_Ch1_Global.po#417
+EN: "Getting on a strange bus that takes me to my death isn't as easy as it seems."
+events_Ch1_Global.po#418
+EN: "I'll... prepare myself mentally and try again, some other day."
+events_Ch1_Global.po#419
+EN: "I'll be back soon... maybe."
+events_Ch1_Global.po#420
+EN: "(Once I get in... there will be no turning back.)"
+events_Ch1_Global.po#421
+EN: "I'll just... drop the rune into this box?"
+events_Ch1_Global.po#422
+EN: "Looks like there's no one here..."
+events_Ch1_Global.po#423
+EN: "This spot is good."
+events_Ch1_Global.po#424
+EN: "And so, we're off... to who knows where."
+events_Ch1_Global.po#425
+EN: "What would my parents think right now?"
+events_Ch1_Global.po#426
+EN: "Their daughter is on a bus headed straight towards certain death."
+events_Ch1_Global.po#427 [events.Global.ch1_event_busride.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#428
+EN: "It's hard to say this but... they would be happier without me."
+events_Ch1_Global.po#429
+EN: "...Even if I die on this trip, life will be better for them... and Hiro."
+events_Ch1_Global.po#430
+EN: "Doing this ritual was the right choice."
+events_Ch1_Global.po#431
+EN: "Whether I make it or fail... whether the Lacie everyone knows disappears or a different Lacie makes it home..."
+events_Ch1_Global.po#432
+EN: "...everyone wins."
+events_Ch1_Global.po#433
+EN: "In my mind, I went through everything I knew about this ritual."
+events_Ch1_Global.po#434
+EN: "Then, I remembered the words from a forum post."
+events_Ch1_Global.po#435
+EN: "\"You must get off the bus before the end of the line.\""
+events_Ch1_Global.po#436
+EN: "The letter said that the bus would simply take me to my destination - but that person was very insistent on not letting that happen."
+events_Ch1_Global.po#437
+EN: "\"Seriously, you have to get off no matter what!\""
+events_Ch1_Global.po#438
+EN: "The user that posted it has a big reputation in that forum, so their words probably had some merit to them."
+events_Ch1_Global.po#439
+EN: "But... won't I be breaking the rules if I do that...?"
+events_Ch1_Global.po#440
+EN: "Also, what if the bus never stops? I can't just jump out the window, right?"
+events_Ch1_Global.po#441
+EN: "As I played with my thoughts, my consciousness started to fade away, and soon I was fully asleep."
+events_Ch1_Global.po#442
+EN: "How did it get here so fast?"
+events_Ch1_Global.po#443
+EN: "The bus is not there... Did it already leave?"
+events_Ch1_Global.po#444
+EN: "Or did it never come?"
+events_Ch1_Global.po#445
+EN: "Does this mean this ritual is no good either?"
+events_Ch1_Global.po#446
+EN: "...This is bad..."
+events_Ch1_Global.po#447
+EN: "E-eh...? The bus is starting to move...!"
+events_Ch1_Global.po#448
+EN: "I should have gotten off..."
+events_Ch1_Global.po#449
+EN: "With no way to stop the bus, I just sat back down in my spot."
+events_Ch1_Global.po#450
+EN: "After a while, I fell back asleep."
+events_Ch1_Global.po#451
+EN: "Was there something about this bus that made people sleepy?"
+events_Ch1_Global.po#452
+EN: "A few minutes later, I woke up at the black place again..."
+events_Ch1_Global.po#453
+EN: "So I went through the whole thing one more time..."
+events_Ch1_Global.po#454
+EN: "And through the closet at last."
+events_Ch1_Global.po#455
+EN: "Finally, I was ready to wake up again."
+events_Ch1_Global.po#456
+EN: "There's no one here anymore..."
+events_Ch1_Global.po#457 [events.Global.ch1_event_buswakeup.dlg.lacie]
+EN: "...!"
+events_Ch1_Global.po#458
+EN: "(What is this thing...?)"
+events_Ch1_Global.po#459
+EN: "(Wait... the bus stopped... I need to get off!)"
+events_Ch1_Global.po#460
+EN: "(There's no point in changing right now.)"
+events_Ch1_Global.po#461
+EN: "Ah... it feels good to change into lighter clothes."
+events_Ch1_Global.po#462
+EN: "Sadly, I can't stay like this. It makes me feel lazy and I have things to do."
+events_Ch1_Global.po#463
+EN: "A dead primal."
+events_Ch1_Global.po#464
+EN: "(It doesn't make sense to go back this way.)"
+events_Ch1_Global.po#465
+EN: "(Let's go find that door instead.)"
+events_Ch1_Global.po#466
+EN: "Not this way."
+events_Ch1_Global.po#467 [events.Global.ch1_event_facility_dungeon_sai.dlg.sai]
+EN: "Wait."
+events_Ch1_Global.po#468
+EN: "These two doors only open from the outside, so..."
+events_Ch1_Global.po#469
+EN: "I'll stay here and hold it open for you."
+events_Ch1_Global.po#470 [events.Global.ch1_event_facility_dungeon_sai.dlg.lacie]
+EN: "Alright."
+events_Ch1_Global.po#471
+EN: "You're not gonna try to leave me again, are you?"
+events_Ch1_Global.po#472
+EN: "No... I give up on that."
+events_Ch1_Global.po#473
+EN: "Great!"
+events_Ch1_Global.po#474
+EN: "(...Where am I?)"
+events_Ch1_Global.po#475
+EN: "(Is this a prison cell?)"
+events_Ch1_Global.po#476
+EN: "(I need to find a way out.)"
+events_Ch1_Global.po#477
+EN: "Uuu... I was really hoping this pipe would lead me outside..."
+events_Ch1_Global.po#478 [events.Global.ch1_event_fairyring_escape.dlg.aoi]
+EN: "...?"
+events_Ch1_Global.po#479
+EN: "What's with all these fish...?"
+events_Ch1_Global.po#480
+EN: "And... where is this?"
+events_Ch1_Global.po#481 [events.Global.ch1_event_fairyring_escape.dlg.aoi]
+EN: "..."
+events_Ch1_Global.po#482
+EN: "And also... what is this? It's not like the other holes we jumped into..."
+events_Ch1_Global.po#483
+EN: "Is this... another fairy ring? Inside the fairy ring?"
+events_Ch1_Global.po#484
+EN: "Something's not right... Why does it look like a mouth?"
+events_Ch1_Global.po#485
+EN: "A mouth...? Wait a second..."
+events_Ch1_Global.po#486
+EN: "Do I know something about this?"
+events_Ch1_Global.po#487
+EN: "Anyways, you know how fairy rings gradually expand and cover more area?"
+events_Ch1_Global.po#488
+EN: "I hear once they eat enough, they kinda open up and swallow the surface!"
+events_Ch1_Global.po#489
+EN: "Once they eat enough... they open up..."
+events_Ch1_Global.po#490
+EN: "I think I heard that if they eat too much, they kinda open up to swallow whatever's above..."
+events_Ch1_Global.po#491
+EN: "So what if I just... feed it more...?"
+events_Ch1_Global.po#492
+EN: "Okay, it's decided!"
+events_Ch1_Global.po#493
+EN: "Let's go Aoi, Lacie's counting on you!"
+events_Ch1_Global.po#494
+EN: "I should start with those, probably."
+events_Ch1_Global.po#495
+EN: "That's all the fish..."
+events_Ch1_Global.po#496
+EN: "What else... am I carrying anything that I can feed to it?"
+events_Ch1_Global.po#497
+EN: "My ${item:ch1.forest_harmless_snack_2}..."
+events_Ch1_Global.po#498
+EN: "It's okay, it was poisonous anyway."
+events_Ch1_Global.po#499
+EN: "The ${item:ch1.aoi_sewingkit}..."
+events_Ch1_Global.po#500
+EN: "I stole it from work..."
+events_Ch1_Global.po#501
+EN: "Wendy will kill me."
+events_Ch1_Global.po#502 [events.Global.ch1_event_fairyring_escape.dlg.aoi]
+EN: "...."
+events_Ch1_Global.po#503
+EN: "Wendy will kill me... or I'll die here... being digested."
+events_Ch1_Global.po#504 [events.Global.ch1_event_fairyring_escape.dlg.aoi]
+EN: "Okay."
+events_Ch1_Global.po#505
+EN: "A ${item:ch1.aoi_cabbage}."
+events_Ch1_Global.po#506
+EN: "I have no way of chopping it open anyway."
+events_Ch1_Global.po#507
+EN: "A ${item:ch1.forest_fish}."
+events_Ch1_Global.po#508
+EN: "It cost me my whole allowance..."
+events_Ch1_Global.po#509
+EN: "Goodbye, stinky fish."
+events_Ch1_Global.po#510
+EN: "I bet you tasted nice."
+events_Ch1_Global.po#511
+EN: "...That's all I have..."
+events_Ch1_Global.po#512
+EN: "...!!"
+events_Ch1_Global.po#513
+EN: "Did... did I do it!?"
+events_Ch1_Global.po#514
+EN: "Wait, this is really dangerous!!"
+events_Ch1_Global.po#515 [events.Global.ch1_event_fairyring_escape.dlg.lacie]
+EN: "...?"
+events_Ch1_Global.po#516
+EN: "What's happening..?"
+events_Ch1_Global.po#517
+EN: "Everything started falling apart."
+events_Ch1_Global.po#518
+EN: "I managed to take cover in the bathtub for a while until the earthquake stopped."
+events_Ch1_Global.po#519
+EN: "When I opened my eyes, the walls and ceiling had all fallen apart."
+events_Ch1_Global.po#520
+EN: "I could only see rubble and tree roots above me, and... a light."
+events_Ch1_Global.po#521
+EN: "What in god's name..."
+events_Ch1_Global.po#522
+EN: "WHAT THE HELL!?"
+events_Ch1_Global.po#523
+EN: "GAH!"
+events_Ch1_Global.po#524
+EN: "Aoi!"
+events_Ch1_Global.po#525
+EN: "LACIE!"
+events_Ch1_Global.po#526
+EN: "THE TREE..!!"
+events_Ch1_Global.po#527 [events.Global.ch1_event_fairyring_escape.dlg.aoi]
+EN: "...!"
+events_Ch1_Global.po#528
+EN: "What the hell did you do?!"
+events_Ch1_Global.po#529
+EN: "...Uhh..!"
+events_Ch1_Global.po#530
+EN: "...Um...!"
+events_Ch1_Global.po#531
+EN: "We were trapped..."
+events_Ch1_Global.po#532
+EN: "We were trapped inside the fairy ring!"
+events_Ch1_Global.po#533
+EN: "It was the only way to get out!"
+events_Ch1_Global.po#534
+EN: "THE FAIRY RING HAS A SIGNPOST."
+events_Ch1_Global.po#535
+EN: "IT LITERALLY SAYS \"DO NOT STEP INSIDE\" or something."
+events_Ch1_Global.po#536 [events.Global.ch1_event_fairyring_escape.dlg.milion]
+EN: "Alba."
+events_Ch1_Global.po#537
+EN: "I know.. I..."
+events_Ch1_Global.po#538
+EN: "But..!"
+events_Ch1_Global.po#539
+EN: "Your fish is what saved us!!"
+events_Ch1_Global.po#540
+EN: "My... fish?"
+events_Ch1_Global.po#541
+EN: "Yeah! There was another ring..."
+events_Ch1_Global.po#542
+EN: "So I threw the fish inside, and...!"
+events_Ch1_Global.po#543
+EN: "You trashed... my fish?"
+events_Ch1_Global.po#544
+EN: "...I'm sorry! It was only one!"
+events_Ch1_Global.po#545
+EN: "And like... a bunch more... that I found on the floor down there."
+events_Ch1_Global.po#546
+EN: "...But those were probably someone else's fish..."
+events_Ch1_Global.po#547
+EN: "...Actually..."
+events_Ch1_Global.po#548
+EN: "Nothing, never mind."
+events_Ch1_Global.po#549 [events.Global.ch1_event_fairyring_escape.dlg.alba]
+EN: "..."
+events_Ch1_Global.po#550
+EN: "Milion, I know."
+events_Ch1_Global.po#551
+EN: "I'm fine."
+events_Ch1_Global.po#552
+EN: "And who the hell are you anyway?"
+events_Ch1_Global.po#553
+EN: "You smell like a human."
+events_Ch1_Global.po#554
+EN: "I'm surprised I didn't notice it before."
+events_Ch1_Global.po#555
+EN: "Hmm... it's faint... but it's there."
+events_Ch1_Global.po#556 [events.Global.ch1_event_fairyring_escape.dlg.lacie]
+EN: "....."
+events_Ch1_Global.po#557
+EN: "No, she's my coworker!"
+events_Ch1_Global.po#558 [events.Global.ch1_event_fairyring_escape.dlg.lacie]
+EN: "...!?"
+events_Ch1_Global.po#559
+EN: "Coworker?"
+events_Ch1_Global.po#560
+EN: "Yeah yeah."
+events_Ch1_Global.po#561
+EN: "With... um..."
+events_Ch1_Global.po#562
+EN: "Wendy."
+events_Ch1_Global.po#563
+EN: "If you're hiding a human, I'll kill the both of you."
+events_Ch1_Global.po#564
+EN: "W-we deal with humans sometimes... that's probably the smell you feel."
+events_Ch1_Global.po#565 [events.Global.ch1_event_fairyring_escape.dlg.milion]
+EN: "Hm..."
+events_Ch1_Global.po#566
+EN: "You're lying. You think I'm stupid?"
+events_Ch1_Global.po#567
+EN: "(But... if they're telling the truth and I kill them...)"
+events_Ch1_Global.po#568
+EN: "(Wendy will literally cook me alive.)"
+events_Ch1_Global.po#569
+EN: "Look, I'll close my eyes to this."
+events_Ch1_Global.po#570
+EN: "But get out of the forest. Both of you!"
+events_Ch1_Global.po#571
+EN: "Seriously."
+events_Ch1_Global.po#572
+EN: "Look at this shit."
+events_Ch1_Global.po#573
+EN: "What...?"
+events_Ch1_Global.po#574
+EN: "I really shouldn't look into the mirror at night, should I..."
+events_Ch1_Global.po#575
+EN: "I'm carrying too many things around..."
+events_Ch1_Global.po#576
+EN: "(You got rid of some items.)"
+events_Ch1_Global.po#577
+EN: "Sorry, give me a second..."
+events_Ch1_Global.po#578
+EN: "Do you think you can handle this?"
+events_Ch1_Global.po#579
+EN: "Easy peasy."
+events_Ch1_Global.po#580 [events.Global.ch1_event_mk_after_fight.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#581
+EN: "Where am I...?"
+events_Ch1_Global.po#582
+EN: "There's a piece of paper on the floor."
+events_Ch1_Global.po#583
+EN: "It's titled [color=#CD5C5C]SIXTH BLESSING[/color]."
+events_Ch1_Global.po#584
+EN: "Do you want to read it?"
+events_Ch1_Global.po#585 [events.Global.ch1_event_mk_after_fight.choice.Do you want to read it?]
+EN: "Yes"
+events_Ch1_Global.po#586 [events.Global.ch1_event_mk_after_fight.choice.Do you want to read it?]
+EN: "No"
+events_Ch1_Global.po#587
+EN: "You took everything from me..."
+events_Ch1_Global.po#588
+EN: "...I never wanted your blessings...."
+events_Ch1_Global.po#589
+EN: "For all the horrors you caused me, and for daring to set foot into MY WORLD-"
+events_Ch1_Global.po#590
+EN: "I WILL END YOU!"
+events_Ch1_Global.po#591
+EN: "AAAAHH GET OUT"
+events_Ch1_Global.po#592
+EN: "GETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUTGETOUT"
+events_Ch1_Global.po#593
+EN: "The [color=#90EE90]first[/color] blessing..."
+events_Ch1_Global.po#594
+EN: "\"What I [color=#CD5C5C]saw[/color] in the [color=#CD5C5C]mirror[/color] was uglier than I had hoped.\""
+events_Ch1_Global.po#595
+EN: "The [color=#90EE90]second[/color] blessing..."
+events_Ch1_Global.po#596
+EN: "\"You always said you wanted to try [color=#CD5C5C]watercolor![/color] I believe in you!\""
+events_Ch1_Global.po#597
+EN: "The [color=#90EE90]third[/color] blessing..."
+events_Ch1_Global.po#598
+EN: "\"[color=#CD5C5C]Water[/color] provides the best healing.\""
+events_Ch1_Global.po#599
+EN: "The [color=#90EE90]fourth[/color] blessing..."
+events_Ch1_Global.po#600
+EN: "\"Y-you... what did you do to his [color=#CD5C5C]leg[/color]?!?\""
+events_Ch1_Global.po#601
+EN: "The [color=#90EE90]fifth[/color] blessing..."
+events_Ch1_Global.po#602
+EN: "\"There are so many things a knife can [color=#CD5C5C]cut[/color] through.\""
+events_Ch1_Global.po#603
+EN: "I was tied up in front of the whole village, where Iris' father gave a speech."
+events_Ch1_Global.po#604
+EN: "It was about bringing forth a new era, about cleansing impurities."
+events_Ch1_Global.po#605
+EN: "About living in peace."
+events_Ch1_Global.po#606
+EN: "Peace..."
+events_Ch1_Global.po#607
+EN: "I thought I already lived in peace."
+events_Ch1_Global.po#608
+EN: "I thought I could keep living in peace next to..."
+events_Ch1_Global.po#609
+EN: "...Iris."
+events_Ch1_Global.po#610
+EN: "Was she in that crowd too?"
+events_Ch1_Global.po#611
+EN: "Was she watching?"
+events_Ch1_Global.po#612
+EN: "Would she cry for me?"
+events_Ch1_Global.po#613
+EN: "It didn't matter anymore."
+events_Ch1_Global.po#614
+EN: "I was only a sacrificial pawn in this bigger story."
+events_Ch1_Global.po#615
+EN: "How did mother feel, standing here?"
+events_Ch1_Global.po#616
+EN: "Was she relieved to finally be rid of all of this injustice?"
+events_Ch1_Global.po#617
+EN: "To finally start being at peace?"
+events_Ch1_Global.po#618
+EN: "It didn't matter."
+events_Ch1_Global.po#619
+EN: "Mother and father were dead."
+events_Ch1_Global.po#620
+EN: "And now, this will be over for me too."
+events_Ch1_Global.po#621
+EN: "The monster standing before me finished his speech."
+events_Ch1_Global.po#622
+EN: "The crowd was cheering. They seemed to agree with his preach."
+events_Ch1_Global.po#623
+EN: "He lit the firewood, and the heat was slowly embracing me."
+events_Ch1_Global.po#624
+EN: "For a moment, it almost felt comforting."
+events_Ch1_Global.po#625
+EN: "But that moment was brief."
+events_Ch1_Global.po#626
+EN: "When the fire reached my legs, the pain became unbearable."
+events_Ch1_Global.po#627
+EN: "The crowd's cheers were slowly drowned out by my own screams."
+events_Ch1_Global.po#628
+EN: "Curse this."
+events_Ch1_Global.po#629
+EN: "Curse this!"
+events_Ch1_Global.po#630
+EN: "It hurts!"
+events_Ch1_Global.po#631
+EN: "Why must I suffer?!"
+events_Ch1_Global.po#632
+EN: "This isn't fair!"
+events_Ch1_Global.po#633
+EN: "Why won't anyone help me?!"
+events_Ch1_Global.po#634
+EN: "It hurts so much..."
+events_Ch1_Global.po#635
+EN: "I hate them..."
+events_Ch1_Global.po#636
+EN: "I hate them."
+events_Ch1_Global.po#637
+EN: "How could they cheer for this?!"
+events_Ch1_Global.po#638
+EN: "How could they be so cruel?!"
+events_Ch1_Global.po#639
+EN: "I wish they were all dead."
+events_Ch1_Global.po#640
+EN: "I wish they would all suffer."
+events_Ch1_Global.po#641
+EN: "I heard it once in a dream before."
+events_Ch1_Global.po#642
+EN: "[color=#90EE90]\"Six blessings form a curse.\"[/color]"
+events_Ch1_Global.po#643
+EN: "Was I cursed?"
+events_Ch1_Global.po#644
+EN: "Because... at that moment..."
+events_Ch1_Global.po#645
+EN: "I received my [color=#CD5C5C]sixth blessing[/color]."
+events_Ch1_Global.po#646
+EN: "The fire spread incredibly fast, in all directions."
+events_Ch1_Global.po#647
+EN: "And the flames that had reached my thighs died out."
+events_Ch1_Global.po#648
+EN: "Instead, the fire spread all around me."
+events_Ch1_Global.po#649
+EN: "Everyone was screaming, terrified."
+events_Ch1_Global.po#650
+EN: "Everyone was burning."
+events_Ch1_Global.po#651
+EN: "What happened? Where's Iris!?"
+events_Ch1_Global.po#652
+EN: "I used the knife she gave me to untie myself. It cut easily."
+events_Ch1_Global.po#653
+EN: "I tried walking but I couldn't even stand."
+events_Ch1_Global.po#654
+EN: "My legs hurt... They hurt so bad..."
+events_Ch1_Global.po#655
+EN: "I looked around but only saw fire."
+events_Ch1_Global.po#656
+EN: "People were trying to run but there was no escape."
+events_Ch1_Global.po#657
+EN: "The floor, the houses... Everything was on fire."
+events_Ch1_Global.po#658
+EN: "The whole village was covered in a thick smoke."
+events_Ch1_Global.po#659
+EN: "The only place the fire didn't reach was the ground I stood on."
+events_Ch1_Global.po#660
+EN: "I can't move... But I need to make sure Iris is okay."
+events_Ch1_Global.po#661 [events.Global.ch1_event_mk_blessing_6.dlg.mk]
+EN: "Huh?"
+events_Ch1_Global.po#662
+EN: "Make sure Iris is okay..?"
+events_Ch1_Global.po#663
+EN: "Why should I..."
+events_Ch1_Global.po#664
+EN: "It's all going to hell anyway."
+events_Ch1_Global.po#665
+EN: "I sat on the floor holding the knife."
+events_Ch1_Global.po#666
+EN: "My miracle..."
+events_Ch1_Global.po#667
+EN: "Is this what came of my miracle?"
+events_Ch1_Global.po#668
+EN: "I never asked for this."
+events_Ch1_Global.po#669
+EN: "All of this misfortune... It all started after I got my eyesight back."
+events_Ch1_Global.po#670
+EN: "What are these eyes?"
+events_Ch1_Global.po#671
+EN: "I don't recognize them."
+events_Ch1_Global.po#672
+EN: "I don't want them."
+events_Ch1_Global.po#673
+EN: "I never wanted them. Not like this."
+events_Ch1_Global.po#674
+EN: "YOU CAN HAVE THEM BACK!!"

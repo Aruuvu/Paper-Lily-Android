@@ -1,0 +1,443 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "OH."
+msgstr "OH."
+
+msgid "A child."
+msgstr "Seorang anak."
+
+msgid "A child is in my gallery. But my gallery is closed. So how can a child be in my gallery?"
+msgstr "Seorang anak ada di galeriku. Tapi galeriku tutup. Jadi bagaimana bisa ada anak di galeriku?"
+
+msgid "Atrocious."
+msgstr "Mengerikan."
+
+msgid "Smells like..."
+msgstr "Bau seperti..."
+
+msgctxt "events.Ch1_Artist_1F.chr_kett_awake.dlg.kett"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Ch1_Artist_1F.chr_kett_awake.dlg.kett"
+msgid "GARBAGE."
+msgstr "SAMPAH."
+
+msgid "What? That's not true..."
+msgstr "Apa? Itu nggak benar..."
+
+msgid "Who is this child?"
+msgstr "Siapa anak ini?"
+
+msgid "My name is Lacie."
+msgstr "Namaku Lacie."
+
+msgid "(Wait... I shouldn't give out my name like that to demons!)"
+msgstr "(Tunggu... Aku nggak seharusnya menyebutkan namaku begitu saja ke iblis!)"
+
+msgid "Lacie..."
+msgstr "Lacie..."
+
+msgid "(Did he figure out I'm human...?)"
+msgstr "(Apa dia tahu aku manusia...?)"
+
+msgid "So..."
+msgstr "Jadi..."
+
+msgid "What is your name?"
+msgstr "Siapa nama Anda?"
+
+msgid "What's under that drape?"
+msgstr "Apa yang ada di balik kain itu?"
+
+msgid "You seem better now."
+msgstr "Anda kelihatan lebih baik sekarang."
+
+msgid "You're dropping a lot of flowers."
+msgstr "Bunga Anda banyak yang jatuh."
+
+msgctxt "events.Ch1_Artist_1F.chr_kett_awake.choice.So..."
+msgid "Never mind"
+msgstr "Nggak usah"
+
+msgid "Kett is what I am called."
+msgstr "Saya dipanggil Kett."
+
+msgctxt "events.Ch1_Artist_1F.chr_kett_awake.dlg.lacie"
+msgid "Oh."
+msgstr "Oh."
+
+msgid "And who are you?"
+msgstr "Dan kamu siapa?"
+
+msgid "I... already told you my name."
+msgstr "Aku... sudah menyebutkan namaku tadi."
+
+msgid "(He forgot it...? Maybe that's a good thing.)"
+msgstr "(Dia lupa...? Mungkin itu bagus.)"
+
+msgid "Please excuse me. I have no use for meaningless information in my mind."
+msgstr "Maafkan saya. Saya tidak butuh informasi tak berguna di kepala saya."
+
+msgid "No... that's okay."
+msgstr "Nggak... nggak apa-apa."
+
+msgid "A commission."
+msgstr "Sebuah pesanan."
+
+msgid "I have been stuck, blocked, uninspired, you could say."
+msgstr "Saya sudah lama buntu, terhalang, tidak terinspirasi, bisa dibilang begitu."
+
+msgid "FOR AGES."
+msgstr "SUDAH LAMA SEKALI."
+
+msgid "Everything I made..."
+msgstr "Semua yang saya buat..."
+
+msgid "But now suddenly I feel..."
+msgstr "Tapi sekarang tiba-tiba saya merasa..."
+
+msgid "Awaken."
+msgstr "Terbangun."
+
+msgid "You seemed very um...crazy...a while ago."
+msgstr "Anda tadi kelihatan sangat, um... gila..."
+
+msgid "Ah, sleep deprivation."
+msgstr "Ah, kurang tidur."
+
+msgid "I feel that."
+msgstr "Aku paham rasanya."
+
+msgid "HOWEVER, AN ANGEL delivered salvation to me."
+msgstr "NAMUN, SEORANG MALAIKAT membawakan keselamatan untuk saya."
+
+msgid "I brought you that."
+msgstr "Saya yang membawakan itu untuk Anda."
+
+msgid "IF I COULD FIND THIS ANGEL, well, they would be humbly welcomed into my gallery, for no fee."
+msgstr "KALAU SAYA BISA MENEMUKAN MALAIKAT INI, dia akan saya sambut dengan rendah hati di galeri saya, tanpa biaya."
+
+msgid "It was me."
+msgstr "Itu aku."
+
+msgid "BUT ALAS."
+msgstr "TAPI SAYANGNYA."
+
+msgctxt "events.Ch1_Artist_1F.chr_kett_awake.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "They are the fruit of my inspiration."
+msgstr "Itu buah dari inspirasi saya."
+
+msgid "I picked up some of your inspiration, I hope you don't mind."
+msgstr "Saya mengambil sedikit inspirasi Anda, semoga Anda tidak keberatan."
+
+msgid "Your inspiration is all over the floor."
+msgstr "Inspirasi Anda berserakan di lantai."
+
+msgid "What is that commission about?"
+msgstr "Pesanan itu tentang apa?"
+
+msgid "I keep my business matters private."
+msgstr "Saya merahasiakan urusan bisnis saya."
+
+msgid "Can I commission you for a piece?"
+msgstr "Bisa saya memesan karya dari Anda?"
+
+msgid "Of course. You may add your name to my waiting list."
+msgstr "Tentu. Kamu boleh menambahkan namamu ke daftar tunggu saya."
+
+msgid "...Never mind then."
+msgstr "...Ya sudah, nggak usah."
+
+msgid "Where is it?"
+msgstr "Di mana?"
+
+msgid "On the wall."
+msgstr "Di dinding."
+
+msgid "Why don't you make anything colorful?"
+msgstr "Kenapa Anda tidak membuat sesuatu yang warna-warni?"
+
+msgid "Color....ful..?"
+msgstr "Warna... warni..?"
+
+msgctxt "events.Ch1_Artist_1F.chr_kett_extra.dlg.kett"
+msgid "..."
+msgstr "..."
+
+msgid "What ever do you mean?"
+msgstr "Apa maksudmu?"
+
+msgid "Well...all of your...art...is blue or grey."
+msgstr "Yah... semua... karya seni Anda... berwarna biru atau abu-abu."
+
+msgid "Blue...? Grey...?"
+msgstr "Biru...? Abu-abu...?"
+
+msgid "(He seems really perplexed.)"
+msgstr "(Dia kelihatan benar-benar bingung.)"
+
+msgid "What did you smell on me earlier?"
+msgstr "Tadi Anda mencium bau apa dari saya?"
+
+msgid "I don't recall the event you're referring to."
+msgstr "Saya tidak ingat kejadian yang kamu maksud."
+
+msgid "Because you don't keep meaningless information in your mind?"
+msgstr "Karena Anda tidak menyimpan informasi tak berguna di kepala Anda?"
+
+msgid "Yes, how did you know?"
+msgstr "Ya, bagaimana kamu tahu?"
+
+msgid "Just a feeling."
+msgstr "Firasat saja."
+
+msgid "Of course.. the patterns must match on each limb."
+msgstr "Tentu saja.. polanya harus sama di setiap anggota tubuh."
+
+msgid "But how shall I go about it...?"
+msgstr "Tapi bagaimana saya harus melakukannya...?"
+
+msgid "Kett seems to be concentrated."
+msgstr "Kett kelihatan sedang berkonsentrasi."
+
+msgid "There's someone there. Grab their attention?"
+msgstr "Ada seseorang di sana. Tarik perhatiannya?"
+
+msgctxt "events.Ch1_Artist_1F.chr_kett_sleep.choice.There's someone there. Grab their attention?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Artist_1F.chr_kett_sleep.choice.There's someone there. Grab their attention?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Artist_1F.chr_kett_sleep.dlg.kett"
+msgid "!!!"
+msgstr "!!!"
+
+msgid "He seems to be asleep."
+msgstr "Dia kelihatan sedang tidur."
+
+msgid "I'd really rather not bother him..."
+msgstr "Aku benar-benar nggak mau mengganggunya..."
+
+msgid "This isn't the time for that."
+msgstr "Sekarang bukan waktunya untuk itu."
+
+msgid "This is from the lighthouse."
+msgstr "Ini dari mercusuar."
+
+msgid "Garbage."
+msgstr "Sampah."
+
+msgid "Huh? Really?"
+msgstr "Hah? Sungguh?"
+
+msgid "It sickens me."
+msgstr "Itu membuat saya mual."
+
+msgid "Do you know where the lighthouse is?"
+msgstr "Anda tahu di mana mercusuarnya?"
+
+msgid "Begone, child."
+msgstr "Pergilah, Nak."
+
+msgid "...Guess not."
+msgstr "...Kayaknya nggak tahu."
+
+msgid "This candle looks familiar to me. How curious."
+msgstr "Lilin ini terasa familiar bagi saya. Menarik sekali."
+
+msgid "What is that garbage smell?"
+msgstr "Bau sampah apa itu?"
+
+msgid "You may keep that. It is little more than garbage to me."
+msgstr "Kamu boleh menyimpannya. Bagi saya itu tidak lebih dari sampah."
+
+msgid "A rock. It's carving is skillful."
+msgstr "Sebuah batu. Ukirannya terampil."
+
+msgid "Could there be another artist out there...?"
+msgstr "Mungkinkah ada seniman lain di luar sana...?"
+
+msgctxt "events.Ch1_Artist_1F.item_runes_on_kett.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "No. Impossible."
+msgstr "Tidak. Mustahil."
+
+msgctxt "events.Ch1_Artist_1F.item_snack_on_kett.dlg.kett"
+msgid "!!!"
+msgstr "!!!"
+
+msgid "(He ate it!?)"
+msgstr "(Dia memakannya!?)"
+
+msgid "This tool is not well suited for carving."
+msgstr "Alat ini tidak cocok untuk mengukir."
+
+msgid "This is one of those things that isn't very interesting when seen from behind."
+msgstr "Ini salah satu benda yang tidak terlalu menarik kalau dilihat dari belakang."
+
+msgid "Blue paint."
+msgstr "Cat biru."
+
+msgid "A blank canvas. Paint something?"
+msgstr "Kanvas kosong. Lukis sesuatu?"
+
+msgctxt "events.Ch1_Artist_1F.misc_canvas_front.choice.A blank canvas. Paint something?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Artist_1F.misc_canvas_front.choice.A blank canvas. Paint something?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "What should I paint?"
+msgstr "Aku harus melukis apa?"
+
+msgid "A blue butterfly"
+msgstr "Kupu-kupu biru"
+
+msgid "A self-portrait"
+msgstr "Potret diri"
+
+msgid "Hiro"
+msgstr "Hiro"
+
+msgid "A portrait of Kett"
+msgstr "Potret Kett"
+
+msgid "A ghost"
+msgstr "Hantu"
+
+msgid "A dinosaur"
+msgstr "Dinosaurus"
+
+msgctxt "events.Ch1_Artist_1F.misc_canvas_front.choice.What should I paint?"
+msgid "Never mind"
+msgstr "Nggak usah"
+
+msgid "Show drawing here"
+msgstr "Tampilkan gambar di sini"
+
+msgid "It's the painting I made. Kett will probably trash it soon enough."
+msgstr "Ini lukisan buatanku. Kett mungkin akan segera membuangnya."
+
+msgctxt "events.Ch1_Artist_1F.misc_flower_green.choice"
+msgid "Pick up ${item:ch1.kett_flower}?"
+msgstr "Ambil ${item:ch1.kett_flower}?"
+
+msgctxt "events.Ch1_Artist_1F.misc_flower_green.choice.Pick up ${item:ch1.kett_flower}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Artist_1F.misc_flower_green.choice.Pick up ${item:ch1.kett_flower}?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Artist_1F.misc_flower_red.choice"
+msgid "Pick up ${item:ch1.kett_flower}?"
+msgstr "Ambil ${item:ch1.kett_flower}?"
+
+msgctxt "events.Ch1_Artist_1F.misc_flower_red.choice.Pick up ${item:ch1.kett_flower}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Artist_1F.misc_flower_red.choice.Pick up ${item:ch1.kett_flower}?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Artist_1F.misc_flower_yellow.choice"
+msgid "Pick up ${item:ch1.kett_flower}?"
+msgstr "Ambil ${item:ch1.kett_flower}?"
+
+msgctxt "events.Ch1_Artist_1F.misc_flower_yellow.choice.Pick up ${item:ch1.kett_flower}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Artist_1F.misc_flower_yellow.choice.Pick up ${item:ch1.kett_flower}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A waiting list. It has over a hundred names on it."
+msgstr "Daftar tunggu. Ada lebih dari seratus nama di sana."
+
+msgid "...Never mind."
+msgstr "...Nggak usah."
+
+msgid "A painting of some landscape."
+msgstr "Lukisan pemandangan alam."
+
+msgid "There must be a huge sculpture hidden under this drape."
+msgstr "Pasti ada patung besar yang tersembunyi di balik kain ini."
+
+msgid "Check under the drape?"
+msgstr "Periksa di balik kainnya?"
+
+msgctxt "events.Ch1_Artist_1F.misc_sculpture.choice.Check under the drape?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Artist_1F.misc_sculpture.choice.Check under the drape?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "It looks like an unfinished sculpture of a lady. She looks like she's made of porcelain."
+msgstr "Kelihatannya seperti patung wanita yang belum selesai. Dia seperti terbuat dari porselen."
+
+msgid "There's a sculpture of a lady under this drape."
+msgstr "Ada patung wanita di balik kain ini."
+
+msgid "A tall vase."
+msgstr "Vas tinggi."
+
+msgid "Reach inside?"
+msgstr "Raih ke dalam?"
+
+msgctxt "events.Ch1_Artist_1F.misc_vase_1.choice.Reach inside?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Artist_1F.misc_vase_1.choice.Reach inside?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's nothing inside."
+msgstr "Tidak ada apa-apa di dalamnya."
+
+msgctxt "events.Ch1_Artist_1F.misc_vase_2.dlg.narrator"
+msgid "A small art piece."
+msgstr "Karya seni kecil."
+
+msgid "A weird thing."
+msgstr "Benda aneh."
+
+msgctxt "events.Ch1_Artist_1F.misc_vase_2.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "What... is this?"
+msgstr "Apa... ini?"
+
+msgid "A twisty pot."
+msgstr "Pot berpilin."
+
+msgid "A broken pot."
+msgstr "Pot rusak."
+
+msgctxt "events.Ch1_Artist_1F.misc_vase_5.dlg.narrator"
+msgid "A small art piece."
+msgstr "Karya seni kecil."
+
+msgid "It looks like a dinosaur."
+msgstr "Kelihatannya seperti dinosaurus."
+
+msgid "A small dinosaur."
+msgstr "Dinosaurus kecil."

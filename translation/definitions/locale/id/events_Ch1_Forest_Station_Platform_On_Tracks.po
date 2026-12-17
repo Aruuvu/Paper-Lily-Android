@@ -1,0 +1,64 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend.choice"
+msgid "Climb back up?"
+msgstr "Naik kembali?"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend.choice.Climb back up?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend.choice.Climb back up?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend_2.choice"
+msgid "Climb back up?"
+msgstr "Naik kembali?"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend_2.choice.Climb back up?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_ascend_2.choice.Climb back up?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_left.dlg.narrator"
+msgid "There's no need to go this way."
+msgstr "Tidak perlu pergi ke arah ini."
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_left.choice"
+msgid "Walk down the train tracks in this direction?"
+msgstr "Berjalan menyusuri rel kereta ke arah ini?"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_left.choice.Walk down the train tracks in this direction?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_left.choice.Walk down the train tracks in this direction?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Is it just me or the path is getting narrower...?"
+msgstr "Perasaanku saja atau jalannya semakin sempit...?"
+
+msgid "Wait... no!!!"
+msgstr "Tunggu... tidak!!!"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_right.dlg.narrator"
+msgid "There's no need to go this way."
+msgstr "Tidak perlu pergi ke arah ini."
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_right.choice"
+msgid "Walk down the train tracks in this direction?"
+msgstr "Berjalan menyusuri rel kereta ke arah ini?"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_right.choice.Walk down the train tracks in this direction?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Platform_On_Tracks.move_tracks_right.choice.Walk down the train tracks in this direction?"
+msgid "No"
+msgstr "Tidak"

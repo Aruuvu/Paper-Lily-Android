@@ -1,0 +1,244 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "It could be dangerous to topple these boxes over."
+msgstr "Bisa berbahaya kalau kotak-kotak ini dirobohkan."
+
+msgid "A large pile of boxes that goes all the way to the ceiling."
+msgstr "Tumpukan besar kotak yang menjulang sampai ke langit-langit."
+
+msgid "This room feels different..."
+msgstr "Ruangan ini terasa berbeda..."
+
+msgid "Is it safe...?"
+msgstr "Apa aman...?"
+
+msgid "Ah, there you are."
+msgstr "Ah, di situ rupanya kamu."
+
+msgid "Who are you...? What is this place?"
+msgstr "Kamu siapa...? Tempat apa ini?"
+
+msgid "Straight to the point I see."
+msgstr "Langsung ke intinya, ya."
+
+msgid "Well, this isn't quite your world."
+msgstr "Yah, ini bukan duniamu, tepatnya."
+
+msgid "...What?"
+msgstr "...Apa?"
+
+msgid "Let's not get into it. You're doing a ritual, correct?"
+msgstr "Nggak usah dibahas. Kamu sedang melakukan ritual, benar?"
+
+msgctxt "events.Prologue_Ending_K7_3.misc_ending.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "Stop, and go home."
+msgstr "Berhenti, dan pulanglah."
+
+msgid "All of you. I mean it."
+msgstr "Kalian semua. Aku serius."
+
+msgid "Excuse me...?"
+msgstr "Permisi...?"
+
+msgid "Kat, if you keep doing what you're doing, things won't end well."
+msgstr "Kat, kalau kamu terus melakukan apa yang kamu lakukan, hasilnya tidak akan baik."
+
+msgid "Do you know this person, Kat?"
+msgstr "Kamu kenal orang ini, Kat?"
+
+msgid "Not at all."
+msgstr "Nggak sama sekali."
+
+msgid "They seem to know you, though."
+msgstr "Tapi dia sepertinya mengenalmu."
+
+msgid "What is it with everyone warning me lately?"
+msgstr "Kenapa semua orang memperingatkanku belakangan ini?"
+
+msgid "I need some answers."
+msgstr "Aku butuh jawaban."
+
+msgid "So far, you haven't-"
+msgstr "Sejauh ini, kamu belum—"
+
+msgid "Stop! Don't cross that line."
+msgstr "Berhenti! Jangan lewati garis itu."
+
+msgctxt "events.Prologue_Ending_K7_3.misc_ending.dlg.hoodie"
+msgid "..."
+msgstr "..."
+
+msgid "Sigh..."
+msgstr "Haa..."
+
+msgid "If you haven't realized by now, the ritual works."
+msgstr "Kalau kamu belum sadar sampai sekarang, ritualnya berhasil."
+
+msgid "It will take you somewhere you'll never return from."
+msgstr "Ritual itu akan membawamu ke tempat yang darinya kamu tidak akan pernah kembali."
+
+msgid "If it works then... I should definitely finish it."
+msgstr "Kalau berhasil, maka... aku jelas harus menyelesaikannya."
+
+msgid "Kat, what are you saying...?"
+msgstr "Kat, apa yang kamu bilang...?"
+
+msgid "Sorry, but I can't listen to this person. I have my reasons for doing this."
+msgstr "Maaf, tapi aku nggak bisa mendengarkan orang ini. Aku punya alasanku melakukan ini."
+
+msgid "I don't know how much you value what you have right now but..."
+msgstr "Aku nggak tahu seberapa besar kamu menghargai apa yang kamu punya sekarang, tapi..."
+
+msgid "If you continue down this path, you'll lose everything."
+msgstr "Kalau kamu terus menempuh jalan ini, kamu akan kehilangan segalanya."
+
+msgid "Everything you hold dear, and everything you don't."
+msgstr "Segala yang kamu sayangi, dan segala yang nggak kamu sayangi."
+
+msgid "Your questions will not receive any satisfying answers..."
+msgstr "Pertanyaanmu tidak akan mendapat jawaban yang memuaskan..."
+
+msgid "And everything you know about the world will turn meaningless."
+msgstr "Dan segala yang kamu tahu tentang dunia akan jadi tidak berarti."
+
+msgid "Those three."
+msgstr "Mereka bertiga."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Are you willing to sacrifice their lives for your so-called \"reasons\"?"
+msgstr "Apa kamu rela mengorbankan nyawa mereka demi \"alasan\"mu itu?"
+
+msgid "Lives...?"
+msgstr "Nyawa...?"
+
+msgid "Furthermore, your own life."
+msgstr "Lebih jauh lagi, nyawamu sendiri."
+
+msgid "Are you willing to die for the answers you're seeking?"
+msgstr "Apa kamu rela mati demi jawaban yang kamu cari?"
+
+msgid "Let's go back, Kat."
+msgstr "Ayo kembali, Kat."
+
+msgid "I want to leave..."
+msgstr "Aku mau pergi..."
+
+msgid "I don't believe you. Why don't you just give me my answers yourself then? Spare me the trip."
+msgstr "Aku nggak percaya padamu. Kenapa kamu nggak memberiku jawabanku sendiri saja? Jadi aku nggak perlu pergi."
+
+msgid "I thought so."
+msgstr "Sudah kuduga."
+
+msgid "I've said what I needed to."
+msgstr "Aku sudah mengatakan yang perlu kukatakan."
+
+msgid "Why? Who are you?"
+msgstr "Kenapa? Kamu siapa?"
+
+msgid "Just someone who has seen too many humans die."
+msgstr "Cuma seseorang yang sudah melihat terlalu banyak manusia mati."
+
+msgid "It would sadden me to add you four to the pile."
+msgstr "Aku akan sedih kalau menambahkan kalian berempat ke tumpukan itu."
+
+msgid "Go home, Kat."
+msgstr "Pulanglah, Kat."
+
+msgid "Can't you feel it in the air here? You're all in danger."
+msgstr "Kamu tidak bisa merasakannya di udara di sini? Kalian semua dalam bahaya."
+
+msgid "Kat, please, this feels too dangerous..."
+msgstr "Kat, tolong, ini terasa terlalu berbahaya..."
+
+msgid "Kat, let's just go."
+msgstr "Kat, ayo pergi saja."
+
+msgid "Yeah, let's get out of here. I didn't sign up for this."
+msgstr "Iya, ayo keluar dari sini. Aku nggak ikut untuk yang beginian."
+
+msgid "Kat, we don't want something bad to happen to you."
+msgstr "Kat, kami nggak mau sesuatu yang buruk terjadi padamu."
+
+msgid "Fine, let's go."
+msgstr "Baiklah, ayo pergi."
+
+msgid "Are you by any chance the same person from my dream earlier today?"
+msgstr "Apa kamu kebetulan orang yang sama dari mimpiku tadi hari ini?"
+
+msgid "A dream...?"
+msgstr "Mimpi...?"
+
+msgid "It must have been your subconscious warning you as well."
+msgstr "Itu pasti alam bawah sadarmu yang juga memperingatkanmu."
+
+msgid "...I see."
+msgstr "...Begitu ya."
+
+msgid "(Oh.)"
+msgstr "(Oh.)"
+
+msgid "(Should I give this person the blueprints I found...?)"
+msgstr "(Haruskah kuberikan cetak biru yang kutemukan pada orang ini...?)"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "By the way..."
+msgstr "Ngomong-ngomong..."
+
+msgid "I found these weird blueprints a few minutes ago."
+msgstr "Aku menemukan cetak biru aneh ini beberapa menit lalu."
+
+msgid "Just take them."
+msgstr "Ambil saja."
+
+msgid "Otherwise I might change my mind."
+msgstr "Kalau nggak, aku mungkin berubah pikiran."
+
+msgid "Huh... this is..."
+msgstr "Hah... ini..."
+
+msgid "Thank you."
+msgstr "Terima kasih."
+
+msgid "You're doing the right thing, Kat. Your father would be glad."
+msgstr "Kamu melakukan hal yang benar, Kat. Ayahmu akan senang."
+
+msgid "It's okay to accept the life you're left with. Don't destroy it."
+msgstr "Nggak apa-apa menerima hidup yang tersisa untukmu. Jangan hancurkan hidup itu."
+
+msgid "...I guess."
+msgstr "...Kurasa."
+
+msgid "Kat!!!"
+msgstr "Kat!!!"
+
+msgid "Go already. You can't be here."
+msgstr "Pergi sekarang. Kamu tidak bisa berada di sini."
+
+msgid "If what you said is true..."
+msgstr "Kalau yang kamu bilang benar..."
+
+msgid "Then thanks."
+msgstr "Kalau begitu makasih."
+
+msgid "I'll pass on the ritual."
+msgstr "Aku akan melewatkan ritualnya."
+
+msgid "For tonight."
+msgstr "Untuk malam ini."
+
+msgid "That's good enough."
+msgstr "Itu sudah cukup baik."
+
+msgid "A large pile of trash cans. They all seem to be empty."
+msgstr "Tumpukan besar tempat sampah. Semuanya sepertinya kosong."

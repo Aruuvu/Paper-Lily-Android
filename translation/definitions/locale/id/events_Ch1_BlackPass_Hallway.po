@@ -1,0 +1,98 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "I just need to open my locker, and then the closet to end this."
+msgstr "Aku cuma perlu membuka lokerku, lalu lemari itu, dan semua ini berakhir."
+
+msgid "My locker is..."
+msgstr "Lokerku ada di..."
+
+msgid "It's pretty obvious, isn't it?"
+msgstr "Udah jelas banget, kan?"
+
+msgid "This isn't your locker."
+msgstr "Ini bukan lokermu."
+
+msgid "A locker."
+msgstr "Loker."
+
+msgid "Huh? What's that red thing? It's the first time I see it."
+msgstr "Hah? Benda merah apa itu? Baru pertama kali aku melihatnya."
+
+msgid "There's nothing else to see here."
+msgstr "Nggak ada lagi yang bisa dilihat di sini."
+
+msgid "..."
+msgstr "..."
+
+msgid "Trash fills your locker."
+msgstr "Lokermu penuh sampah."
+
+msgid "What a mess."
+msgstr "Berantakan banget."
+
+msgid "\"Welcome back, Lacie."
+msgstr "\"Selamat datang kembali, Lacie."
+
+msgid "We've missed you at school."
+msgstr "Kami merindukanmu di sekolah."
+
+msgid "You'll have a lot to catch up on, so your classmates organized the reading material for you."
+msgstr "Kamu ketinggalan banyak pelajaran, jadi teman-teman sekelasmu sudah menyiapkan bahan bacaan untukmu."
+
+msgid "You can find it in your locker."
+msgstr "Kamu bisa menemukannya di lokermu."
+
+msgid "Please be sure to look over everything carefully."
+msgstr "Tolong baca semuanya baik-baik, ya."
+
+msgid "You wouldn't want to fail the year.\""
+msgstr "Kamu pasti nggak mau tinggal kelas, kan?\""
+
+msgid "...sigh."
+msgstr "...hah."
+
+msgid "...Blah blah blah."
+msgstr "...Bla bla bla."
+
+msgid "It's always the same text."
+msgstr "Isinya selalu sama."
+
+msgid "The note will be back in this spot next time, even if I crumple it."
+msgstr "Catatan ini bakal balik lagi ke sini lain kali, meski aku meremasnya."
+
+msgid "Peace and quiet."
+msgstr "Tenang dan damai."
+
+msgid "Nah, it's better like this."
+msgstr "Ah, begini saja lebih baik."
+
+msgid "...Heh... never gets old."
+msgstr "...Heh... nggak pernah membosankan."
+
+msgid "Pick up ${item:global.reditem_1}?"
+msgstr "Ambil ${item:global.reditem_1}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "It's the exit."
+msgstr "Itu pintu keluar."
+
+msgid "It doesn't open until I check the locker..."
+msgstr "Pintu ini nggak akan terbuka sampai aku memeriksa lokerku..."
+
+msgid "Blindingly white light is all you can see."
+msgstr "Yang bisa kamu lihat hanyalah cahaya putih yang menyilaukan."
+
+msgid "Students, laughing at you."
+msgstr "Para murid, menertawakanmu."
+
+msgid "...I hate them."
+msgstr "...Aku benci mereka."
+
+msgid "The passageway has closed behind you."
+msgstr "Lorong di belakangmu sudah tertutup."

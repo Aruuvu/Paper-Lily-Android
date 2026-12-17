@@ -1,0 +1,1887 @@
+# Batch 04 files: events_Ch1_Artist_1F.po, events_Ch1_Artist_2F.po, events_Ch1_Artist_3F.po, events_Ch1_BlackPass_Classroom.po, events_Ch1_BlackPass_Garage.po, events_Ch1_BlackPass_Garage_2.po, events_Ch1_BlackPass_Hallway.po, events_Ch1_BlackPass_Hub.po, events_Ch1_BlackPass_Kitchen.po, events_Ch1_BlackPass_Stairs.po, events_Ch1_Bus_B.po, events_Ch1_Bus_C.po, events_Ch1_Ending_12.po, events_Ch1_Ending_4_Freezer.po, events_Ch1_Ending_4_ParkingLot.po, events_Ch1_Ending_8_Lakeside.po, events_Ch1_Ending_8_Lakeside_2.po, events_Ch1_Ending_8_Lakeside_Temple.po, events_Ch1_Facility_B1F_ControlRoom.po, events_Ch1_Facility_B1F_Elevator.po, events_Ch1_Facility_B1F_Hallway.po, events_Ch1_Facility_B1F_PrivateRoom_A.po, events_Ch1_Facility_B1F_PrivateRoom_C.po, events_Ch1_Facility_B2F_Archives.po, events_Ch1_Facility_B2F_Bathroom.po, events_Ch1_Facility_B2F_ChartRoom.po, events_Ch1_Facility_B2F_CouncilRoom.po
+
+
+## FILE events_Ch1_Artist_1F.po (137 entries)
+events_Ch1_Artist_1F.po#0
+EN: "OH."
+events_Ch1_Artist_1F.po#1
+EN: "A child."
+events_Ch1_Artist_1F.po#2
+EN: "A child is in my gallery. But my gallery is closed. So how can a child be in my gallery?"
+events_Ch1_Artist_1F.po#3
+EN: "Atrocious."
+events_Ch1_Artist_1F.po#4
+EN: "Smells like..."
+events_Ch1_Artist_1F.po#5 [events.Ch1_Artist_1F.chr_kett_awake.dlg.kett]
+EN: "..."
+events_Ch1_Artist_1F.po#6 [events.Ch1_Artist_1F.chr_kett_awake.dlg.kett]
+EN: "GARBAGE."
+events_Ch1_Artist_1F.po#7
+EN: "What? That's not true..."
+events_Ch1_Artist_1F.po#8
+EN: "Who is this child?"
+events_Ch1_Artist_1F.po#9
+EN: "My name is Lacie."
+events_Ch1_Artist_1F.po#10
+EN: "(Wait... I shouldn't give out my name like that to demons!)"
+events_Ch1_Artist_1F.po#11
+EN: "Lacie..."
+events_Ch1_Artist_1F.po#12
+EN: "(Did he figure out I'm human...?)"
+events_Ch1_Artist_1F.po#13
+EN: "So..."
+events_Ch1_Artist_1F.po#14
+EN: "What is your name?"
+events_Ch1_Artist_1F.po#15
+EN: "What's under that drape?"
+events_Ch1_Artist_1F.po#16
+EN: "You seem better now."
+events_Ch1_Artist_1F.po#17
+EN: "You're dropping a lot of flowers."
+events_Ch1_Artist_1F.po#18 [events.Ch1_Artist_1F.chr_kett_awake.choice.So...]
+EN: "Never mind"
+events_Ch1_Artist_1F.po#19
+EN: "Kett is what I am called."
+events_Ch1_Artist_1F.po#20 [events.Ch1_Artist_1F.chr_kett_awake.dlg.lacie]
+EN: "Oh."
+events_Ch1_Artist_1F.po#21
+EN: "And who are you?"
+events_Ch1_Artist_1F.po#22
+EN: "I... already told you my name."
+events_Ch1_Artist_1F.po#23
+EN: "(He forgot it...? Maybe that's a good thing.)"
+events_Ch1_Artist_1F.po#24
+EN: "Please excuse me. I have no use for meaningless information in my mind."
+events_Ch1_Artist_1F.po#25
+EN: "No... that's okay."
+events_Ch1_Artist_1F.po#26
+EN: "A commission."
+events_Ch1_Artist_1F.po#27
+EN: "I have been stuck, blocked, uninspired, you could say."
+events_Ch1_Artist_1F.po#28
+EN: "FOR AGES."
+events_Ch1_Artist_1F.po#29
+EN: "Everything I made..."
+events_Ch1_Artist_1F.po#30
+EN: "But now suddenly I feel..."
+events_Ch1_Artist_1F.po#31
+EN: "Awaken."
+events_Ch1_Artist_1F.po#32
+EN: "You seemed very um...crazy...a while ago."
+events_Ch1_Artist_1F.po#33
+EN: "Ah, sleep deprivation."
+events_Ch1_Artist_1F.po#34
+EN: "I feel that."
+events_Ch1_Artist_1F.po#35
+EN: "HOWEVER, AN ANGEL delivered salvation to me."
+events_Ch1_Artist_1F.po#36
+EN: "I brought you that."
+events_Ch1_Artist_1F.po#37
+EN: "IF I COULD FIND THIS ANGEL, well, they would be humbly welcomed into my gallery, for no fee."
+events_Ch1_Artist_1F.po#38
+EN: "It was me."
+events_Ch1_Artist_1F.po#39
+EN: "BUT ALAS."
+events_Ch1_Artist_1F.po#40 [events.Ch1_Artist_1F.chr_kett_awake.dlg.lacie]
+EN: "..."
+events_Ch1_Artist_1F.po#41
+EN: "They are the fruit of my inspiration."
+events_Ch1_Artist_1F.po#42
+EN: "I picked up some of your inspiration, I hope you don't mind."
+events_Ch1_Artist_1F.po#43
+EN: "Your inspiration is all over the floor."
+events_Ch1_Artist_1F.po#44
+EN: "What is that commission about?"
+events_Ch1_Artist_1F.po#45
+EN: "I keep my business matters private."
+events_Ch1_Artist_1F.po#46
+EN: "Can I commission you for a piece?"
+events_Ch1_Artist_1F.po#47
+EN: "Of course. You may add your name to my waiting list."
+events_Ch1_Artist_1F.po#48
+EN: "...Never mind then."
+events_Ch1_Artist_1F.po#49
+EN: "Where is it?"
+events_Ch1_Artist_1F.po#50
+EN: "On the wall."
+events_Ch1_Artist_1F.po#51
+EN: "Why don't you make anything colorful?"
+events_Ch1_Artist_1F.po#52
+EN: "Color....ful..?"
+events_Ch1_Artist_1F.po#53 [events.Ch1_Artist_1F.chr_kett_extra.dlg.kett]
+EN: "..."
+events_Ch1_Artist_1F.po#54
+EN: "What ever do you mean?"
+events_Ch1_Artist_1F.po#55
+EN: "Well...all of your...art...is blue or grey."
+events_Ch1_Artist_1F.po#56
+EN: "Blue...? Grey...?"
+events_Ch1_Artist_1F.po#57
+EN: "(He seems really perplexed.)"
+events_Ch1_Artist_1F.po#58
+EN: "What did you smell on me earlier?"
+events_Ch1_Artist_1F.po#59
+EN: "I don't recall the event you're referring to."
+events_Ch1_Artist_1F.po#60
+EN: "Because you don't keep meaningless information in your mind?"
+events_Ch1_Artist_1F.po#61
+EN: "Yes, how did you know?"
+events_Ch1_Artist_1F.po#62
+EN: "Just a feeling."
+events_Ch1_Artist_1F.po#63
+EN: "Of course.. the patterns must match on each limb."
+events_Ch1_Artist_1F.po#64
+EN: "But how shall I go about it...?"
+events_Ch1_Artist_1F.po#65
+EN: "Kett seems to be concentrated."
+events_Ch1_Artist_1F.po#66
+EN: "There's someone there. Grab their attention?"
+events_Ch1_Artist_1F.po#67 [events.Ch1_Artist_1F.chr_kett_sleep.choice.There's someone there. Grab their attention?]
+EN: "Yes"
+events_Ch1_Artist_1F.po#68 [events.Ch1_Artist_1F.chr_kett_sleep.choice.There's someone there. Grab their attention?]
+EN: "No"
+events_Ch1_Artist_1F.po#69 [events.Ch1_Artist_1F.chr_kett_sleep.dlg.kett]
+EN: "!!!"
+events_Ch1_Artist_1F.po#70
+EN: "He seems to be asleep."
+events_Ch1_Artist_1F.po#71
+EN: "I'd really rather not bother him..."
+events_Ch1_Artist_1F.po#72
+EN: "This isn't the time for that."
+events_Ch1_Artist_1F.po#73
+EN: "This is from the lighthouse."
+events_Ch1_Artist_1F.po#74
+EN: "Garbage."
+events_Ch1_Artist_1F.po#75
+EN: "Huh? Really?"
+events_Ch1_Artist_1F.po#76
+EN: "It sickens me."
+events_Ch1_Artist_1F.po#77
+EN: "Do you know where the lighthouse is?"
+events_Ch1_Artist_1F.po#78
+EN: "Begone, child."
+events_Ch1_Artist_1F.po#79
+EN: "...Guess not."
+events_Ch1_Artist_1F.po#80
+EN: "This candle looks familiar to me. How curious."
+events_Ch1_Artist_1F.po#81
+EN: "What is that garbage smell?"
+events_Ch1_Artist_1F.po#82
+EN: "You may keep that. It is little more than garbage to me."
+events_Ch1_Artist_1F.po#83
+EN: "A rock. It's carving is skillful."
+events_Ch1_Artist_1F.po#84
+EN: "Could there be another artist out there...?"
+events_Ch1_Artist_1F.po#85 [events.Ch1_Artist_1F.item_runes_on_kett.dlg.lacie]
+EN: "..."
+events_Ch1_Artist_1F.po#86
+EN: "No. Impossible."
+events_Ch1_Artist_1F.po#87 [events.Ch1_Artist_1F.item_snack_on_kett.dlg.kett]
+EN: "!!!"
+events_Ch1_Artist_1F.po#88
+EN: "(He ate it!?)"
+events_Ch1_Artist_1F.po#89
+EN: "This tool is not well suited for carving."
+events_Ch1_Artist_1F.po#90
+EN: "This is one of those things that isn't very interesting when seen from behind."
+events_Ch1_Artist_1F.po#91
+EN: "Blue paint."
+events_Ch1_Artist_1F.po#92
+EN: "A blank canvas. Paint something?"
+events_Ch1_Artist_1F.po#93 [events.Ch1_Artist_1F.misc_canvas_front.choice.A blank canvas. Paint something?]
+EN: "Yes"
+events_Ch1_Artist_1F.po#94 [events.Ch1_Artist_1F.misc_canvas_front.choice.A blank canvas. Paint something?]
+EN: "No"
+events_Ch1_Artist_1F.po#95
+EN: "What should I paint?"
+events_Ch1_Artist_1F.po#96
+EN: "A blue butterfly"
+events_Ch1_Artist_1F.po#97
+EN: "A self-portrait"
+events_Ch1_Artist_1F.po#98
+EN: "Hiro"
+events_Ch1_Artist_1F.po#99
+EN: "A portrait of Kett"
+events_Ch1_Artist_1F.po#100
+EN: "A ghost"
+events_Ch1_Artist_1F.po#101
+EN: "A dinosaur"
+events_Ch1_Artist_1F.po#102 [events.Ch1_Artist_1F.misc_canvas_front.choice.What should I paint?]
+EN: "Never mind"
+events_Ch1_Artist_1F.po#103
+EN: "Show drawing here"
+events_Ch1_Artist_1F.po#104
+EN: "It's the painting I made. Kett will probably trash it soon enough."
+events_Ch1_Artist_1F.po#105 [events.Ch1_Artist_1F.misc_flower_green.choice]
+EN: "Pick up ${item:ch1.kett_flower}?"
+events_Ch1_Artist_1F.po#106 [events.Ch1_Artist_1F.misc_flower_green.choice.Pick up ${item:ch1.kett_flower}?]
+EN: "Yes"
+events_Ch1_Artist_1F.po#107 [events.Ch1_Artist_1F.misc_flower_green.choice.Pick up ${item:ch1.kett_flower}?]
+EN: "No"
+events_Ch1_Artist_1F.po#108 [events.Ch1_Artist_1F.misc_flower_red.choice]
+EN: "Pick up ${item:ch1.kett_flower}?"
+events_Ch1_Artist_1F.po#109 [events.Ch1_Artist_1F.misc_flower_red.choice.Pick up ${item:ch1.kett_flower}?]
+EN: "Yes"
+events_Ch1_Artist_1F.po#110 [events.Ch1_Artist_1F.misc_flower_red.choice.Pick up ${item:ch1.kett_flower}?]
+EN: "No"
+events_Ch1_Artist_1F.po#111 [events.Ch1_Artist_1F.misc_flower_yellow.choice]
+EN: "Pick up ${item:ch1.kett_flower}?"
+events_Ch1_Artist_1F.po#112 [events.Ch1_Artist_1F.misc_flower_yellow.choice.Pick up ${item:ch1.kett_flower}?]
+EN: "Yes"
+events_Ch1_Artist_1F.po#113 [events.Ch1_Artist_1F.misc_flower_yellow.choice.Pick up ${item:ch1.kett_flower}?]
+EN: "No"
+events_Ch1_Artist_1F.po#114
+EN: "A waiting list. It has over a hundred names on it."
+events_Ch1_Artist_1F.po#115
+EN: "...Never mind."
+events_Ch1_Artist_1F.po#116
+EN: "A painting of some landscape."
+events_Ch1_Artist_1F.po#117
+EN: "There must be a huge sculpture hidden under this drape."
+events_Ch1_Artist_1F.po#118
+EN: "Check under the drape?"
+events_Ch1_Artist_1F.po#119 [events.Ch1_Artist_1F.misc_sculpture.choice.Check under the drape?]
+EN: "Yes"
+events_Ch1_Artist_1F.po#120 [events.Ch1_Artist_1F.misc_sculpture.choice.Check under the drape?]
+EN: "No"
+events_Ch1_Artist_1F.po#121
+EN: "It looks like an unfinished sculpture of a lady. She looks like she's made of porcelain."
+events_Ch1_Artist_1F.po#122
+EN: "There's a sculpture of a lady under this drape."
+events_Ch1_Artist_1F.po#123
+EN: "A tall vase."
+events_Ch1_Artist_1F.po#124
+EN: "Reach inside?"
+events_Ch1_Artist_1F.po#125 [events.Ch1_Artist_1F.misc_vase_1.choice.Reach inside?]
+EN: "Yes"
+events_Ch1_Artist_1F.po#126 [events.Ch1_Artist_1F.misc_vase_1.choice.Reach inside?]
+EN: "No"
+events_Ch1_Artist_1F.po#127
+EN: "There's nothing inside."
+events_Ch1_Artist_1F.po#128 [events.Ch1_Artist_1F.misc_vase_2.dlg.narrator]
+EN: "A small art piece."
+events_Ch1_Artist_1F.po#129
+EN: "A weird thing."
+events_Ch1_Artist_1F.po#130 [events.Ch1_Artist_1F.misc_vase_2.dlg.lacie]
+EN: "..."
+events_Ch1_Artist_1F.po#131
+EN: "What... is this?"
+events_Ch1_Artist_1F.po#132
+EN: "A twisty pot."
+events_Ch1_Artist_1F.po#133
+EN: "A broken pot."
+events_Ch1_Artist_1F.po#134 [events.Ch1_Artist_1F.misc_vase_5.dlg.narrator]
+EN: "A small art piece."
+events_Ch1_Artist_1F.po#135
+EN: "It looks like a dinosaur."
+events_Ch1_Artist_1F.po#136
+EN: "A small dinosaur."
+
+## FILE events_Ch1_Artist_2F.po (11 entries)
+events_Ch1_Artist_2F.po#0
+EN: "Blue paint."
+events_Ch1_Artist_2F.po#1
+EN: "A large stone pillar."
+events_Ch1_Artist_2F.po#2
+EN: "A pile of rubble."
+events_Ch1_Artist_2F.po#3 [events.Ch1_Artist_2F.misc_sculpture.dlg.narrator]
+EN: "A strange sculpture."
+events_Ch1_Artist_2F.po#4 [events.Ch1_Artist_2F.misc_sculpture_2.dlg.narrator]
+EN: "A strange sculpture."
+events_Ch1_Artist_2F.po#5
+EN: "This one looks kind of cute."
+events_Ch1_Artist_2F.po#6
+EN: "Worn art supplies are gathering dust here."
+events_Ch1_Artist_2F.po#7
+EN: "Take ${item:ch1.forest_jar_empty}?"
+events_Ch1_Artist_2F.po#8
+EN: "Yes"
+events_Ch1_Artist_2F.po#9
+EN: "No"
+events_Ch1_Artist_2F.po#10
+EN: "A strange vase with even stranger contents."
+
+## FILE events_Ch1_Artist_3F.po (23 entries)
+events_Ch1_Artist_3F.po#0
+EN: "Um... okay..."
+events_Ch1_Artist_3F.po#1
+EN: "A realistic sculpture of a man with a candle for a head."
+events_Ch1_Artist_3F.po#2
+EN: "(What should I do?)"
+events_Ch1_Artist_3F.po#3
+EN: "Touch it"
+events_Ch1_Artist_3F.po#4
+EN: "Take the candle"
+events_Ch1_Artist_3F.po#5
+EN: "Blow out the candle"
+events_Ch1_Artist_3F.po#6
+EN: "Do nothing"
+events_Ch1_Artist_3F.po#7
+EN: "The statue feels like stone, just as you would expect."
+events_Ch1_Artist_3F.po#8
+EN: "Are you sure?"
+events_Ch1_Artist_3F.po#9 [events.Ch1_Artist_3F.misc_candleman.choice.Are you sure?]
+EN: "Yes"
+events_Ch1_Artist_3F.po#10 [events.Ch1_Artist_3F.misc_candleman.choice.Are you sure?]
+EN: "No"
+events_Ch1_Artist_3F.po#11
+EN: "Leftovers of what was once a sculpture."
+events_Ch1_Artist_3F.po#12
+EN: "The candle man is gone."
+events_Ch1_Artist_3F.po#13
+EN: "It's hard to tell what it says from this side."
+events_Ch1_Artist_3F.po#14
+EN: "It reads: \"Exhibit closed indefinitely. If you have complaints, please direct them back to where they came from.\""
+events_Ch1_Artist_3F.po#15
+EN: "The sculpture is either broken or unfinished. You can't really tell."
+events_Ch1_Artist_3F.po#16
+EN: "A tall vase."
+events_Ch1_Artist_3F.po#17
+EN: "Reach inside?"
+events_Ch1_Artist_3F.po#18 [events.Ch1_Artist_3F.misc_vase.choice.Reach inside?]
+EN: "Yes"
+events_Ch1_Artist_3F.po#19 [events.Ch1_Artist_3F.misc_vase.choice.Reach inside?]
+EN: "No"
+events_Ch1_Artist_3F.po#20
+EN: "..."
+events_Ch1_Artist_3F.po#21
+EN: "...tired..."
+events_Ch1_Artist_3F.po#22
+EN: "...so....tired...."
+
+## FILE events_Ch1_BlackPass_Classroom.po (89 entries)
+events_Ch1_BlackPass_Classroom.po#0
+EN: "Hey, where do you think you're going?"
+events_Ch1_BlackPass_Classroom.po#1 [events.Ch1_BlackPass_Classroom.event_bouncer.dlg.lacie]
+EN: "..."
+events_Ch1_BlackPass_Classroom.po#2 [events.Ch1_BlackPass_Classroom.event_cutscene.dlg.lacie]
+EN: "..."
+events_Ch1_BlackPass_Classroom.po#3
+EN: "There she is."
+events_Ch1_BlackPass_Classroom.po#4
+EN: "That's her?"
+events_Ch1_BlackPass_Classroom.po#5
+EN: "She's so cursed that the bird dropped dead."
+events_Ch1_BlackPass_Classroom.po#6
+EN: "If she can make a bird die, I wonder what she could do to people."
+events_Ch1_BlackPass_Classroom.po#7
+EN: "What a freak."
+events_Ch1_BlackPass_Classroom.po#8
+EN: "Hey, you killed that poor bird."
+events_Ch1_BlackPass_Classroom.po#9
+EN: "...N-no..."
+events_Ch1_BlackPass_Classroom.po#10
+EN: "It flew into the window next to YOUR seat."
+events_Ch1_BlackPass_Classroom.po#11
+EN: "...but.. I didn't..."
+events_Ch1_BlackPass_Classroom.po#12
+EN: "It died because of you."
+events_Ch1_BlackPass_Classroom.po#13
+EN: "This is your fault."
+events_Ch1_BlackPass_Classroom.po#14
+EN: "Aargh!"
+events_Ch1_BlackPass_Classroom.po#15
+EN: "........"
+events_Ch1_BlackPass_Classroom.po#16
+EN: "What the hell!?"
+events_Ch1_BlackPass_Classroom.po#17
+EN: "Did she kill him?"
+events_Ch1_BlackPass_Classroom.po#18
+EN: "Is he dead?"
+events_Ch1_BlackPass_Classroom.po#19 [events.Ch1_BlackPass_Classroom.item_knife_on_person_left.dlg.unknown]
+EN: "MURDERER!"
+events_Ch1_BlackPass_Classroom.po#20 [events.Ch1_BlackPass_Classroom.item_knife_on_person_left.dlg.unknown]
+EN: "MURDERER! MURDERER! MURDERER!"
+events_Ch1_BlackPass_Classroom.po#21 [events.Ch1_BlackPass_Classroom.item_knife_on_person_left.dlg.lacie]
+EN: "....."
+events_Ch1_BlackPass_Classroom.po#22
+EN: "Wait... what are you doing!?"
+events_Ch1_BlackPass_Classroom.po#23
+EN: "I'm doing something, unlike you."
+events_Ch1_BlackPass_Classroom.po#24
+EN: "AAAAH!"
+events_Ch1_BlackPass_Classroom.po#25
+EN: "She killed him!"
+events_Ch1_BlackPass_Classroom.po#26
+EN: "Oh my god! She's crazy!"
+events_Ch1_BlackPass_Classroom.po#27 [events.Ch1_BlackPass_Classroom.item_knife_on_person_right.dlg.unknown]
+EN: "MURDERER!"
+events_Ch1_BlackPass_Classroom.po#28 [events.Ch1_BlackPass_Classroom.item_knife_on_person_right.dlg.unknown]
+EN: "MURDERER! MURDERER! MURDERER!"
+events_Ch1_BlackPass_Classroom.po#29 [events.Ch1_BlackPass_Classroom.item_knife_on_person_right.dlg.lacie]
+EN: "....."
+events_Ch1_BlackPass_Classroom.po#30
+EN: "Pick up ${item:global.reditem_3}?"
+events_Ch1_BlackPass_Classroom.po#31 [events.Ch1_BlackPass_Classroom.item_red_item_get.choice.Pick up ${item:global.reditem_3}?]
+EN: "Yes"
+events_Ch1_BlackPass_Classroom.po#32 [events.Ch1_BlackPass_Classroom.item_red_item_get.choice.Pick up ${item:global.reditem_3}?]
+EN: "No"
+events_Ch1_BlackPass_Classroom.po#33 [events.Ch1_BlackPass_Classroom.misc_desk.dlg.lacie]
+EN: "..."
+events_Ch1_BlackPass_Classroom.po#34
+EN: "This isn't my fault..."
+events_Ch1_BlackPass_Classroom.po#35
+EN: "Can't believe you're still acting innocent."
+events_Ch1_BlackPass_Classroom.po#36
+EN: "You disgust me."
+events_Ch1_BlackPass_Classroom.po#37
+EN: "You cause nothing but ruin everywhere you go!"
+events_Ch1_BlackPass_Classroom.po#38
+EN: "I-I'm sorry... I'm really sorry... I don't do it on purpose... I didn't do anything..."
+events_Ch1_BlackPass_Classroom.po#39
+EN: "Maybe you SHOULD do something..."
+events_Ch1_BlackPass_Classroom.po#40
+EN: "...Huh?"
+events_Ch1_BlackPass_Classroom.po#41
+EN: "...To make it up to us. Why don't you take responsibility for messing up everything?"
+events_Ch1_BlackPass_Classroom.po#42 [events.Ch1_BlackPass_Classroom.misc_desk.dlg.lacie]
+EN: "....."
+events_Ch1_BlackPass_Classroom.po#43
+EN: "...H-How...?"
+events_Ch1_BlackPass_Classroom.po#44
+EN: "Hmmm."
+events_Ch1_BlackPass_Classroom.po#45
+EN: "Make her eat it!"
+events_Ch1_BlackPass_Classroom.po#46
+EN: "Yeah! Eat the bird!"
+events_Ch1_BlackPass_Classroom.po#47
+EN: "...What..?!"
+events_Ch1_BlackPass_Classroom.po#48
+EN: "You heard them."
+events_Ch1_BlackPass_Classroom.po#49 [events.Ch1_BlackPass_Classroom.misc_desk.dlg.unknown]
+EN: "Eat it, witch."
+events_Ch1_BlackPass_Classroom.po#50
+EN: "If you eat it, maybe we'll forgive you."
+events_Ch1_BlackPass_Classroom.po#51
+EN: "Eat the bird, murderer."
+events_Ch1_BlackPass_Classroom.po#52
+EN: "(This isn't real...)"
+events_Ch1_BlackPass_Classroom.po#53
+EN: "(Do I really have to do this...?)"
+events_Ch1_BlackPass_Classroom.po#54 [events.Ch1_BlackPass_Classroom.misc_desk.choice.(Do I really have to do this...?)]
+EN: "Eat the bird"
+events_Ch1_BlackPass_Classroom.po#55 [events.Ch1_BlackPass_Classroom.misc_desk.choice.(Do I really have to do this...?)]
+EN: "Do not"
+events_Ch1_BlackPass_Classroom.po#56
+EN: "Take the _____"
+events_Ch1_BlackPass_Classroom.po#57
+EN: "(Will this get them to stop...?)"
+events_Ch1_BlackPass_Classroom.po#58
+EN: "(Ugh... I feel sick...)"
+events_Ch1_BlackPass_Classroom.po#59
+EN: "She actually did it! She's insane!"
+events_Ch1_BlackPass_Classroom.po#60
+EN: "She's such a freak! HAHAHAHA!"
+events_Ch1_BlackPass_Classroom.po#61
+EN: "HAHAHAHA It's all bloody now!"
+events_Ch1_BlackPass_Classroom.po#62
+EN: "HAHAHAHAHA"
+events_Ch1_BlackPass_Classroom.po#63
+EN: "HAHAHAHAHAHAHAHAHAHAHA"
+events_Ch1_BlackPass_Classroom.po#64 [events.Ch1_BlackPass_Classroom.misc_desk.choice]
+EN: "..."
+events_Ch1_BlackPass_Classroom.po#65 [events.Ch1_BlackPass_Classroom.misc_desk.choice....]
+EN: "Stab self"
+events_Ch1_BlackPass_Classroom.po#66 [events.Ch1_BlackPass_Classroom.misc_desk.choice....]
+EN: "Do not"
+events_Ch1_BlackPass_Classroom.po#67
+EN: "(This dream...)"
+events_Ch1_BlackPass_Classroom.po#68
+EN: "(The easiest way to get out...)"
+events_Ch1_BlackPass_Classroom.po#69
+EN: "(It's obvious, isn't it?)"
+events_Ch1_BlackPass_Classroom.po#70
+EN: "...Ah! It hurts! ...it hurts..."
+events_Ch1_BlackPass_Classroom.po#71
+EN: "...When am I waking up..."
+events_Ch1_BlackPass_Classroom.po#72
+EN: "...Let this stupid... nightmare... end..."
+events_Ch1_BlackPass_Classroom.po#73
+EN: "...Why..."
+events_Ch1_BlackPass_Classroom.po#74
+EN: "...It's just a dream... so why..."
+events_Ch1_BlackPass_Classroom.po#75
+EN: "...It hurts..."
+events_Ch1_BlackPass_Classroom.po#76 [events.Ch1_BlackPass_Classroom.misc_desk.choice....]
+EN: "Eat the bird"
+events_Ch1_BlackPass_Classroom.po#77
+EN: "Do nothing"
+events_Ch1_BlackPass_Classroom.po#78
+EN: "There's nothing else to do here."
+events_Ch1_BlackPass_Classroom.po#79 [events.Ch1_BlackPass_Classroom.misc_person_left.dlg.unknown]
+EN: "Eat it, witch."
+events_Ch1_BlackPass_Classroom.po#80
+EN: "Sorry, I can't let you pass."
+events_Ch1_BlackPass_Classroom.po#81
+EN: "Please?"
+events_Ch1_BlackPass_Classroom.po#82
+EN: "Just do what they say."
+events_Ch1_BlackPass_Classroom.po#83
+EN: "(A strong force prevents you from entering the wardrobe.)"
+events_Ch1_BlackPass_Classroom.po#84
+EN: "(Push through?)"
+events_Ch1_BlackPass_Classroom.po#85 [events.Ch1_BlackPass_Classroom.misc_wardrobe.choice.(Push through?)]
+EN: "Yes"
+events_Ch1_BlackPass_Classroom.po#86 [events.Ch1_BlackPass_Classroom.misc_wardrobe.choice.(Push through?)]
+EN: "No"
+events_Ch1_BlackPass_Classroom.po#87
+EN: "\"MURDERER\""
+events_Ch1_BlackPass_Classroom.po#88
+EN: "The passageway has closed behind you."
+
+## FILE events_Ch1_BlackPass_Garage.po (16 entries)
+events_Ch1_BlackPass_Garage.po#0
+EN: "It's here!"
+events_Ch1_BlackPass_Garage.po#1
+EN: "What was that...?"
+events_Ch1_BlackPass_Garage.po#2
+EN: "It's not here."
+events_Ch1_BlackPass_Garage.po#3 [events.Ch1_BlackPass_Garage.event_roll.dlg.narrator]
+EN: "Nothing else of interest."
+events_Ch1_BlackPass_Garage.po#4
+EN: "The garage door is missing. It's just a wall here."
+events_Ch1_BlackPass_Garage.po#5
+EN: "There's nothing else to do here."
+events_Ch1_BlackPass_Garage.po#6 [events.Ch1_BlackPass_Garage.misc_wardrobe_10.dlg.narrator]
+EN: "Nothing else of interest."
+events_Ch1_BlackPass_Garage.po#7 [events.Ch1_BlackPass_Garage.misc_wardrobe_2.dlg.narrator]
+EN: "Nothing else of interest."
+events_Ch1_BlackPass_Garage.po#8 [events.Ch1_BlackPass_Garage.misc_wardrobe_3.dlg.narrator]
+EN: "Nothing else of interest."
+events_Ch1_BlackPass_Garage.po#9 [events.Ch1_BlackPass_Garage.misc_wardrobe_4.dlg.narrator]
+EN: "Nothing else of interest."
+events_Ch1_BlackPass_Garage.po#10 [events.Ch1_BlackPass_Garage.misc_wardrobe_5.dlg.narrator]
+EN: "Nothing else of interest."
+events_Ch1_BlackPass_Garage.po#11 [events.Ch1_BlackPass_Garage.misc_wardrobe_6.dlg.narrator]
+EN: "Nothing else of interest."
+events_Ch1_BlackPass_Garage.po#12 [events.Ch1_BlackPass_Garage.misc_wardrobe_7.dlg.narrator]
+EN: "Nothing else of interest."
+events_Ch1_BlackPass_Garage.po#13 [events.Ch1_BlackPass_Garage.misc_wardrobe_8.dlg.narrator]
+EN: "Nothing else of interest."
+events_Ch1_BlackPass_Garage.po#14 [events.Ch1_BlackPass_Garage.misc_wardrobe_9.dlg.narrator]
+EN: "Nothing else of interest."
+events_Ch1_BlackPass_Garage.po#15
+EN: "It won't open!"
+
+## FILE events_Ch1_BlackPass_Garage_2.po (2 entries)
+events_Ch1_BlackPass_Garage_2.po#0
+EN: "The garage door is missing. It's just a wall here."
+events_Ch1_BlackPass_Garage_2.po#1
+EN: "It doesn't seem to open."
+
+## FILE events_Ch1_BlackPass_Hallway.po (32 entries)
+events_Ch1_BlackPass_Hallway.po#0
+EN: "I just need to open my locker, and then the closet to end this."
+EXISTING_ID: "Aku cuma perlu membuka lokerku, lalu lemari itu, dan semua ini berakhir."
+events_Ch1_BlackPass_Hallway.po#1
+EN: "My locker is..."
+EXISTING_ID: "Lokerku ada di..."
+events_Ch1_BlackPass_Hallway.po#2
+EN: "It's pretty obvious, isn't it?"
+EXISTING_ID: "Udah jelas banget, kan?"
+events_Ch1_BlackPass_Hallway.po#3
+EN: "This isn't your locker."
+EXISTING_ID: "Ini bukan lokermu."
+events_Ch1_BlackPass_Hallway.po#4
+EN: "A locker."
+EXISTING_ID: "Loker."
+events_Ch1_BlackPass_Hallway.po#5
+EN: "Huh? What's that red thing? It's the first time I see it."
+EXISTING_ID: "Hah? Benda merah apa itu? Baru pertama kali aku melihatnya."
+events_Ch1_BlackPass_Hallway.po#6
+EN: "There's nothing else to see here."
+EXISTING_ID: "Nggak ada lagi yang bisa dilihat di sini."
+events_Ch1_BlackPass_Hallway.po#7
+EN: "..."
+events_Ch1_BlackPass_Hallway.po#8
+EN: "Trash fills your locker."
+EXISTING_ID: "Lokermu penuh sampah."
+events_Ch1_BlackPass_Hallway.po#9
+EN: "What a mess."
+EXISTING_ID: "Berantakan banget."
+events_Ch1_BlackPass_Hallway.po#10
+EN: "\"Welcome back, Lacie."
+EXISTING_ID: "\"Selamat datang kembali, Lacie."
+events_Ch1_BlackPass_Hallway.po#11
+EN: "We've missed you at school."
+EXISTING_ID: "Kami merindukanmu di sekolah."
+events_Ch1_BlackPass_Hallway.po#12
+EN: "You'll have a lot to catch up on, so your classmates organized the reading material for you."
+EXISTING_ID: "Kamu ketinggalan banyak pelajaran, jadi teman-teman sekelasmu sudah menyiapkan bahan bacaan untukmu."
+events_Ch1_BlackPass_Hallway.po#13
+EN: "You can find it in your locker."
+EXISTING_ID: "Kamu bisa menemukannya di lokermu."
+events_Ch1_BlackPass_Hallway.po#14
+EN: "Please be sure to look over everything carefully."
+EXISTING_ID: "Tolong baca semuanya baik-baik, ya."
+events_Ch1_BlackPass_Hallway.po#15
+EN: "You wouldn't want to fail the year.\""
+EXISTING_ID: "Kamu pasti nggak mau tinggal kelas, kan?\""
+events_Ch1_BlackPass_Hallway.po#16
+EN: "...sigh."
+EXISTING_ID: "...hah."
+events_Ch1_BlackPass_Hallway.po#17
+EN: "...Blah blah blah."
+EXISTING_ID: "...Bla bla bla."
+events_Ch1_BlackPass_Hallway.po#18
+EN: "It's always the same text."
+EXISTING_ID: "Isinya selalu sama."
+events_Ch1_BlackPass_Hallway.po#19
+EN: "The note will be back in this spot next time, even if I crumple it."
+EXISTING_ID: "Catatan ini bakal balik lagi ke sini lain kali, meski aku meremasnya."
+events_Ch1_BlackPass_Hallway.po#20
+EN: "Peace and quiet."
+EXISTING_ID: "Tenang dan damai."
+events_Ch1_BlackPass_Hallway.po#21
+EN: "Nah, it's better like this."
+EXISTING_ID: "Ah, begini saja lebih baik."
+events_Ch1_BlackPass_Hallway.po#22
+EN: "...Heh... never gets old."
+EXISTING_ID: "...Heh... nggak pernah membosankan."
+events_Ch1_BlackPass_Hallway.po#23
+EN: "Pick up ${item:global.reditem_1}?"
+EXISTING_ID: "Ambil ${item:global.reditem_1}?"
+events_Ch1_BlackPass_Hallway.po#24
+EN: "Yes"
+EXISTING_ID: "Ya"
+events_Ch1_BlackPass_Hallway.po#25
+EN: "No"
+EXISTING_ID: "Tidak"
+events_Ch1_BlackPass_Hallway.po#26
+EN: "It's the exit."
+EXISTING_ID: "Itu pintu keluar."
+events_Ch1_BlackPass_Hallway.po#27
+EN: "It doesn't open until I check the locker..."
+EXISTING_ID: "Pintu ini nggak akan terbuka sampai aku memeriksa lokerku..."
+events_Ch1_BlackPass_Hallway.po#28
+EN: "Blindingly white light is all you can see."
+EXISTING_ID: "Yang bisa kamu lihat hanyalah cahaya putih yang menyilaukan."
+events_Ch1_BlackPass_Hallway.po#29
+EN: "Students, laughing at you."
+EXISTING_ID: "Para murid, menertawakanmu."
+events_Ch1_BlackPass_Hallway.po#30
+EN: "...I hate them."
+EXISTING_ID: "...Aku benci mereka."
+events_Ch1_BlackPass_Hallway.po#31
+EN: "The passageway has closed behind you."
+EXISTING_ID: "Lorong di belakangmu sudah tertutup."
+
+## FILE events_Ch1_BlackPass_Hub.po (13 entries)
+events_Ch1_BlackPass_Hub.po#0
+EN: "Dead End 1-3 - A Walk in the Dark"
+events_Ch1_BlackPass_Hub.po#1
+EN: "Huh... these stairs weren't here before."
+events_Ch1_BlackPass_Hub.po#2
+EN: "But I don't think there's anywhere to go out there."
+events_Ch1_BlackPass_Hub.po#3
+EN: "It's all blackness as far as I can see."
+events_Ch1_BlackPass_Hub.po#4
+EN: "Huh...? Red... stairs?"
+events_Ch1_BlackPass_Hub.po#5
+EN: "I don't have time for this anyways."
+events_Ch1_BlackPass_Hub.po#6
+EN: "I need to wake up or the bus will take me away!"
+events_Ch1_BlackPass_Hub.po#7
+EN: "A bed. It's similar to mine, but it's always cold."
+events_Ch1_BlackPass_Hub.po#8
+EN: "Well, here we go."
+events_Ch1_BlackPass_Hub.po#9
+EN: "Once I cross this area, this dream will be over."
+events_Ch1_BlackPass_Hub.po#10
+EN: "A second door?"
+events_Ch1_BlackPass_Hub.po#11
+EN: "This door doesn't open."
+events_Ch1_BlackPass_Hub.po#12
+EN: "There's nothing special behind it."
+
+## FILE events_Ch1_BlackPass_Kitchen.po (27 entries)
+events_Ch1_BlackPass_Kitchen.po#0 [events.Ch1_BlackPass_Kitchen.chr_mom.dlg.ch1_blackpass_mom]
+EN: "A knife, Lacie."
+events_Ch1_BlackPass_Kitchen.po#1
+EN: "A knife."
+events_Ch1_BlackPass_Kitchen.po#2
+EN: "Off you go."
+events_Ch1_BlackPass_Kitchen.po#3
+EN: "Hm...?"
+events_Ch1_BlackPass_Kitchen.po#4
+EN: "Lacie, there you are."
+events_Ch1_BlackPass_Kitchen.po#5
+EN: "I called you several times, didn't you hear me?"
+events_Ch1_BlackPass_Kitchen.po#6 [events.Ch1_BlackPass_Kitchen.event_cutscene.dlg.lacie]
+EN: "..."
+events_Ch1_BlackPass_Kitchen.po#7
+EN: "I need you to go get me a _____."
+events_Ch1_BlackPass_Kitchen.po#8
+EN: "...?"
+events_Ch1_BlackPass_Kitchen.po#9
+EN: "A... what?"
+events_Ch1_BlackPass_Kitchen.po#10 [events.Ch1_BlackPass_Kitchen.event_cutscene.dlg.ch1_blackpass_mom]
+EN: "A knife, Lacie."
+events_Ch1_BlackPass_Kitchen.po#11
+EN: "Oh."
+events_Ch1_BlackPass_Kitchen.po#12
+EN: "It shouldn't be too hard to find. It's in the closet in the garage."
+events_Ch1_BlackPass_Kitchen.po#13
+EN: "...Okay."
+events_Ch1_BlackPass_Kitchen.po#14
+EN: "Well done. Off you go."
+events_Ch1_BlackPass_Kitchen.po#15 [events.Ch1_BlackPass_Kitchen.item_knife_on_mom.dlg.lacie]
+EN: "..."
+events_Ch1_BlackPass_Kitchen.po#16
+EN: "A kitchen counter. Mother seems to be preparing something."
+events_Ch1_BlackPass_Kitchen.po#17
+EN: "There's nothing on the counter."
+events_Ch1_BlackPass_Kitchen.po#18
+EN: "None of this can be used."
+events_Ch1_BlackPass_Kitchen.po#19
+EN: "The surfaces are completely flat, and there are no handles."
+events_Ch1_BlackPass_Kitchen.po#20
+EN: "It only looks like a kitchen on the surface..."
+events_Ch1_BlackPass_Kitchen.po#21
+EN: "Pick up ${item:global.reditem_2}?"
+events_Ch1_BlackPass_Kitchen.po#22
+EN: "Yes"
+events_Ch1_BlackPass_Kitchen.po#23
+EN: "No"
+events_Ch1_BlackPass_Kitchen.po#24
+EN: "An empty dining table."
+events_Ch1_BlackPass_Kitchen.po#25
+EN: "The passageway has closed behind you."
+events_Ch1_BlackPass_Kitchen.po#26
+EN: "It's locked."
+
+## FILE events_Ch1_BlackPass_Stairs.po (1 entries)
+events_Ch1_BlackPass_Stairs.po#0
+EN: "The stairs end here. Ahead is just a black void."
+
+## FILE events_Ch1_Bus_B.po (39 entries)
+events_Ch1_Bus_B.po#0
+EN: "A creature with a huge mouth."
+events_Ch1_Bus_B.po#1
+EN: "hhhhaaaaaa....."
+events_Ch1_Bus_B.po#2
+EN: "(It might be best to keep my distance...)"
+events_Ch1_Bus_B.po#3
+EN: "A scary-looking monster."
+events_Ch1_Bus_B.po#4
+EN: "It's looking at me..."
+events_Ch1_Bus_B.po#5
+EN: "A person holding what seems like a lamp with fish inside."
+events_Ch1_Bus_B.po#6
+EN: "A hooded young man is lying down here."
+events_Ch1_Bus_B.po#7
+EN: "Pardon me..."
+events_Ch1_Bus_B.po#8 [events.Ch1_Bus_B.chr_sai.dlg.unknown]
+EN: "..."
+events_Ch1_Bus_B.po#9
+EN: "I need some help."
+events_Ch1_Bus_B.po#10 [events.Ch1_Bus_B.chr_sai.dlg.lacie]
+EN: "..."
+events_Ch1_Bus_B.po#11
+EN: "Yeah, I wouldn't talk to me either."
+events_Ch1_Bus_B.po#12
+EN: "Sigh..."
+events_Ch1_Bus_B.po#13
+EN: "An odd green man."
+events_Ch1_Bus_B.po#14 [events.Ch1_Bus_B.chr_sleepy.dlg.lacie]
+EN: "..."
+events_Ch1_Bus_B.po#15
+EN: "zzzzz"
+events_Ch1_Bus_B.po#16
+EN: "Uh... excuse me?"
+events_Ch1_Bus_B.po#17
+EN: "zzzzzZZZZZ"
+events_Ch1_Bus_B.po#18
+EN: "Looks like he's trying to sleep..."
+events_Ch1_Bus_B.po#19
+EN: "Some purple blobs with ...faces?"
+events_Ch1_Bus_B.po#20
+EN: "If I push them together, will they disappear?"
+events_Ch1_Bus_B.po#21
+EN: "The bus driver must be behind these curtains."
+events_Ch1_Bus_B.po#22
+EN: "Take a look behind the curtains?"
+events_Ch1_Bus_B.po#23 [events.Ch1_Bus_B.misc_curtain.choice.Take a look behind the curtains?]
+EN: "Yes"
+events_Ch1_Bus_B.po#24 [events.Ch1_Bus_B.misc_curtain.choice.Take a look behind the curtains?]
+EN: "No"
+events_Ch1_Bus_B.po#25
+EN: "Some colorful goop is dripping from the ceiling."
+events_Ch1_Bus_B.po#26
+EN: "An empty seat."
+events_Ch1_Bus_B.po#27
+EN: "My seat. I didn't forget anything."
+events_Ch1_Bus_B.po#28
+EN: "Should I sit back down?"
+events_Ch1_Bus_B.po#29 [events.Ch1_Bus_B.misc_seat_3.choice.Should I sit back down?]
+EN: "Yes"
+events_Ch1_Bus_B.po#30 [events.Ch1_Bus_B.misc_seat_3.choice.Should I sit back down?]
+EN: "No"
+events_Ch1_Bus_B.po#31
+EN: "A list of rules for the bus."
+events_Ch1_Bus_B.po#32 [events.Ch1_Bus_B.misc_sign.dlg.lacie]
+EN: "\"No eating on the bus.\""
+events_Ch1_Bus_B.po#33
+EN: "Seems pretty reasonable."
+events_Ch1_Bus_B.po#34 [events.Ch1_Bus_B.misc_sign.dlg.narrator]
+EN: "\"No eating on the bus.\""
+events_Ch1_Bus_B.po#35
+EN: "The ticketing machine."
+events_Ch1_Bus_B.po#36
+EN: "You can see the bus stop and some trees out the window."
+events_Ch1_Bus_B.po#37
+EN: "...She actually got off?"
+events_Ch1_Bus_B.po#38
+EN: "...Huh."
+
+## FILE events_Ch1_Bus_C.po (9 entries)
+events_Ch1_Bus_C.po#0
+EN: "There's curtains where the driver should be."
+events_Ch1_Bus_C.po#1
+EN: "Take a look behind the curtains?"
+events_Ch1_Bus_C.po#2
+EN: "Yes"
+events_Ch1_Bus_C.po#3
+EN: "No"
+events_Ch1_Bus_C.po#4
+EN: "There's no one there, just an empty driver's seat."
+events_Ch1_Bus_C.po#5
+EN: "There's nobody behind the curtains."
+events_Ch1_Bus_C.po#6
+EN: "My seat."
+events_Ch1_Bus_C.po#7
+EN: "It's too dark to see out the window."
+events_Ch1_Bus_C.po#8
+EN: "Uhm... where am I?"
+
+## FILE events_Ch1_Ending_12.po (16 entries)
+events_Ch1_Ending_12.po#0
+EN: "Are you sure you'll be okay?"
+events_Ch1_Ending_12.po#1
+EN: "Yeah for sure!"
+events_Ch1_Ending_12.po#2
+EN: "Tip top shape."
+events_Ch1_Ending_12.po#3
+EN: "..."
+events_Ch1_Ending_12.po#4
+EN: "Take your time."
+events_Ch1_Ending_12.po#5
+EN: "I mean... it's not like I'm bleeding out or anything."
+events_Ch1_Ending_12.po#6
+EN: "(I need to find an exit fast.)"
+events_Ch1_Ending_12.po#7
+EN: "Sai is not moving."
+events_Ch1_Ending_12.po#8
+EN: "She's back..... She's back."
+events_Ch1_Ending_12.po#9
+EN: "She's singing in my ears....."
+events_Ch1_Ending_12.po#10
+EN: "Singing all the time....."
+events_Ch1_Ending_12.po#11
+EN: "Humming..."
+events_Ch1_Ending_12.po#12
+EN: "Burning..."
+events_Ch1_Ending_12.po#13
+EN: "Oh no... burning...."
+events_Ch1_Ending_12.po#14
+EN: "Hahahahaha....."
+events_Ch1_Ending_12.po#15
+EN: "Burning."
+
+## FILE events_Ch1_Ending_4_Freezer.po (14 entries)
+events_Ch1_Ending_4_Freezer.po#0 [events.Ch1_Ending_4_Freezer.misc_fridge_3.dlg.narrator]
+EN: "A large door with a metallic handle."
+events_Ch1_Ending_4_Freezer.po#1
+EN: "Open it?"
+events_Ch1_Ending_4_Freezer.po#2
+EN: "Yes"
+events_Ch1_Ending_4_Freezer.po#3
+EN: "No"
+events_Ch1_Ending_4_Freezer.po#4
+EN: "Frozen inside, you see..."
+events_Ch1_Ending_4_Freezer.po#5
+EN: "...Fingers!"
+events_Ch1_Ending_4_Freezer.po#6
+EN: "Wait... arms...? Are these... human arms...?"
+events_Ch1_Ending_4_Freezer.po#7
+EN: "Neatly stacked inside the fridge, there's fifty or so arms of different sizes, cut off from their bodies."
+events_Ch1_Ending_4_Freezer.po#8
+EN: "Both left and right arms can be seen."
+events_Ch1_Ending_4_Freezer.po#9
+EN: "....."
+events_Ch1_Ending_4_Freezer.po#10
+EN: "The arms prevent you from closing the door."
+events_Ch1_Ending_4_Freezer.po#11 [events.Ch1_Ending_4_Freezer.misc_fridge_noopen.dlg.narrator]
+EN: "A large door with a metallic handle."
+events_Ch1_Ending_4_Freezer.po#12
+EN: "It won't open."
+events_Ch1_Ending_4_Freezer.po#13
+EN: "Better not to open it."
+
+## FILE events_Ch1_Ending_4_ParkingLot.po (18 entries)
+events_Ch1_Ending_4_ParkingLot.po#0
+EN: "What seems like a trash bag."
+events_Ch1_Ending_4_ParkingLot.po#1
+EN: "It has dust all over."
+events_Ch1_Ending_4_ParkingLot.po#2
+EN: "A wooden crate."
+events_Ch1_Ending_4_ParkingLot.po#3
+EN: "A bus. It doesn't seem to have been used in a long time."
+events_Ch1_Ending_4_ParkingLot.po#4
+EN: "There's another bus stacked on top of it."
+events_Ch1_Ending_4_ParkingLot.po#5
+EN: "A broken bus is stacked on top of it."
+events_Ch1_Ending_4_ParkingLot.po#6
+EN: "A keypad."
+events_Ch1_Ending_4_ParkingLot.po#7
+EN: "It doesn't seem to be working."
+events_Ch1_Ending_4_ParkingLot.po#8
+EN: "Touch some buttons?"
+events_Ch1_Ending_4_ParkingLot.po#9
+EN: "Yes"
+events_Ch1_Ending_4_ParkingLot.po#10
+EN: "No"
+events_Ch1_Ending_4_ParkingLot.po#11
+EN: "The keypad does not respond in any way."
+events_Ch1_Ending_4_ParkingLot.po#12
+EN: "Looks like a mailbox."
+events_Ch1_Ending_4_ParkingLot.po#13
+EN: "There's no mail right now."
+events_Ch1_Ending_4_ParkingLot.po#14
+EN: "A small light. It changes colors every few seconds."
+events_Ch1_Ending_4_ParkingLot.po#15
+EN: "Strange street signs fill the walls."
+events_Ch1_Ending_4_ParkingLot.po#16
+EN: "A garage door."
+events_Ch1_Ending_4_ParkingLot.po#17
+EN: "Can I get this open somehow?"
+
+## FILE events_Ch1_Ending_8_Lakeside.po (12 entries)
+events_Ch1_Ending_8_Lakeside.po#0
+EN: "There's no boat."
+events_Ch1_Ending_8_Lakeside.po#1
+EN: "Only red."
+events_Ch1_Ending_8_Lakeside.po#2
+EN: "A red rabbit."
+events_Ch1_Ending_8_Lakeside.po#3
+EN: "It's not breathing."
+events_Ch1_Ending_8_Lakeside.po#4
+EN: "The crow that was here is gone."
+events_Ch1_Ending_8_Lakeside.po#5
+EN: "Wooden logs stick out from the bloody water."
+events_Ch1_Ending_8_Lakeside.po#6
+EN: "A note is attached to the tree. It says:"
+events_Ch1_Ending_8_Lakeside.po#7
+EN: "\"THE MONSTER\nLOVED MEAT\nHATED WATER\""
+events_Ch1_Ending_8_Lakeside.po#8
+EN: "The way to the temple is sealed off."
+events_Ch1_Ending_8_Lakeside.po#9
+EN: "Nothing but trees here."
+events_Ch1_Ending_8_Lakeside.po#10
+EN: "The way back seems to be gone."
+events_Ch1_Ending_8_Lakeside.po#11
+EN: "This way is closed off by trees."
+
+## FILE events_Ch1_Ending_8_Lakeside_2.po (2 entries)
+events_Ch1_Ending_8_Lakeside_2.po#0
+EN: "The faucet won't turn on."
+events_Ch1_Ending_8_Lakeside_2.po#1
+EN: "The water is now a bloody red shade."
+
+## FILE events_Ch1_Ending_8_Lakeside_Temple.po (6 entries)
+events_Ch1_Ending_8_Lakeside_Temple.po#0
+EN: "A note details how to unclog some pipes..."
+events_Ch1_Ending_8_Lakeside_Temple.po#1
+EN: "...but you have bigger problems right now."
+events_Ch1_Ending_8_Lakeside_Temple.po#2
+EN: "A shrine of some sorts."
+events_Ch1_Ending_8_Lakeside_Temple.po#3
+EN: "There's no longer a goldfish inside the bowl."
+events_Ch1_Ending_8_Lakeside_Temple.po#4
+EN: "The goldfish sits unmoving at the bottom of the bowl."
+events_Ch1_Ending_8_Lakeside_Temple.po#5
+EN: "The water has turned blood red."
+
+## FILE events_Ch1_Facility_B1F_ControlRoom.po (138 entries)
+events_Ch1_Facility_B1F_ControlRoom.po#0
+EN: "Hm...? Not working...?"
+events_Ch1_Facility_B1F_ControlRoom.po#1
+EN: "Those two thingies look burnt."
+events_Ch1_Facility_B1F_ControlRoom.po#2
+EN: "Ah, there's two blown fuses. No wonder."
+events_Ch1_Facility_B1F_ControlRoom.po#3
+EN: "Let's throw this damaged fuse away."
+events_Ch1_Facility_B1F_ControlRoom.po#4
+EN: "Why? Just use it as a zero or something."
+events_Ch1_Facility_B1F_ControlRoom.po#5
+EN: "No... that's really not how fuses work."
+events_Ch1_Facility_B1F_ControlRoom.po#6
+EN: "A broken fuse won't complete the circuit."
+events_Ch1_Facility_B1F_ControlRoom.po#7
+EN: "I see... so it's zero if you remove it?"
+events_Ch1_Facility_B1F_ControlRoom.po#8
+EN: "No... that's just... it also won't complete the circuit. You can't make a zero."
+events_Ch1_Facility_B1F_ControlRoom.po#9
+EN: "Just... leave this to me, okay?"
+events_Ch1_Facility_B1F_ControlRoom.po#10
+EN: "Roger!"
+events_Ch1_Facility_B1F_ControlRoom.po#11
+EN: "You hear something unlocking in the distance."
+events_Ch1_Facility_B1F_ControlRoom.po#12
+EN: "What? I didn't hear anything."
+events_Ch1_Facility_B1F_ControlRoom.po#13
+EN: "...You're breaking my immersion."
+events_Ch1_Facility_B1F_ControlRoom.po#14
+EN: "What in the world was that?"
+events_Ch1_Facility_B1F_ControlRoom.po#15
+EN: "Can't say I didn't warn you."
+events_Ch1_Facility_B1F_ControlRoom.po#16
+EN: "Wait."
+events_Ch1_Facility_B1F_ControlRoom.po#17
+EN: "...?"
+events_Ch1_Facility_B1F_ControlRoom.po#18
+EN: "Taking that one out might be a really bad idea."
+events_Ch1_Facility_B1F_ControlRoom.po#19
+EN: "I saw some doors like that before. I don't think we wanna open them."
+events_Ch1_Facility_B1F_ControlRoom.po#20
+EN: "I see..."
+events_Ch1_Facility_B1F_ControlRoom.po#21
+EN: "(Maybe there's a better way?)"
+events_Ch1_Facility_B1F_ControlRoom.po#22
+EN: "Do you think the elevator works now?"
+events_Ch1_Facility_B1F_ControlRoom.po#23
+EN: "Ah, that's satisfying."
+events_Ch1_Facility_B1F_ControlRoom.po#24
+EN: "Good job!"
+events_Ch1_Facility_B1F_ControlRoom.po#25
+EN: "That sounded pretty big."
+events_Ch1_Facility_B1F_ControlRoom.po#26
+EN: "Let's check the water level."
+events_Ch1_Facility_B1F_ControlRoom.po#27
+EN: "There's already a handle there."
+events_Ch1_Facility_B1F_ControlRoom.po#28 [events.Ch1_Facility_B1F_ControlRoom.event_handle_on_wrong_valve.dlg.narrator]
+EN: "You try to fit the handle in the slot..."
+events_Ch1_Facility_B1F_ControlRoom.po#29
+EN: "But it doesn't fit."
+events_Ch1_Facility_B1F_ControlRoom.po#30
+EN: "The lights... ah... not nice."
+events_Ch1_Facility_B1F_ControlRoom.po#31
+EN: "Why doesn't this work?"
+events_Ch1_Facility_B1F_ControlRoom.po#32
+EN: "We probably need to fill all four slots."
+events_Ch1_Facility_B1F_ControlRoom.po#33
+EN: "Otherwise the thing inside won't make contact."
+events_Ch1_Facility_B1F_ControlRoom.po#34
+EN: "Right, contact."
+events_Ch1_Facility_B1F_ControlRoom.po#35 [events.Ch1_Facility_B1F_ControlRoom.item_handle_1_on_valve_1.dlg.narrator]
+EN: "You place the handle in the slot."
+events_Ch1_Facility_B1F_ControlRoom.po#36 [events.Ch1_Facility_B1F_ControlRoom.item_handle_1_on_valve_4.dlg.narrator]
+EN: "You try to fit the handle in the slot..."
+events_Ch1_Facility_B1F_ControlRoom.po#37 [events.Ch1_Facility_B1F_ControlRoom.item_handle_1_on_valve_4.dlg.narrator]
+EN: "The handle fits!"
+events_Ch1_Facility_B1F_ControlRoom.po#38
+EN: "Of course, a diamond is just a rotated square."
+events_Ch1_Facility_B1F_ControlRoom.po#39
+EN: "Yep."
+events_Ch1_Facility_B1F_ControlRoom.po#40 [events.Ch1_Facility_B1F_ControlRoom.item_handle_2_on_valve_2.dlg.narrator]
+EN: "You place the handle in the slot."
+events_Ch1_Facility_B1F_ControlRoom.po#41 [events.Ch1_Facility_B1F_ControlRoom.item_handle_3_on_valve_2.dlg.narrator]
+EN: "You try to fit the handle in the slot..."
+events_Ch1_Facility_B1F_ControlRoom.po#42
+EN: "What are you doing? Those shapes don't match."
+events_Ch1_Facility_B1F_ControlRoom.po#43 [events.Ch1_Facility_B1F_ControlRoom.item_handle_3_on_valve_2.dlg.narrator]
+EN: "The handle fits!"
+events_Ch1_Facility_B1F_ControlRoom.po#44
+EN: "...Huh."
+events_Ch1_Facility_B1F_ControlRoom.po#45 [events.Ch1_Facility_B1F_ControlRoom.item_handle_3_on_valve_3.dlg.narrator]
+EN: "You place the handle in the slot."
+events_Ch1_Facility_B1F_ControlRoom.po#46 [events.Ch1_Facility_B1F_ControlRoom.item_handle_4_on_valve_1.dlg.narrator]
+EN: "You try to fit the handle in the slot..."
+events_Ch1_Facility_B1F_ControlRoom.po#47 [events.Ch1_Facility_B1F_ControlRoom.item_handle_4_on_valve_1.dlg.narrator]
+EN: "The handle fits!"
+events_Ch1_Facility_B1F_ControlRoom.po#48
+EN: "Are you switching them around...?"
+events_Ch1_Facility_B1F_ControlRoom.po#49
+EN: "I'm just trying things."
+events_Ch1_Facility_B1F_ControlRoom.po#50 [events.Ch1_Facility_B1F_ControlRoom.item_handle_4_on_valve_4.dlg.narrator]
+EN: "You place the handle in the slot."
+events_Ch1_Facility_B1F_ControlRoom.po#51
+EN: "A heavy barrel. It can't be moved."
+events_Ch1_Facility_B1F_ControlRoom.po#52
+EN: "There's a valve handle and a key on the barrel."
+events_Ch1_Facility_B1F_ControlRoom.po#53
+EN: "Take ${item:ch1.facility_handle_square} and ${item:ch1.facility_key_archives}?"
+events_Ch1_Facility_B1F_ControlRoom.po#54 [events.Ch1_Facility_B1F_ControlRoom.misc_barrel_1.choice.Take ${item:ch1.facility_handle_square} and ${item:ch1.facility_key_archives}?]
+EN: "Yes"
+events_Ch1_Facility_B1F_ControlRoom.po#55 [events.Ch1_Facility_B1F_ControlRoom.misc_barrel_1.choice.Take ${item:ch1.facility_handle_square} and ${item:ch1.facility_key_archives}?]
+EN: "No"
+events_Ch1_Facility_B1F_ControlRoom.po#56
+EN: "Some sort of machine."
+events_Ch1_Facility_B1F_ControlRoom.po#57
+EN: "It's whirring loudly."
+events_Ch1_Facility_B1F_ControlRoom.po#58
+EN: "Some large lockers. You could probably fit inside."
+events_Ch1_Facility_B1F_ControlRoom.po#59
+EN: "There's something in here..."
+events_Ch1_Facility_B1F_ControlRoom.po#60
+EN: "There's nothing else of use."
+events_Ch1_Facility_B1F_ControlRoom.po#61
+EN: "A large machine attached to some pipes."
+events_Ch1_Facility_B1F_ControlRoom.po#62
+EN: "There's a note here:"
+events_Ch1_Facility_B1F_ControlRoom.po#63
+EN: "\"In Case of Emergency - Drain and Flood System"
+events_Ch1_Facility_B1F_ControlRoom.po#64
+EN: "In order for the draining system to work, the correct fuse must first be in place."
+events_Ch1_Facility_B1F_ControlRoom.po#65
+EN: "Rotate all 4 valve handles, this will activate the flood."
+events_Ch1_Facility_B1F_ControlRoom.po#66
+EN: "It is irreversible, so don't do this without notifying the-\""
+events_Ch1_Facility_B1F_ControlRoom.po#67
+EN: "...The rest of the note is torn off."
+events_Ch1_Facility_B1F_ControlRoom.po#68
+EN: "Looks like an electrical panel."
+events_Ch1_Facility_B1F_ControlRoom.po#69
+EN: "Take a closer look?"
+events_Ch1_Facility_B1F_ControlRoom.po#70 [events.Ch1_Facility_B1F_ControlRoom.misc_panel.choice.Take a closer look?]
+EN: "Yes"
+events_Ch1_Facility_B1F_ControlRoom.po#71 [events.Ch1_Facility_B1F_ControlRoom.misc_panel.choice.Take a closer look?]
+EN: "No"
+events_Ch1_Facility_B1F_ControlRoom.po#72
+EN: "A slot to place a valve wheel. The indentation has a square shape."
+events_Ch1_Facility_B1F_ControlRoom.po#73 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.choice]
+EN: "Turn it?"
+events_Ch1_Facility_B1F_ControlRoom.po#74 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.choice.Turn it?]
+EN: "Turn the wheel"
+events_Ch1_Facility_B1F_ControlRoom.po#75 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.choice.Turn it?]
+EN: "Remove the wheel"
+events_Ch1_Facility_B1F_ControlRoom.po#76 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.choice.Turn it?]
+EN: "Do nothing"
+events_Ch1_Facility_B1F_ControlRoom.po#77 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.dlg.narrator]
+EN: "The wheel won't turn."
+events_Ch1_Facility_B1F_ControlRoom.po#78 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_1.dlg.narrator]
+EN: "It won't turn anymore."
+events_Ch1_Facility_B1F_ControlRoom.po#79
+EN: "A slot to place a valve wheel. The indentation has a pentagon shape."
+events_Ch1_Facility_B1F_ControlRoom.po#80 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.choice]
+EN: "Turn it?"
+events_Ch1_Facility_B1F_ControlRoom.po#81 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.choice.Turn it?]
+EN: "Turn the wheel"
+events_Ch1_Facility_B1F_ControlRoom.po#82 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.choice.Turn it?]
+EN: "Remove the wheel"
+events_Ch1_Facility_B1F_ControlRoom.po#83 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.choice.Turn it?]
+EN: "Do nothing"
+events_Ch1_Facility_B1F_ControlRoom.po#84 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.dlg.narrator]
+EN: "The wheel won't turn."
+events_Ch1_Facility_B1F_ControlRoom.po#85 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_2.dlg.narrator]
+EN: "It won't turn anymore."
+events_Ch1_Facility_B1F_ControlRoom.po#86
+EN: "A slot to place a valve wheel. The indentation has a star shape."
+events_Ch1_Facility_B1F_ControlRoom.po#87 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.choice]
+EN: "Turn it?"
+events_Ch1_Facility_B1F_ControlRoom.po#88 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.choice.Turn it?]
+EN: "Turn the wheel"
+events_Ch1_Facility_B1F_ControlRoom.po#89 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.choice.Turn it?]
+EN: "Remove the wheel"
+events_Ch1_Facility_B1F_ControlRoom.po#90 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.choice.Turn it?]
+EN: "Do nothing"
+events_Ch1_Facility_B1F_ControlRoom.po#91 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.dlg.narrator]
+EN: "The wheel won't turn."
+events_Ch1_Facility_B1F_ControlRoom.po#92 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_3.dlg.narrator]
+EN: "It won't turn anymore."
+events_Ch1_Facility_B1F_ControlRoom.po#93
+EN: "A slot to place a valve wheel. The indentation has a diamond shape."
+events_Ch1_Facility_B1F_ControlRoom.po#94 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.choice]
+EN: "Turn it?"
+events_Ch1_Facility_B1F_ControlRoom.po#95 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.choice.Turn it?]
+EN: "Turn the wheel"
+events_Ch1_Facility_B1F_ControlRoom.po#96 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.choice.Turn it?]
+EN: "Remove the wheel"
+events_Ch1_Facility_B1F_ControlRoom.po#97 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.choice.Turn it?]
+EN: "Do nothing"
+events_Ch1_Facility_B1F_ControlRoom.po#98 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.dlg.narrator]
+EN: "The wheel won't turn."
+events_Ch1_Facility_B1F_ControlRoom.po#99 [events.Ch1_Facility_B1F_ControlRoom.misc_valve_4.dlg.narrator]
+EN: "It won't turn anymore."
+events_Ch1_Facility_B1F_ControlRoom.po#100
+EN: "Looks like the large gate we saw earlier..."
+events_Ch1_Facility_B1F_ControlRoom.po#101
+EN: "Doors?"
+events_Ch1_Facility_B1F_ControlRoom.po#102
+EN: "This is probably an elevator."
+events_Ch1_Facility_B1F_ControlRoom.po#103
+EN: "Lights."
+events_Ch1_Facility_B1F_ControlRoom.po#104
+EN: "Water?"
+events_Ch1_Facility_B1F_ControlRoom.po#105
+EN: "An empty slot where a fuse may fit."
+events_Ch1_Facility_B1F_ControlRoom.po#106
+EN: "(Looks like I have to rearrange the fuses to match the display.)"
+events_Ch1_Facility_B1F_ControlRoom.po#107
+EN: "An empty fuse slot."
+events_Ch1_Facility_B1F_ControlRoom.po#108
+EN: "Place a fuse?"
+events_Ch1_Facility_B1F_ControlRoom.po#109
+EN: "Place fuse no.5"
+events_Ch1_Facility_B1F_ControlRoom.po#110
+EN: "Place fuse no.10"
+events_Ch1_Facility_B1F_ControlRoom.po#111
+EN: "Place fuse no.15"
+events_Ch1_Facility_B1F_ControlRoom.po#112
+EN: "Place fuse no.20"
+events_Ch1_Facility_B1F_ControlRoom.po#113
+EN: "Place fuse no.25"
+events_Ch1_Facility_B1F_ControlRoom.po#114
+EN: "Place fuse no.40"
+events_Ch1_Facility_B1F_ControlRoom.po#115
+EN: "Do not"
+events_Ch1_Facility_B1F_ControlRoom.po#116
+EN: "It's a spider!"
+events_Ch1_Facility_B1F_ControlRoom.po#117
+EN: "I see that."
+events_Ch1_Facility_B1F_ControlRoom.po#118
+EN: "Are you scared of spiders?"
+events_Ch1_Facility_B1F_ControlRoom.po#119
+EN: "Not really."
+events_Ch1_Facility_B1F_ControlRoom.po#120
+EN: "So, what, if you see a spider in your house you just LEAVE it there?!"
+events_Ch1_Facility_B1F_ControlRoom.po#121
+EN: "That's crazy."
+events_Ch1_Facility_B1F_ControlRoom.po#122
+EN: "What else should I be doing?"
+events_Ch1_Facility_B1F_ControlRoom.po#123
+EN: "I don't know, most people kill it with a shoe or something."
+events_Ch1_Facility_B1F_ControlRoom.po#124
+EN: "Why?"
+events_Ch1_Facility_B1F_ControlRoom.po#125
+EN: "I dunno, they crawl and stuff. They're creepy."
+events_Ch1_Facility_B1F_ControlRoom.po#126
+EN: "Why should it die for something that isn't its fault?"
+events_Ch1_Facility_B1F_ControlRoom.po#127
+EN: "..."
+events_Ch1_Facility_B1F_ControlRoom.po#128
+EN: "That's fair."
+events_Ch1_Facility_B1F_ControlRoom.po#129
+EN: "Just so you know, I don't kill spiders."
+events_Ch1_Facility_B1F_ControlRoom.po#130
+EN: "I see."
+events_Ch1_Facility_B1F_ControlRoom.po#131
+EN: "I used to, but now I just put them outside."
+events_Ch1_Facility_B1F_ControlRoom.po#132
+EN: "Great."
+events_Ch1_Facility_B1F_ControlRoom.po#133
+EN: "A spider hangs from here."
+events_Ch1_Facility_B1F_ControlRoom.po#134
+EN: "A spider sits here."
+events_Ch1_Facility_B1F_ControlRoom.po#135
+EN: "Take out the fuse?"
+events_Ch1_Facility_B1F_ControlRoom.po#136 [events.Ch1_Facility_B1F_ControlRoom.pnc_fusebox_takefuse.choice.Take out the fuse?]
+EN: "Yes"
+events_Ch1_Facility_B1F_ControlRoom.po#137 [events.Ch1_Facility_B1F_ControlRoom.pnc_fusebox_takefuse.choice.Take out the fuse?]
+EN: "No"
+
+## FILE events_Ch1_Facility_B1F_Elevator.po (4 entries)
+events_Ch1_Facility_B1F_Elevator.po#0
+EN: "Nothing happens."
+events_Ch1_Facility_B1F_Elevator.po#1
+EN: "The elevator is already here."
+events_Ch1_Facility_B1F_Elevator.po#2
+EN: "It's not smart to call it when there's creatures so close..."
+events_Ch1_Facility_B1F_Elevator.po#3
+EN: "An elevator door."
+
+## FILE events_Ch1_Facility_B1F_Hallway.po (27 entries)
+events_Ch1_Facility_B1F_Hallway.po#0
+EN: "There's something in there...!"
+events_Ch1_Facility_B1F_Hallway.po#1
+EN: "Now is probably not a good time to go inside."
+events_Ch1_Facility_B1F_Hallway.po#2
+EN: "Take ${item:ch1.bucket}?"
+events_Ch1_Facility_B1F_Hallway.po#3
+EN: "Yes"
+events_Ch1_Facility_B1F_Hallway.po#4
+EN: "No"
+events_Ch1_Facility_B1F_Hallway.po#5
+EN: "Cool, a bucket."
+events_Ch1_Facility_B1F_Hallway.po#6
+EN: "You can do lots of things with that."
+events_Ch1_Facility_B1F_Hallway.po#7
+EN: "Like...?"
+events_Ch1_Facility_B1F_Hallway.po#8
+EN: "Hmmm..."
+events_Ch1_Facility_B1F_Hallway.po#9
+EN: "We could try removing all the water with it."
+events_Ch1_Facility_B1F_Hallway.po#10 [events.Ch1_Facility_B1F_Hallway.misc_bucket.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B1F_Hallway.po#11
+EN: "You could wear it as a hat...?"
+events_Ch1_Facility_B1F_Hallway.po#12
+EN: "A broken terrarium."
+events_Ch1_Facility_B1F_Hallway.po#13
+EN: "This looks like the box I was carrying the caterpillar in..."
+events_Ch1_Facility_B1F_Hallway.po#14
+EN: "Large windows."
+events_Ch1_Facility_B1F_Hallway.po#15
+EN: "You can vaguely see some machinery inside."
+events_Ch1_Facility_B1F_Hallway.po#16
+EN: "You can see something lurking inside."
+events_Ch1_Facility_B1F_Hallway.po#17 [events.Ch1_Facility_B1F_Hallway.move_exit.dlg.narrator]
+EN: "There's a door here, but it won't open."
+events_Ch1_Facility_B1F_Hallway.po#18
+EN: "This is the door to the surface."
+events_Ch1_Facility_B1F_Hallway.po#19
+EN: "...Huh? It's locked?"
+events_Ch1_Facility_B1F_Hallway.po#20
+EN: "Are we trapped after all?"
+events_Ch1_Facility_B1F_Hallway.po#21
+EN: "It can't be, I just came through here... Do we need a key?"
+events_Ch1_Facility_B1F_Hallway.po#22
+EN: "There's no keyhole."
+events_Ch1_Facility_B1F_Hallway.po#23
+EN: "Huh... good eye."
+events_Ch1_Facility_B1F_Hallway.po#24
+EN: "We'll just have to do as Rune said and go deeper down."
+events_Ch1_Facility_B1F_Hallway.po#25 [events.Ch1_Facility_B1F_Hallway.move_exit_sai.dlg.narrator]
+EN: "There's a door here, but it won't open."
+events_Ch1_Facility_B1F_Hallway.po#26
+EN: "There's a crack in the wall."
+
+## FILE events_Ch1_Facility_B1F_PrivateRoom_A.po (5 entries)
+events_Ch1_Facility_B1F_PrivateRoom_A.po#0
+EN: "A small field of white lilies."
+events_Ch1_Facility_B1F_PrivateRoom_A.po#1
+EN: "A small golden music box."
+events_Ch1_Facility_B1F_PrivateRoom_A.po#2
+EN: "Play it?"
+events_Ch1_Facility_B1F_PrivateRoom_A.po#3
+EN: "Yes"
+events_Ch1_Facility_B1F_PrivateRoom_A.po#4
+EN: "No"
+
+## FILE events_Ch1_Facility_B1F_PrivateRoom_C.po (23 entries)
+events_Ch1_Facility_B1F_PrivateRoom_C.po#0
+EN: "The silhouette of a large clock is reflected here."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#1
+EN: "A large window shaped like a clock towers above you."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#2
+EN: "The time is set to 12:00."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#3
+EN: "There you are!"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#4
+EN: "How'd you get in there?"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#5
+EN: "I got zapped, like there's something keeping me out."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#6
+EN: "Really?"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#7
+EN: "You didn't even notice me gone!?"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#8
+EN: "...."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#9
+EN: "No."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#10
+EN: "Cold..."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#11
+EN: "So what was in there anyway?"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#12
+EN: "Anything fun?"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#13
+EN: "Yes, very fun."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#14
+EN: "What? Really??"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#15
+EN: "What was it?"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#16
+EN: "I can't tell you."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#17
+EN: "Huh?!"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#18
+EN: "Why not??"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#19
+EN: "Because it's more fun that way."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#20
+EN: "No way, don't do me dirty like this!"
+events_Ch1_Facility_B1F_PrivateRoom_C.po#21
+EN: "..."
+events_Ch1_Facility_B1F_PrivateRoom_C.po#22
+EN: "(It's strange though. Why wasn't he able to enter?)"
+
+## FILE events_Ch1_Facility_B2F_Archives.po (44 entries)
+events_Ch1_Facility_B2F_Archives.po#0
+EN: "Wait... you made me climb over all those boxes for nothing?"
+events_Ch1_Facility_B2F_Archives.po#1
+EN: "It wasn't for nothing. Exercise is good for you."
+events_Ch1_Facility_B2F_Archives.po#2
+EN: "Huuuh?! I can't believe this..."
+events_Ch1_Facility_B2F_Archives.po#3
+EN: "Man... it's really stuffy in there. I don't wanna do that again."
+events_Ch1_Facility_B2F_Archives.po#4
+EN: "It doesn't look like we can reach it to go back anyway."
+events_Ch1_Facility_B2F_Archives.po#5
+EN: "What?!"
+events_Ch1_Facility_B2F_Archives.po#6
+EN: "We're stuck?!"
+events_Ch1_Facility_B2F_Archives.po#7
+EN: "There's a door right there."
+events_Ch1_Facility_B2F_Archives.po#8
+EN: "Sheesh... why are all the vents exits so high up..."
+events_Ch1_Facility_B2F_Archives.po#9
+EN: "If you're going to make them traversable, at least put them at a reasonable height."
+events_Ch1_Facility_B2F_Archives.po#10
+EN: "A bookshelf with very few remaining books."
+events_Ch1_Facility_B2F_Archives.po#11 [events.Ch1_Facility_B2F_Archives.misc_bookcase.choice]
+EN: "Read a passage?"
+events_Ch1_Facility_B2F_Archives.po#12 [events.Ch1_Facility_B2F_Archives.misc_bookcase.choice.Read a passage?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Archives.po#13 [events.Ch1_Facility_B2F_Archives.misc_bookcase.choice.Read a passage?]
+EN: "No"
+events_Ch1_Facility_B2F_Archives.po#14
+EN: "All of the pages are blank."
+events_Ch1_Facility_B2F_Archives.po#15
+EN: "A bookshelf with very few remaining books. All of their pages are blank."
+events_Ch1_Facility_B2F_Archives.po#16 [events.Ch1_Facility_B2F_Archives.misc_bookcase_6.dlg.narrator]
+EN: "An empty bookshelf."
+events_Ch1_Facility_B2F_Archives.po#17
+EN: "...Actually, there's a key at the very back."
+events_Ch1_Facility_B2F_Archives.po#18
+EN: "A purple book."
+events_Ch1_Facility_B2F_Archives.po#19 [events.Ch1_Facility_B2F_Archives.misc_bookcase_7.choice]
+EN: "Read a passage?"
+events_Ch1_Facility_B2F_Archives.po#20 [events.Ch1_Facility_B2F_Archives.misc_bookcase_7.choice.Read a passage?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Archives.po#21 [events.Ch1_Facility_B2F_Archives.misc_bookcase_7.choice.Read a passage?]
+EN: "No"
+events_Ch1_Facility_B2F_Archives.po#22
+EN: "All of its pages are blank, but you can see a faint outline of some letters."
+events_Ch1_Facility_B2F_Archives.po#23
+EN: "(Have all of these books been erased... somehow?)"
+events_Ch1_Facility_B2F_Archives.po#24
+EN: "Someone didn't want to leave any traces here."
+events_Ch1_Facility_B2F_Archives.po#25
+EN: "I agree."
+events_Ch1_Facility_B2F_Archives.po#26 [events.Ch1_Facility_B2F_Archives.misc_bookcase_empty.dlg.narrator]
+EN: "An empty bookshelf."
+events_Ch1_Facility_B2F_Archives.po#27
+EN: "There's a hole on the floor."
+events_Ch1_Facility_B2F_Archives.po#28
+EN: "Going down there is out of the question."
+events_Ch1_Facility_B2F_Archives.po#29
+EN: "Crawl inside?"
+events_Ch1_Facility_B2F_Archives.po#30 [events.Ch1_Facility_B2F_Archives.move_vent.choice.Crawl inside?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Archives.po#31 [events.Ch1_Facility_B2F_Archives.move_vent.choice.Crawl inside?]
+EN: "No"
+events_Ch1_Facility_B2F_Archives.po#32
+EN: "It's not a good idea to go in there without a way out."
+events_Ch1_Facility_B2F_Archives.po#33
+EN: "A ventilation shaft."
+events_Ch1_Facility_B2F_Archives.po#34
+EN: "The cover is screwed in."
+events_Ch1_Facility_B2F_Archives.po#35
+EN: "Hmm..."
+events_Ch1_Facility_B2F_Archives.po#36
+EN: "Ah. I spot a shiny over there."
+events_Ch1_Facility_B2F_Archives.po#37
+EN: "A... \"shiny\"?"
+events_Ch1_Facility_B2F_Archives.po#38
+EN: "You know... a useful item."
+events_Ch1_Facility_B2F_Archives.po#39
+EN: "How do you know it will be useful..."
+events_Ch1_Facility_B2F_Archives.po#40
+EN: "Might need to push some boxes around to get it though."
+events_Ch1_Facility_B2F_Archives.po#41
+EN: "Arrange the boxes?"
+events_Ch1_Facility_B2F_Archives.po#42 [events.Ch1_Facility_B2F_Archives.on_enter_puzzle.choice.Arrange the boxes?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Archives.po#43 [events.Ch1_Facility_B2F_Archives.on_enter_puzzle.choice.Arrange the boxes?]
+EN: "No"
+
+## FILE events_Ch1_Facility_B2F_Bathroom.po (130 entries)
+events_Ch1_Facility_B2F_Bathroom.po#0
+EN: "(Huh... A bathroom?)"
+events_Ch1_Facility_B2F_Bathroom.po#1
+EN: "Um... excuse me."
+events_Ch1_Facility_B2F_Bathroom.po#2
+EN: "Could you wait outside?"
+events_Ch1_Facility_B2F_Bathroom.po#3
+EN: "Wha-? Oh. Of course."
+events_Ch1_Facility_B2F_Bathroom.po#4
+EN: "I- ...I guess I'll stay out there."
+events_Ch1_Facility_B2F_Bathroom.po#5
+EN: "Scream if you need me."
+events_Ch1_Facility_B2F_Bathroom.po#6
+EN: "...I won't."
+events_Ch1_Facility_B2F_Bathroom.po#7
+EN: "(Now I get to have some time away from that guy.)"
+events_Ch1_Facility_B2F_Bathroom.po#8
+EN: "(Is it really safe to have him around?)"
+events_Ch1_Facility_B2F_Bathroom.po#9
+EN: "(A bathroom?)"
+events_Ch1_Facility_B2F_Bathroom.po#10
+EN: "(I hope that guy won't find me here.)"
+events_Ch1_Facility_B2F_Bathroom.po#11
+EN: "(I don't really trust him... Hopefully he's not searching for me...)"
+events_Ch1_Facility_B2F_Bathroom.po#12
+EN: "(Hiro would tell me to have a bit of faith in others, but...)"
+events_Ch1_Facility_B2F_Bathroom.po#13 [events.Ch1_Facility_B2F_Bathroom.event_hiro_call.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B2F_Bathroom.po#14
+EN: "(I wonder if I could ask Hiro.)"
+events_Ch1_Facility_B2F_Bathroom.po#15
+EN: "(Is it even possible to call from here?)"
+events_Ch1_Facility_B2F_Bathroom.po#16
+EN: "(I still have no signal... but... that didn't matter last time.)"
+events_Ch1_Facility_B2F_Bathroom.po#17
+EN: "Oh... I'm out of battery."
+events_Ch1_Facility_B2F_Bathroom.po#18
+EN: "That's not good... I suppose using it as a flashlight killed it."
+events_Ch1_Facility_B2F_Bathroom.po#19
+EN: "...Oh well."
+events_Ch1_Facility_B2F_Bathroom.po#20
+EN: "I'll give it a try."
+events_Ch1_Facility_B2F_Bathroom.po#21
+EN: "Lace!"
+events_Ch1_Facility_B2F_Bathroom.po#22
+EN: "Oh good..."
+events_Ch1_Facility_B2F_Bathroom.po#23
+EN: "Thank goodness I can reach you, Hiro..."
+events_Ch1_Facility_B2F_Bathroom.po#24
+EN: "Are you alright!?"
+events_Ch1_Facility_B2F_Bathroom.po#25
+EN: "What happened!?"
+events_Ch1_Facility_B2F_Bathroom.po#26
+EN: "Are you safe!?"
+events_Ch1_Facility_B2F_Bathroom.po#27
+EN: "Yes, I'm okay."
+events_Ch1_Facility_B2F_Bathroom.po#28
+EN: "(Though I did fall down the stairs and wake up in some sort of dungeon...)"
+events_Ch1_Facility_B2F_Bathroom.po#29
+EN: "(and there's a strange guy following me everywhere...)"
+events_Ch1_Facility_B2F_Bathroom.po#30
+EN: "(...and there was a strange guy following me everywhere...)"
+events_Ch1_Facility_B2F_Bathroom.po#31
+EN: "(...and Rune said there's no way out.)"
+events_Ch1_Facility_B2F_Bathroom.po#32
+EN: "Everything is okay, don't worry."
+events_Ch1_Facility_B2F_Bathroom.po#33
+EN: "Thank god."
+events_Ch1_Facility_B2F_Bathroom.po#34
+EN: "Is everything alright? Why are you whispering?"
+events_Ch1_Facility_B2F_Bathroom.po#35
+EN: "Because there's someone right outside, and..."
+events_Ch1_Facility_B2F_Bathroom.po#36
+EN: "Because someone might be looking for me."
+events_Ch1_Facility_B2F_Bathroom.po#37
+EN: "An enemy!?"
+events_Ch1_Facility_B2F_Bathroom.po#38
+EN: "No, well... he says he's not."
+events_Ch1_Facility_B2F_Bathroom.po#39
+EN: "And now he's following me around."
+events_Ch1_Facility_B2F_Bathroom.po#40
+EN: "You made a friend!?"
+events_Ch1_Facility_B2F_Bathroom.po#41 [events.Ch1_Facility_B2F_Bathroom.event_hiro_call.dlg.lacie]
+EN: "No."
+events_Ch1_Facility_B2F_Bathroom.po#42
+EN: "I don't really trust him."
+events_Ch1_Facility_B2F_Bathroom.po#43
+EN: "But maybe it's better to have company! He might be willing to tag along and help!"
+events_Ch1_Facility_B2F_Bathroom.po#44
+EN: "But... that's why it's strange."
+events_Ch1_Facility_B2F_Bathroom.po#45
+EN: "Why is he willing to tag along?"
+events_Ch1_Facility_B2F_Bathroom.po#46
+EN: "...You know how people act around me, Hiro..."
+events_Ch1_Facility_B2F_Bathroom.po#47
+EN: "And he's just acting...like nothing is wrong with me."
+events_Ch1_Facility_B2F_Bathroom.po#48 [events.Ch1_Facility_B2F_Bathroom.event_hiro_call.dlg.hiro]
+EN: "Hmmm..."
+events_Ch1_Facility_B2F_Bathroom.po#49
+EN: "You sound conflicted."
+events_Ch1_Facility_B2F_Bathroom.po#50
+EN: "Well... I don't really care, I just..."
+events_Ch1_Facility_B2F_Bathroom.po#51
+EN: "He's just shady."
+events_Ch1_Facility_B2F_Bathroom.po#52
+EN: "Well, tell you what. It's your choice."
+events_Ch1_Facility_B2F_Bathroom.po#53
+EN: "You can have him tag along and see how it plays out..."
+events_Ch1_Facility_B2F_Bathroom.po#54
+EN: "...or you can ditch him."
+events_Ch1_Facility_B2F_Bathroom.po#55
+EN: "No, well... he said he's not."
+events_Ch1_Facility_B2F_Bathroom.po#56
+EN: "But... it doesn't matter. I already got rid of him."
+events_Ch1_Facility_B2F_Bathroom.po#57
+EN: "Well, I can't condone murder but..."
+events_Ch1_Facility_B2F_Bathroom.po#58
+EN: "No! Not like that! Hiro!"
+events_Ch1_Facility_B2F_Bathroom.po#59
+EN: "He's still somewhere around... I just slipped away for a bit."
+events_Ch1_Facility_B2F_Bathroom.po#60
+EN: "Well, tell you what."
+events_Ch1_Facility_B2F_Bathroom.po#61
+EN: "Next time he finds you, you could try locking him up somewhere."
+events_Ch1_Facility_B2F_Bathroom.po#62
+EN: "Huh... it's not like you to suggest something like that."
+events_Ch1_Facility_B2F_Bathroom.po#63
+EN: "Well, I personally think you should have a bit of faith in him! But it's up to you."
+events_Ch1_Facility_B2F_Bathroom.po#64
+EN: "Well, I personally think you could go back and apologize."
+events_Ch1_Facility_B2F_Bathroom.po#65
+EN: "Nothing wrong with making a friend, right? Still, it's up to you."
+events_Ch1_Facility_B2F_Bathroom.po#66
+EN: "(Yeah... that's more like it.)"
+events_Ch1_Facility_B2F_Bathroom.po#67
+EN: "I should go."
+events_Ch1_Facility_B2F_Bathroom.po#68
+EN: "Be careful, Lace."
+events_Ch1_Facility_B2F_Bathroom.po#69
+EN: "Get back home safely."
+events_Ch1_Facility_B2F_Bathroom.po#70 [events.Ch1_Facility_B2F_Bathroom.event_hiro_call.dlg.lacie]
+EN: "Yeah."
+events_Ch1_Facility_B2F_Bathroom.po#71 [events.Ch1_Facility_B2F_Bathroom.item_bucket_on_drain.dlg.sai]
+EN: "..."
+events_Ch1_Facility_B2F_Bathroom.po#72
+EN: "I can't believe I'm entertaining this idea."
+events_Ch1_Facility_B2F_Bathroom.po#73
+EN: "This is the stupidest thing I've ever done."
+events_Ch1_Facility_B2F_Bathroom.po#74
+EN: "Just a few more trips!"
+events_Ch1_Facility_B2F_Bathroom.po#75
+EN: "This'll work, you'll see."
+events_Ch1_Facility_B2F_Bathroom.po#76
+EN: "There's no way."
+events_Ch1_Facility_B2F_Bathroom.po#77
+EN: "At least this is a good workout."
+events_Ch1_Facility_B2F_Bathroom.po#78
+EN: "(I'm not fit enough for this...)"
+events_Ch1_Facility_B2F_Bathroom.po#79
+EN: "Sigh... What makes you think the drain isn't connected to the water we're removing..."
+events_Ch1_Facility_B2F_Bathroom.po#80
+EN: "Hm... I don't know."
+events_Ch1_Facility_B2F_Bathroom.po#81
+EN: "Well, too late to consider that now."
+events_Ch1_Facility_B2F_Bathroom.po#82 [events.Ch1_Facility_B2F_Bathroom.item_bucket_on_drain.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B2F_Bathroom.po#83
+EN: "(What possessed me to agree to this?)"
+events_Ch1_Facility_B2F_Bathroom.po#84
+EN: "We're really bonding over this, don't you think?"
+events_Ch1_Facility_B2F_Bathroom.po#85 [events.Ch1_Facility_B2F_Bathroom.item_bucket_on_drain.dlg.lacie]
+EN: "....."
+events_Ch1_Facility_B2F_Bathroom.po#86
+EN: "One Eternity Later..."
+events_Ch1_Facility_B2F_Bathroom.po#87
+EN: "You actually did it."
+events_Ch1_Facility_B2F_Bathroom.po#88
+EN: "Congratulations!"
+events_Ch1_Facility_B2F_Bathroom.po#89
+EN: "This is nothing. Just wait until you hear my other ideas."
+events_Ch1_Facility_B2F_Bathroom.po#90
+EN: "I very much look forward to it!"
+events_Ch1_Facility_B2F_Bathroom.po#91
+EN: "Will she be okay?"
+events_Ch1_Facility_B2F_Bathroom.po#92
+EN: "She'll be fine."
+events_Ch1_Facility_B2F_Bathroom.po#93
+EN: "See? She's still breathing."
+events_Ch1_Facility_B2F_Bathroom.po#94
+EN: "Um... will you be okay?"
+events_Ch1_Facility_B2F_Bathroom.po#95
+EN: "Nice! You're sturdy, aren't you?"
+events_Ch1_Facility_B2F_Bathroom.po#96
+EN: "You ready to go?"
+events_Ch1_Facility_B2F_Bathroom.po#97 [events.Ch1_Facility_B2F_Bathroom.item_bucket_on_drain.dlg.lacie]
+EN: "Yeah."
+events_Ch1_Facility_B2F_Bathroom.po#98
+EN: "A mop. It looks like it's never been used."
+events_Ch1_Facility_B2F_Bathroom.po#99
+EN: "Everything here has been gathering dust for a really long time."
+events_Ch1_Facility_B2F_Bathroom.po#100
+EN: "There's something on this shelf."
+events_Ch1_Facility_B2F_Bathroom.po#101
+EN: "There's nothing else of use."
+events_Ch1_Facility_B2F_Bathroom.po#102
+EN: "A rusted sink."
+events_Ch1_Facility_B2F_Bathroom.po#103
+EN: "A bathroom stall. It's occupied."
+events_Ch1_Facility_B2F_Bathroom.po#104
+EN: "Try to open it anyways?"
+events_Ch1_Facility_B2F_Bathroom.po#105 [events.Ch1_Facility_B2F_Bathroom.misc_stall_6.choice.Try to open it anyways?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Bathroom.po#106 [events.Ch1_Facility_B2F_Bathroom.misc_stall_6.choice.Try to open it anyways?]
+EN: "No"
+events_Ch1_Facility_B2F_Bathroom.po#107
+EN: "Something shiny can be seen at the bottom of the toilet bowl."
+events_Ch1_Facility_B2F_Bathroom.po#108
+EN: "Fish it out?"
+events_Ch1_Facility_B2F_Bathroom.po#109 [events.Ch1_Facility_B2F_Bathroom.misc_toilet_3_coin.choice.Fish it out?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Bathroom.po#110 [events.Ch1_Facility_B2F_Bathroom.misc_toilet_3_coin.choice.Fish it out?]
+EN: "No"
+events_Ch1_Facility_B2F_Bathroom.po#111
+EN: "A small hand towel."
+events_Ch1_Facility_B2F_Bathroom.po#112
+EN: "That took a million years."
+events_Ch1_Facility_B2F_Bathroom.po#113
+EN: "Were you talking to someone in there?"
+events_Ch1_Facility_B2F_Bathroom.po#114 [events.Ch1_Facility_B2F_Bathroom.move_exit_sai.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B2F_Bathroom.po#115 [events.Ch1_Facility_B2F_Bathroom.move_exit_sai.dlg.lacie]
+EN: "No."
+events_Ch1_Facility_B2F_Bathroom.po#116
+EN: "(Did he overhear anything...?)"
+events_Ch1_Facility_B2F_Bathroom.po#117
+EN: "It kinda sounded like it."
+events_Ch1_Facility_B2F_Bathroom.po#118
+EN: "I wasn't."
+events_Ch1_Facility_B2F_Bathroom.po#119
+EN: "Oh."
+events_Ch1_Facility_B2F_Bathroom.po#120
+EN: "It's cool, I talk to myself sometimes too."
+events_Ch1_Facility_B2F_Bathroom.po#121
+EN: "Like having a little narrator, right?"
+events_Ch1_Facility_B2F_Bathroom.po#122 [events.Ch1_Facility_B2F_Bathroom.move_exit_sai.dlg.lacie]
+EN: "....."
+events_Ch1_Facility_B2F_Bathroom.po#123
+EN: "Find anything cool?"
+events_Ch1_Facility_B2F_Bathroom.po#124
+EN: "Nope."
+events_Ch1_Facility_B2F_Bathroom.po#125
+EN: "...Where did you get that?"
+events_Ch1_Facility_B2F_Bathroom.po#126
+EN: "The lollipop? I had 'em with me."
+events_Ch1_Facility_B2F_Bathroom.po#127
+EN: "Want some?"
+events_Ch1_Facility_B2F_Bathroom.po#128
+EN: "I don't accept candy from strangers."
+events_Ch1_Facility_B2F_Bathroom.po#129
+EN: "(Sai joined your party.)"
+
+## FILE events_Ch1_Facility_B2F_ChartRoom.po (32 entries)
+events_Ch1_Facility_B2F_ChartRoom.po#0
+EN: "We could use it to get out of this room."
+events_Ch1_Facility_B2F_ChartRoom.po#1
+EN: "I could use this to get out of this room."
+events_Ch1_Facility_B2F_ChartRoom.po#2
+EN: "Place plank outside?"
+events_Ch1_Facility_B2F_ChartRoom.po#3
+EN: "Yes"
+events_Ch1_Facility_B2F_ChartRoom.po#4
+EN: "No"
+events_Ch1_Facility_B2F_ChartRoom.po#5
+EN: "It's done."
+events_Ch1_Facility_B2F_ChartRoom.po#6
+EN: "The vent cover."
+events_Ch1_Facility_B2F_ChartRoom.po#7
+EN: "It's not large enough to cross the hole outside."
+events_Ch1_Facility_B2F_ChartRoom.po#8
+EN: "Sketches of maps are displayed on the wall."
+events_Ch1_Facility_B2F_ChartRoom.po#9
+EN: "Sketches of maps are laying on the ground."
+events_Ch1_Facility_B2F_ChartRoom.po#10
+EN: "There's a large plank on the floor."
+events_Ch1_Facility_B2F_ChartRoom.po#11 [events.Ch1_Facility_B2F_ChartRoom.misc_screens_1.dlg.narrator]
+EN: "A large screen composed of smaller screens."
+events_Ch1_Facility_B2F_ChartRoom.po#12 [events.Ch1_Facility_B2F_ChartRoom.misc_screens_1.dlg.narrator]
+EN: "The screens seem to display the feed from security cameras somewhere."
+events_Ch1_Facility_B2F_ChartRoom.po#13
+EN: "Looks like... hallways? With lots of doors."
+events_Ch1_Facility_B2F_ChartRoom.po#14
+EN: "Who comes up with this shit?"
+events_Ch1_Facility_B2F_ChartRoom.po#15
+EN: "There's blood too..."
+events_Ch1_Facility_B2F_ChartRoom.po#16 [events.Ch1_Facility_B2F_ChartRoom.misc_screens_2.dlg.narrator]
+EN: "A large screen composed of smaller screens."
+events_Ch1_Facility_B2F_ChartRoom.po#17 [events.Ch1_Facility_B2F_ChartRoom.misc_screens_2.dlg.narrator]
+EN: "The screens seem to display the feed from security cameras somewhere."
+events_Ch1_Facility_B2F_ChartRoom.po#18
+EN: "Are those... sticky notes taped to the cameras?"
+events_Ch1_Facility_B2F_ChartRoom.po#19
+EN: "Someone didn't want to be spied on."
+events_Ch1_Facility_B2F_ChartRoom.po#20
+EN: "Understandable."
+events_Ch1_Facility_B2F_ChartRoom.po#21
+EN: "Scrolls containing technical drawings of different locations."
+events_Ch1_Facility_B2F_ChartRoom.po#22
+EN: "What's that?"
+events_Ch1_Facility_B2F_ChartRoom.po#23
+EN: "I don't know."
+events_Ch1_Facility_B2F_ChartRoom.po#24
+EN: "It looks like it's just hallways."
+events_Ch1_Facility_B2F_ChartRoom.po#25
+EN: "But it's laid out like a labyrinth, and some rooms overlap each other."
+events_Ch1_Facility_B2F_ChartRoom.po#26
+EN: "This map doesn't make any sense."
+events_Ch1_Facility_B2F_ChartRoom.po#27
+EN: "A trashcan. It's full of neatly crumpled papers."
+events_Ch1_Facility_B2F_ChartRoom.po#28
+EN: "..."
+events_Ch1_Facility_B2F_ChartRoom.po#29
+EN: "I see."
+events_Ch1_Facility_B2F_ChartRoom.po#30
+EN: "It's too far to jump."
+events_Ch1_Facility_B2F_ChartRoom.po#31
+EN: "It's too high to reach."
+
+## FILE events_Ch1_Facility_B2F_CouncilRoom.po (30 entries)
+events_Ch1_Facility_B2F_CouncilRoom.po#0
+EN: "Wow."
+events_Ch1_Facility_B2F_CouncilRoom.po#1
+EN: "Is this a meeting room or something...?"
+events_Ch1_Facility_B2F_CouncilRoom.po#2
+EN: "What do you think they held meetings about?"
+events_Ch1_Facility_B2F_CouncilRoom.po#3
+EN: "Wait..."
+events_Ch1_Facility_B2F_CouncilRoom.po#4
+EN: "Who do you think held meetings?"
+events_Ch1_Facility_B2F_CouncilRoom.po#5
+EN: "Looks like a room where you plot world domination."
+events_Ch1_Facility_B2F_CouncilRoom.po#6
+EN: "Think those windows lead anywhere?"
+events_Ch1_Facility_B2F_CouncilRoom.po#7
+EN: "..."
+events_Ch1_Facility_B2F_CouncilRoom.po#8
+EN: "You okay?"
+events_Ch1_Facility_B2F_CouncilRoom.po#9
+EN: "Yes. I just have this persistent headache following me around."
+events_Ch1_Facility_B2F_CouncilRoom.po#10
+EN: "Oh. That sucks."
+events_Ch1_Facility_B2F_CouncilRoom.po#11
+EN: "A chair. It's nailed to the ground."
+events_Ch1_Facility_B2F_CouncilRoom.po#12
+EN: "There's some sort of clothing hanging from the chair. You can't see very well."
+events_Ch1_Facility_B2F_CouncilRoom.po#13
+EN: "There's a coat hanging from the chair."
+events_Ch1_Facility_B2F_CouncilRoom.po#14
+EN: "Put it on"
+events_Ch1_Facility_B2F_CouncilRoom.po#15
+EN: "Check the pockets"
+events_Ch1_Facility_B2F_CouncilRoom.po#16
+EN: "Don't touch it"
+events_Ch1_Facility_B2F_CouncilRoom.po#17
+EN: "There's a note in one of the pockets:"
+events_Ch1_Facility_B2F_CouncilRoom.po#18
+EN: "${img:stamp_council} MEETING 221 NOTES"
+events_Ch1_Facility_B2F_CouncilRoom.po#19
+EN: "\"...members are growing increasingly restless....\""
+events_Ch1_Facility_B2F_CouncilRoom.po#20
+EN: "\"...expressing disapproval for Lilith...\""
+events_Ch1_Facility_B2F_CouncilRoom.po#21
+EN: "\"...might be planning to oust her...\""
+events_Ch1_Facility_B2F_CouncilRoom.po#22
+EN: "\"...could get ugly really fast...\""
+events_Ch1_Facility_B2F_CouncilRoom.po#23
+EN: "A round table."
+events_Ch1_Facility_B2F_CouncilRoom.po#24
+EN: "(It almost looks like... an eye?)"
+events_Ch1_Facility_B2F_CouncilRoom.po#25
+EN: "There's a valve handle on the desk."
+events_Ch1_Facility_B2F_CouncilRoom.po#26
+EN: "Take ${item:ch1.facility_handle_pentagon}?"
+events_Ch1_Facility_B2F_CouncilRoom.po#27
+EN: "Yes"
+events_Ch1_Facility_B2F_CouncilRoom.po#28
+EN: "No"
+events_Ch1_Facility_B2F_CouncilRoom.po#29
+EN: "A bright, imposing window."

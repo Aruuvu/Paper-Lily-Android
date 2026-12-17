@@ -1,0 +1,236 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "That entrance... wasn't there before."
+msgstr "Pintu masuk itu... sebelumnya tidak ada di sana."
+
+msgid "Is it underground?"
+msgstr "Apa itu di bawah tanah?"
+
+msgid "There's another signpost here. It's loose, so it can be rotated."
+msgstr "Ada papan penunjuk lain di sini. Papan itu longgar, jadi bisa diputar."
+
+msgid "Alright, I think I understand."
+msgstr "Baiklah, kurasa aku paham."
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_1.choice"
+msgid "This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgstr "Papan ini bertuliskan [color=#8080FF]\"Gerbang Siang Hari\"[/color]. Putar?"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_1.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "North"
+msgstr "Utara"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_1.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "South"
+msgstr "Selatan"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_1.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "West"
+msgstr "Barat"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_1.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "East"
+msgstr "Timur"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_1.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "Don't Rotate"
+msgstr "Jangan Diputar"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_2.choice"
+msgid "This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgstr "Papan ini bertuliskan [color=#8080FF]\"Gerbang Siang Hari\"[/color]. Putar?"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_2.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "North"
+msgstr "Utara"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_2.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "South"
+msgstr "Selatan"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_2.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "West"
+msgstr "Barat"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_2.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "East"
+msgstr "Timur"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_2.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "Don't Rotate"
+msgstr "Jangan Diputar"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_3.choice"
+msgid "This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgstr "Papan ini bertuliskan [color=#8080FF]\"Gerbang Siang Hari\"[/color]. Putar?"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_3.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "North"
+msgstr "Utara"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_3.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "South"
+msgstr "Selatan"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_3.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "West"
+msgstr "Barat"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_3.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "East"
+msgstr "Timur"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_blue_3.choice.This sign says [color=#8080FF]\"Daylight Gate\"[/color]. Rotate it?"
+msgid "Don't Rotate"
+msgstr "Jangan Diputar"
+
+msgid "This sign says [color=#8080FF]\"Daylight Gate\"[/color]."
+msgstr "Papan ini bertuliskan [color=#8080FF]\"Gerbang Siang Hari\"[/color]."
+
+msgid "It's fixed in place, so it cannot be rotated."
+msgstr "Papan itu terpasang tetap, jadi tidak bisa diputar."
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_1.choice"
+msgid "This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgstr "Papan ini bertuliskan [color=#FF8080]\"Rahasia\"[/color]. Putar?"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_1.choice.This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgid "North"
+msgstr "Utara"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_1.choice.This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgid "South"
+msgstr "Selatan"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_1.choice.This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgid "West"
+msgstr "Barat"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_1.choice.This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgid "East"
+msgstr "Timur"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_1.choice.This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgid "Don't Rotate"
+msgstr "Jangan Diputar"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_2.choice"
+msgid "This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgstr "Papan ini bertuliskan [color=#FF8080]\"Rahasia\"[/color]. Putar?"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_2.choice.This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgid "North"
+msgstr "Utara"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_2.choice.This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgid "South"
+msgstr "Selatan"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_2.choice.This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgid "West"
+msgstr "Barat"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_2.choice.This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgid "East"
+msgstr "Timur"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_red_2.choice.This sign says [color=#FF8080]\"Secret\"[/color]. Rotate it?"
+msgid "Don't Rotate"
+msgstr "Jangan Diputar"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice"
+msgid "This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgstr "Papan ini bertuliskan [color=#FFFF80]\"Akses Stasiun Kereta\"[/color]. Putar?"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "North"
+msgstr "Utara"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "South"
+msgstr "Selatan"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "West"
+msgstr "Barat"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "East"
+msgstr "Timur"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_1.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "Don't Rotate"
+msgstr "Jangan Diputar"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice"
+msgid "This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgstr "Papan ini bertuliskan [color=#FFFF80]\"Akses Stasiun Kereta\"[/color]. Putar?"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "North"
+msgstr "Utara"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "South"
+msgstr "Selatan"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "West"
+msgstr "Barat"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "East"
+msgstr "Timur"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_2.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "Don't Rotate"
+msgstr "Jangan Diputar"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice"
+msgid "This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgstr "Papan ini bertuliskan [color=#FFFF80]\"Akses Stasiun Kereta\"[/color]. Putar?"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "North"
+msgstr "Utara"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "South"
+msgstr "Selatan"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "West"
+msgstr "Barat"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "East"
+msgstr "Timur"
+
+msgctxt "events.Ch1_Forest_Path_2.misc_sign_yellow_3.choice.This sign says [color=#FFFF80]\"Train Station Access\"[/color]. Rotate it?"
+msgid "Don't Rotate"
+msgstr "Jangan Diputar"
+
+msgctxt "events.Ch1_Forest_Path_2.move_secret_1.choice"
+msgid "A dark pathway through the trees. Enter?"
+msgstr "Jalan gelap menembus pepohonan. Masuk?"
+
+msgctxt "events.Ch1_Forest_Path_2.move_secret_1.choice.A dark pathway through the trees. Enter?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Path_2.move_secret_1.choice.A dark pathway through the trees. Enter?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Forest_Path_2.move_secret_2.choice"
+msgid "A dark pathway through the trees. Enter?"
+msgstr "Jalan gelap menembus pepohonan. Masuk?"
+
+msgctxt "events.Ch1_Forest_Path_2.move_secret_2.choice.A dark pathway through the trees. Enter?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Path_2.move_secret_2.choice.A dark pathway through the trees. Enter?"
+msgid "No"
+msgstr "Tidak"

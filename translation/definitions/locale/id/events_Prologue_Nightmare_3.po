@@ -1,0 +1,50 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Unsealed golden letters scattered across the floor."
+msgstr "Surat-surat emas yang tidak tersegel berserakan di lantai."
+
+msgid "They seem to be rituals with various titles."
+msgstr "Kelihatannya itu ritual-ritual dengan berbagai judul."
+
+msgid "\"The Mirror Ritual\""
+msgstr "\"Ritual Cermin\""
+
+msgid "\"The Ritual of the Well\""
+msgstr "\"Ritual Sumur\""
+
+msgid "\"The Bus Ritual\""
+msgstr "\"Ritual Bus\""
+
+msgid "\"The Three-Room Ritual\""
+msgstr "\"Ritual Tiga Ruangan\""
+
+msgid "This is the one I did..."
+msgstr "Ini yang kulakukan..."
+
+msgid "These all come in golden letters... do they all work?"
+msgstr "Semua ini datang dalam surat emas... apa semuanya berhasil?"
+
+msgid "I should look into this when I get home."
+msgstr "Aku harus menyelidiki ini saat pulang nanti."
+
+msgid "It's too dark to see anything on the other side."
+msgstr "Terlalu gelap untuk melihat apa pun di sisi lain."
+
+msgid "You think you can leave?"
+msgstr "Kamu pikir kamu bisa pergi?"
+
+msgid "Now that you can prove that these rituals work, you have no way of going back to tell anyone."
+msgstr "Sekarang setelah kamu bisa membuktikan ritual-ritual ini berhasil, kamu tidak punya cara untuk kembali dan memberi tahu siapa pun."
+
+msgid "The knowledge will die with you."
+msgstr "Pengetahuan itu akan mati bersamamu."
+
+msgid "That's... that's a lie, right?"
+msgstr "Itu... itu bohong, kan?"
+
+msgid "You're just trying to scare me."
+msgstr "Kamu cuma mencoba menakutiku."
+
+msgid "The door is stuck. It won't open."
+msgstr "Pintunya macet. Tidak mau terbuka."

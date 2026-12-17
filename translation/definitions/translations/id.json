@@ -1,0 +1,14 @@
+{
+	"Locale": "id",
+	"Name": "Bahasa Indonesia - by GALAT143",
+	"Credit": "Translated by GALAT143",
+	"Website": "",
+	"Path": "id",
+	"Disclaimer": true,
+	"UseContext": true,
+	"ResourceRemaps": {},
+	"Compatibility": [
+		"Lacie Engine",
+		"Paper Lily Chapter 1"
+	]
+}

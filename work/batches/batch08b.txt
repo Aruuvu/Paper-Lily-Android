@@ -1,0 +1,1351 @@
+# Batch 08b continued
+events_Ch1_Global.po#675
+EN: "DO YOU HEAR ME?!"
+events_Ch1_Global.po#676
+EN: "These are not... my eyes!"
+events_Ch1_Global.po#677
+EN: "I stabbed and stabbed. I was determined to remove them."
+events_Ch1_Global.po#678
+EN: "After all, if I removed them, things could go back to normal."
+events_Ch1_Global.po#679
+EN: "I could do my chores as usual."
+events_Ch1_Global.po#680
+EN: "I could care for mother."
+events_Ch1_Global.po#681
+EN: "I could spend my days with Iris..."
+events_Ch1_Global.po#682
+EN: "It felt so good. It felt so relieving."
+events_Ch1_Global.po#683
+EN: "I stabbed until I stopped seeing."
+events_Ch1_Global.po#684
+EN: "Until I stopped worrying."
+events_Ch1_Global.po#685
+EN: "Until I stopped feeling."
+events_Ch1_Global.po#686
+EN: "Until I stopped moving."
+events_Ch1_Global.po#687
+EN: "I think in my final moments, I laughed."
+events_Ch1_Global.po#688
+EN: "I laughed at how my life turned out."
+events_Ch1_Global.po#689 [events.Global.ch1_event_mk_blessing_6.dlg.narrator]
+EN: "Six blessings form a curse."
+events_Ch1_Global.po#690 [events.Global.ch1_event_mk_blessing_6.dlg.narrator]
+EN: "Yes..."
+events_Ch1_Global.po#691
+EN: "Because \"cursed\" is the only way I can describe this pathetic life."
+events_Ch1_Global.po#692
+EN: "I'm out of my cage...?"
+events_Ch1_Global.po#693
+EN: "(He's still trapped though...)"
+events_Ch1_Global.po#694
+EN: "...Oh? All my items are gone...?"
+events_Ch1_Global.po#695
+EN: "Without that doorknob... I can't go back home!"
+events_Ch1_Global.po#696
+EN: "This illusion should break apart now, shouldn't it?"
+events_Ch1_Global.po#697
+EN: "Too bad, I was starting to like this place."
+events_Ch1_Global.po#698
+EN: "Fire..."
+events_Ch1_Global.po#699
+EN: "Lilith... again..."
+events_Ch1_Global.po#700
+EN: "How? But how? How?"
+events_Ch1_Global.po#701
+EN: "....No no no no......."
+events_Ch1_Global.po#702
+EN: "No more."
+events_Ch1_Global.po#703
+EN: "DIE."
+events_Ch1_Global.po#704 [events.Global.ch1_event_mk_first_enter.dlg.sai]
+EN: "..."
+events_Ch1_Global.po#705
+EN: "Hang on a sec."
+events_Ch1_Global.po#706 [events.Global.ch1_event_mk_first_enter.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#707
+EN: "Over here."
+events_Ch1_Global.po#708 [events.Global.ch1_event_mk_first_enter.dlg.lacie]
+EN: "...?"
+events_Ch1_Global.po#709
+EN: "This place is strange."
+events_Ch1_Global.po#710
+EN: "What tipped you off? The hallway filled with creepy faces?"
+events_Ch1_Global.po#711 [events.Global.ch1_event_mk_first_enter.dlg.lacie]
+EN: "No..."
+events_Ch1_Global.po#712
+EN: "No?!"
+events_Ch1_Global.po#713
+EN: "I mean... yes, but..."
+events_Ch1_Global.po#714
+EN: "Don't you feel like this place is strangely cozy?"
+events_Ch1_Global.po#715
+EN: "It's almost like it's decorated with care."
+events_Ch1_Global.po#716
+EN: "NOW it's cozy."
+events_Ch1_Global.po#717
+EN: "What are you doing?"
+events_Ch1_Global.po#718
+EN: "We can probably relax here for a while."
+events_Ch1_Global.po#719
+EN: "It feels like a bad idea to relax in someone else's home."
+events_Ch1_Global.po#720
+EN: "If we're quiet enough, they'll never know."
+events_Ch1_Global.po#721
+EN: "Besides, aren't you tired?"
+events_Ch1_Global.po#722 [events.Global.ch1_event_mk_first_enter.dlg.lacie]
+EN: "Yes..."
+events_Ch1_Global.po#723
+EN: "We deserve a break anyway."
+events_Ch1_Global.po#724
+EN: "You're right that this place has a \"creepy but cute\" vibe to it."
+events_Ch1_Global.po#725
+EN: "The fireplace is... cute."
+events_Ch1_Global.po#726
+EN: "The fire is nice."
+events_Ch1_Global.po#727
+EN: "That's a weird thing to say."
+events_Ch1_Global.po#728
+EN: "Are you into burning things?"
+events_Ch1_Global.po#729
+EN: "What? No!"
+events_Ch1_Global.po#730
+EN: "I just meant that it feels peaceful here."
+events_Ch1_Global.po#731 [events.Global.ch1_event_mk_first_enter.dlg.sai]
+EN: "Yeah."
+events_Ch1_Global.po#732
+EN: "I'm not very good at conversations."
+events_Ch1_Global.po#733
+EN: "You're fine."
+events_Ch1_Global.po#734
+EN: "So, what's got you doing deadly rituals?"
+events_Ch1_Global.po#735 [events.Global.ch1_event_mk_first_enter.dlg.lacie]
+EN: "Huh?"
+events_Ch1_Global.po#736
+EN: "Well, normally people who come here either have nothing to lose in their life anymore..."
+events_Ch1_Global.po#737
+EN: "..or they're just plain dumb and reckless."
+events_Ch1_Global.po#738
+EN: "Which one are you?"
+events_Ch1_Global.po#739
+EN: "Dumb, probably."
+events_Ch1_Global.po#740
+EN: "Hmm."
+events_Ch1_Global.po#741
+EN: "So? What's your deal?"
+events_Ch1_Global.po#742
+EN: "You don't have to tell me if you don't wanna."
+events_Ch1_Global.po#743
+EN: "...but I'll just annoy you until you do."
+events_Ch1_Global.po#744
+EN: "Or until you ditch me."
+events_Ch1_Global.po#745
+EN: "It doesn't make sense to \"ditch\" you yet."
+events_Ch1_Global.po#746
+EN: "\"Yet.\""
+events_Ch1_Global.po#747 [events.Global.ch1_event_mk_first_enter.dlg.lacie]
+EN: "Alright."
+events_Ch1_Global.po#748
+EN: "Alright?"
+events_Ch1_Global.po#749
+EN: "I suppose I can tell you.... but it's going to get long."
+events_Ch1_Global.po#750
+EN: "I have nothing better to do."
+events_Ch1_Global.po#751
+EN: "How should I put this..."
+events_Ch1_Global.po#752
+EN: "...There's something very wrong with me."
+events_Ch1_Global.po#753
+EN: "But... it sounds ridiculous when I say it out loud."
+events_Ch1_Global.po#754
+EN: "I'm all ears."
+events_Ch1_Global.po#755
+EN: "It's possible I may be... possessed."
+events_Ch1_Global.po#756
+EN: "No... I'm definitely either possessed or cursed."
+events_Ch1_Global.po#757
+EN: "It's been like this since I was little."
+events_Ch1_Global.po#758
+EN: "Back then, I used to think I have a black cloud that just follows me everywhere."
+events_Ch1_Global.po#759
+EN: "It makes people run away from me, it makes them hate me."
+events_Ch1_Global.po#760
+EN: "They always have this terrifying look when they look at me..."
+events_Ch1_Global.po#761
+EN: "Sometimes it turns into hatred, or anger."
+events_Ch1_Global.po#762
+EN: "With animals it's even worse."
+events_Ch1_Global.po#763
+EN: "Dogs will bark at me, and I can't even get close enough to pet a cat..."
+events_Ch1_Global.po#764
+EN: "Or, today, I tried buying something at the store - and failed horribly."
+events_Ch1_Global.po#765
+EN: "I hate that I can't even do something as simple as that."
+events_Ch1_Global.po#766
+EN: "It's like... just being around me makes people tense and aggressive."
+events_Ch1_Global.po#767
+EN: "But.. I know for a fact that it wasn't always like this."
+events_Ch1_Global.po#768
+EN: "I have memories of my childhood where things were fine."
+events_Ch1_Global.po#769
+EN: "Something must have changed at some point."
+events_Ch1_Global.po#770
+EN: "And then, everyone suddenly started acting differently with me."
+events_Ch1_Global.po#771
+EN: "For a really long time, I thought it was my fault."
+events_Ch1_Global.po#772
+EN: "I thought that maybe I'm just broken, and different."
+events_Ch1_Global.po#773
+EN: "I thought I did something wrong... I thought people had a reason to hate me so much."
+events_Ch1_Global.po#774
+EN: "I know better now... but that doesn't change how it feels."
+events_Ch1_Global.po#775
+EN: "This... thing inside me... whatever it is..."
+events_Ch1_Global.po#776
+EN: "It's isolating me from everyone."
+events_Ch1_Global.po#777
+EN: "Even my parents hate being around me."
+events_Ch1_Global.po#778
+EN: "They leave the house for weeks at a time, and make excuses if I ask to come along."
+events_Ch1_Global.po#779
+EN: "My brother is the only one who's there for me every time."
+events_Ch1_Global.po#780
+EN: "And I know how hard it is for him."
+events_Ch1_Global.po#781
+EN: "But somehow he never falters."
+events_Ch1_Global.po#782
+EN: "Without him I..."
+events_Ch1_Global.po#783
+EN: "I've been trying to get better for so long..."
+events_Ch1_Global.po#784
+EN: "So this ritual is... well... it's my last hope."
+events_Ch1_Global.po#785
+EN: "If I fail to find answers, then I'll probably give up..."
+events_Ch1_Global.po#786
+EN: "...on everything."
+events_Ch1_Global.po#787
+EN: "I can't bear to live like this anymore."
+events_Ch1_Global.po#788
+EN: "Still... you should know about this."
+events_Ch1_Global.po#789
+EN: "You've been around me, don't you feel it?"
+events_Ch1_Global.po#790 [events.Global.ch1_event_mk_first_enter.dlg.sai]
+EN: "Huh."
+events_Ch1_Global.po#791
+EN: "Let me see..."
+events_Ch1_Global.po#792 [events.Global.ch1_event_mk_first_enter.dlg.lacie]
+EN: "...!"
+events_Ch1_Global.po#793 [events.Global.ch1_event_mk_first_enter.dlg.sai]
+EN: "Hmmm..."
+events_Ch1_Global.po#794
+EN: "Yeah, you're right. You've got this weird ominous aura. Feels dangerous."
+events_Ch1_Global.po#795
+EN: "Doesn't bother me."
+events_Ch1_Global.po#796
+EN: "Really?"
+events_Ch1_Global.po#797
+EN: "Nah. I guess I've felt worse."
+events_Ch1_Global.po#798
+EN: "That doesn't make any sense. There must be something wrong with you."
+events_Ch1_Global.po#799
+EN: "(Is this person... not human?)"
+events_Ch1_Global.po#800
+EN: "Hah! Says the possessed girl!"
+events_Ch1_Global.po#801
+EN: "Rune said possessions aren't a thing, so it might be a curse."
+events_Ch1_Global.po#802
+EN: "But you don't buy it? So, what, you came here to get exorcised?"
+events_Ch1_Global.po#803
+EN: "I've tried that already..."
+events_Ch1_Global.po#804
+EN: "I wouldn't have come here unless I exhausted my possibilities beforehand."
+events_Ch1_Global.po#805
+EN: "Smart."
+events_Ch1_Global.po#806
+EN: "No dice then?"
+events_Ch1_Global.po#807
+EN: "Nothing."
+events_Ch1_Global.po#808
+EN: "That sucks. Have you tried throwing table salt at yourself?"
+events_Ch1_Global.po#809
+EN: "I hear it wards off demons. It might get rid of your curse too."
+events_Ch1_Global.po#810
+EN: "Very funny."
+events_Ch1_Global.po#811
+EN: "You seem to know quite a lot about this place and the rituals."
+events_Ch1_Global.po#812
+EN: "Ah, yeah. I did a lot of these rituals to kill time."
+events_Ch1_Global.po#813 [events.Global.ch1_event_mk_first_enter.dlg.sai]
+EN: "What?"
+events_Ch1_Global.po#814
+EN: "I'm surprised you're not dead yet."
+events_Ch1_Global.po#815
+EN: "You know what they say, idiots don't die!"
+events_Ch1_Global.po#816
+EN: "I don't think anybody says that."
+events_Ch1_Global.po#817
+EN: "Hahaha, maybe you could start saying it then."
+events_Ch1_Global.po#818
+EN: "So, is your curse the reason you're trying to find the lighthouse?"
+events_Ch1_Global.po#819
+EN: "Yes... I was told there's someone there who can help guide me."
+events_Ch1_Global.po#820
+EN: "Do you hear that?"
+events_Ch1_Global.po#821 [events.Global.ch1_event_mk_first_enter.dlg.lacie]
+EN: "Yes."
+events_Ch1_Global.po#822
+EN: "Guests..?"
+events_Ch1_Global.po#823
+EN: "But... Not invited..."
+events_Ch1_Global.po#824 [events.Global.ch1_event_mk_first_enter.dlg.lacie]
+EN: "....."
+events_Ch1_Global.po#825
+EN: "I'm.....confused....."
+events_Ch1_Global.po#826
+EN: "Uh-oh."
+events_Ch1_Global.po#827
+EN: "Fire?!"
+events_Ch1_Global.po#828
+EN: "FIRE!"
+events_Ch1_Global.po#829
+EN: "MAKE IT STOP!"
+events_Ch1_Global.po#830
+EN: "Hm..?.... A smell......"
+events_Ch1_Global.po#831
+EN: "...Lilith?...No...."
+events_Ch1_Global.po#832
+EN: "....No...No..."
+events_Ch1_Global.po#833
+EN: "Nonononononono"
+events_Ch1_Global.po#834
+EN: "...Not you again..."
+events_Ch1_Global.po#835
+EN: "....?"
+events_Ch1_Global.po#836
+EN: "GET OUT"
+events_Ch1_Global.po#837
+EN: "GET OUT GET OUT GET OUT GET OUT GET OUT GET OUT GET OUT"
+events_Ch1_Global.po#838
+EN: "Wh-..."
+events_Ch1_Global.po#839
+EN: "GET OUT."
+events_Ch1_Global.po#840
+EN: "How... Why can't you just go away..."
+events_Ch1_Global.po#841
+EN: "Every time I try to be at peace..."
+events_Ch1_Global.po#842
+EN: "YOU RUIN EVERYTHING!!!"
+events_Ch1_Global.po#843
+EN: "You inspect the object closely..."
+events_Ch1_Global.po#844
+EN: "As you look into it, the mirror regains its colors."
+events_Ch1_Global.po#845
+EN: "Welcome back."
+events_Ch1_Global.po#846 [events.Global.ch1_event_mk_victory.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#847
+EN: "How long have I been out?"
+events_Ch1_Global.po#848
+EN: "14 minutes."
+events_Ch1_Global.po#849
+EN: "That's creepy, you shouldn't watch people sleep."
+events_Ch1_Global.po#850
+EN: "I actually looked around first! I swear!"
+events_Ch1_Global.po#851
+EN: "The door is right down this hall, see?"
+events_Ch1_Global.po#852
+EN: "...I see."
+events_Ch1_Global.po#853
+EN: "You were pretty crazy back there, y'know?"
+events_Ch1_Global.po#854
+EN: "You must be really good at dodging knives."
+events_Ch1_Global.po#855
+EN: "Thanks."
+events_Ch1_Global.po#856
+EN: "You sure you're not a demon yourself?"
+events_Ch1_Global.po#857 [events.Global.ch1_event_mk_victory.dlg.lacie]
+EN: "No."
+events_Ch1_Global.po#858
+EN: "It was just a joke, you know...?"
+events_Ch1_Global.po#859
+EN: "I dunno what just happened..."
+events_Ch1_Global.po#860
+EN: "...but you basically got rid of that demon and freed us right?"
+events_Ch1_Global.po#861 [events.Global.ch1_event_mk_victory.dlg.lacie]
+EN: "Yes."
+events_Ch1_Global.po#862
+EN: "How?"
+events_Ch1_Global.po#863
+EN: "It wasn't that hard. Maybe she had bad aim."
+events_Ch1_Global.po#864
+EN: "Huh... so humble..."
+events_Ch1_Global.po#865
+EN: "But next time don't leave me locked in a cage."
+events_Ch1_Global.po#866
+EN: "I could've died, you know!?"
+events_Ch1_Global.po#867
+EN: "My bad."
+events_Ch1_Global.po#868
+EN: "So, is it a dead end?"
+events_Ch1_Global.po#869
+EN: "Yep."
+events_Ch1_Global.po#870 [events.Global.ch1_event_mk_victory.dlg.lacie]
+EN: "I see."
+events_Ch1_Global.po#871
+EN: "Just as Rune said..."
+events_Ch1_Global.po#872
+EN: "You sound disappointed."
+events_Ch1_Global.po#873
+EN: "Don't tell me you're up for more near death experiences."
+events_Ch1_Global.po#874
+EN: "I just... haven't solved anything yet."
+events_Ch1_Global.po#875
+EN: "I didn't find Red, I didn't even find the lighthouse."
+events_Ch1_Global.po#876
+EN: "All of the things I set out to do..."
+events_Ch1_Global.po#877 [events.Global.ch1_event_mk_victory.dlg.sai]
+EN: "..."
+events_Ch1_Global.po#878
+EN: "You've got time."
+events_Ch1_Global.po#879
+EN: "You're not dead yet."
+events_Ch1_Global.po#880
+EN: "That has to count for something, right?"
+events_Ch1_Global.po#881
+EN: "I guess there's no helping it."
+events_Ch1_Global.po#882
+EN: "MAKE IT STOP."
+events_Ch1_Global.po#883
+EN: "SHUT HIM UP."
+events_Ch1_Global.po#884
+EN: "I can't. I tried everything."
+events_Ch1_Global.po#885
+EN: "USELESS!"
+events_Ch1_Global.po#886
+EN: "AAH I SWEAR I'M GONNA LOSE IT!"
+events_Ch1_Global.po#887
+EN: "Oh good, someone else came."
+events_Ch1_Global.po#888
+EN: "Hey blondie, take this stupid piece of shit and throw it in the lake or something."
+events_Ch1_Global.po#889
+EN: "Squash it. Strangle it. Eat it. I don't care what you do."
+events_Ch1_Global.po#890
+EN: "Uh... what?"
+events_Ch1_Global.po#891
+EN: "Our baby brother here has been crying nonstop for the past few days."
+events_Ch1_Global.po#892
+EN: "Brother?"
+events_Ch1_Global.po#893
+EN: "In the terrarium."
+events_Ch1_Global.po#894 [events.Global.ch1_event_moths.dlg.ch1_terrarium]
+EN: "..."
+events_Ch1_Global.po#895
+EN: "You're all moths?"
+events_Ch1_Global.po#896
+EN: "We won't be for long because this obnoxious brat is going to make me kill myself."
+events_Ch1_Global.po#897
+EN: "UGH WILL YOU AT LEAST SHUT THE HELL UP WHILE I'M TALKING!?"
+events_Ch1_Global.po#898
+EN: "(Is he even saying anything?)"
+events_Ch1_Global.po#899
+EN: "Would you be so kind as to kill it for us?"
+events_Ch1_Global.po#900
+EN: "Me? Kill the caterpillar?"
+events_Ch1_Global.po#901
+EN: "Yes-"
+events_Ch1_Global.po#902
+EN: "YES."
+events_Ch1_Global.po#903
+EN: "Why don't you do it?"
+events_Ch1_Global.po#904
+EN: "If we kill one of our kind, a curse is planted on us."
+events_Ch1_Global.po#905
+EN: "Please kill him for us. We're willing to reward you with this doorknob."
+events_Ch1_Global.po#906
+EN: "(A doorknob...)"
+events_Ch1_Global.po#907
+EN: "Why won't he just stop, I'm exhausted."
+events_Ch1_Global.po#908 [events.Global.ch1_event_moths.dlg.lacie]
+EN: "Um..."
+events_Ch1_Global.po#909
+EN: "(Should I kill the caterpillar?)"
+events_Ch1_Global.po#910
+EN: "I'll take care of it."
+events_Ch1_Global.po#911
+EN: "I'm leaving."
+events_Ch1_Global.po#912
+EN: "I'm going to... be somewhere else."
+events_Ch1_Global.po#913
+EN: "You're LEAVING?!"
+events_Ch1_Global.po#914
+EN: "I-"
+events_Ch1_Global.po#915
+EN: "Useless."
+events_Ch1_Global.po#916
+EN: "I can dispose of her."
+events_Ch1_Global.po#917 [events.Global.ch1_event_moths.dlg.lacie]
+EN: "Wait."
+events_Ch1_Global.po#918
+EN: "I'm just going to grab something."
+events_Ch1_Global.po#919
+EN: "...Then I'll be back."
+events_Ch1_Global.po#920
+EN: "(I might still need that doorknob...)"
+events_Ch1_Global.po#921
+EN: "Oh. Getting a tool for killing this bugger? I'll allow it."
+events_Ch1_Global.po#922
+EN: "Go on."
+events_Ch1_Global.po#923 [events.Global.ch1_event_moths.dlg.lacie]
+EN: "Okay."
+events_Ch1_Global.po#924
+EN: "There's no reason to kill it anymore..."
+events_Ch1_Global.po#925
+EN: "(They're not picking up...)"
+events_Ch1_Global.po#926
+EN: "Hi hi, who's this?"
+events_Ch1_Global.po#927
+EN: "Hello mom."
+events_Ch1_Global.po#928
+EN: "Ah... Lacie, what is it?"
+events_Ch1_Global.po#929
+EN: "I was just calling to check on you."
+events_Ch1_Global.po#930
+EN: "We're very busy. Do you need anything?"
+events_Ch1_Global.po#931 [events.Global.ch1_event_phone_mother.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#932 [events.Global.ch1_event_phone_mother.dlg.lacie]
+EN: "No."
+events_Ch1_Global.po#933
+EN: "Then, I'll call you some other time."
+events_Ch1_Global.po#934 [events.Global.ch1_event_phone_mother.dlg.lacie]
+EN: "Okay."
+events_Ch1_Global.po#935
+EN: "Hello?"
+events_Ch1_Global.po#936 [events.Global.ch1_event_phone_neighbor.dlg.unknown]
+EN: "..."
+events_Ch1_Global.po#937
+EN: "...Hello?"
+events_Ch1_Global.po#938
+EN: "Oh... it's you."
+events_Ch1_Global.po#939
+EN: "...Is your mother around?"
+events_Ch1_Global.po#940
+EN: "She isn't. Would you like to leave a message?"
+events_Ch1_Global.po#941
+EN: "Uh... no. That's alright. Bye."
+events_Ch1_Global.po#942
+EN: "...Bye."
+events_Ch1_Global.po#943
+EN: "(The neighbors still have a hard time talking to me...)"
+events_Ch1_Global.po#944
+EN: "You hear some strange noises on the other side of the line..."
+events_Ch1_Global.po#945
+EN: "What will you say?"
+events_Ch1_Global.po#946
+EN: "\"Where is my bus?\""
+events_Ch1_Global.po#947
+EN: "\"I need a bus.\""
+events_Ch1_Global.po#948
+EN: "\"My bus is late.\""
+events_Ch1_Global.po#949
+EN: "Don't say anything"
+events_Ch1_Global.po#950
+EN: "..........already there.........."
+events_Ch1_Global.po#951 [events.Global.ch1_event_phone_ritual.dlg.narrator]
+EN: "....."
+events_Ch1_Global.po#952
+EN: "There is no response."
+events_Ch1_Global.po#953
+EN: "[color=#90EE90]Rainbow potions will increase your endurance permanently.[/color]"
+events_Ch1_Global.po#954
+EN: "[color=#90EE90]It is recommended to drink them as soon as possible.[/color]"
+events_Ch1_Global.po#955
+EN: "I'm too nervous to do anything else anyways..."
+events_Ch1_Global.po#956
+EN: "Then again, I'm not sure I can actually fall asleep."
+events_Ch1_Global.po#957
+EN: "I'll just lie down and close my eyes..."
+events_Ch1_Global.po#958
+EN: "Aahh... finally!"
+events_Ch1_Global.po#959
+EN: "Ughh... why is life on such a high difficulty setting..."
+events_Ch1_Global.po#960
+EN: "Maybe I'll just nap this day away."
+events_Ch1_Global.po#961
+EN: "Nonono what am I saying? I have things to do."
+events_Ch1_Global.po#962
+EN: "...Especially after today's experience..."
+events_Ch1_Global.po#963
+EN: "It's clear that there's no other way to move forward."
+events_Ch1_Global.po#964
+EN: "Sigh..."
+events_Ch1_Global.po#965
+EN: "Alright, let's not waste time."
+events_Ch1_Global.po#966
+EN: "This letter... is the real deal isn't it?"
+events_Ch1_Global.po#967
+EN: "Just holding it makes me nervous."
+events_Ch1_Global.po#968
+EN: "I still can't believe it actually arrived..."
+events_Ch1_Global.po#969
+EN: "On the forums, some people waited for months and it never came."
+events_Ch1_Global.po#970
+EN: "But for me, it only took a day..."
+events_Ch1_Global.po#971
+EN: "This isn't my first ritual but..."
+events_Ch1_Global.po#972
+EN: "It's my first time getting intentionally spirited away."
+events_Ch1_Global.po#973
+EN: "Anyways... I need to tie a red thing to the phone, paint some symbol at the front door, then go to sleep."
+events_Ch1_Global.po#974
+EN: "Sounds simple enough."
+events_Ch1_Global.po#975
+EN: "For the phone, I could use a ribbon, or a thread, or anything similar that's red."
+events_Ch1_Global.po#976
+EN: "For the front door... a marker? Or do I need to use real paint?"
+events_Ch1_Global.po#977
+EN: "And... I need to finish it all before the sun sets."
+events_Ch1_Global.po#978
+EN: "Maybe it won't be that simple after all."
+events_Ch1_Global.po#979
+EN: "I'm so sick of this dream."
+events_Ch1_Global.po#980
+EN: "It's time, right?"
+events_Ch1_Global.po#981
+EN: "Anyways... Once I'm ready to go, I just need to call that number."
+events_Ch1_Global.po#982
+EN: "This thing is pretty slow, huh?"
+events_Ch1_Global.po#983 [events.Global.ch1_event_sai_elevator.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#984
+EN: "What do you think we'll find down there?"
+events_Ch1_Global.po#985
+EN: "I don't know..."
+events_Ch1_Global.po#986
+EN: "I'd say it's not smart to go even deeper..."
+events_Ch1_Global.po#987
+EN: "But what do I know."
+events_Ch1_Global.po#988
+EN: "It's not like we have a choice."
+events_Ch1_Global.po#989
+EN: "And coming here in the first place wasn't smart already so..."
+events_Ch1_Global.po#990
+EN: "Oww..."
+events_Ch1_Global.po#991
+EN: "(There's someone there!)"
+events_Ch1_Global.po#992
+EN: "(Wait... I have something for this situation!)"
+events_Ch1_Global.po#993 [events.Global.ch1_event_sai_meet.dlg.sai]
+EN: "....."
+events_Ch1_Global.po#994 [events.Global.ch1_event_sai_meet.dlg.lacie]
+EN: "....."
+events_Ch1_Global.po#995
+EN: "Did you just throw salt in my face?"
+events_Ch1_Global.po#996
+EN: "Y-yes."
+events_Ch1_Global.po#997
+EN: "Uh... why?"
+events_Ch1_Global.po#998
+EN: "I thought you were a demon."
+events_Ch1_Global.po#999
+EN: "And, if I was a demon, you think table salt would have stopped me?"
+events_Ch1_Global.po#1000 [events.Global.ch1_event_sai_meet.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#1001
+EN: "I- ...I didn't have any holy salt."
+events_Ch1_Global.po#1002
+EN: "That's ridiculous. Salt has no effect."
+events_Ch1_Global.po#1003
+EN: "I read it somewhere..."
+events_Ch1_Global.po#1004
+EN: "This is the funniest shit that happened all week."
+events_Ch1_Global.po#1005
+EN: "Sorry, sorry!"
+events_Ch1_Global.po#1006
+EN: "I'm Sai."
+events_Ch1_Global.po#1007 [events.Global.ch1_event_sai_meet.dlg.sai]
+EN: "..."
+events_Ch1_Global.po#1008
+EN: "What brings you to a place like this?"
+events_Ch1_Global.po#1009
+EN: "Oh! I see I see."
+events_Ch1_Global.po#1010
+EN: "Wow, really?"
+events_Ch1_Global.po#1011
+EN: "Who are you talking to... I didn't say anything."
+events_Ch1_Global.po#1012
+EN: "I know, it's a joke."
+events_Ch1_Global.po#1013
+EN: "Just... filling the silence."
+events_Ch1_Global.po#1014
+EN: "You're not really talkative huh?"
+events_Ch1_Global.po#1015
+EN: "No... not really."
+events_Ch1_Global.po#1016
+EN: "W-wha-"
+events_Ch1_Global.po#1017
+EN: "Wait! You're just leaving?"
+events_Ch1_Global.po#1018 [events.Global.ch1_event_sai_meet.dlg.lacie]
+EN: "Yes."
+events_Ch1_Global.po#1019
+EN: "That's not where the exit is."
+events_Ch1_Global.po#1020
+EN: "Why don't we-"
+events_Ch1_Global.po#1021
+EN: "On second thought, that direction's good, go go go!"
+events_Ch1_Global.po#1022
+EN: "You don't want to run into that thing."
+events_Ch1_Global.po#1023
+EN: "Better hide here."
+events_Ch1_Global.po#1024
+EN: "(This place looks worse than just staying out there ...!)"
+events_Ch1_Global.po#1025
+EN: "Holy crap, this room is worse than just staying in the hallway."
+events_Ch1_Global.po#1026
+EN: "You dropped something."
+events_Ch1_Global.po#1027 [events.Global.ch1_event_sai_todolist_1.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#1028
+EN: "To-do list before you... die?"
+events_Ch1_Global.po#1029
+EN: "Please give it back."
+events_Ch1_Global.po#1030
+EN: "You didn't complete it."
+events_Ch1_Global.po#1031
+EN: "I know."
+events_Ch1_Global.po#1032
+EN: "Why do you... erm..."
+events_Ch1_Global.po#1033
+EN: "I mean, that list looks pretty depressing."
+events_Ch1_Global.po#1034
+EN: "I'm aware."
+events_Ch1_Global.po#1035
+EN: "Do you wanna talk about it?"
+events_Ch1_Global.po#1036 [events.Global.ch1_event_sai_todolist_1.dlg.lacie]
+EN: "No."
+events_Ch1_Global.po#1037
+EN: "Got it."
+events_Ch1_Global.po#1038
+EN: "A garden with a single door in the middle..."
+events_Ch1_Global.po#1039
+EN: "This is it."
+events_Ch1_Global.po#1040
+EN: "I just need to make a lily and place it in the vase, right?"
+events_Ch1_Global.po#1041
+EN: "Hey um..."
+events_Ch1_Global.po#1042
+EN: "Before that..."
+events_Ch1_Global.po#1043
+EN: "...I wanted to talk to you about something."
+events_Ch1_Global.po#1044 [events.Global.ch1_event_sai_todolist_2.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#1045
+EN: "It's about that list."
+events_Ch1_Global.po#1046
+EN: "What list?"
+events_Ch1_Global.po#1047
+EN: "Your to-do list? ...Before you die?"
+events_Ch1_Global.po#1048
+EN: "Oh... that."
+events_Ch1_Global.po#1049
+EN: "I was thinking about it."
+events_Ch1_Global.po#1050 [events.Global.ch1_event_sai_todolist_2.dlg.sai]
+EN: "..."
+events_Ch1_Global.po#1051
+EN: "Why don't you make a new list?"
+events_Ch1_Global.po#1052
+EN: "Instead of a list of things to do before you die..."
+events_Ch1_Global.po#1053
+EN: "Why don't you make a list of things to do once you get fixed?"
+events_Ch1_Global.po#1054
+EN: "Starting with treating me to that flan you like."
+events_Ch1_Global.po#1055
+EN: "Starting with treating me to some macarons?"
+events_Ch1_Global.po#1056
+EN: "Starting with treating me to an eclair maybe?"
+events_Ch1_Global.po#1057
+EN: "That way you'll have something to look forward to."
+events_Ch1_Global.po#1058
+EN: "I'm not sure what to say in a situation like this."
+events_Ch1_Global.po#1059
+EN: "You don't need to say anything."
+events_Ch1_Global.po#1060
+EN: "I just think it would suck if you gave up."
+events_Ch1_Global.po#1061
+EN: "Why?"
+events_Ch1_Global.po#1062
+EN: "Why!?"
+events_Ch1_Global.po#1063
+EN: "Well, because... I don't know."
+events_Ch1_Global.po#1064
+EN: "Today was fun."
+events_Ch1_Global.po#1065
+EN: "Fun...?"
+events_Ch1_Global.po#1066
+EN: "Yeah! Everything was really exciting, don't you think?"
+events_Ch1_Global.po#1067
+EN: "We almost died..."
+events_Ch1_Global.po#1068
+EN: "Yeah!"
+events_Ch1_Global.po#1069
+EN: "...A lot."
+events_Ch1_Global.po#1070
+EN: "Yeah, but, we made it, didn't we?"
+events_Ch1_Global.po#1071
+EN: "I guess that's true."
+events_Ch1_Global.po#1072
+EN: "Anyways, let's hurry. It's not good to stay in this room for too long."
+events_Ch1_Global.po#1073
+EN: "I left the browser open on some forums..."
+events_Ch1_Global.po#1074
+EN: "Check out the forums?"
+events_Ch1_Global.po#1075 [events.Global.ch1_forums.choice.Check out the forums?]
+EN: "Yes"
+events_Ch1_Global.po#1076 [events.Global.ch1_forums.choice.Check out the forums?]
+EN: "No"
+events_Ch1_Global.po#1077
+EN: "\"Devil's Eye Forums\""
+events_Ch1_Global.po#1078
+EN: "\"how 2 get letter??\" - 2 months ago"
+events_Ch1_Global.po#1079
+EN: "\"Breaking the Rules?\" - 7 months ago"
+events_Ch1_Global.po#1080
+EN: "\"Whats with the weird ads\" - 11 months ago"
+events_Ch1_Global.po#1081
+EN: "\"Tips on bus ritual\" - 11 months ago"
+events_Ch1_Global.po#1082
+EN: "\"Where does the bus go\" - 2 years ago"
+events_Ch1_Global.po#1083
+EN: "Exit"
+events_Ch1_Global.po#1084
+EN: "[color=green]letterpls1, 2 months ago[/color]\ni wanna try a ritual but idk how to get the letter. help?"
+events_Ch1_Global.po#1085
+EN: "[color=green]helpfulM0D, 2 months ago[/color]\nRead the sticky, you need to send a letter with just your name in it. If you're chosen you'll get a golden envelope at some point."
+events_Ch1_Global.po#1086
+EN: "[color=green]letterpls1, 2 months ago[/color]\ni dont get it, is it like my full name? nothing else?? whats the address i mail it to"
+events_Ch1_Global.po#1087
+EN: "[color=green]letterpls1, 2 months ago[/color]\nalso does it need a stamp"
+events_Ch1_Global.po#1088
+EN: "[color=green]letterpls1, 29 days ago[/color]\nnobody's helping me, you all suck"
+events_Ch1_Global.po#1089
+EN: "[color=green]helpfulM0D, 29 days ago[/color]\nAgain, the information you need is in the sticky. Read the rules next time, there's a search button for a reason."
+events_Ch1_Global.po#1090
+EN: "[color=red]***POST HAS BEEN LOCKED***[/color]"
+events_Ch1_Global.po#1091
+EN: "[color=green]xXOccultfanXx, 7 months ago[/color]\nyour wrong. If smt is in the ritual rules, you gotta respect it or else your toast."
+events_Ch1_Global.po#1092
+EN: "[color=green]Kasaju_86, 7 months ago[/color]\nHave you ever even DONE a ritual?? I'm offering legitimate advice from people who actually survived them."
+events_Ch1_Global.po#1093
+EN: "Please stop spreading misinformation, you're risking people's lives. Also it's \"you're\", are you five?"
+events_Ch1_Global.po#1094
+EN: "[color=green]xXOccultfanXx, 7 months ago[/color]\n[u][color=teal]@Kasaju_86[/color][/u] just bc you've been on this website for longer, doesn't mean you gotta be an entitled a**. Some of us are just trying to have fun here."
+events_Ch1_Global.po#1095
+EN: "[color=green]Kasaju_86, 7 months ago[/color]\nYou're right. I don't know why I bothered. Have fun with your ritual~~~!"
+events_Ch1_Global.po#1096
+EN: "People are always bickering on forums."
+events_Ch1_Global.po#1097
+EN: "[color=green]pklurkerx, 11 months ago[/color]\nAny tips for the bus ritual? I started it the other day but I couldn't go through with it. After I finished the preps it felt too real. Still wanna try at some point tho!"
+events_Ch1_Global.po#1098
+EN: "[color=green]Tomas_B, 11 months ago[/color]\n[u][color=teal]@Kasaju_86[/color][/u] might have some ideas."
+events_Ch1_Global.po#1099
+EN: "[color=green]pklurkerx, 11 months ago[/color]\nThx!"
+events_Ch1_Global.po#1100
+EN: "[color=green]Kasaju_86, 10 months ago[/color]\n[u][color=teal]@pklurkerx[/color][/u] if you're unsure about going through with a ritual, it might be best to pass on it."
+events_Ch1_Global.po#1101
+EN: "However curiosity is a powerful enemy, so I'll say this: Get off the bus before the end of the line, no matter what."
+events_Ch1_Global.po#1102
+EN: "[color=green]Tomas_B, 10 months ago[/color]\n[u][color=teal]@Kasaju_86[/color][/u] whats at the end of the line? O,O"
+events_Ch1_Global.po#1103
+EN: "[color=green]Kasaju_86, 10 months ago[/color]\nWho can say."
+events_Ch1_Global.po#1104
+EN: "[color=green]pklurkerx, 10 months ago[/color]\nThx [u][color=teal]@Kasaju_86[/color][/u]! Actually someone dared me to try a ritual so I wanted to show them I can, but I'll think about it. Better safe than sorry."
+events_Ch1_Global.po#1105
+EN: "[color=green]ShibaShiba, 2 years ago[/color]\nHas anyone ever tried the bus ritual? Where does it take you? Is it safe?"
+events_Ch1_Global.po#1106
+EN: "[color=green]heartshapedfish3, 2 years ago[/color]\nto your deathbed"
+events_Ch1_Global.po#1107
+EN: "[color=green]_Headphoneboy69, 2 years ago[/color]\nIf you're looking for safe rituals, you're in the wrong place."
+events_Ch1_Global.po#1108
+EN: "[color=green]ShibaShiba, 2 years ago[/color]\nOkay I think I'll just try it, yolo lol"
+events_Ch1_Global.po#1109
+EN: "[color=green]catsuwu, 2 years ago[/color]\nGood luck! Let us know how it goes!"
+events_Ch1_Global.po#1110
+EN: "[color=green]catsuwu, 1 year ago[/color]\n[u][color=teal]@ShibaShiba[/color][/u] Any update?"
+events_Ch1_Global.po#1111
+EN: "[color=green]heartshapedfish3, 1 year ago[/color]\nded prolly lol"
+events_Ch1_Global.po#1112
+EN: "[color=green]catsuwu, 1 year ago[/color]\n[u][color=teal]@heartshapedfish3[/color][/u] don't be so insensitive, probably just an inactive account."
+events_Ch1_Global.po#1113
+EN: "[color=green]heartshapedfish3, 1 year ago[/color]\ninactive cuz ded lol"
+events_Ch1_Global.po#1114
+EN: "[color=green]Tomas_B, 1 year ago[/color]\ndoes anyone know whats the deal with the ads at the top of the forum o,o? there's doorknobs for sale? what's next? washing machines!?"
+events_Ch1_Global.po#1115
+EN: "[color=green]Shaaaaawn, 1 year ago[/color]\nI also wanna know tbh. That ad has been up for a while, someone must be making the big bucks off broken doors lmao"
+events_Ch1_Global.po#1116
+EN: "[color=green]helpfulM0D, 11 months ago[/color]\nWhile the admins have not shared with us the sources of the ads, please remember that the site is free - ads are a necessary evil for it stay afloat."
+events_Ch1_Global.po#1117
+EN: "[color=green]Shaaaaawn, 11 months ago[/color]\nFair bro you make a good point... I think i'll buy a new doorknob for my bedroom to support the site"
+events_Ch1_Global.po#1118
+EN: "[color=green]Tomas_B, 11 months ago[/color]\n[u][color=teal]@helpfulM0D[/color][/u] ok sorry if my question was out of place. im happy to have this site even if its funded by Big Doorknob haha >_>"
+events_Ch1_Global.po#1119
+EN: "That's where I ordered my ${item:ch1.doorknob_return}."
+events_Ch1_Global.po#1120
+EN: "That's where I ordered the ${item:ch1.doorknob_return} which I left by the window."
+events_Ch1_Global.po#1121
+EN: "Supposedly I can use it to return home after doing the ritual."
+events_Ch1_Global.po#1122
+EN: "It's most likely a scam but..."
+events_Ch1_Global.po#1123
+EN: "...if it's to placate Hiro, even a scam will do."
+events_Ch1_Global.po#1124
+EN: "You've made a terrible mistake. Please try again."
+events_Ch1_Global.po#1125
+EN: "Continue"
+events_Ch1_Global.po#1126
+EN: "End Game"
+events_Ch1_Global.po#1127
+EN: "The first item in a to-do list is always the hardest one to cross off."
+events_Ch1_Global.po#1128
+EN: "If we could just get one item done, the rest would surely follow. We just need to start."
+events_Ch1_Global.po#1129
+EN: "That's why some people find the easiest item first, and start from there."
+events_Ch1_Global.po#1130
+EN: "It gives them a better chance at getting something done."
+events_Ch1_Global.po#1131
+EN: "This is because setting things in motion is difficult."
+events_Ch1_Global.po#1132
+EN: "Choosing to do homework is difficult. Choosing to clean your room is difficult. Choosing to get out of bed is difficult."
+events_Ch1_Global.po#1133
+EN: "Change is uncomfortable. It's always easier to leave things the way they are. To let the flow carry you."
+events_Ch1_Global.po#1134
+EN: "Until you reach a point where doing nothing does more damage than doing anything."
+events_Ch1_Global.po#1135
+EN: "When this happens, change is no longer a choice. It's a consequence."
+events_Ch1_Global.po#1136
+EN: "Is that also a choice? The choice to do nothing?"
+events_Ch1_Global.po#1137
+EN: "...For now, I'll focus on getting the first item on the list done."
+events_Ch1_Global.po#1138
+EN: "All I need to do is choose..."
+events_Ch1_Global.po#1139
+EN: "Coffee"
+events_Ch1_Global.po#1140
+EN: "Green Tea"
+events_Ch1_Global.po#1141
+EN: "Strawberry Milkshake"
+events_Ch1_Global.po#1142
+EN: "...and also..."
+events_Ch1_Global.po#1143
+EN: "Flan"
+events_Ch1_Global.po#1144
+EN: "Macarons"
+events_Ch1_Global.po#1145
+EN: "Chocolate Eclair"
+events_Ch1_Global.po#1146 [events.Global.ch1_intro.dlg.lacie]
+EN: "${var:ch1.temp_cafe_order_string}..."
+events_Ch1_Global.po#1147
+EN: "${var:ch1.temp_cafe_order_string}....."
+events_Ch1_Global.po#1148 [events.Global.ch1_intro.dlg.lacie]
+EN: "Okay."
+events_Ch1_Global.po#1149
+EN: "I got this."
+events_Ch1_Global.po#1150
+EN: "${var:ch1.temp_cafe_order_string}."
+events_Ch1_Global.po#1151
+EN: "Could I get-"
+events_Ch1_Global.po#1152
+EN: "Oh, h-hello."
+events_Ch1_Global.po#1153
+EN: "(What the... this girl startled the soul out of me...)"
+events_Ch1_Global.po#1154
+EN: "(Her whole vibe is... really unsettling.)"
+events_Ch1_Global.po#1155
+EN: "(Let's get this over with quickly.)"
+events_Ch1_Global.po#1156
+EN: "Um... hello?"
+events_Ch1_Global.po#1157
+EN: "Could I-"
+events_Ch1_Global.po#1158
+EN: "What can I get you?"
+events_Ch1_Global.po#1159
+EN: "${var:ch1.temp_cafe_order_string}?"
+events_Ch1_Global.po#1160
+EN: "A flan, with anything on top?"
+events_Ch1_Global.po#1161
+EN: "Um... just one of those on display."
+events_Ch1_Global.po#1162
+EN: "Those are just for display. Not for sale."
+events_Ch1_Global.po#1163
+EN: "Then... just a flan."
+events_Ch1_Global.po#1164
+EN: "You need to tell me if you want it with anything..."
+events_Ch1_Global.po#1165
+EN: "Just the flan. Regular."
+events_Ch1_Global.po#1166
+EN: "...One \"regular\" flan then..."
+events_Ch1_Global.po#1167
+EN: "...Yes, regular."
+events_Ch1_Global.po#1168
+EN: "Macarons? What kind? How many?"
+events_Ch1_Global.po#1169
+EN: "Uh... the pink ones?"
+events_Ch1_Global.po#1170
+EN: "That can be strawberry, or raspberry, or cotton candy."
+events_Ch1_Global.po#1171
+EN: "...Maybe one of each?"
+events_Ch1_Global.po#1172
+EN: "The minimum is 6."
+events_Ch1_Global.po#1173
+EN: "...Okay."
+events_Ch1_Global.po#1174
+EN: "So two of each."
+events_Ch1_Global.po#1175
+EN: "...Two of each, yes."
+events_Ch1_Global.po#1176
+EN: "An eclair? What kind?"
+events_Ch1_Global.po#1177
+EN: "Chocolate, please."
+events_Ch1_Global.po#1178
+EN: "There are no chocolate eclairs left."
+events_Ch1_Global.po#1179 [events.Global.ch1_intro.dlg.lacie]
+EN: "..."
+events_Ch1_Global.po#1180
+EN: "Hazelnut is pretty much the same thing."
+events_Ch1_Global.po#1181
+EN: "...That one, then."
+events_Ch1_Global.po#1182
+EN: "Just one?"
+events_Ch1_Global.po#1183
+EN: "...Yeah. One hazelnut eclair."
+events_Ch1_Global.po#1184 [events.Global.ch1_intro.dlg.ch1_cashier]
+EN: "Alright."
+events_Ch1_Global.po#1185
+EN: "...And a coffee."
+events_Ch1_Global.po#1186
+EN: "What kind of coffee?"
+events_Ch1_Global.po#1187
+EN: "Just coffee?"
+events_Ch1_Global.po#1188
+EN: "Black, latte, with milk...?"
+events_Ch1_Global.po#1189
+EN: "With whipped cream?"
+events_Ch1_Global.po#1190
+EN: "Also what size?"
+events_Ch1_Global.po#1191
+EN: "...And a tea, please."
+events_Ch1_Global.po#1192
+EN: "Tea, or bubble tea?"
+events_Ch1_Global.po#1193
+EN: "(What's bubble tea...?)"
+events_Ch1_Global.po#1194
+EN: "Tea, I think."
+events_Ch1_Global.po#1195
+EN: "What kind? Black, purple, oolong...?"
+events_Ch1_Global.po#1196
+EN: "(Which was it...? It was none of those...!)"
+events_Ch1_Global.po#1197
+EN: "...Maybe bubble tea then?"
+events_Ch1_Global.po#1198
+EN: "You still need to choose a flavor."
+events_Ch1_Global.po#1199
+EN: "...Have you even looked at the menu?"
+events_Ch1_Global.po#1200
+EN: "...And the milkshake."
+events_Ch1_Global.po#1201
+EN: "What flavor?"
+events_Ch1_Global.po#1202
+EN: "Um... strawberry please."
+events_Ch1_Global.po#1203
+EN: "We're out of strawberries. We'll go with concentrate, okay?"
+events_Ch1_Global.po#1204
+EN: "...W-wait... concentrate?"
+events_Ch1_Global.po#1205
+EN: "Unless you wanna choose something else."
+events_Ch1_Global.po#1206
+EN: "Another fruit...?"
+events_Ch1_Global.po#1207
+EN: "(What fruits are there...? I should have thought of this in advance...!)"
+events_Ch1_Global.po#1208
+EN: "I don't have all day, you know."
+events_Ch1_Global.po#1209
+EN: "...Um... Actually, just a bottle of water... please."
+events_Ch1_Global.po#1210
+EN: "...A bottle of water and a flan...?"
+events_Ch1_Global.po#1211
+EN: "...A water and six macarons?"
+events_Ch1_Global.po#1212
+EN: "...A bottle of water and a single eclair?"
+events_Ch1_Global.po#1213 [events.Global.ch1_intro.dlg.lacie]
+EN: "Yes."
+events_Ch1_Global.po#1214
+EN: "Have a seat, I'll bring it for you."
+events_Ch1_Global.po#1215
+EN: "(...that was embarrassing.)"
+events_Ch1_Global.po#1216
+EN: "(I scared the cashier and couldn't even get what I wanted...)"
+events_Ch1_Global.po#1217
+EN: "(I can't even do this much?)"
+events_Ch1_Global.po#1218
+EN: "What is it? Did you notice that girl too?"
+events_Ch1_Global.po#1219
+EN: "Is it just me or does she seem strange to you?"
+events_Ch1_Global.po#1220
+EN: "I was just about to say the same thing."
+events_Ch1_Global.po#1221
+EN: "She gives off creepy vibes..."
+events_Ch1_Global.po#1222
+EN: "(This again...? Just ignore them...)"
+events_Ch1_Global.po#1223
+EN: "Do you wanna move?"
+events_Ch1_Global.po#1224
+EN: "I'd feel impolite switching tables now, but..."
+events_Ch1_Global.po#1225
+EN: "Yeah, let's go."
+events_Ch1_Global.po#1226
+EN: "Go go, before she curses us or something!"
+events_Ch1_Global.po#1227
+EN: "(Lacie... relax.)"
+events_Ch1_Global.po#1228
+EN: "(It's just two girls. You can put up with it.)"
+events_Ch1_Global.po#1229
+EN: "That girl.. isn't she the daughter of the family who lives on the next block?"
+events_Ch1_Global.po#1230
+EN: "Oh my goodness. You're right."
+events_Ch1_Global.po#1231
+EN: "Man... Just being around her gives me the chills."
+events_Ch1_Global.po#1232
+EN: "What is it about her, I wonder?"
+events_Ch1_Global.po#1233
+EN: "Whatever! She's a freak."
+events_Ch1_Global.po#1234
+EN: "Mommy can we leave? That lady..."
+events_Ch1_Global.po#1235
+EN: "Shh! Don't look in her direction. Finish your food and we'll go."
+events_Ch1_Global.po#1236
+EN: "I don't want it anymore, I wanna go..."
+events_Ch1_Global.po#1237
+EN: "I've met her brother though, he was in one of my classes."
+events_Ch1_Global.po#1238
+EN: "She's nothing like him."
+events_Ch1_Global.po#1239
+EN: "Mommy she's scary..."
+events_Ch1_Global.po#1240
+EN: "I pity the poor people who have to share a classroom with her."
+events_Ch1_Global.po#1241
+EN: "Imagine what her family must feel having a daughter with such a reputation."
+events_Ch1_Global.po#1242
+EN: "Oh man... and after what happened..."
+events_Ch1_Global.po#1243
+EN: "Sucks to have a broken family. They don't deserve that."
+events_Ch1_Global.po#1244
+EN: "It's probably her fault, don't you think?"
+events_Ch1_Global.po#1245
+EN: "(Ah... I couldn't even get what I paid for...)"
+events_Ch1_Global.po#1246
+EN: "Sigh... that was terrible."
+events_Ch1_Global.po#1247
+EN: "I knew it was a bad idea to go out."
+events_Ch1_Global.po#1248
+EN: "At least that's out of the way."
+events_Ch1_Global.po#1249
+EN: "I need to lie down for a minute..."
+events_Ch1_Global.po#1250
+EN: "...Looks like we got a visitor, though."
+events_Ch1_Global.po#1251
+EN: "That's enough, I think."
+events_Ch1_Global.po#1252
+EN: "Hmmm... even if I catch one, I don't have anywhere to put it."
+events_Ch1_Global.po#1253
+EN: "That should do it."
+events_Ch1_Global.po#1254 [events.Global.ch1_item_forest_lockedsite_letter.dlg.narrator]
+EN: "The note reads:"
+events_Ch1_Global.po#1255
+EN: "\"For Marzie,"
+events_Ch1_Global.po#1256
+EN: "You found my note!"
+events_Ch1_Global.po#1257
+EN: "I looked everywhere, but there doesn't seem to be any other path to head North other than this one (not that I know of at least.)"
+events_Ch1_Global.po#1258
+EN: "They locked it because of the primal attacks, things were getting out of hand."
+events_Ch1_Global.po#1259
+EN: "Please be careful when crossing it!"
+events_Ch1_Global.po#1260
+EN: "Luckily for you, I got my hands on the keys and hid them around this area."
+events_Ch1_Global.po#1261
+EN: "The first one should be taped to the back of a nearby tree. The tree's color is all wrong, so you can easily find it."
+events_Ch1_Global.po#1262
+EN: "The second one is in front of the weird sculptor's house. There's a row of flowers but one of them is actually a cactus!"
+events_Ch1_Global.po#1263
+EN: "The last one is under a fake rug near the red docks. Just turn left when you see the sign. It's a bit hidden, but I believe in you!"
+events_Ch1_Global.po#1264
+EN: "See you on the other side!\""
+events_Ch1_Global.po#1265 [events.Global.ch1_item_forest_lockedsite_note_1.dlg.narrator]
+EN: "The note reads:"
+events_Ch1_Global.po#1266
+EN: "\"Ta-daaa!"
+events_Ch1_Global.po#1267
+EN: "Only real professional tree huggers would be able to find this key."
+events_Ch1_Global.po#1268
+EN: "As expected from my best assistant treasure hunter scout!"
+events_Ch1_Global.po#1269
+EN: "(PS: We should think of a better name for ourselves.)"
+events_Ch1_Global.po#1270
+EN: "(\"Assistant treasure hunter scout\" might be a bit too long.)\""
+events_Ch1_Global.po#1271 [events.Global.ch1_item_forest_lockedsite_note_2.dlg.narrator]
+EN: "The note reads:"
+events_Ch1_Global.po#1272
+EN: "\"You got it!"
+events_Ch1_Global.po#1273
+EN: "Luckily the creepy sculptor man never comes out, so he'll never know about this hiding spot."
+events_Ch1_Global.po#1274
+EN: "If you're extra brave, I also hid some coins inside his place!\""
+events_Ch1_Global.po#1275 [events.Global.ch1_item_forest_lockedsite_note_3.dlg.narrator]
+EN: "The note reads:"
+events_Ch1_Global.po#1276
+EN: "\"What do you think?"
+events_Ch1_Global.po#1277
+EN: "I think this is my best hiding spot yet!"
+events_Ch1_Global.po#1278
+EN: "No one would search for something in plain sight!\""
+events_Ch1_Global.po#1279 [events.Global.ch1_item_forest_lockedsite_note_4.dlg.narrator]
+EN: "The note reads:"
+events_Ch1_Global.po#1280
+EN: "\"Marzie! One last thing: This place is a maze."
+events_Ch1_Global.po#1281
+EN: "I left some flower petals on the ground to mark the way."
+events_Ch1_Global.po#1282
+EN: "I stole them from the sculptor man hehehe"
+events_Ch1_Global.po#1283
+EN: "Anyway, follow them and you'll reach the exit in no time!"
+events_Ch1_Global.po#1284
+EN: "P.S.: Walk slowly and listen in to your surroundings!\""
+events_Ch1_Global.po#1285
+EN: "I'm not hungry right now."
+events_Ch1_Global.po#1286
+EN: "No... no way."
+events_Ch1_Global.po#1287
+EN: "You're not doing that."
+events_Ch1_Global.po#1288
+EN: "The sketchbook is full of unsettling sketches."
+events_Ch1_Global.po#1289
+EN: "You take a look at the sketchbook."
+events_Ch1_Global.po#1290
+EN: "It's full of unsettling sketches."
+events_Ch1_Global.po#1291
+EN: "She's still pretty talented though."
+events_Ch1_Global.po#1292
+EN: "(What to do with the knife?)"
+events_Ch1_Global.po#1293
+EN: "Cut myself"
+events_Ch1_Global.po#1294
+EN: "Ask Sai to cut himself"
+events_Ch1_Global.po#1295
+EN: "Do nothing"
+events_Ch1_Global.po#1296
+EN: "Do you mind...?"
+events_Ch1_Global.po#1297
+EN: "Oh."
+events_Ch1_Global.po#1298
+EN: "Sure!"
+events_Ch1_Global.po#1299
+EN: "(Why did he not hesitate at all?!)"
+events_Ch1_Global.po#1300
+EN: "You don't want to mix them."
+events_Ch1_Global.po#1301
+EN: "I don't want to mix them..."
+events_Ch1_Global.po#1302
+EN: "You can make even more colors if you mix them."
+events_Ch1_Global.po#1303
+EN: "I know that."
+events_Ch1_Global.po#1304
+EN: "You have enough of that color."
+events_Ch1_Global.po#1305
+EN: "(Instructions on how to make a paper lily.)"
+events_Ch1_Global.po#1306
+EN: "(You don't need to memorize them.)"
+events_Ch1_Global.po#1307
+EN: "\"Stone Curse - Lifting ritual\""
+events_Ch1_Global.po#1308
+EN: "Gather cursed tree bark, ink mushrooms, and an artist's inspiration."
+events_Ch1_Global.po#1309
+EN: "Create solvent (chemistry set needed)."
+events_Ch1_Global.po#1310
+EN: "Pour solvent on cursed object."
+events_Ch1_Global.po#1311
+EN: "The code for the keypad behind the mirror in Red's house."
+events_Ch1_Global.po#1312
+EN: "It reads: \"${var:persistent.ch1_red_passage_code}\""
+events_Ch1_Global.po#1313
+EN: "It's the bus ritual instructions."
+events_Ch1_Global.po#1314
+EN: "It details how to summon a bus which picks you up at night."
+events_Ch1_Global.po#1315
+EN: "Read the full ritual rules?"
+events_Ch1_Global.po#1316 [events.Global.ch1_item_ritual_letter.choice.Read the full ritual rules?]
+EN: "Yes"
+events_Ch1_Global.po#1317 [events.Global.ch1_item_ritual_letter.choice.Read the full ritual rules?]
+EN: "No"
+events_Ch1_Global.po#1318
+EN: "You must play alone."
+events_Ch1_Global.po#1319
+EN: "Requirements:"
+events_Ch1_Global.po#1320
+EN: "- An indoor location\n- A landline phone\n- A red thread"
+events_Ch1_Global.po#1321
+EN: "- Red paint\n- A rune\n- A clock"
+events_Ch1_Global.po#1322
+EN: "Preparations:"
+events_Ch1_Global.po#1323
+EN: "Complete the preparations before the sun has set."
+events_Ch1_Global.po#1324
+EN: "Tie a red thread to the phone cord."
+events_Ch1_Global.po#1325
+EN: "Using the red paint, draw the following symbol on the exit door of your chosen location. The door must lead outside."
+events_Ch1_Global.po#1326
+EN: "Set the alarm clock to midnight."
+events_Ch1_Global.po#1327
+EN: "Instructions:"
+events_Ch1_Global.po#1328
+EN: "Go to sleep."
+events_Ch1_Global.po#1329
+EN: "When the alarm clock rings, get up and dial the following number on the phone: 999281#0"
+events_Ch1_Global.po#1330
+EN: "When the line connects, say the following words: \"My bus is late\"."
+events_Ch1_Global.po#1331
+EN: "Board the bus before it leaves."
+events_Ch1_Global.po#1332
+EN: "Place the rune inside the bus ticket machine."
+events_Ch1_Global.po#1333
+EN: "Remember:"
+events_Ch1_Global.po#1334
+EN: "Do NOT bring any weapons with you."
+events_Ch1_Global.po#1335
+EN: "The phone may no longer look the same at night. Remember the placement of the numbers."
+events_Ch1_Global.po#1336
+EN: "It's locked."
+events_Ch1_Global.po#1337
+EN: "A lamppost."
+events_Ch1_Global.po#1338
+EN: "It doesn't seem to be working."
+events_Ch1_Global.po#1339
+EN: "You can see the neighbor's house from here."
+events_Ch1_Global.po#1340
+EN: "Let's try to avoid eye contact with them if possible."
+events_Ch1_Global.po#1341
+EN: "There seems to be someone staring at you from the other house..."
+events_Ch1_Global.po#1342
+EN: "I'm back~"
+events_Ch1_Global.po#1343
+EN: "Hope you haven't been giving away products for free again!"
+events_Ch1_Global.po#1344
+EN: "How's things back here little Kat? Any sales?"
+events_Ch1_Global.po#1345
+EN: "...What's going on in here?! This isn't a daycare!"
+events_Ch1_Global.po#1346
+EN: "...You've been giving our merchandise away for free again, haven't you?"
+events_Ch1_Global.po#1347
+EN: "Man... what the hell am I gonna do with you?"
+events_Ch1_Global.po#1348
+EN: "You feel somewhat stronger now."
+events_Ch1_Global.po#1349
+EN: "You feel quite a bit stronger now."

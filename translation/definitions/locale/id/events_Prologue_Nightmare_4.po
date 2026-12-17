@@ -1,0 +1,26 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "\"Are you lost?\""
+msgstr "\"Apa kamu tersesat?\""
+
+msgid "\"You should give up, you will never leave this place.\""
+msgstr "\"Kamu harus menyerah, kamu tidak akan pernah meninggalkan tempat ini.\""
+
+msgid "The figures stare at you from the other side of the windows."
+msgstr "Sosok-sosok itu menatapmu dari sisi lain jendela."
+
+msgid "Your mother will be devastated to learn that she's now completely alone."
+msgstr "Ibumu akan hancur saat tahu sekarang dia benar-benar sendirian."
+
+msgid "No husband, no daughter. Everybody left her. How pitiful."
+msgstr "Tidak ada suami, tidak ada anak perempuan. Semua orang meninggalkannya. Kasihan sekali."
+
+msgid "How dare you... say something like that..."
+msgstr "Beraninya kamu... mengatakan hal seperti itu..."
+
+msgid "You know nothing about me."
+msgstr "Kamu tidak tahu apa-apa tentangku."
+
+msgid "The door is stuck. It won't open."
+msgstr "Pintunya macet. Tidak mau terbuka."

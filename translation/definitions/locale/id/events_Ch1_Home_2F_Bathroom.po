@@ -1,0 +1,65 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's some red lipstick."
+msgstr "Ada lipstik merah."
+
+msgid "I wonder if I can use something like this to draw the symbol..."
+msgstr "Kira-kira aku bisa memakai sesuatu seperti ini untuk menggambar simbolnya..."
+
+msgid "Take ${item:ch1.lipstick}?"
+msgstr "Ambil ${item:ch1.lipstick}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "A bathtub."
+msgstr "Bak mandi."
+
+msgid "A relaxing bathtub."
+msgstr "Bak mandi yang menenangkan."
+
+msgid "The drawer contains various toiletries."
+msgstr "Lacinya berisi berbagai perlengkapan mandi."
+
+msgid "The drawer contains a hair dryer and other appliances."
+msgstr "Lacinya berisi pengering rambut dan peralatan lain."
+
+msgid "It's just you."
+msgstr "Itu cuma kamu."
+
+msgid "Even in the bathroom, there are plants."
+msgstr "Bahkan di kamar mandi pun ada tanaman."
+
+msgid "This one is fake, though."
+msgstr "Tapi yang ini palsu."
+
+msgid "A plant."
+msgstr "Tanaman."
+
+msgid "Soap, shampoo, conditioner."
+msgstr "Sabun, sampo, kondisioner."
+
+msgid "Some towels and a laundry basket."
+msgstr "Beberapa handuk dan keranjang cucian."
+
+msgid "A stool."
+msgstr "Bangku kecil."
+
+msgid "Thankfully, there's plenty of toilet paper."
+msgstr "Untungnya, tisu toiletnya banyak."
+
+msgid "Toilet paper."
+msgstr "Tisu toilet."
+
+msgid "A towel."
+msgstr "Handuk."
+
+msgid "A trash can."
+msgstr "Tempat sampah."
+
+msgid "Nothing but air fills this trash can."
+msgstr "Tempat sampah ini hanya berisi udara."

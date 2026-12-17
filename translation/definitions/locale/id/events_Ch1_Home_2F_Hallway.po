@@ -1,0 +1,79 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Hiro's room."
+msgstr "Kamar Hiro."
+
+msgid "..."
+msgstr "..."
+
+msgid "I'd rather not go in without permission..."
+msgstr "Aku lebih baik tidak masuk tanpa izin..."
+
+msgid "You shouldn't go in."
+msgstr "Kamu tidak boleh masuk."
+
+msgid "You won't go in."
+msgstr "Kamu tidak akan masuk."
+
+msgid "Some books and magazines."
+msgstr "Beberapa buku dan majalah."
+
+msgid "No reading space would be complete without decorative books."
+msgstr "Ruang baca mana pun tidak akan lengkap tanpa buku dekorasi."
+
+msgid "It's a decoration of some sorts. You don't really know."
+msgstr "Itu semacam dekorasi. Kamu tidak terlalu tahu."
+
+msgid "It's a painting, similar to the one downstairs."
+msgstr "Itu lukisan, mirip dengan yang di lantai bawah."
+
+msgctxt "events.Ch1_Home_2F_Hallway.misc_painting.dlg.narrator"
+msgid "A painting."
+msgstr "Lukisan."
+
+msgid "It's a painting, identical to the one on the left."
+msgstr "Itu lukisan, sama persis dengan yang di sebelah kiri."
+
+msgctxt "events.Ch1_Home_2F_Hallway.misc_painting_2.dlg.narrator"
+msgid "A painting."
+msgstr "Lukisan."
+
+msgid "It's a painting, identical to the one on the right."
+msgstr "Itu lukisan, sama persis dengan yang di sebelah kanan."
+
+msgctxt "events.Ch1_Home_2F_Hallway.misc_painting_3.dlg.narrator"
+msgid "A painting."
+msgstr "Lukisan."
+
+msgid "Winter vacation photos. You're not in any of them."
+msgstr "Foto-foto liburan musim dingin. Kamu tidak ada di satu pun foto itu."
+
+msgid "A pretty plant. The buds are non-edible."
+msgstr "Tanaman yang cantik. Kuncupnya tidak bisa dimakan."
+
+msgctxt "events.Ch1_Home_2F_Hallway.misc_plant.dlg.narrator"
+msgid "A plant."
+msgstr "Tanaman."
+
+msgctxt "events.Ch1_Home_2F_Hallway.misc_plant_2.dlg.narrator"
+msgid "A plant."
+msgstr "Tanaman."
+
+msgid "Some old family pictures."
+msgstr "Beberapa foto keluarga lama."
+
+msgid "The backyard can be seen from here."
+msgstr "Halaman belakang bisa terlihat dari sini."
+
+msgid "Something is written on the door:"
+msgstr "Ada tulisan di pintunya:"
+
+msgid "\"What is this room? You spent a lot of time in there."
+msgstr "\"Ruangan apa ini? Kamu menghabiskan banyak waktu di sana."
+
+msgid "Always finding new places to hide away from the world."
+msgstr "Selalu menemukan tempat baru untuk bersembunyi dari dunia."
+
+msgid "Did you ever stop hiding?\""
+msgstr "Apa kamu pernah berhenti bersembunyi?\""

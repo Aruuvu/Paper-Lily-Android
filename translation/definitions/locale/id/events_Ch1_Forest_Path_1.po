@@ -1,0 +1,32 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The path looks like it should continue here, but it doesn't."
+msgstr "Jalannya terlihat seperti seharusnya berlanjut di sini, tapi ternyata tidak."
+
+msgid "There's a sign that says [color=#8080FF]\"Daylight Gate\"[/color]. It points straight ahead."
+msgstr "Ada papan bertuliskan [color=#8080FF]\"Gerbang Siang Hari\"[/color]. Papan itu menunjuk lurus ke depan."
+
+msgid "The sign says [color=#8080FF]\"Daylight Gate\"[/color]."
+msgstr "Papan itu bertuliskan [color=#8080FF]\"Gerbang Siang Hari\"[/color]."
+
+msgid "It's pointing towards the trees."
+msgstr "Papan itu menunjuk ke arah pepohonan."
+
+msgid "It seems to be a bit loose. You could rotate it to match the other one..."
+msgstr "Kelihatannya agak longgar. Kamu bisa memutarnya agar sama dengan yang satunya..."
+
+msgid "Let's do it"
+msgstr "Ayo lakukan"
+
+msgid "Not my job"
+msgstr "Bukan tugasku"
+
+msgid "It seems to be pointing in the correct direction now."
+msgstr "Kelihatannya sekarang papan itu menunjuk ke arah yang benar."
+
+msgid "There's nothing here."
+msgstr "Tidak ada apa-apa di sini."
+
+msgid "(Hmm... Could it be that the sign is pointing in the wrong direction?)"
+msgstr "(Hmm... Mungkinkah papan itu menunjuk ke arah yang salah?)"

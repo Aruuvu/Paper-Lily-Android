@@ -1,0 +1,323 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's probably no point, this one didn't even do anything."
+msgstr "Mungkin nggak ada gunanya, yang ini bahkan nggak melakukan apa-apa."
+
+msgid "Nothing good can come out of stabbing every single plant you see."
+msgstr "Nggak ada hal baik yang bisa keluar dari menusuk setiap tanaman yang kamu lihat."
+
+msgid "(Is this plant eating something... or someone?)"
+msgstr "(Apa tanaman ini sedang memakan sesuatu... atau seseorang?)"
+
+msgid "(Should I really risk opening it?)"
+msgstr "(Apa aku benar-benar harus mengambil risiko membukanya?)"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "(Probably best not to...)"
+msgstr "(Mungkin sebaiknya jangan...)"
+
+msgid "(It's a person.)"
+msgstr "(Itu seseorang.)"
+
+msgid "(Are they... alright? They seem asleep.)"
+msgstr "(Apa mereka... baik-baik saja? Mereka kelihatan tidur.)"
+
+msgid "(Wait... that might be a demon. Maybe I'd better leave them alone.)"
+msgstr "(Tunggu... itu mungkin iblis. Mungkin sebaiknya kubiarkan saja.)"
+
+msgid "(Well... I'll look around while they wake up.)"
+msgstr "(Yah... aku akan lihat-lihat selagi mereka bangun.)"
+
+msgid "AH!"
+msgstr "AH!"
+
+msgid "...!?"
+msgstr "...!?"
+
+msgid "Ahh... AHH!"
+msgstr "Ahh... AHH!"
+
+msgid "Get it off get it off get it off!!!"
+msgstr "Lepaskan lepaskan lepaskan!!!"
+
+msgid "Oh god... oh god... gaaaah!"
+msgstr "Ya Tuhan... ya Tuhan... gaaaah!"
+
+msgctxt "events.Ch1_FairyRing_B1F_Entrance.item_scissors_on_plants_aoi.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Ch1_FairyRing_B1F_Entrance.item_scissors_on_plants_aoi.dlg.aoi"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Ch1_FairyRing_B1F_Entrance.item_scissors_on_plants_aoi.dlg.aoi"
+msgid "...!"
+msgstr "...!"
+
+msgid "Did you just save me?!?"
+msgstr "Apa kamu baru saja menyelamatkanku?!?"
+
+msgid "Everything was so dark and so gross, I thought I was gonna die for real this time!"
+msgstr "Semuanya sangat gelap dan sangat menjijikkan, kukira aku benar-benar akan mati kali ini!"
+
+msgid "That gooey stuff was eating away at my skin, it's so itchy, uuugh I still feel it!!!"
+msgstr "Benda lengket itu memakan kulitku, gatal sekali, uuugh aku masih merasakannya!!!"
+
+msgid "I don't want it to eat me!!!"
+msgstr "Aku nggak mau benda itu memakanku!!!"
+
+msgid "Oh god, I didn't plan to get digested today, this is NOT how I pictured my death!"
+msgstr "Ya Tuhan, aku nggak berencana dicerna hari ini, ini BUKAN cara kematian yang kubayangkan!"
+
+msgid "WHAT IS THIS PLACE?!?"
+msgstr "TEMPAT APA INI?!?"
+
+msgid "Oh."
+msgstr "Oh."
+
+msgid "Hahaha no..."
+msgstr "Hahaha nggak..."
+
+msgid "We're in the fairy ring aren't we?!"
+msgstr "Kita di lingkaran peri, kan?!"
+
+msgid "Noooo! There's no way to get out of here!!"
+msgstr "Nggakkk! Nggak ada cara keluar dari sini!!"
+
+msgid "This is it. WE'RE DEAD!"
+msgstr "Ini dia. KITA MATI!"
+
+msgid "I might as well go back in the plant, at least it will be faster."
+msgstr "Mungkin aku sebaiknya masuk lagi ke tanaman itu, setidaknya akan lebih cepat."
+
+msgid "Nooo I don't want it to end this way!!!"
+msgstr "Nggakkk aku nggak mau berakhir seperti ini!!!"
+
+msgid "Hey."
+msgstr "Hei."
+
+msgctxt "events.Ch1_FairyRing_B1F_Entrance.item_scissors_on_plants_aoi.dlg.aoi"
+msgid "...?"
+msgstr "...?"
+
+msgctxt "events.Ch1_FairyRing_B1F_Entrance.item_scissors_on_plants_aoi.dlg.lacie"
+msgid "Cut it off."
+msgstr "Potong saja."
+
+msgid "...W-what...?"
+msgstr "...A-apa...?"
+
+msgid "I said: cut it off."
+msgstr "Kubilang: potong saja."
+
+msgid "Ah, s-sorry..."
+msgstr "Ah, m-maaf..."
+
+msgid "(Is that supposed to be... a joke?)"
+msgstr "(Apa itu seharusnya lelucon?)"
+
+msgid "You know, I'm actually okay with dying."
+msgstr "Tahu nggak, aku sebenarnya nggak masalah mati."
+
+msgid "But I feel like being eaten alive isn't really the way to go, you know?"
+msgstr "Tapi kurasa dimakan hidup-hidup bukan cara yang tepat, tahu?"
+
+msgid "I see... I guess so."
+msgstr "Begitu ya... kurasa begitu."
+
+msgid "My name's Aoi."
+msgstr "Namaku Aoi."
+
+msgid "...I see."
+msgstr "...Begitu ya."
+
+msgid "Lacie."
+msgstr "Lacie."
+
+msgid "Hehe... Were you trapped in one of those things too?"
+msgstr "Hehe... Apa kamu juga terjebak di salah satu benda itu?"
+
+msgid "Yeah."
+msgstr "Iya."
+
+msgid "How'd you get out?"
+msgstr "Bagaimana kamu bisa keluar?"
+
+msgid "${item:ch1.scissors}."
+msgstr "${item:ch1.scissors}."
+
+msgid "Whoa."
+msgstr "Wah."
+
+msgid "If I get out of here I'll always carry scissors on me!"
+msgstr "Kalau aku keluar dari sini, aku akan selalu membawa gunting!"
+
+msgid "I promise you-"
+msgstr "Aku janji padamu-"
+
+msgid "No!"
+msgstr "Nggak!"
+
+msgid "I SWEAR to you."
+msgstr "Aku BERSUMPAH padamu."
+
+msgid "O-okay..."
+msgstr "B-baiklah..."
+
+msgid "(What am I supposed to say to that...?)"
+msgstr "(Apa yang harus kukatakan soal itu...?)"
+
+msgid "So um..."
+msgstr "Jadi um..."
+
+msgid "H-how do we get out..."
+msgstr "B-bagaimana kita keluar..."
+
+msgid "I don't know."
+msgstr "Aku nggak tahu."
+
+msgid "WE'RE ABSOLUTELY NEVER GETTING OUT WHAT ARE WE GOING TO DO!?!"
+msgstr "KITA BENAR-BENAR NGGAK AKAN PERNAH KELUAR APA YANG AKAN KITA LAKUKAN!?!"
+
+msgid "Should I go back and get eaten by that plant instead?"
+msgstr "Apa aku sebaiknya kembali dan dimakan tanaman itu saja?"
+
+msgid "That might actually be better than losing my mind as I walk endlessly through this hellish place..."
+msgstr "Itu mungkin benar-benar lebih baik daripada kehilangan akal saat berjalan tanpa akhir melewati tempat neraka ini..."
+
+msgid "Can you imagine it???"
+msgstr "Bisa kamu bayangkan???"
+
+msgid "We would go insane!"
+msgstr "Kita akan jadi gila!"
+
+msgid "I hear the fairy ring slowly digests you, even if you're not caught in a plant."
+msgstr "Kudengar lingkaran peri perlahan mencernamu, bahkan kalau kamu nggak tertangkap tanaman."
+
+msgid "Eventually the skin on our feet will start chipping away from walking through this visceral floor."
+msgstr "Lama-lama kulit di kaki kita akan mulai terkelupas karena berjalan melewati lantai seperti isi perut ini."
+
+msgid "Then we'll start crawling, when our feet no longer work, hoping for the sweet release of death."
+msgstr "Lalu kita akan mulai merangkak, saat kaki kita nggak berfungsi lagi, berharap kematian segera membebaskan kita."
+
+msgid "We might even wind up eating each other..."
+msgstr "Kita bahkan mungkin akhirnya saling memakan..."
+
+msgid "Aoi."
+msgstr "Aoi."
+
+msgid "R-right..."
+msgstr "B-benar..."
+
+msgid "Sorry."
+msgstr "Maaf."
+
+msgid "I'll look around first."
+msgstr "Aku akan lihat-lihat dulu."
+
+msgid "I want to take another look at the next room."
+msgstr "Aku mau melihat ruangan berikutnya lagi."
+
+msgid "I haven't even left this room yet."
+msgstr "Aku bahkan belum meninggalkan ruangan ini."
+
+msgid "OKAY!"
+msgstr "OKE!"
+
+msgid "Can I follow you?"
+msgstr "Boleh aku mengikutimu?"
+
+msgid "No thank you."
+msgstr "Nggak, terima kasih."
+
+msgid "Y-you'll leave me alone?!"
+msgstr "K-kamu akan meninggalkanku sendirian?!"
+
+msgid "Please let me come with you, I promise I'll be useful!"
+msgstr "Tolong biarkan aku ikut denganmu, aku janji akan berguna!"
+
+msgid "...uh..."
+msgstr "...uh..."
+
+msgid "PLEASE!!!"
+msgstr "TOLONG!!!"
+
+msgid "Okay... okay."
+msgstr "Oke... oke."
+
+msgid "(It's probably a bad idea, but...)"
+msgstr "(Ini mungkin ide buruk, tapi...)"
+
+msgid "(This... boy... or girl? They don't seem dangerous.)"
+msgstr "(Anak ini... laki-laki atau perempuan? Dia nggak kelihatan berbahaya.)"
+
+msgid "(Maybe it's best not to be alone in this place.)"
+msgstr "(Mungkin sebaiknya nggak sendirian di tempat ini.)"
+
+msgid "...Yes, I don't see why not."
+msgstr "...Ya, aku nggak melihat alasan untuk menolak."
+
+msgid "Yay!"
+msgstr "Hore!"
+
+msgid "I promise I'll be useful!"
+msgstr "Aku janji akan berguna!"
+
+msgid "Sure. Pleased to make your acquaintance."
+msgstr "Tentu. Senang berkenalan denganmu."
+
+msgid "(I wonder if this girl... or boy... can help me with my problem.)"
+msgstr "(Aku penasaran apa gadis ini... atau anak laki-laki ini... bisa membantuku dengan masalahku.)"
+
+msgid "(Were they... melting? They might be a spirit or something...)"
+msgstr "(Apa mereka... meleleh? Mereka mungkin roh atau semacamnya...)"
+
+msgid "(For now, let's focus on getting out of this place.)"
+msgstr "(Untuk sekarang, fokus keluar dari tempat ini dulu.)"
+
+msgid "There's no one else to rescue in there."
+msgstr "Nggak ada orang lain untuk diselamatkan di sana."
+
+msgid "It probably learned its lesson, I think."
+msgstr "Tanaman itu mungkin sudah belajar dari kesalahannya, kurasa."
+
+msgctxt "events.Ch1_FairyRing_B1F_Entrance.misc_plants.dlg.narrator"
+msgid "Various plants, similar to the one that caught you."
+msgstr "Berbagai tanaman, mirip dengan yang menangkapmu."
+
+msgctxt "events.Ch1_FairyRing_B1F_Entrance.misc_plant_aoi.dlg.narrator"
+msgid "Various plants, similar to the one that caught you."
+msgstr "Berbagai tanaman, mirip dengan yang menangkapmu."
+
+msgid "This one seems to be digesting something..."
+msgstr "Yang ini tampaknya sedang mencerna sesuatu..."
+
+msgid "The thing that almost ate Aoi. It's wide open."
+msgstr "Benda yang hampir memakan Aoi. Terbuka lebar."
+
+msgctxt "events.Ch1_FairyRing_B1F_Entrance.misc_plant_mine.dlg.narrator"
+msgid "The plant I was trapped in."
+msgstr "Tanaman tempat aku terjebak."
+
+msgid "It's not nice in there."
+msgstr "Di dalamnya nggak menyenangkan."
+
+msgctxt "events.Ch1_FairyRing_B1F_Entrance.misc_plant_mine_aoi.dlg.narrator"
+msgid "The plant I was trapped in."
+msgstr "Tanaman tempat aku terjebak."
+
+msgid "Does this even classify as a plant?"
+msgstr "Apa ini bahkan bisa disebut tanaman?"
+
+msgid "Not sure..."
+msgstr "Nggak yakin..."
+
+msgid "It kinda looks like one."
+msgstr "Kelihatannya agak seperti tanaman."

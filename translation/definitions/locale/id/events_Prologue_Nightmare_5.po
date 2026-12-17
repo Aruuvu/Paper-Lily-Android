@@ -1,0 +1,49 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "\"You couldn't tell your father goodbye back then, and now you won't get to tell your mother goodbye either.\""
+msgstr "\"Kamu tidak bisa mengucapkan selamat tinggal pada ayahmu waktu itu, dan sekarang kamu juga tidak akan bisa mengucapkan selamat tinggal pada ibumu.\""
+
+msgctxt "events.Prologue_Nightmare_5.misc_paper1.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "\"What if I told you that someone you know is in here with you?\""
+msgstr "\"Bagaimana kalau kukatakan seseorang yang kamu kenal ada di sini bersamamu?\""
+
+msgid "\"Would that make you hopeful? Relieved?\""
+msgstr "\"Apa itu akan membuatmu berharap? Lega?\""
+
+msgid "\"I know you're thinking you can escape with them...\""
+msgstr "\"Aku tahu kamu berpikir bisa melarikan diri bersama mereka...\""
+
+msgid "\"...but these rituals have no way back. They were never designed that way.\""
+msgstr "\"...tapi ritual-ritual ini tidak punya jalan kembali. Ritual-ritual ini tidak pernah dirancang seperti itu.\""
+
+msgid "\"After all,\""
+msgstr "\"Lagipula,\""
+
+msgid "\"Why would you give your prey an escape?\""
+msgstr "\"Kenapa kamu memberi mangsamu jalan keluar?\""
+
+msgctxt "events.Prologue_Nightmare_5.misc_paper4.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "The figures are bunched up against the glass."
+msgstr "Sosok-sosok itu berdesakan menempel di kaca."
+
+msgid "The glass seems to be giving out."
+msgstr "Kacanya sepertinya hampir pecah."
+
+msgid "Kat, I know more about you than you think."
+msgstr "Kat, aku tahu lebih banyak tentangmu daripada yang kamu kira."
+
+msgid "Let me show you something."
+msgstr "Biar kutunjukkan sesuatu padamu."
+
+msgid "Huh...? This is..."
+msgstr "Hah...? Ini..."
+
+msgid "The door is stuck. It won't open."
+msgstr "Pintunya macet. Tidak mau terbuka."

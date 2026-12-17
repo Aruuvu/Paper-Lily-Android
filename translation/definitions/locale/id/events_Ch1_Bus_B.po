@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "A creature with a huge mouth."
+msgstr "Makhluk bermulut sangat besar."
+
+msgid "hhhhaaaaaa....."
+msgstr "hhhhaaaaaa....."
+
+msgid "(It might be best to keep my distance...)"
+msgstr "(Sebaiknya aku menjaga jarak...)"
+
+msgid "A scary-looking monster."
+msgstr "Monster yang kelihatan menyeramkan."
+
+msgid "It's looking at me..."
+msgstr "Dia menatapku..."
+
+msgid "A person holding what seems like a lamp with fish inside."
+msgstr "Seseorang memegang sesuatu yang kelihatannya seperti lampu berisi ikan."
+
+msgid "A hooded young man is lying down here."
+msgstr "Pemuda bertudung sedang berbaring di sini."
+
+msgid "Pardon me..."
+msgstr "Permisi..."
+
+msgctxt "events.Ch1_Bus_B.chr_sai.dlg.unknown"
+msgid "..."
+msgstr "..."
+
+msgid "I need some help."
+msgstr "Aku butuh bantuan."
+
+msgctxt "events.Ch1_Bus_B.chr_sai.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Yeah, I wouldn't talk to me either."
+msgstr "Ya, aku juga nggak akan bicara denganku."
+
+msgid "Sigh..."
+msgstr "Hah..."
+
+msgid "An odd green man."
+msgstr "Pria hijau yang aneh."
+
+msgctxt "events.Ch1_Bus_B.chr_sleepy.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "zzzzz"
+msgstr "zzzzz"
+
+msgid "Uh... excuse me?"
+msgstr "Uh... permisi?"
+
+msgid "zzzzzZZZZZ"
+msgstr "zzzzzZZZZZ"
+
+msgid "Looks like he's trying to sleep..."
+msgstr "Kelihatannya dia sedang berusaha tidur..."
+
+msgid "Some purple blobs with ...faces?"
+msgstr "Beberapa gumpalan ungu dengan ...wajah?"
+
+msgid "If I push them together, will they disappear?"
+msgstr "Kalau kudorong jadi satu, apa mereka akan hilang?"
+
+msgid "The bus driver must be behind these curtains."
+msgstr "Sopir bus pasti ada di balik gorden ini."
+
+msgid "Take a look behind the curtains?"
+msgstr "Lihat ke balik gorden?"
+
+msgctxt "events.Ch1_Bus_B.misc_curtain.choice.Take a look behind the curtains?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Bus_B.misc_curtain.choice.Take a look behind the curtains?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Some colorful goop is dripping from the ceiling."
+msgstr "Lendir warna-warni menetes dari langit-langit."
+
+msgid "An empty seat."
+msgstr "Kursi kosong."
+
+msgid "My seat. I didn't forget anything."
+msgstr "Kursiku. Aku nggak melupakan apa-apa."
+
+msgid "Should I sit back down?"
+msgstr "Apa aku duduk lagi?"
+
+msgctxt "events.Ch1_Bus_B.misc_seat_3.choice.Should I sit back down?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Bus_B.misc_seat_3.choice.Should I sit back down?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A list of rules for the bus."
+msgstr "Daftar aturan bus."
+
+msgctxt "events.Ch1_Bus_B.misc_sign.dlg.lacie"
+msgid "\"No eating on the bus.\""
+msgstr "\"Dilarang makan di bus.\""
+
+msgid "Seems pretty reasonable."
+msgstr "Kelihatannya masuk akal."
+
+msgctxt "events.Ch1_Bus_B.misc_sign.dlg.narrator"
+msgid "\"No eating on the bus.\""
+msgstr "\"Dilarang makan di bus.\""
+
+msgid "The ticketing machine."
+msgstr "Mesin tiketnya."
+
+msgid "You can see the bus stop and some trees out the window."
+msgstr "Kamu bisa melihat halte bus dan beberapa pohon dari jendela."
+
+msgid "...She actually got off?"
+msgstr "...Dia benar-benar turun?"
+
+msgid "...Huh."
+msgstr "...Hah."

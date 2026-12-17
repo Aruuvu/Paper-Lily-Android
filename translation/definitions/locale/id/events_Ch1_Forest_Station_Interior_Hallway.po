@@ -1,0 +1,47 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "It's just a flipped version of the other one..."
+msgstr "Ini hanya versi terbalik dari yang satunya..."
+
+msgid "It's not strong enough to cut through this. It must be reinforced somehow."
+msgstr "Tidak cukup kuat untuk memotong ini. Pasti diperkuat dengan cara tertentu."
+
+msgid "There's a pair of scissors here."
+msgstr "Ada sepasang gunting di sini."
+
+msgid "Take ${item:ch1.scissors}?"
+msgstr "Ambil ${item:ch1.scissors}?"
+
+msgctxt "events.Ch1_Forest_Station_Interior_Hallway.item_scissors_get.choice.Take ${item:ch1.scissors}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Interior_Hallway.item_scissors_get.choice.Take ${item:ch1.scissors}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "You have a bad feeling about this. Are you sure?"
+msgstr "Kamu punya firasat buruk tentang ini. Kamu yakin?"
+
+msgctxt "events.Ch1_Forest_Station_Interior_Hallway.item_scissors_get.choice.You have a bad feeling about this. Are you sure?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Interior_Hallway.item_scissors_get.choice.You have a bad feeling about this. Are you sure?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "These scissors can't cut through metal."
+msgstr "Gunting ini tidak bisa memotong logam."
+
+msgctxt "events.Ch1_Forest_Station_Interior_Hallway.misc_painting_left.dlg.narrator"
+msgid "An abstract painting."
+msgstr "Lukisan abstrak."
+
+msgctxt "events.Ch1_Forest_Station_Interior_Hallway.misc_painting_right.dlg.narrator"
+msgid "An abstract painting."
+msgstr "Lukisan abstrak."
+
+msgid "An entrance to some sort of tunnel. It's locked and doesn't seem to have been opened in a while."
+msgstr "Pintu masuk ke semacam terowongan. Terkunci dan sepertinya sudah lama tidak dibuka."

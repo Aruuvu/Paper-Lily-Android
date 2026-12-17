@@ -1,0 +1,387 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Go to your room"
+msgstr "Pergi ke kamarmu"
+
+msgid "This day needs to end. I want to lie in bed."
+msgstr "Hari ini harus berakhir. Aku ingin berbaring di tempat tidur."
+
+msgid "Find the ritual items"
+msgstr "Cari benda-benda ritual"
+
+msgid "I should gather the items that I'll need for the ritual. Shouldn't be too hard."
+msgstr "Aku harus mengumpulkan benda yang kubutuhkan untuk ritual. Seharusnya nggak terlalu sulit."
+
+msgid "Something red to draw"
+msgstr "Sesuatu yang merah untuk menggambar"
+
+msgid "I need to find something red to paint or mark the front of the house with."
+msgstr "Aku harus mencari sesuatu yang merah untuk mengecat atau menandai bagian depan rumah."
+
+msgid "Something red to tie"
+msgstr "Sesuatu yang merah untuk diikat"
+
+msgid "I need to find something red to tie onto the phone cord."
+msgstr "Aku harus mencari sesuatu yang merah untuk diikatkan ke kabel telepon."
+
+msgid "Prepare the ritual"
+msgstr "Siapkan ritualnya"
+
+msgid "I need to prepare the ritual before night time."
+msgstr "Aku harus menyiapkan ritual sebelum malam."
+
+msgid "Paint symbol"
+msgstr "Gambar simbolnya"
+
+msgid "I need to paint a symbol on the front door of the house. I hope no one will see me..."
+msgstr "Aku harus menggambar simbol di pintu depan rumah. Semoga nggak ada yang melihatku..."
+
+msgid "Tie string on phone cord"
+msgstr "Ikat tali di kabel telepon"
+
+msgid "I need to tie a red ribbon on the cord of my landline phone in the kitchen."
+msgstr "Aku harus mengikat pita merah di kabel telepon rumahku di dapur."
+
+msgid "Set alarm clock"
+msgstr "Atur jam alarm"
+
+msgid "I need to set an alarm for midnight."
+msgstr "Aku harus mengatur alarm untuk tengah malam."
+
+msgid "Get the ritual reversal instructions"
+msgstr "Ambil petunjuk pembatalan ritual"
+
+msgid "I messed up the ritual. I need to undo it by following the steps I left at my PC."
+msgstr "Aku mengacaukan ritualnya. Aku harus membatalkannya dengan mengikuti langkah-langkah yang kutinggalkan di PC-ku."
+
+msgid "Undo the ritual"
+msgstr "Batalkan ritualnya"
+
+msgid "I need to undo the ritual for my own safety."
+msgstr "Aku harus membatalkan ritual demi keselamatanku sendiri."
+
+msgid "Untie red string"
+msgstr "Lepaskan tali merah"
+
+msgid "Add salt to front door"
+msgstr "Taburkan garam di depan pintu"
+
+msgid "Add salt to back door"
+msgstr "Tambahkan garam ke pintu belakang"
+
+msgid "Add salt to garage door"
+msgstr "Tambahkan garam ke pintu garasi"
+
+msgid "Go to sleep"
+msgstr "Pergi tidur"
+
+msgid "The ritual reversal is complete. There's nothing left to do other than to get in bed."
+msgstr "Pembatalan ritual selesai. Nggak ada lagi yang bisa dilakukan selain naik ke tempat tidur."
+
+msgid "Talk to Hiro"
+msgstr "Bicara dengan Hiro"
+
+msgid "I need to tell Hiro to leave the house..."
+msgstr "Aku harus menyuruh Hiro pergi dari rumah..."
+
+msgid "Get in bed"
+msgstr "Naik ke tempat tidur"
+
+msgid "Apparently, I need to lie in bed until the alarm goes off."
+msgstr "Katanya, aku harus berbaring di tempat tidur sampai alarm berbunyi."
+
+msgid "Call the Bus"
+msgstr "Telepon Busnya"
+
+msgid "I need to call the bus. The phone number I should dial is 999281#0."
+msgstr "Aku harus menelepon busnya. Nomor telepon yang harus kuhubungi adalah 999281#0."
+
+msgid "Take the Bus"
+msgstr "Naik Busnya"
+
+msgid "Get on the bus. Hurry!"
+msgstr "Naik ke bus. Cepat!"
+
+msgid "Look Around"
+msgstr "Lihat Sekeliling"
+
+msgid "I arrived somewhere. What do I do now?"
+msgstr "Aku tiba di suatu tempat. Sekarang aku harus apa?"
+
+msgid "Explore the Forest"
+msgstr "Jelajahi Hutan"
+
+msgid "I arrived at my destination. Can I find someone to help me?"
+msgstr "Aku tiba di tujuanku. Bisakah aku menemukan seseorang yang bisa membantuku?"
+
+msgid "Rotate the Signs"
+msgstr "Putar Papan-papannya"
+
+msgid "I think I can open up a path towards the Daylight Gate if I rotate the blue signs towards the correct direction."
+msgstr "Kurasa aku bisa membuka jalan menuju Gerbang Siang Hari kalau memutar papan biru ke arah yang benar."
+
+msgid "Open the Daylight Gate"
+msgstr "Buka Gerbang Siang Hari"
+
+msgid "There's a gate impeding my progress. I need to find a way to open it."
+msgstr "Ada gerbang yang menghalangi jalanku. Aku harus mencari cara membukanya."
+
+msgctxt "objectives.name.ch1.forest_station_sign"
+msgid "Restore the Sign"
+msgstr "Pasang Kembali Papannya"
+
+msgid "A sign is missing from the front of the station. If I find it, I should put it back in place."
+msgstr "Ada papan yang hilang dari depan stasiun. Kalau kutemukan, aku harus memasangnya kembali."
+
+msgctxt "objectives.name.ch1.forest_station_sign_2"
+msgid "Restore the Sign"
+msgstr "Pasang Kembali Papannya"
+
+msgid "I found a blue sign. I should put it back in its spot in front of the station."
+msgstr "Aku menemukan papan biru. Aku harus memasangnya kembali di tempatnya di depan stasiun."
+
+msgid "Pick the Right Path"
+msgstr "Pilih Jalan yang Benar"
+
+msgid "There are three paths in front of me, and a ticket as a hint for which one to pick..."
+msgstr "Ada tiga jalan di depanku, dan tiket sebagai petunjuk jalan mana yang harus kupilih..."
+
+msgid "Enter the Locked Site"
+msgstr "Masuk ke Situs Terkunci"
+
+msgid "Seems like the only way north might be through the Locked Site."
+msgstr "Kelihatannya satu-satunya jalan ke utara mungkin lewat Situs Terkunci."
+
+msgid "Find a Light"
+msgstr "Cari Sumber Cahaya"
+
+msgid "Apparently, I'll' need a light to walk into the Locked Site."
+msgstr "Katanya, aku akan butuh cahaya untuk berjalan masuk ke Situs Terkunci."
+
+msgid "Find 3 Keys"
+msgstr "Cari 3 Kunci"
+
+msgid "I found clues to the location of the three keys for the padlocks:\n-Behind a tree\n-In a cactus pot\n-Under a fake rug"
+msgstr "Aku menemukan petunjuk lokasi tiga kunci gembok:\n-Di belakang pohon\n-Di pot kaktus\n-Di bawah karpet palsu"
+
+msgid "Key 1"
+msgstr "Kunci 1"
+
+msgid "Key 2"
+msgstr "Kunci 2"
+
+msgid "Key 3"
+msgstr "Kunci 3"
+
+msgid "Find an Exit"
+msgstr "Cari Jalan Keluar"
+
+msgid "You're trapped inside the fairy ring. Find a way out!"
+msgstr "Kamu terperangkap di dalam lingkaran peri. Cari jalan keluar!"
+
+msgid "Find a Head"
+msgstr "Cari Kepala"
+
+msgid "Find a new head for Kozmo. Hurry, he seems in danger!"
+msgstr "Cari kepala baru untuk Kozmo. Cepat, dia kelihatannya dalam bahaya!"
+
+msgid "Give the new head to Kozmo"
+msgstr "Berikan kepala baru ke Kozmo"
+
+msgid "Kozmo needs his new head. Hurry!"
+msgstr "Kozmo membutuhkan kepala barunya. Cepat!"
+
+msgid "Find the Lighthouse"
+msgstr "Cari Mercusuarnya"
+
+msgid "By continuing north through the forest, I should be able to find the lighthouse at some point."
+msgstr "Dengan terus ke utara melewati hutan, aku seharusnya bisa menemukan mercusuar di suatu titik."
+
+msgid "Find Paddles"
+msgstr "Cari Dayung"
+
+msgid "There's a boat I can take to continue north, but I need paddles."
+msgstr "Ada perahu yang bisa kunaiki untuk terus ke utara, tapi aku butuh dayung."
+
+msgid "Get Rid of the Monster"
+msgstr "Singkirkan Monsternya"
+
+msgid "There's a boat I can take to continue north, but a monster is guarding it."
+msgstr "Ada perahu yang bisa kunaiki untuk terus ke utara, tapi monster menjaganya."
+
+msgid "Take the Boat"
+msgstr "Naik Perahunya"
+
+msgid "Taking the boat might be the only way to continue north."
+msgstr "Naik perahu mungkin satu-satunya cara untuk terus ke utara."
+
+msgid "Get Rid of the Caterpillar"
+msgstr "Singkirkan Ulatnya"
+
+msgid "The moths will reward me with a doorknob if I get rid of it..."
+msgstr "Para ngengat akan memberiku gagang pintu kalau aku menyingkirkannya..."
+
+msgid "Get Your Reward"
+msgstr "Ambil Hadiahmu"
+
+msgid "The moths should reward me with a doorknob now."
+msgstr "Para ngengat seharusnya memberiku gagang pintu sekarang."
+
+msgid "Use the Doorknob"
+msgstr "Gunakan Gagang Pintunya"
+
+msgid "I got a doorknob from the moths. It seems to be the only way forward."
+msgstr "Aku dapat gagang pintu dari para ngengat. Kelihatannya ini satu-satunya jalan ke depan."
+
+msgid "Escape your prison"
+msgstr "Kabur dari penjaramu"
+
+msgid "I woke up in a strange prison cell. I need to get out of here."
+msgstr "Aku bangun di sel penjara yang aneh. Aku harus keluar dari sini."
+
+msgid "Investigate the facility"
+msgstr "Selidiki fasilitasnya"
+
+msgid "Explore this place."
+msgstr "Jelajahi tempat ini."
+
+msgid "Find a way to go deeper down"
+msgstr "Cari cara untuk turun lebih dalam"
+
+msgid "The only way out of the facility is by going deeper down, according to Rune."
+msgstr "Satu-satunya jalan keluar dari fasilitas adalah turun lebih dalam, kata Rune."
+
+msgid "Lower the water level"
+msgstr "Turunkan permukaan air"
+
+msgid "In order to go deeper, the water level may need to be lowered somehow."
+msgstr "Agar bisa turun lebih dalam, permukaan air mungkin harus diturunkan dengan suatu cara."
+
+msgid "Fix the elevator"
+msgstr "Perbaiki liftnya"
+
+msgid "In order to go deeper, the elevator could perhaps be fixed."
+msgstr "Agar bisa turun lebih dalam, liftnya mungkin bisa diperbaiki."
+
+msgid "Find the cursed door"
+msgstr "Cari pintu terkutuk"
+
+msgid "Rune said there should be a cursed door that leads outside, somewhere deep in this facility."
+msgstr "Rune bilang seharusnya ada pintu terkutuk yang menuju ke luar, di suatu tempat jauh di dalam fasilitas ini."
+
+msgid "Find an exit"
+msgstr "Cari jalan keluar"
+
+msgid "Find a way to leave this strange house."
+msgstr "Cari cara meninggalkan rumah aneh ini."
+
+msgid "Find your items"
+msgstr "Cari benda-bendamu"
+
+msgid "Find out what happened to your items and retrieve them."
+msgstr "Cari tahu apa yang terjadi pada benda-bendamu dan ambil kembali."
+
+msgid "Help Sai escape"
+msgstr "Bantu Sai kabur"
+
+msgid "Find a way to unlock the cage Sai is in."
+msgstr "Cari cara membuka kunci sangkar tempat Sai berada."
+
+msgid "Find and Unseal 5 Special Items"
+msgstr "Cari dan Lepaskan Segel 5 Benda Spesial"
+
+msgid "Miss Knives keeps 5 important items in her house. I need to find and unseal each of them."
+msgstr "Miss Knives menyimpan 5 benda penting di rumahnya. Aku harus mencari dan melepaskan segel masing-masing."
+
+msgid "Ask Spider What To Do Next"
+msgstr "Tanya Laba-laba Harus Apa Selanjutnya"
+
+msgid "I have the 5 items, but I don't know what to do with them."
+msgstr "Aku sudah punya 5 benda itu, tapi aku nggak tahu harus apa dengannya."
+
+msgid "Find a Lighter"
+msgstr "Cari Korek Api"
+
+msgid "I need to find something to start a fire with."
+msgstr "Aku harus mencari sesuatu untuk menyalakan api."
+
+msgid "Burn the 5 Special Items"
+msgstr "Bakar 5 Benda Spesial"
+
+msgid "I need to burn the items in the correct order. There's a fireplace I could use."
+msgstr "Aku harus membakar benda-benda itu dalam urutan yang benar. Ada perapian yang bisa kupakai."
+
+msgid "Bring Alcohol to the Plant"
+msgstr "Bawakan Alkohol ke Tanamannya"
+
+msgid "One of the plants requires alcohol (or water)."
+msgstr "Salah satu tanaman membutuhkan alkohol (atau air)."
+
+msgid "Bring Food to the Plant"
+msgstr "Bawakan Makanan ke Tanamannya"
+
+msgid "One of the plants requires to be fed. Meat is recommended."
+msgstr "Salah satu tanaman perlu diberi makan. Daging disarankan."
+
+msgid "Play Music for the Plant"
+msgstr "Mainkan Musik untuk Tanamannya"
+
+msgid "One of the plants requires music."
+msgstr "Salah satu tanaman membutuhkan musik."
+
+msgid "Bring Flowers to the Plant"
+msgstr "Bawakan Bunga ke Tanamannya"
+
+msgid "One of the plants requires a flower crown."
+msgstr "Salah satu tanaman membutuhkan mahkota bunga."
+
+msgid "Perform the Paper Lily ritual"
+msgstr "Lakukan ritual Paper Lily"
+
+msgid "In order to open the door, the letter needs to be folded into a paper lily and placed in the jar."
+msgstr "Agar pintunya terbuka, suratnya harus dilipat menjadi lili kertas dan ditaruh di toples."
+
+msgid "Go through the door"
+msgstr "Masuk melewati pintu"
+
+msgid "The door is open. I can go home."
+msgstr "Pintunya terbuka. Aku bisa pulang."
+
+msgctxt "objectives.name.ch1.blackpass_1_leave"
+msgid "Get to the Wardrobe"
+msgstr "Pergi ke Lemari Pakaian"
+
+msgctxt "objectives.desc.ch1.blackpass_1_leave"
+msgid "I can only wake up from these dreams when I reach the large wardrobe at the end."
+msgstr "Aku hanya bisa bangun dari mimpi-mimpi ini saat mencapai lemari pakaian besar di ujung."
+
+msgctxt "objectives.name.ch1.blackpass_2_leave"
+msgid "Get to the Wardrobe"
+msgstr "Pergi ke Lemari Pakaian"
+
+msgctxt "objectives.desc.ch1.blackpass_2_leave"
+msgid "I can only wake up from these dreams when I reach the large wardrobe at the end."
+msgstr "Aku hanya bisa bangun dari mimpi-mimpi ini saat mencapai lemari pakaian besar di ujung."
+
+msgctxt "objectives.name.ch1.blackpass_3_leave"
+msgid "Get to the Wardrobe"
+msgstr "Pergi ke Lemari Pakaian"
+
+msgctxt "objectives.desc.ch1.blackpass_3_leave"
+msgid "I can only wake up from these dreams when I reach the large wardrobe at the end."
+msgstr "Aku hanya bisa bangun dari mimpi-mimpi ini saat mencapai lemari pakaian besar di ujung."
+
+msgctxt "objectives.name.ch1.blackpass_4_leave"
+msgid "Get to the Wardrobe"
+msgstr "Pergi ke Lemari Pakaian"
+
+msgctxt "objectives.desc.ch1.blackpass_4_leave"
+msgid "I can only wake up from these dreams when I reach the large wardrobe at the end."
+msgstr "Aku hanya bisa bangun dari mimpi-mimpi ini saat mencapai lemari pakaian besar di ujung."
+
+msgid "Find a _____ for mom"
+msgstr "Cari _____ untuk Ibu"
+
+msgid "It's in a closet in the garage."
+msgstr "Ada di lemari di garasi."

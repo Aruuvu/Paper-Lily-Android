@@ -1,0 +1,43 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Juli's dismembered body."
+msgstr "Jasad Juli yang terpotong-potong."
+
+msgctxt "events.Prologue_Ending_K5.chr_juli.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "What...?"
+msgstr "Apa...?"
+
+msgid "This can't be..."
+msgstr "Ini nggak mungkin..."
+
+msgid "Kaya's lifeless body."
+msgstr "Jasad Kaya yang tak bernyawa."
+
+msgid "Oh my god."
+msgstr "Ya ampun."
+
+msgid "She didn't deserve this..."
+msgstr "Dia nggak pantas mengalami ini..."
+
+msgid "Saki's headless body."
+msgstr "Jasad Saki tanpa kepala."
+
+msgctxt "events.Prologue_Ending_K5.chr_saki.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "No way... this can't be real..."
+msgstr "Nggak mungkin... ini nggak mungkin nyata..."
+
+msgid "A school desk."
+msgstr "Meja sekolah."
+
+msgid "It feels unnatural to the touch, like it's made of stone."
+msgstr "Rasanya nggak wajar saat disentuh, seperti terbuat dari batu."
+
+msgid "Wait...!"
+msgstr "Tunggu...!"

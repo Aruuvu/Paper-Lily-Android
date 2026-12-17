@@ -1,0 +1,80 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgctxt "events.Ch1_FairyRing_B2F_Puzzle_1.event_enter.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Aoi, stay close."
+msgstr "Aoi, tetap dekat denganku."
+
+msgid "Okay..."
+msgstr "Oke..."
+
+msgid "There's no point in seasoning them."
+msgstr "Nggak ada gunanya membumbui mereka."
+
+msgid "Whacha doing?"
+msgstr "Kamu lagi ngapain?"
+
+msgid "Uh... Nothing."
+msgstr "Uh... Nggak ada."
+
+msgid "(Does salt not work on all demons...?)"
+msgstr "(Apa garam nggak mempan pada semua iblis...?)"
+
+msgctxt "events.Ch1_FairyRing_B2F_Puzzle_1.item_scissors_on_head.dlg.narrator"
+msgid "Better not to."
+msgstr "Sebaiknya jangan."
+
+msgid "Don't do that!"
+msgstr "Jangan lakukan itu!"
+
+msgctxt "events.Ch1_FairyRing_B2F_Puzzle_1.item_scissors_on_head.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Sorry... Uh..."
+msgstr "Maaf... Uh..."
+
+msgid "What if its body comes here... if you stab it?"
+msgstr "Bagaimana kalau badannya datang ke sini... kalau kamu menusuknya?"
+
+msgid "Why would that happen?"
+msgstr "Kenapa itu akan terjadi?"
+
+msgid "I don't know... I don't want to risk it."
+msgstr "Aku nggak tahu... aku nggak mau ambil risiko."
+
+msgid "...Fair enough."
+msgstr "...Masuk akal juga."
+
+msgctxt "events.Ch1_FairyRing_B2F_Puzzle_1.item_scissors_salt_on_plants.dlg.narrator"
+msgid "Better not to."
+msgstr "Sebaiknya jangan."
+
+msgid "(Better not do that.)"
+msgstr "(Sebaiknya jangan lakukan itu.)"
+
+msgid "(This little plant is the only thing standing between us and those fairy heads...)"
+msgstr "(Tanaman kecil ini satu-satunya yang memisahkan kita dari kepala-kepala peri itu...)"
+
+msgctxt "events.Ch1_FairyRing_B2F_Puzzle_1.misc_head_a.dlg.narrator"
+msgid "A fairy head, or something."
+msgstr "Kepala peri, atau semacamnya."
+
+msgid "Its mouth is wide open..."
+msgstr "Mulutnya terbuka lebar..."
+
+msgctxt "events.Ch1_FairyRing_B2F_Puzzle_1.misc_head_b.dlg.narrator"
+msgid "A fairy head, or something."
+msgstr "Kepala peri, atau semacamnya."
+
+msgid "Its nostrils are weird."
+msgstr "Lubang hidungnya aneh."
+
+msgid "Its eyes look creepy..."
+msgstr "Matanya terlihat menyeramkan..."
+
+msgid "Another one of those plants."
+msgstr "Satu lagi tanaman seperti itu."

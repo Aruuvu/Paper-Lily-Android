@@ -1,0 +1,734 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Cellphone"
+msgstr "Ponsel"
+
+msgid "My personal phone. Hiro bought it for me."
+msgstr "Ponsel pribadiku. Hiro yang membelikannya untukku."
+
+msgctxt "items.name.ch1.todolist"
+msgid "To-Do List"
+msgstr "Daftar Keinginan"
+
+msgctxt "items.desc.ch1.todolist"
+msgid "A list of things I want to do before I die."
+msgstr "Daftar hal yang ingin kulakukan sebelum mati."
+
+msgctxt "items.name.ch1.todolist_hidden"
+msgid "To-Do List"
+msgstr "Daftar Keinginan"
+
+msgctxt "items.desc.ch1.todolist_hidden"
+msgid "A list of things I want to do before I die."
+msgstr "Daftar hal yang ingin kulakukan sebelum mati."
+
+msgid "Red Ribbon"
+msgstr "Pita Merah"
+
+msgid "A soft and silky red ribbon."
+msgstr "Pita merah yang lembut dan halus seperti sutra."
+
+msgid "Red Thread"
+msgstr "Benang Merah"
+
+msgid "Some red thread from mother's sewing kit. The color matches my scarf."
+msgstr "Benang merah dari perlengkapan jahit Ibu. Warnanya sama seperti syalku."
+
+msgid "Red Shoelaces"
+msgstr "Tali Sepatu Merah"
+
+msgid "From the shoe rack. Does something like this count?"
+msgstr "Dari rak sepatu. Apa yang seperti ini dihitung juga?"
+
+msgid "Red Paint"
+msgstr "Cat Merah"
+
+msgid "A can of red paint. It's dusty."
+msgstr "Kaleng cat merah. Berdebu."
+
+msgid "Bird Food"
+msgstr "Makanan Burung"
+
+msgid "All-Natural Non-GMO Certified Organic Bird Food. It's as expensive as it sounds."
+msgstr "Makanan Burung Organik Bersertifikat Non-GMO Sepenuhnya Alami. Semahal kedengarannya."
+
+msgid "Red Marker"
+msgstr "Spidol Merah"
+
+msgid "A non-erasable alcohol-based red marker."
+msgstr "Spidol merah berbahan alkohol yang tidak bisa dihapus."
+
+msgid "Lipstick"
+msgstr "Lipstik"
+
+msgid "Some red lipstick from mother's makeup set. It says \"Crimson Passion\"."
+msgstr "Lipstik merah dari set makeup Ibu. Tertulis \"Crimson Passion\"."
+
+msgctxt "items.name.ch1.ritual_instructions"
+msgid "Ritual Letter"
+msgstr "Surat Ritual"
+
+msgctxt "items.desc.ch1.ritual_instructions"
+msgid "The ritual instructions I received."
+msgstr "Petunjuk ritual yang kuterima."
+
+msgctxt "items.name.ch1.ritual_instructions_hidden"
+msgid "Ritual Letter"
+msgstr "Surat Ritual"
+
+msgctxt "items.desc.ch1.ritual_instructions_hidden"
+msgid "The ritual instructions I received."
+msgstr "Petunjuk ritual yang kuterima."
+
+msgid "Table Salt"
+msgstr "Garam Meja"
+
+msgid "\"For cooking and baking\". Salt can supposedly ward off spirits and such."
+msgstr "\"Untuk memasak dan membuat kue\". Katanya garam bisa menangkal roh dan semacamnya."
+
+msgid "Notebook"
+msgstr "Buku Catatan"
+
+msgid "I keep my personal notes and papers I find here."
+msgstr "Aku menyimpan catatan pribadi dan kertas yang kutemukan di sini."
+
+msgctxt "items.name.ch1.rune_jara"
+msgid "Rune"
+msgstr "Batu Rune"
+
+msgid "A rune stone I bought from a shady online merchant."
+msgstr "Batu rune yang kubeli dari pedagang online mencurigakan."
+
+msgctxt "items.name.ch1.rune_uruz"
+msgid "Rune"
+msgstr "Batu Rune"
+
+msgctxt "items.desc.ch1.rune_uruz"
+msgid "A rune stone I found."
+msgstr "Batu rune yang kutemukan."
+
+msgctxt "items.name.ch1.rune_ansuz"
+msgid "Rune"
+msgstr "Batu Rune"
+
+msgctxt "items.desc.ch1.rune_ansuz"
+msgid "A rune stone I found."
+msgstr "Batu rune yang kutemukan."
+
+msgctxt "items.name.ch1.rune_raidho"
+msgid "Rune"
+msgstr "Batu Rune"
+
+msgctxt "items.desc.ch1.rune_raidho"
+msgid "A rune stone I found."
+msgstr "Batu rune yang kutemukan."
+
+msgctxt "items.name.ch1.rune_algiz"
+msgid "Rune"
+msgstr "Batu Rune"
+
+msgctxt "items.desc.ch1.rune_algiz"
+msgid "A rune stone I found."
+msgstr "Batu rune yang kutemukan."
+
+msgid "Blue Sign"
+msgstr "Papan Biru"
+
+msgid "It says \"Daylight Gate\"."
+msgstr "Tertulis \"Gerbang Siang Hari\"."
+
+msgid "Pack of Chips"
+msgstr "Sebungkus Keripik"
+
+msgid "Looks like regular potato chips. The brand is literally called \"Harmless Snack\"."
+msgstr "Kelihatannya seperti keripik kentang biasa. Mereknya benar-benar bernama \"Harmless Snack\"."
+
+msgid "Chocolate Bar"
+msgstr "Sebatang Cokelat"
+
+msgid "Looks like a bar of chocolate. The brand is literally called \"Harmless Snack\"."
+msgstr "Kelihatannya seperti sebatang cokelat. Mereknya benar-benar bernama \"Harmless Snack\"."
+
+msgid "Bug Net"
+msgstr "Jaring Serangga"
+
+msgid "A bug net Rune gave me. I don't know what I'll do with it."
+msgstr "Jaring serangga pemberian Rune. Aku nggak tahu mau kupakai buat apa."
+
+msgid "Empty Lamp"
+msgstr "Lampu Kosong"
+
+msgid "The case of a street lamp. It has nothing inside."
+msgstr "Kerangka lampu jalan. Nggak ada apa-apa di dalamnya."
+
+msgid "Lamp with Fireflies"
+msgstr "Lampu Berisi Kunang-Kunang"
+
+msgid "A street lamp full of fireflies."
+msgstr "Lampu jalan penuh kunang-kunang."
+
+msgid "Empty Jar"
+msgstr "Toples Kosong"
+
+msgid "A jar with nothing inside."
+msgstr "Toples tanpa isi apa pun."
+
+msgid "Jar of Fireflies"
+msgstr "Toples Kunang-Kunang"
+
+msgid "A jar full of fireflies."
+msgstr "Toples penuh kunang-kunang."
+
+msgid "Bolt Cutter"
+msgstr "Pemotong Baut"
+
+msgid "A bolt cutter Rune gave me. Looks strong."
+msgstr "Pemotong baut pemberian Rune. Kelihatannya kuat."
+
+msgid "Fish"
+msgstr "Ikan"
+
+msgid "A fish thing I purchased from a merchant. I don't think I should eat this."
+msgstr "Sesuatu mirip ikan yang kubeli dari pedagang. Rasanya aku nggak seharusnya makan ini."
+
+msgid "Jar of Slugs"
+msgstr "Toples Siput"
+
+msgid "A jar of slugs. Heavy."
+msgstr "Toples berisi siput. Berat."
+
+msgid "Stone Curse Notes"
+msgstr "Catatan Kutukan Batu"
+
+msgid "Notes explaining a ritual to remove a \"Stone Curse\"."
+msgstr "Catatan yang menjelaskan ritual untuk menghilangkan \"Kutukan Batu\"."
+
+msgid "Artistic Pot"
+msgstr "Pot Artistik"
+
+msgid "A pot I found. Hopefully it works as a new head for Kozmo."
+msgstr "Pot yang kutemukan. Semoga bisa jadi kepala baru untuk Kozmo."
+
+msgid "Stone Curse Cure"
+msgstr "Obat Kutukan Batu"
+
+msgid "A sort of potion I made. It should cure a simple stone curse."
+msgstr "Semacam ramuan yang kubuat. Seharusnya bisa menyembuhkan kutukan batu sederhana."
+
+msgid "Weird Sculpture"
+msgstr "Patung Aneh"
+
+msgid "A thing I found. I'm almost a bit ashamed of having to give this to Kozmo."
+msgstr "Benda yang kutemukan. Aku agak malu harus memberikan ini ke Kozmo."
+
+msgid "Teapot-Shaped Head"
+msgstr "Kepala Berbentuk Teko"
+
+msgid "It came off the sculptor. It's empty inside."
+msgstr "Lepas dari si pemahat. Bagian dalamnya kosong."
+
+msgid "Artist's Flower"
+msgstr "Bunga Seniman"
+
+msgid "It came off the sculptor. It smells good."
+msgstr "Lepas dari si pemahat. Baunya enak."
+
+msgid "Cursed Tree Bark"
+msgstr "Kulit Pohon Terkutuk"
+
+msgid "A piece I tore off a tree. Allegedly cursed."
+msgstr "Potongan yang kurobek dari pohon. Katanya terkutuk."
+
+msgid "Ink Mushrooms"
+msgstr "Jamur Tinta"
+
+msgid "Black mushrooms."
+msgstr "Jamur hitam."
+
+msgid "Lit Candle"
+msgstr "Lilin Menyala"
+
+msgctxt "items.desc.ch1.candleman_candle"
+msgid "A candle I took from a statue at the sculptor's house."
+msgstr "Lilin yang kuambil dari patung di rumah pemahat."
+
+msgid "Unlit Candle"
+msgstr "Lilin Mati"
+
+msgctxt "items.desc.ch1.candleman_candle_unlit"
+msgid "A candle I took from a statue at the sculptor's house."
+msgstr "Lilin yang kuambil dari patung di rumah pemahat."
+
+msgid "Blue Candle"
+msgstr "Lilin Biru"
+
+msgid "A candle that the candle person gave to me."
+msgstr "Lilin pemberian orang lilin itu."
+
+msgid "AC Adapter"
+msgstr "Adaptor AC"
+
+msgid "A power plug adapter. It converts a 3-prong plug for a 2-prong socket."
+msgstr "Adaptor colokan listrik. Mengubah colokan 3 kaki untuk stopkontak 2 lubang."
+
+msgid "Scissors"
+msgstr "Gunting"
+
+msgid "A pair of scissors. Pointy!"
+msgstr "Gunting. Runcing!"
+
+msgid "Padlock Key"
+msgstr "Kunci Gembok"
+
+msgid "A key that should open the gate with the warning sign."
+msgstr "Kunci yang seharusnya bisa membuka gerbang dengan papan peringatan itu."
+
+msgid "Caterpillar"
+msgstr "Ulat"
+
+msgid "The moths asked me to get rid of him for a reward."
+msgstr "Para ngengat memintaku menyingkirkannya demi hadiah."
+
+msgid "Treasure Hunter's Letter"
+msgstr "Surat Pemburu Harta Karun"
+
+msgid "A letter I found under a statue."
+msgstr "Surat yang kutemukan di bawah patung."
+
+msgid "Treasure Hunter's Note 1"
+msgstr "Catatan Pemburu Harta Karun 1"
+
+msgctxt "items.desc.ch1.hunter_note_1"
+msgid "A note I found. It talks about the Locked Site."
+msgstr "Catatan yang kutemukan. Isinya tentang Situs Terkunci."
+
+msgid "Treasure Hunter's Note 2"
+msgstr "Catatan Pemburu Harta Karun 2"
+
+msgctxt "items.desc.ch1.hunter_note_2"
+msgid "A note I found. It talks about the Locked Site."
+msgstr "Catatan yang kutemukan. Isinya tentang Situs Terkunci."
+
+msgid "Treasure Hunter's Note 3"
+msgstr "Catatan Pemburu Harta Karun 3"
+
+msgctxt "items.desc.ch1.hunter_note_3"
+msgid "A note I found. It talks about the Locked Site."
+msgstr "Catatan yang kutemukan. Isinya tentang Situs Terkunci."
+
+msgid "Treasure Hunter's Note 4"
+msgstr "Catatan Pemburu Harta Karun 4"
+
+msgctxt "items.desc.ch1.hunter_note_4"
+msgid "A note I found. It talks about the Locked Site."
+msgstr "Catatan yang kutemukan. Isinya tentang Situs Terkunci."
+
+msgid "Secret Passage Code"
+msgstr "Kode Jalan Rahasia"
+
+msgid "Contains the code to open the secret passage under Red's house."
+msgstr "Berisi kode untuk membuka jalan rahasia di bawah rumah Red."
+
+msgid "Boat Paddle"
+msgstr "Dayung Perahu"
+
+msgid "Perfect for rowing a boat."
+msgstr "Cocok untuk mendayung perahu."
+
+msgid "Injured Bunny"
+msgstr "Kelinci Terluka"
+
+msgid "It couldn't run away, so now it's in my inventory. Looks like it has a broken leg."
+msgstr "Dia nggak bisa kabur, jadi sekarang dia ada di inventarisku. Kelihatannya kakinya patah."
+
+msgid "Lavender Flower"
+msgstr "Bunga Lavender"
+
+msgid "Smells like laundry."
+msgstr "Baunya seperti cucian."
+
+msgid "Goldfish"
+msgstr "Ikan Mas"
+
+msgid "Dead Goldfish"
+msgstr "Ikan Mas Mati"
+
+msgid "Might have been better off where it was."
+msgstr "Mungkin lebih baik dia tetap di tempatnya tadi."
+
+msgid "Black Algae"
+msgstr "Alga Hitam"
+
+msgctxt "items.desc.ch1.lakeside_algae_black"
+msgid "Some algae I fished from the bottom of the lake."
+msgstr "Alga yang kupancing dari dasar danau."
+
+msgid "Blue Algae"
+msgstr "Alga Biru"
+
+msgctxt "items.desc.ch1.lakeside_algae_blue"
+msgid "Some algae I fished from the bottom of the lake."
+msgstr "Alga yang kupancing dari dasar danau."
+
+msgid "Green Algae"
+msgstr "Alga Hijau"
+
+msgctxt "items.desc.ch1.lakeside_algae_green"
+msgid "Some algae I fished from the bottom of the lake."
+msgstr "Alga yang kupancing dari dasar danau."
+
+msgid "Pink Petals"
+msgstr "Kelopak Merah Muda"
+
+msgctxt "items.desc.ch1.lakeside_petals_pink"
+msgid "Some flower petals I found."
+msgstr "Kelopak bunga yang kutemukan."
+
+msgid "Purple Petals"
+msgstr "Kelopak Ungu"
+
+msgctxt "items.desc.ch1.lakeside_petals_purple"
+msgid "Some flower petals I found."
+msgstr "Kelopak bunga yang kutemukan."
+
+msgid "White Petals"
+msgstr "Kelopak Putih"
+
+msgctxt "items.desc.ch1.lakeside_petals_white"
+msgid "Some flower petals I found."
+msgstr "Kelopak bunga yang kutemukan."
+
+msgid "Handle (Square)"
+msgstr "Pegangan (Persegi)"
+
+msgid "A purple handle for a valve mechanism. The protrusion is square-shaped."
+msgstr "Pegangan ungu untuk mekanisme katup. Tonjolannya berbentuk persegi."
+
+msgid "Handle (Pentagon)"
+msgstr "Pegangan (Segi Lima)"
+
+msgid "A red handle for a valve mechanism. The protrusion is pentagon-shaped."
+msgstr "Pegangan merah untuk mekanisme katup. Tonjolannya berbentuk segi lima."
+
+msgid "Handle (Star)"
+msgstr "Pegangan (Bintang)"
+
+msgid "A yellow handle for a valve mechanism. The protrusion is shaped like a 5-point star."
+msgstr "Pegangan kuning untuk mekanisme katup. Tonjolannya berbentuk bintang 5 sudut."
+
+msgid "Handle (Diamond)"
+msgstr "Pegangan (Belah Ketupat)"
+
+msgid "A white handle for a valve mechanism. The protrusion is diamond-shaped."
+msgstr "Pegangan putih untuk mekanisme katup. Tonjolannya berbentuk belah ketupat."
+
+msgid "Fuse (5)"
+msgstr "Sekering (5)"
+
+msgid "Fuse (10)"
+msgstr "Sekering (10)"
+
+msgid "Fuse (15)"
+msgstr "Sekering (15)"
+
+msgid "Fuse (20)"
+msgstr "Sekering (20)"
+
+msgid "Fuse (25)"
+msgstr "Sekering (25)"
+
+msgid "Fuse (40)"
+msgstr "Sekering (40)"
+
+msgid "_____"
+msgstr "_____"
+
+msgid "It's sharp."
+msgstr "Tajam."
+
+msgid "Iron Key"
+msgstr "Kunci Besi"
+
+msgid "A fairly large metallic key."
+msgstr "Kunci logam yang cukup besar."
+
+msgid "Copper Key"
+msgstr "Kunci Tembaga"
+
+msgid "A regular key. It probably opens a door somewhere."
+msgstr "Kunci biasa. Mungkin membuka pintu di suatu tempat."
+
+msgid "Bucket"
+msgstr "Ember"
+
+msgid "A metallic bucket. It can transport various liquid substances."
+msgstr "Ember logam. Bisa dipakai membawa berbagai cairan."
+
+msgid "Bucket of Water"
+msgstr "Ember Berisi Air"
+
+msgid "A bucket full of water. It's heavy."
+msgstr "Ember penuh air. Berat."
+
+msgid "Bucket of Special Water"
+msgstr "Ember Air Khusus"
+
+msgid "A bucket full of water. It comes from a special faucet in the forest."
+msgstr "Ember penuh air. Airnya dari keran khusus di hutan."
+
+msgid "Flat Screwdriver"
+msgstr "Obeng Minus"
+
+msgid "A simple screwdriver."
+msgstr "Obeng sederhana."
+
+msgid "Coin"
+msgstr "Koin"
+
+msgid "A coin that's not quite like the ones back home."
+msgstr "Koin yang nggak persis seperti koin di rumah."
+
+msgid "Return Doorknob"
+msgstr "Gagang Pintu Pulang"
+
+msgid "Apparently, this is my ticket back home. I purchased it online."
+msgstr "Katanya ini tiketku pulang. Kubeli secara online."
+
+msgid "Doorknob With Flower"
+msgstr "Gagang Pintu Berbunga"
+
+msgid "A doorknob. I found this lying around."
+msgstr "Gagang pintu. Kutemukan tergeletak begitu saja."
+
+msgctxt "items.name.ch1.doorknob_library_fragment"
+msgid "Doorknob Fragment"
+msgstr "Pecahan Gagang Pintu"
+
+msgctxt "items.desc.ch1.doorknob_library_fragment"
+msgid "Pieces of a doorknob. I can't put them back together on my own."
+msgstr "Potongan-potongan gagang pintu. Aku nggak bisa menyatukannya sendiri."
+
+msgid "Gray Doorknob"
+msgstr "Gagang Pintu Abu-Abu"
+
+msgid "A doorknob. It has the same symbol as my letter."
+msgstr "Gagang pintu. Simbolnya sama seperti di suratku."
+
+msgid "White Doorknob"
+msgstr "Gagang Pintu Putih"
+
+msgid "A doorknob. It looks like a white lily."
+msgstr "Gagang pintu. Bentuknya seperti lili putih."
+
+msgid "Doorknob With Eye"
+msgstr "Gagang Pintu Bermata"
+
+msgid "A doorknob I got from the moths. Can probably be used at that door with the slots."
+msgstr "Gagang pintu dari para ngengat. Mungkin bisa dipakai di pintu yang ada slotnya itu."
+
+msgctxt "items.name.ch1.doorknob_lighthouse_fragment"
+msgid "Doorknob Fragment"
+msgstr "Pecahan Gagang Pintu"
+
+msgctxt "items.desc.ch1.doorknob_lighthouse_fragment"
+msgid "Pieces of a doorknob. I can't put them back together on my own."
+msgstr "Potongan-potongan gagang pintu. Aku nggak bisa menyatukannya sendiri."
+
+msgid "Paper Lily Folding Steps"
+msgstr "Cara Melipat Lili Kertas"
+
+msgid "Instructions detailing how to fold a piece of paper to look like a lily flower."
+msgstr "Petunjuk melipat selembar kertas agar terlihat seperti bunga lili."
+
+msgid "Facility Map"
+msgstr "Peta Fasilitas"
+
+msgid "A map of the facility, drawn by someone."
+msgstr "Peta fasilitas, digambar oleh seseorang."
+
+msgid "Black Knife"
+msgstr "Pisau Hitam"
+
+msgid "A fully black knife. It's still very sharp."
+msgstr "Pisau yang sepenuhnya hitam. Tetap sangat tajam."
+
+msgid "Knife"
+msgstr "Pisau"
+
+msgid "A knife."
+msgstr "Pisau."
+
+msgid "Human Foot"
+msgstr "Kaki Manusia"
+
+msgid "A foot that used to belong to someone."
+msgstr "Kaki yang dulu milik seseorang."
+
+msgid "Sketchbook"
+msgstr "Buku Sketsa"
+
+msgid "A sketchbook full of colors you splattered all over it."
+msgstr "Buku sketsa penuh warna yang kamu percikkan ke mana-mana."
+
+msgctxt "items.name.ch1.mk_hand_mirror"
+msgid "Black Object"
+msgstr "Benda Hitam"
+
+msgid "An unknown circular object that's fully black. Feels like wood and glass."
+msgstr "Benda melingkar tak dikenal yang sepenuhnya hitam. Terasa seperti kayu dan kaca."
+
+msgid "Hand Mirror"
+msgstr "Cermin Tangan"
+
+msgid "A wooden hand mirror."
+msgstr "Cermin tangan dari kayu."
+
+msgctxt "items.name.ch1.mk_compress"
+msgid "Black Object"
+msgstr "Benda Hitam"
+
+msgid "An unknown object that's fully black. Feels like a piece of fabric."
+msgstr "Benda tak dikenal yang sepenuhnya hitam. Terasa seperti sepotong kain."
+
+msgid "Cold Compress"
+msgstr "Kompres Dingin"
+
+msgid "A wet rag."
+msgstr "Kain basah."
+
+msgid "Eyeball"
+msgstr "Bola Mata"
+
+msgid "An eyeball. The owner seems to have had golden eyes."
+msgstr "Bola mata. Pemiliknya kelihatannya bermata emas."
+
+msgid "Small Key"
+msgstr "Kunci Kecil"
+
+msgid "A small key. Looks like it could belong to a padlock or something similar."
+msgstr "Kunci kecil. Kelihatannya mungkin untuk gembok atau semacamnya."
+
+msgctxt "items.name.ch1.mk_bedroom_key"
+msgid "Key"
+msgstr "Kunci"
+
+msgctxt "items.desc.ch1.mk_bedroom_key"
+msgid "A key for something."
+msgstr "Kunci untuk sesuatu."
+
+msgctxt "items.name.ch1.mk_key_wisteria"
+msgid "Key"
+msgstr "Kunci"
+
+msgctxt "items.desc.ch1.mk_key_wisteria"
+msgid "A key for something."
+msgstr "Kunci untuk sesuatu."
+
+msgid "Glass Jar"
+msgstr "Toples Kaca"
+
+msgid "A small glass jar. I found 3 of them."
+msgstr "Toples kaca kecil. Kutemukan 3 buah."
+
+msgid "Jar of Water"
+msgstr "Toples Air"
+
+msgid "A small glass jar full of water."
+msgstr "Toples kaca kecil penuh air."
+
+msgid "Jar of Red Pigment"
+msgstr "Toples Pigmen Merah"
+
+msgid "A small glass jar with red pigment. Needs water."
+msgstr "Toples kaca kecil berisi pigmen merah. Perlu air."
+
+msgid "Jar of Yellow Pigment"
+msgstr "Toples Pigmen Kuning"
+
+msgid "A small glass jar with yellow pigment. Needs water."
+msgstr "Toples kaca kecil berisi pigmen kuning. Perlu air."
+
+msgid "Jar of Blue Pigment"
+msgstr "Toples Pigmen Biru"
+
+msgid "A small glass jar with blue pigment. Needs water."
+msgstr "Toples kaca kecil berisi pigmen biru. Perlu air."
+
+msgid "Jar of Red Paint"
+msgstr "Toples Cat Merah"
+
+msgid "A small glass jar with red paint."
+msgstr "Toples kaca kecil berisi cat merah."
+
+msgid "Jar of Yellow Paint"
+msgstr "Toples Cat Kuning"
+
+msgid "A small glass jar with yellow paint."
+msgstr "Toples kaca kecil berisi cat kuning."
+
+msgid "Jar of Blue Paint"
+msgstr "Toples Cat Biru"
+
+msgid "A small glass jar with blue paint."
+msgstr "Toples kaca kecil berisi cat biru."
+
+msgid "Lighter"
+msgstr "Korek Api"
+
+msgid "A lighter."
+msgstr "Korek api."
+
+msgid "Lock Pick"
+msgstr "Alat Pembuka Kunci"
+
+msgid "A lock pick. I don't know how to use this..."
+msgstr "Alat pembuka kunci. Aku nggak tahu cara memakainya..."
+
+msgid "Rainbow Potion"
+msgstr "Ramuan Pelangi"
+
+msgid "A strange potion. I wonder what it does..."
+msgstr "Ramuan aneh. Kira-kira apa gunanya..."
+
+msgid "Temp. Rainbow Potion"
+msgstr "Ramuan Pelangi Sementara"
+
+msgid "A strange potion that Spider directed me to. It has a shorter duration than the original one."
+msgstr "Ramuan aneh yang ditunjukkan Laba-laba kepadaku. Durasinya lebih singkat daripada yang asli."
+
+msgid "Lily"
+msgstr "Bunga Lili"
+
+msgid "A lily. I'm supposed to bring it home with me."
+msgstr "Bunga lili. Aku harus membawanya pulang."
+
+msgid "Flower"
+msgstr "Bunga"
+
+msgid "Sewing Kit"
+msgstr "Perlengkapan Jahit"
+
+msgid "Cabbage"
+msgstr "Kubis"
+
+msgid "Red Item I"
+msgstr "Benda Merah I"
+
+msgctxt "items.desc.global.reditem_1"
+msgid "A red item. I can't tell what it is."
+msgstr "Benda merah. Aku nggak bisa tahu ini apa."
+
+msgid "Red Item II"
+msgstr "Benda Merah II"
+
+msgctxt "items.desc.global.reditem_2"
+msgid "A red item. I can't tell what it is."
+msgstr "Benda merah. Aku nggak bisa tahu ini apa."
+
+msgid "Red Item III"
+msgstr "Benda Merah III"
+
+msgctxt "items.desc.global.reditem_3"
+msgid "A red item. I can't tell what it is."
+msgstr "Benda merah. Aku nggak bisa tahu ini apa."

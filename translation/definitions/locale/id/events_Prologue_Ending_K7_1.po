@@ -1,0 +1,85 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "This locker has no keyhole."
+msgstr "Loker ini nggak punya lubang kunci."
+
+msgid "They're already open, so there's nothing to cut."
+msgstr "Kotak-kotak itu sudah terbuka, jadi nggak ada yang perlu dipotong."
+
+msgid "Boxes filled to the brim with cleaning products."
+msgstr "Kotak-kotak penuh produk pembersih sampai ke bibirnya."
+
+msgid "It's packed with white chalk and nothing else."
+msgstr "Isinya kapur putih padat dan nggak ada yang lain."
+
+msgid "This must be like... a year's supply."
+msgstr "Ini pasti seperti... persediaan setahun."
+
+msgctxt "events.Prologue_Ending_K7_1.misc_boxes2.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "They're packed too tightly, I can't pull any out."
+msgstr "Kotak-kotak itu terlalu rapat, aku nggak bisa menarik satu pun keluar."
+
+msgid "Some boxes filled with left shoes and lighters."
+msgstr "Beberapa kotak berisi sepatu kiri dan korek api."
+
+msgid "Some brand new brooms."
+msgstr "Beberapa sapu baru."
+
+msgid "A calendar... probably."
+msgstr "Kalender... mungkin."
+
+msgid "There are no dates or month names in it."
+msgstr "Nggak ada tanggal atau nama bulan di dalamnya."
+
+msgid "A cleaning cart."
+msgstr "Troli kebersihan."
+
+msgid "It's sparkling clean."
+msgstr "Mengkilap bersih."
+
+msgid "A lamp. There's no light bulb nor a slot to place one."
+msgstr "Lampu. Nggak ada bohlam maupun tempat untuk memasangnya."
+
+msgid "A large locker. It's sealed shut."
+msgstr "Loker besar. Tertutup rapat."
+
+msgid "A trash can. You can't see the bottom."
+msgstr "Tempat sampah. Kamu nggak bisa melihat dasarnya."
+
+msgid "That's... weird."
+msgstr "Itu... aneh."
+
+msgid "What is?"
+msgstr "Apa yang aneh?"
+
+msgid "The existence of this room... makes no sense."
+msgstr "Keberadaan ruangan ini... nggak masuk akal."
+
+msgid "What do you mean?"
+msgstr "Maksudmu?"
+
+msgid "Based on the shape of the school, there can't be a room here. It would be floating in the air when seen from outside."
+msgstr "Berdasarkan bentuk sekolahnya, nggak mungkin ada ruangan di sini. Ruangan ini akan melayang di udara kalau dilihat dari luar."
+
+msgid "Interesting..."
+msgstr "Menarik..."
+
+msgid "But... we didn't even finish the ritual! What's happening?"
+msgstr "Tapi... kita bahkan belum menyelesaikan ritualnya! Apa yang terjadi?"
+
+msgid "I don't know..."
+msgstr "Aku nggak tahu..."
+
+msgid "Isn't it exciting!?"
+msgstr "Bukannya ini seru!?"
+
+msgctxt "events.Prologue_Ending_K7_1.move_enter.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgid "Let's keep going."
+msgstr "Ayo lanjut."

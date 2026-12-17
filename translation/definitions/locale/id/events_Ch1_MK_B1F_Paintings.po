@@ -1,0 +1,17 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "No need to mess with it anymore."
+msgstr "Tidak perlu mengutak-atiknya lagi."
+
+msgid "The paintings have been destroyed..."
+msgstr "Lukisan-lukisannya telah dihancurkan..."
+
+msgid "Various paintings of a young girl are stored here."
+msgstr "Berbagai lukisan gadis muda disimpan di sini."
+
+msgid "The hands are charred."
+msgstr "Tangan-tangannya hangus."
+
+msgid "The hands are on fire."
+msgstr "Tangan-tangannya terbakar."

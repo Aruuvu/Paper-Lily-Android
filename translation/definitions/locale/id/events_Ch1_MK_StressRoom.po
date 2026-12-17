@@ -1,0 +1,29 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "I think this doll has been stabbed enough times."
+msgstr "Menurutku boneka ini sudah cukup banyak ditikam."
+
+msgid "The lighter doesn't seem to work on it..."
+msgstr "Koreknya kelihatannya nggak mempan padanya..."
+
+msgid "The burnt doll blocks your path."
+msgstr "Boneka yang terbakar menghalangi jalanmu."
+
+msgid "Someone is tied to the stake, with black knives all over their body."
+msgstr "Seseorang terikat di tiang pancang, dengan pisau-pisau hitam di sekujur tubuhnya."
+
+msgid "Pull out ${item:ch1.mk_knife}?"
+msgstr "Cabut ${item:ch1.mk_knife}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "When you pulled out a knife, the rest of them crumbled apart."
+msgstr "Saat kamu mencabut satu pisau, sisanya hancur berkeping-keping."
+
+msgid "Someone is tied to the stake."
+msgstr "Seseorang terikat di tiang pancang."

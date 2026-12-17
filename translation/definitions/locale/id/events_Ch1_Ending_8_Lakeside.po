@@ -1,0 +1,38 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's no boat."
+msgstr "Tidak ada perahu."
+
+msgid "Only red."
+msgstr "Hanya merah."
+
+msgid "A red rabbit."
+msgstr "Kelinci merah."
+
+msgid "It's not breathing."
+msgstr "Dia tidak bernapas."
+
+msgid "The crow that was here is gone."
+msgstr "Gagak yang tadinya di sini sudah tidak ada."
+
+msgid "Wooden logs stick out from the bloody water."
+msgstr "Batang kayu mencuat dari air berdarah itu."
+
+msgid "A note is attached to the tree. It says:"
+msgstr "Catatan ditempel di pohon. Isinya:"
+
+msgid "\"THE MONSTER\nLOVED MEAT\nHATED WATER\""
+msgstr "\"MONSTER ITU\nSUKA DAGING\nBENCI AIR\""
+
+msgid "The way to the temple is sealed off."
+msgstr "Jalan menuju kuil tertutup."
+
+msgid "Nothing but trees here."
+msgstr "Hanya ada pohon di sini."
+
+msgid "The way back seems to be gone."
+msgstr "Jalan kembali sepertinya sudah tidak ada."
+
+msgid "This way is closed off by trees."
+msgstr "Jalan ini tertutup pohon."

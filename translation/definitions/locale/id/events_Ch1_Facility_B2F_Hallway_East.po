@@ -1,0 +1,88 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "(If I pass through there, that guy might see me...)"
+msgstr "(Kalau aku lewat sana, orang itu mungkin melihatku...)"
+
+msgid "(Um...)"
+msgstr "(Um...)"
+
+msgid "(Did I adopt a stray?)"
+msgstr "(Apa aku baru memungut orang liar?)"
+
+msgid "Are you following me?"
+msgstr "Kamu mengikutiku?"
+
+msgid "Yep."
+msgstr "Iya."
+
+msgid "We stand a better chance together, right?"
+msgstr "Peluang kita lebih besar kalau bersama, kan?"
+
+msgid "Don't worry, I won't be dead weight."
+msgstr "Tenang, aku nggak akan jadi beban."
+
+msgid "Well, unless I'm actually dead..."
+msgstr "Yah, kecuali kalau aku benar-benar mati..."
+
+msgid "But then you can just leave me there."
+msgstr "Tapi kalau begitu kamu tinggal meninggalkanku di sana."
+
+msgid "..."
+msgstr "..."
+
+msgid "Look, you can just pretend I'm not here if you want."
+msgstr "Dengar, kamu boleh anggap aku nggak ada kalau mau."
+
+msgid "See?"
+msgstr "Lihat?"
+
+msgid "(That guy might still be waiting for me...)"
+msgstr "(Orang itu mungkin masih menungguku...)"
+
+msgid "(Should I just return to where he is?)"
+msgstr "(Apa aku kembali saja ke tempatnya?)"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "*Sigh*"
+msgstr "*Menghela napas*"
+
+msgid "Uhm..."
+msgstr "Uhm..."
+
+msgid "Huh? Oh... what's up?"
+msgstr "Hah? Oh... ada apa?"
+
+msgid "There was nothing important in there, let's go."
+msgstr "Nggak ada yang penting di sana, ayo pergi."
+
+msgid "Wait, how did you-"
+msgstr "Tunggu, bagaimana kamu bisa-"
+
+msgid "Hurry up."
+msgstr "Cepatlah."
+
+msgid "A gate. It's locked."
+msgstr "Gerbang. Terkunci."
+
+msgid "A gate. There's probably no point in closing it."
+msgstr "Gerbang. Kayaknya nggak ada gunanya menutupnya."
+
+msgid "The grate you kicked out of the way earlier."
+msgstr "Terali yang tadi kamu tendang sampai menyingkir."
+
+msgid "It's too high to reach."
+msgstr "Terlalu tinggi untuk dijangkau."
+
+msgctxt "events.Ch1_Facility_B2F_Hallway_East.move_dungeon_1.dlg.narrator"
+msgid "[color=#90EE90](Sai left the party.)[/color]"
+msgstr "[color=#90EE90](Sai keluar dari kelompok.)[/color]"
+
+msgctxt "events.Ch1_Facility_B2F_Hallway_East.move_dungeon_2.dlg.narrator"
+msgid "[color=#90EE90](Sai left the party.)[/color]"
+msgstr "[color=#90EE90](Sai keluar dari kelompok.)[/color]"

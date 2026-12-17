@@ -1,0 +1,463 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "On"
+msgstr "Aktif"
+
+msgid "Off"
+msgstr "Nonaktif"
+
+msgid "Auto"
+msgstr "Otomatis"
+
+msgid "Next"
+msgstr "Lanjut"
+
+msgid "Back"
+msgstr "Kembali"
+
+msgid "Apply"
+msgstr "Terapkan"
+
+msgctxt "system.common.cancel"
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Loading..."
+msgstr "Memuat..."
+
+msgid "Key"
+msgstr "Tombol"
+
+msgid "Button"
+msgstr "Tombol"
+
+msgid "Axis"
+msgstr "Sumbu"
+
+msgid "Keyboard"
+msgstr "Keyboard"
+
+msgid "Controller"
+msgstr "Kontroler"
+
+msgid "New Game"
+msgstr "Permainan Baru"
+
+msgid "Continue"
+msgstr "Lanjutkan"
+
+msgid "Website"
+msgstr "Situs Web"
+
+msgid "Itch.io Page"
+msgstr "Halaman Itch.io"
+
+msgid "Translator Page"
+msgstr "Halaman Penerjemah"
+
+msgid "Kickstarter"
+msgstr "Kickstarter"
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Save Game"
+msgstr "Simpan Permainan"
+
+msgid "SLOT {0}"
+msgstr "SLOT {0}"
+
+msgid "<EMPTY>"
+msgstr "<KOSONG>"
+
+msgid "CORRUPTED"
+msgstr "RUSAK"
+
+msgid "OBSOLETE"
+msgstr "KADALUWARSA"
+
+msgid "Unknown Location"
+msgstr "Lokasi Tidak Dikenal"
+
+msgid "Are you sure you want to overwrite this save file?"
+msgstr "Yakin ingin menimpa file simpanan ini?"
+
+msgid "Load"
+msgstr "Muat"
+
+msgid "Load Game"
+msgstr "Muat Permainan"
+
+msgid "Quit"
+msgstr "Keluar"
+
+msgid "Debug Room"
+msgstr "Ruang Debug"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Inventory"
+msgstr "Inventaris"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Objectives"
+msgstr "Tujuan"
+
+msgid "(There are no objectives)"
+msgstr "(Tidak ada tujuan)"
+
+msgid "Main Menu"
+msgstr "Menu Utama"
+
+msgid "Log"
+msgstr "Log"
+
+msgid "Extras"
+msgstr "Ekstra"
+
+msgid "Gallery"
+msgstr "Galeri"
+
+msgid "Credits"
+msgstr "Kredit"
+
+msgid "{0} Select {1} Back"
+msgstr "{0} Pilih {1} Kembali"
+
+msgid "Go to Debug Room"
+msgstr "Ke Ruang Debug"
+
+msgid "Quit to Title Screen"
+msgstr "Keluar ke Layar Judul"
+
+msgid "Quit to Desktop"
+msgstr "Keluar ke Desktop"
+
+msgid "Are you sure you want to quit? Unsaved progress will be lost."
+msgstr "Yakin mau keluar? Progres yang belum disimpan akan hilang."
+
+msgid "Game Paused!"
+msgstr "Permainan Dijeda!"
+
+msgid "{0}{1} Select {2} Confirm"
+msgstr "{0}{1} Pilih {2} Konfirmasi"
+
+msgid "Coins: {0}"
+msgstr "Koin: {0}"
+
+msgid "Up"
+msgstr "Atas"
+
+msgid "Down"
+msgstr "Bawah"
+
+msgid "Left"
+msgstr "Kiri"
+
+msgid "Right"
+msgstr "Kanan"
+
+msgid "Action/OK"
+msgstr "Aksi/OK"
+
+msgctxt "system.actions.cancel"
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Run"
+msgstr "Lari"
+
+msgid "Special"
+msgstr "Spesial"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Battery Saver Mode"
+msgstr "Mode Hemat Baterai"
+
+msgid "Brightness"
+msgstr "Kecerahan"
+
+msgid "Contrast"
+msgstr "Kontras"
+
+msgid "FPS Limit"
+msgstr "Batas FPS"
+
+msgid "Unlocked"
+msgstr "Tidak Terbatas"
+
+msgid "V-Sync"
+msgstr "V-Sync"
+
+msgid "G-Sync"
+msgstr "G-Sync"
+
+msgid "Comp.V-Sync"
+msgstr "V-Sync Komposit"
+
+msgid "Full Screen"
+msgstr "Layar Penuh"
+
+msgid "Internal Resolution"
+msgstr "Resolusi Internal"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "Renderer"
+msgstr "Renderer"
+
+msgid "OpenGL ES 2.x"
+msgstr "OpenGL ES 2.x"
+
+msgid "OpenGL ES 3.x"
+msgstr "OpenGL ES 3.x"
+
+msgid "Resolution"
+msgstr "Resolusi"
+
+msgid "Window Size"
+msgstr "Ukuran Jendela"
+
+msgid "Saturation"
+msgstr "Saturasi"
+
+msgid "General Volume"
+msgstr "Volume Umum"
+
+msgid "BGM Volume"
+msgstr "Volume BGM"
+
+msgid "SFX Volume"
+msgstr "Volume SFX"
+
+msgid "Interface Volume"
+msgstr "Volume Antarmuka"
+
+msgid "Text Scrolling Volume"
+msgstr "Volume Gulir Teks"
+
+msgid "Mute All Audio"
+msgstr "Bisukan Semua Suara"
+
+msgid "Hide Mouse Cursor"
+msgstr "Sembunyikan Kursor Mouse"
+
+msgid "Objective Notifications"
+msgstr "Notifikasi Tujuan"
+
+msgid "Sound Settings"
+msgstr "Pengaturan Suara"
+
+msgid "Screen Settings"
+msgstr "Pengaturan Layar"
+
+msgid "Control Settings"
+msgstr "Pengaturan Kontrol"
+
+msgid "Invalid custom controls: All actions need to be assigned!"
+msgstr "Kontrol kustom tidak valid: Semua aksi harus dipasangi tombol!"
+
+msgid "Game Settings"
+msgstr "Pengaturan Permainan"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+msgid "Classic"
+msgstr "Klasik"
+
+msgid "WASD"
+msgstr "WASD"
+
+msgid "Azerty Classic"
+msgstr "Azerty Classic"
+
+msgid "Azerty WASD"
+msgstr "Azerty WASD"
+
+msgid "Dvorak Classic"
+msgstr "Dvorak Classic"
+
+msgid "Dvorak WASD"
+msgstr "Dvorak WASD"
+
+msgid "Xbox"
+msgstr "Xbox"
+
+msgid "DualShock 4"
+msgstr "DualShock 4"
+
+msgid "DualShock 4 (JP)"
+msgstr "DualShock 4 (JP)"
+
+msgid "Switch Pro"
+msgstr "Switch Pro"
+
+msgid "Generic"
+msgstr "Generik"
+
+msgid "Custom"
+msgstr "Kustom"
+
+msgid "Press a key to assign to {0}..."
+msgstr "Tekan tombol keyboard untuk {0}..."
+
+msgid "Press a button to assign to {0}..."
+msgstr "Tekan tombol kontroler untuk {0}..."
+
+msgid "Auto Switch"
+msgstr "Ganti Otomatis"
+
+msgid "Controller Deadzone"
+msgstr "Deadzone Kontroler"
+
+msgid "Advanced Settings"
+msgstr "Pengaturan Lanjutan"
+
+msgid "Revert Settings to Default"
+msgstr "Kembalikan Pengaturan ke Default"
+
+msgid "Not recommended"
+msgstr "Tidak disarankan"
+
+msgid "Restart required"
+msgstr "Perlu dimulai ulang"
+
+msgid "Current: {0}"
+msgstr "Saat ini: {0}"
+
+msgid "Hold to Fast Forward"
+msgstr "Tahan untuk Mempercepat"
+
+msgid "Show Skip Option"
+msgstr "Tampilkan Opsi Lewati"
+
+msgid "Language Settings"
+msgstr "Pengaturan Bahasa"
+
+msgid "Select Language"
+msgstr "Pilih Bahasa"
+
+msgid "Unofficial Translations"
+msgstr "Terjemahan Tidak Resmi"
+
+msgid "More..."
+msgstr "Lainnya..."
+
+msgid "Attention!\n\nYou're about to view unofficial translations. These translations are\nnot developed by Leef 6010 and we take no responsibility for their accuracy.\n\nProceed?"
+msgstr "Perhatian!\n\nKamu akan melihat terjemahan tidak resmi. Terjemahan ini tidak dibuat oleh Leef 6010 dan kami tidak bertanggung jawab atas keakuratannya.\n\nLanjutkan?"
+
+msgid "Objectives Updated!"
+msgstr "Tujuan Diperbarui!"
+
+msgid "(Done)"
+msgstr "(Selesai)"
+
+msgid "{0} Give Up {1} Reset"
+msgstr "{0} Menyerah {1} Reset"
+
+msgid "{0} Slow"
+msgstr "{0} Pelan"
+
+msgid "{0} Next"
+msgstr "{0} Lanjut"
+
+msgid "{0} Okay"
+msgstr "{0} Oke"
+
+msgid "Obtained {0} {1}"
+msgstr "Mendapatkan {0} {1}"
+
+msgid "Designed By"
+msgstr "Dirancang Oleh"
+
+msgid "Art"
+msgstr "Seni"
+
+msgid "Programming"
+msgstr "Pemrograman"
+
+msgid "Playtesting"
+msgstr "Uji Main"
+
+msgid "Fonts"
+msgstr "Font"
+
+msgid "UI Design"
+msgstr "Desain UI"
+
+msgid "Additional UI Design"
+msgstr "Desain UI Tambahan"
+
+msgid "Paper Lily Logo"
+msgstr "Paper Lily Logo"
+
+msgid "Paper Lily OST"
+msgstr "Paper Lily OST"
+
+msgid "Music"
+msgstr "Musik"
+
+msgid "Additional Music"
+msgstr "Musik Tambahan"
+
+msgid "SFX"
+msgstr "SFX"
+
+msgid "Additional Shaders & Special Effects"
+msgstr "Shader & Efek Spesial Tambahan"
+
+msgid "Japanese Communications"
+msgstr "Komunikasi Bahasa Jepang"
+
+msgid "Korean Communications"
+msgstr "Komunikasi Bahasa Korea"
+
+msgid "Additional Assets"
+msgstr "Aset Tambahan"
+
+msgid "Special Thanks"
+msgstr "Ucapan Terima Kasih Khusus"
+
+msgid "Created By"
+msgstr "Dibuat Oleh"
+
+msgid "Made Using"
+msgstr "Dibuat Dengan"
+
+msgid "Godot Engine"
+msgstr " "
+
+msgid "Thank You for Playing!"
+msgstr "Terima Kasih Sudah Bermain!"
+
+msgid "You Died"
+msgstr "Kamu Mati"
+
+msgid "Retry"
+msgstr "Coba Lagi"
+
+msgid "Give Up"
+msgstr "Menyerah"

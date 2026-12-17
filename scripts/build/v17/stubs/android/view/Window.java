@@ -1,0 +1,1 @@
+package android.view; import android.graphics.drawable.*; public class Window{public View getDecorView(){return null;} public void setBackgroundDrawable(Drawable d){} public void setStatusBarColor(int c){} public void setNavigationBarColor(int c){} public void addFlags(int f){}}

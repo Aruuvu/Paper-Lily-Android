@@ -1,0 +1,85 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Alba"
+msgstr "Alba"
+
+msgid "Annie"
+msgstr "Annie"
+
+msgid "Aoi"
+msgstr "Aoi"
+
+msgid "Mother?"
+msgstr "Ibu?"
+
+msgid "Bunny"
+msgstr "Kelinci"
+
+msgid "Cashier"
+msgstr "Kasir"
+
+msgid "Yellow Moth"
+msgstr "Ngengat Kuning"
+
+msgid "White Moth"
+msgstr "Ngengat Putih"
+
+msgid "Girl A"
+msgstr "Gadis A"
+
+msgid "Girl B"
+msgstr "Gadis B"
+
+msgid "Spider"
+msgstr "Laba-laba"
+
+msgid "Caterpillar"
+msgstr "Ulat"
+
+msgid "Hiro"
+msgstr "Hiro"
+
+msgctxt "characters.name.hoodie"
+msgid "???"
+msgstr "???"
+
+msgid "Kat"
+msgstr "Kat"
+
+msgid "Kett"
+msgstr "Kett"
+
+msgid "Kozmo"
+msgstr "Kozmo"
+
+msgid "Lacie"
+msgstr "Lacie"
+
+msgid "Milion"
+msgstr "Milion"
+
+msgid "Miss Knives"
+msgstr "Miss Knives"
+
+msgid "Saki"
+msgstr "Saki"
+
+msgid "Juli"
+msgstr "Juli"
+
+msgid "Kaya"
+msgstr "Kaya"
+
+msgid "Rune"
+msgstr "Rune"
+
+msgid "Sai"
+msgstr "Sai"
+
+msgid "Shadow Girl"
+msgstr "Gadis Bayangan"
+
+msgctxt "characters.name.unknown"
+msgid "???"
+msgstr "???"

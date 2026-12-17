@@ -1,0 +1,54 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's a paddle here."
+msgstr "Ada dayung di sini."
+
+msgid "Take ${item:ch1.forest_paddles}?"
+msgstr "Ambil ${item:ch1.forest_paddles}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_Vista.item_paddles_get.choice.Take ${item:ch1.forest_paddles}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_Vista.item_paddles_get.choice.Take ${item:ch1.forest_paddles}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "The pier ends here."
+msgstr "Dermaga berakhir di sini."
+
+msgid "Some purple flowers."
+msgstr "Beberapa bunga ungu."
+
+msgid "They're growing abundantly between these rocks."
+msgstr "Bunga-bunga itu tumbuh subur di antara bebatuan ini."
+
+msgid "Take some ${item:ch1.lakeside_petals_purple}?"
+msgstr "Ambil beberapa ${item:ch1.lakeside_petals_purple}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_Vista.misc_flowers.choice.Take some ${item:ch1.lakeside_petals_purple}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_Vista.misc_flowers.choice.Take some ${item:ch1.lakeside_petals_purple}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A large structure looms over the lake in the distance."
+msgstr "Bangunan besar menjulang di atas danau di kejauhan."
+
+msgid "What is that place..?"
+msgstr "Tempat apa itu..?"
+
+msgid "..."
+msgstr "..."
+
+msgid "Hmm... I can't see the lighthouse from here."
+msgstr "Hmm... aku tidak bisa melihat mercusuar dari sini."
+
+msgid "It might be beyond those trees."
+msgstr "Mungkin ada di balik pepohonan itu."
+
+msgid "Oh well."
+msgstr "Yah, sudahlah."

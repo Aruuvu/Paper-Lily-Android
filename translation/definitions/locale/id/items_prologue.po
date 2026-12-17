@@ -1,0 +1,155 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "White Flower"
+msgstr "Bunga Putih"
+
+msgid "A white flower I found on the grass. It appears to be a lily... I think."
+msgstr "Bunga putih yang kutemukan di rumput. Kelihatannya bunga lili... kurasa."
+
+msgid "Wet White Flower"
+msgstr "Bunga Putih Basah"
+
+msgid "A white flower I took from a vase. It's probably a Lily."
+msgstr "Bunga putih yang kuambil dari vas. Mungkin bunga lili."
+
+msgid "Ritual Notes"
+msgstr "Catatan Ritual"
+
+msgid "I put everything I need to remember here."
+msgstr "Kutulis semua yang perlu kuingat di sini."
+
+msgid "Ritual Notes (Drawing)"
+msgstr "Catatan Ritual (Gambar)"
+
+msgid "This is how it looks in my head."
+msgstr "Beginilah gambarnya di kepalaku."
+
+msgid "Candles"
+msgstr "Lilin"
+
+msgid "A bunch of candles. I need these for the ritual."
+msgstr "Sekumpulan lilin. Aku butuh ini untuk ritualnya."
+
+msgid "Chalk"
+msgstr "Kapur"
+
+msgid "A piece of chalk. I can draw various things with it."
+msgstr "Sepotong kapur. Aku bisa menggambar berbagai hal dengannya."
+
+msgid "Curtains"
+msgstr "Gorden"
+
+msgid "Red blackout curtains used to block as much light as possible."
+msgstr "Gorden blackout merah yang dipakai untuk menghalangi cahaya sebanyak mungkin."
+
+msgid "Lighter"
+msgstr "Korek Api"
+
+msgid "My personal lighter. I don't smoke, but I enjoy watching things burn."
+msgstr "Korek apiku sendiri. Aku nggak merokok, tapi aku suka melihat benda terbakar."
+
+msgid "Old Lighter"
+msgstr "Korek Api Tua"
+
+msgid "An old lighter I had lost a long time ago. It doesn't seem to work anymore."
+msgstr "Korek api tua yang sudah lama hilang. Kelihatannya sudah nggak berfungsi lagi."
+
+msgid "Scissors"
+msgstr "Gunting"
+
+msgid "A regular pair of scissors. Not pointy enough to stab people with."
+msgstr "Gunting biasa. Nggak cukup tajam untuk menusuk orang."
+
+msgctxt "items.name.prologue.tuft01"
+msgid "Girl's Hair"
+msgstr "Rambut Gadis"
+
+msgid "A tuft of hair I cut from the girl with brown hair."
+msgstr "Sejumput rambut yang kupotong dari gadis berambut cokelat."
+
+msgctxt "items.name.prologue.tuft02"
+msgid "Girl's Hair"
+msgstr "Rambut Gadis"
+
+msgid "A tuft of hair I cut from the girl with black hair."
+msgstr "Sejumput rambut yang kupotong dari gadis berambut hitam."
+
+msgctxt "items.name.prologue.tuft03"
+msgid "Girl's Hair"
+msgstr "Rambut Gadis"
+
+msgid "A tuft of hair I cut from the girl with dark brown hair."
+msgstr "Sejumput rambut yang kupotong dari gadis berambut cokelat tua."
+
+msgid "My Hair"
+msgstr "Rambutku"
+
+msgid "A bit of hair I cut from myself. Looking at it makes me sad."
+msgstr "Sedikit rambut yang kupotong dari diriku sendiri. Melihatnya membuatku sedih."
+
+msgctxt "items.name.prologue.rune_berkana"
+msgid "Protective Rune"
+msgstr "Rune Pelindung"
+
+msgctxt "items.desc.prologue.rune_berkana"
+msgid "A rune with some ancient symbol engraved."
+msgstr "Rune dengan simbol kuno yang terukir."
+
+msgctxt "items.name.prologue.rune_inguz"
+msgid "Protective Rune"
+msgstr "Rune Pelindung"
+
+msgctxt "items.desc.prologue.rune_inguz"
+msgid "A rune with some ancient symbol engraved."
+msgstr "Rune dengan simbol kuno yang terukir."
+
+msgctxt "items.name.prologue.rune_kaunaz"
+msgid "Protective Rune"
+msgstr "Rune Pelindung"
+
+msgctxt "items.desc.prologue.rune_kaunaz"
+msgid "A rune with some ancient symbol engraved."
+msgstr "Rune dengan simbol kuno yang terukir."
+
+msgid "Student's Notebook"
+msgstr "Buku Catatan Murid"
+
+msgid "A red notebook, probably forgotten by a student. The color and design are not my style."
+msgstr "Buku catatan merah, mungkin terlupa oleh seorang murid. Warna dan desainnya bukan seleraku."
+
+msgid "Theater Club Key"
+msgstr "Kunci Klub Teater"
+
+msgid "The key to open the theater club room."
+msgstr "Kunci untuk membuka ruang klub teater."
+
+msgid "Dusty Hairpin"
+msgstr "Jepit Rambut Berdebu"
+
+msgid "My trusty hairpin! I have a feeling this could come in handy."
+msgstr "Jepit rambut andalanku! Aku merasa ini bisa berguna."
+
+msgid "Fairly Normal-Looking Key"
+msgstr "Kunci yang Kelihatan Cukup Normal"
+
+msgid "A key I found on a long hallway."
+msgstr "Kunci yang kutemukan di lorong panjang."
+
+msgid "Lettuce"
+msgstr "Selada"
+
+msgid "You're not supposed to have this in your inventory."
+msgstr "Seharusnya kamu nggak punya ini di inventarismu."
+
+msgid "Small Key"
+msgstr "Kunci Kecil"
+
+msgid "A small key, probably for a locker."
+msgstr "Kunci kecil, mungkin untuk loker."
+
+msgid "Strange Blueprints"
+msgstr "Cetak Biru Aneh"
+
+msgid "Blueprints for an unknown device. You can't make heads or tails out of it."
+msgstr "Cetak biru untuk alat yang tidak dikenal. Kamu nggak bisa memahaminya sama sekali."

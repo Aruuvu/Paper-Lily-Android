@@ -1,0 +1,56 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "What seems like a trash bag."
+msgstr "Kelihatannya seperti kantong sampah."
+
+msgid "It has dust all over."
+msgstr "Debu menutupinya di mana-mana."
+
+msgid "A wooden crate."
+msgstr "Peti kayu."
+
+msgid "A bus. It doesn't seem to have been used in a long time."
+msgstr "Bus. Sepertinya sudah lama tidak digunakan."
+
+msgid "There's another bus stacked on top of it."
+msgstr "Ada bus lain yang ditumpuk di atasnya."
+
+msgid "A broken bus is stacked on top of it."
+msgstr "Bus rusak ditumpuk di atasnya."
+
+msgid "A keypad."
+msgstr "Papan tombol."
+
+msgid "It doesn't seem to be working."
+msgstr "Sepertinya tidak berfungsi."
+
+msgid "Touch some buttons?"
+msgstr "Sentuh beberapa tombol?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "The keypad does not respond in any way."
+msgstr "Papan tombolnya tidak merespons sama sekali."
+
+msgid "Looks like a mailbox."
+msgstr "Kelihatannya seperti kotak surat."
+
+msgid "There's no mail right now."
+msgstr "Tidak ada surat saat ini."
+
+msgid "A small light. It changes colors every few seconds."
+msgstr "Lampu kecil. Warnanya berubah setiap beberapa detik."
+
+msgid "Strange street signs fill the walls."
+msgstr "Rambu jalan aneh memenuhi dinding."
+
+msgid "A garage door."
+msgstr "Pintu garasi."
+
+msgid "Can I get this open somehow?"
+msgstr "Bisa kubuka ini dengan cara tertentu?"

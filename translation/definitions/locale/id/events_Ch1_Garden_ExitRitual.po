@@ -1,0 +1,59 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "This is not a good place to release it."
+msgstr "Ini bukan tempat yang baik untuk melepaskannya."
+
+msgid "There's nothing special behind the door."
+msgstr "Tidak ada yang istimewa di balik pintu itu."
+
+msgid "The door frame is about 15 centimeters thick."
+msgstr "Kusen pintunya setebal sekitar 15 sentimeter."
+
+msgid "Alright then..."
+msgstr "Baiklah kalau begitu..."
+
+msgid "First, to take the real lily from the vase..."
+msgstr "Pertama, ambil lili aslinya dari vas..."
+
+msgid "Now... to make a paper lily from my letter..."
+msgstr "Sekarang... buat lili kertas dari suratku..."
+
+msgid "And finally, to place it where the lily was."
+msgstr "Dan terakhir, letakkan di tempat lili itu tadi."
+
+msgid "It seems like it worked."
+msgstr "Sepertinya berhasil."
+
+msgid "You don't seem very impressed."
+msgstr "Kamu kelihatan nggak terlalu terkesan."
+
+msgid "I suppose with everything that's happened so far, this is just another puzzle."
+msgstr "Kurasa setelah semua yang terjadi sejauh ini, ini cuma teka-teki lain."
+
+msgid "A puzzle, huh..."
+msgstr "Teka-teki, ya..."
+
+msgid "I guess it's time to go home..."
+msgstr "Kurasa sudah waktunya pulang..."
+
+msgid "The paper lily is in place."
+msgstr "Lili kertasnya sudah di tempatnya."
+
+msgid "(If I leave through here, the door might close...)"
+msgstr "(Kalau aku keluar lewat sini, pintunya mungkin akan tertutup...)"
+
+msgid "The door is open. A white light is coming through."
+msgstr "Pintunya terbuka. Cahaya putih masuk dari sana."
+
+msgid "Go through the door?"
+msgstr "Lewat pintu itu?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "The door is locked."
+msgstr "Pintunya terkunci."

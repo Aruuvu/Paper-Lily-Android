@@ -1,0 +1,174 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "I think I'll just do it later."
+msgstr "Kurasa kulakukan nanti saja."
+
+msgid "That was easy."
+msgstr "Itu mudah."
+
+msgid "This isn't the right classroom for that."
+msgstr "Ini bukan kelas yang tepat untuk itu."
+
+msgid "The path is already drawn."
+msgstr "Jalurnya sudah digambar."
+
+msgid "Not yet. I'd rather make sure I have everything I need first."
+msgstr "Belum. Aku lebih baik memastikan sudah punya semua yang kubutuhkan dulu."
+
+msgid "Not yet. I want to finish preparing the classrooms first."
+msgstr "Belum. Aku ingin selesai menyiapkan kelas-kelasnya dulu."
+
+msgid "There's some chalk here."
+msgstr "Ada kapur di sini."
+
+msgctxt "events.Prologue_Classroom_1.item_chalk_get.choice"
+msgid "Take it?"
+msgstr "Ambil?"
+
+msgctxt "events.Prologue_Classroom_1.item_chalk_get.choice.Take it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Classroom_1.item_chalk_get.choice.Take it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "I'd rather not get into anymore trouble than I already am."
+msgstr "Aku lebih baik nggak menambah masalah dari yang sudah kualami."
+
+msgid "This is my desk. I keep all kinds of cool stuff here."
+msgstr "Ini mejaku. Aku menyimpan berbagai barang keren di sini."
+
+msgid "This might be useful."
+msgstr "Ini mungkin berguna."
+
+msgid "Take Dusty Hairpin?"
+msgstr "Ambil Jepit Rambut Berdebu?"
+
+msgctxt "events.Prologue_Classroom_1.item_hairpin_get.choice.Take Dusty Hairpin?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Classroom_1.item_hairpin_get.choice.Take Dusty Hairpin?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's nothing else of use for today."
+msgstr "Nggak ada lagi yang berguna untuk hari ini."
+
+msgid "My desk. I don't need anything from it right now."
+msgstr "Mejaku. Aku nggak butuh apa pun darinya sekarang."
+
+msgid "Burning the school down is not part of the ritual."
+msgstr "Membakar sekolah bukan bagian dari ritual."
+
+msgid "There's a pair of scissors here."
+msgstr "Ada gunting di sini."
+
+msgid "Take Scissors?"
+msgstr "Ambil Gunting?"
+
+msgctxt "events.Prologue_Classroom_1.item_scissors.choice.Take Scissors?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Classroom_1.item_scissors.choice.Take Scissors?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "It's already done."
+msgstr "Sudah selesai."
+
+msgid "This isn't the time for that."
+msgstr "Ini bukan waktunya untuk itu."
+
+msgid "Return scissors?"
+msgstr "Kembalikan guntingnya?"
+
+msgctxt "events.Prologue_Classroom_1.item_scissors_on_shelf.choice.Return scissors?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Classroom_1.item_scissors_on_shelf.choice.Return scissors?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Some geometry books."
+msgstr "Beberapa buku geometri."
+
+msgid "A clean chalkboard."
+msgstr "Papan tulis yang bersih."
+
+msgid "A wooden desk."
+msgstr "Meja kayu."
+
+msgid "A paper slip with rules for students."
+msgstr "Secarik kertas berisi aturan untuk murid."
+
+msgid "There's no time for rules right now."
+msgstr "Nggak ada waktu untuk aturan sekarang."
+
+msgid "Some classroom attendance sheets and schedules."
+msgstr "Beberapa lembar absensi kelas dan jadwal."
+
+msgid "A happy green plant."
+msgstr "Tanaman hijau yang bahagia."
+
+msgid "The plant is no longer happy."
+msgstr "Tanamannya nggak lagi bahagia."
+
+msgid "The teacher's podium."
+msgstr "Podium guru."
+
+msgid "Some boring textbooks."
+msgstr "Beberapa buku pelajaran yang membosankan."
+
+msgid "Some very thick, school-related books."
+msgstr "Beberapa buku yang sangat tebal, berhubungan dengan sekolah."
+
+msgid "Some books and... chalk."
+msgstr "Beberapa buku dan... kapur."
+
+msgctxt "events.Prologue_Classroom_1.misc_shelf2b.choice"
+msgid "Take it?"
+msgstr "Ambil?"
+
+msgctxt "events.Prologue_Classroom_1.misc_shelf2b.choice.Take it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Classroom_1.misc_shelf2b.choice.Take it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's nothing else of use."
+msgstr "Nggak ada lagi yang berguna."
+
+msgid "A simple trash can. Its contents look trashy."
+msgstr "Tempat sampah sederhana. Isinya kelihatan seperti sampah."
+
+msgctxt "events.Prologue_Classroom_1.misc_window1.dlg.narrator"
+msgid "The curtains should stay closed."
+msgstr "Gordennya harus tetap tertutup."
+
+msgctxt "events.Prologue_Classroom_1.misc_window2.dlg.narrator"
+msgid "The curtains should stay closed."
+msgstr "Gordennya harus tetap tertutup."
+
+msgctxt "events.Prologue_Classroom_1.misc_window3.dlg.narrator"
+msgid "The curtains should stay closed."
+msgstr "Gordennya harus tetap tertutup."
+
+msgid "Should I sort the desks in this classroom now?"
+msgstr "Haruskah aku merapikan meja di kelas ini sekarang?"
+
+msgctxt "events.Prologue_Classroom_1.move_enter.choice.Should I sort the desks in this classroom now?"
+msgid "Yes"
+msgstr "Ya"
+
+msgid "Not yet"
+msgstr "Belum"
+
+msgid "This should be easy."
+msgstr "Ini seharusnya mudah."

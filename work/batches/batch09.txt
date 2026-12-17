@@ -1,0 +1,1588 @@
+# Batch 09 files: events_Ch1_Home_1F_Bathroom.po, events_Ch1_Home_1F_Garage.po, events_Ch1_Home_1F_Kitchen.po, events_Ch1_Home_1F_Livingroom.po, events_Ch1_Home_2F_Bathroom.po, events_Ch1_Home_2F_Bedroom_A.po, events_Ch1_Home_2F_Bedroom_C.po, events_Ch1_Home_2F_Hallway.po, events_Ch1_Home_Exterior_Back.po, events_Ch1_Home_Exterior_Front.po, events_Ch1_Library_Doorknob.po, events_Ch1_MK_B1F_Cages.po, events_Ch1_MK_B1F_Hallway.po, events_Ch1_MK_B1F_Paintings.po, events_Ch1_MK_B2F_Cages.po
+
+
+## FILE events_Ch1_Home_1F_Bathroom.po (7 entries)
+events_Ch1_Home_1F_Bathroom.po#0
+EN: "Assorted bathroom supplies."
+events_Ch1_Home_1F_Bathroom.po#1
+EN: "Various toiletries are stored here."
+events_Ch1_Home_1F_Bathroom.po#2
+EN: "Your reflection stares back at you."
+events_Ch1_Home_1F_Bathroom.po#3
+EN: "Properly stocked toilet paper."
+events_Ch1_Home_1F_Bathroom.po#4
+EN: "Toilet paper."
+events_Ch1_Home_1F_Bathroom.po#5
+EN: "A trash can."
+events_Ch1_Home_1F_Bathroom.po#6
+EN: "Empty, as it should be."
+
+## FILE events_Ch1_Home_1F_Garage.po (24 entries)
+events_Ch1_Home_1F_Garage.po#0
+EN: "There's a can of red paint here."
+events_Ch1_Home_1F_Garage.po#1
+EN: "Take ${item:ch1.paint}?"
+events_Ch1_Home_1F_Garage.po#2
+EN: "Yes"
+events_Ch1_Home_1F_Garage.po#3
+EN: "No"
+events_Ch1_Home_1F_Garage.po#4
+EN: "It's already done."
+events_Ch1_Home_1F_Garage.po#5
+EN: "(You scattered salt on the entrance.)"
+events_Ch1_Home_1F_Garage.po#6
+EN: "Some boxes containing holiday decorations."
+events_Ch1_Home_1F_Garage.po#7
+EN: "Some boxes that may or may not be empty."
+events_Ch1_Home_1F_Garage.po#8
+EN: "A large pile of boxes."
+events_Ch1_Home_1F_Garage.po#9
+EN: "An empty bucket. Not a trash can."
+events_Ch1_Home_1F_Garage.po#10
+EN: "An empty bucket."
+events_Ch1_Home_1F_Garage.po#11
+EN: "A chair that's sometimes used to reach high places."
+events_Ch1_Home_1F_Garage.po#12
+EN: "A large cupboard. There's quite a bit of space inside."
+events_Ch1_Home_1F_Garage.po#13
+EN: "The garage door. It leads outside."
+events_Ch1_Home_1F_Garage.po#14
+EN: "It opens with a remote control. My parents probably took it in the car with them."
+events_Ch1_Home_1F_Garage.po#15
+EN: "An old lamp. It's not plugged in."
+events_Ch1_Home_1F_Garage.po#16
+EN: "A shelf unit filled with various tools, paint, and old manuals."
+events_Ch1_Home_1F_Garage.po#17
+EN: "There's nothing of use here."
+events_Ch1_Home_1F_Garage.po#18
+EN: "A shoe rack with no shoes."
+events_Ch1_Home_1F_Garage.po#19
+EN: "A shoe rack."
+events_Ch1_Home_1F_Garage.po#20
+EN: "An empty trash can. Not a bucket."
+events_Ch1_Home_1F_Garage.po#21
+EN: "An empty trash can."
+events_Ch1_Home_1F_Garage.po#22
+EN: "An umbrella basket."
+events_Ch1_Home_1F_Garage.po#23
+EN: "There was a discount for buying two of them."
+
+## FILE events_Ch1_Home_1F_Kitchen.po (62 entries)
+events_Ch1_Home_1F_Kitchen.po#0
+EN: "Remove the red string?"
+events_Ch1_Home_1F_Kitchen.po#1 [events.Ch1_Home_1F_Kitchen.event_remove_ribbon.choice.Remove the red string?]
+EN: "Yes"
+events_Ch1_Home_1F_Kitchen.po#2 [events.Ch1_Home_1F_Kitchen.event_remove_ribbon.choice.Remove the red string?]
+EN: "No"
+events_Ch1_Home_1F_Kitchen.po#3
+EN: "This is the cable I need to tie a red string to."
+events_Ch1_Home_1F_Kitchen.po#4
+EN: "This is the cable you should tie a red string to."
+events_Ch1_Home_1F_Kitchen.po#5
+EN: "Some bird food."
+events_Ch1_Home_1F_Kitchen.po#6
+EN: "Take ${item:ch1.bird_food}?"
+events_Ch1_Home_1F_Kitchen.po#7 [events.Ch1_Home_1F_Kitchen.item_birdfood_get.choice.Take ${item:ch1.bird_food}?]
+EN: "Yes"
+events_Ch1_Home_1F_Kitchen.po#8 [events.Ch1_Home_1F_Kitchen.item_birdfood_get.choice.Take ${item:ch1.bird_food}?]
+EN: "No"
+events_Ch1_Home_1F_Kitchen.po#9
+EN: "Is a bunny rabbit knot fine...?"
+events_Ch1_Home_1F_Kitchen.po#10 [events.Ch1_Home_1F_Kitchen.misc_counter.dlg.narrator]
+EN: "Nothing of interest."
+events_Ch1_Home_1F_Kitchen.po#11 [events.Ch1_Home_1F_Kitchen.misc_counter_2.dlg.narrator]
+EN: "Nothing of interest."
+events_Ch1_Home_1F_Kitchen.po#12
+EN: "Drawers filled with miscellaneous items unfit for a kitchen."
+events_Ch1_Home_1F_Kitchen.po#13
+EN: "A landline phone."
+events_Ch1_Home_1F_Kitchen.po#14
+EN: "Dial a number?"
+events_Ch1_Home_1F_Kitchen.po#15 [events.Ch1_Home_1F_Kitchen.misc_cupboard2.choice.Dial a number?]
+EN: "Yes"
+events_Ch1_Home_1F_Kitchen.po#16 [events.Ch1_Home_1F_Kitchen.misc_cupboard2.choice.Dial a number?]
+EN: "No"
+events_Ch1_Home_1F_Kitchen.po#17
+EN: "A red string can be seen hanging from its cord."
+events_Ch1_Home_1F_Kitchen.po#18
+EN: "The phone is ringing. Pick up?"
+events_Ch1_Home_1F_Kitchen.po#19
+EN: "Pick up the phone"
+events_Ch1_Home_1F_Kitchen.po#20
+EN: "Ignore it"
+events_Ch1_Home_1F_Kitchen.po#21
+EN: "Looks like I just missed it..."
+events_Ch1_Home_1F_Kitchen.po#22
+EN: "A large cupboard. There's nothing inside."
+events_Ch1_Home_1F_Kitchen.po#23
+EN: "A rice cooker."
+events_Ch1_Home_1F_Kitchen.po#24
+EN: "Various kitchen tools are stored in the drawers underneath."
+events_Ch1_Home_1F_Kitchen.po#25
+EN: "Cutlery is stored in this drawer."
+events_Ch1_Home_1F_Kitchen.po#26
+EN: "Checking the contents of the fridge calms you down."
+events_Ch1_Home_1F_Kitchen.po#27
+EN: "Do you want to have the leftovers mother left for you?"
+events_Ch1_Home_1F_Kitchen.po#28 [events.Ch1_Home_1F_Kitchen.misc_fridge.choice.Do you want to have the leftovers mother left for you?]
+EN: "Yes"
+events_Ch1_Home_1F_Kitchen.po#29 [events.Ch1_Home_1F_Kitchen.misc_fridge.choice.Do you want to have the leftovers mother left for you?]
+EN: "No"
+events_Ch1_Home_1F_Kitchen.po#30
+EN: "...for a last meal, it kind of sucked."
+events_Ch1_Home_1F_Kitchen.po#31
+EN: "Nothing new has materialized since the last time you checked."
+events_Ch1_Home_1F_Kitchen.po#32
+EN: "There's no time for snacks right now."
+events_Ch1_Home_1F_Kitchen.po#33
+EN: "A bowl full of fresh fruit."
+events_Ch1_Home_1F_Kitchen.po#34
+EN: "The microwave emanates an aura of familiarity."
+events_Ch1_Home_1F_Kitchen.po#35
+EN: "A microwave oven."
+events_Ch1_Home_1F_Kitchen.po#36 [events.Ch1_Home_1F_Kitchen.misc_note.dlg.narrator]
+EN: "A note from your mother."
+events_Ch1_Home_1F_Kitchen.po#37 [events.Ch1_Home_1F_Kitchen.misc_note.choice]
+EN: "Read it?"
+events_Ch1_Home_1F_Kitchen.po#38 [events.Ch1_Home_1F_Kitchen.misc_note.choice.Read it?]
+EN: "Yes"
+events_Ch1_Home_1F_Kitchen.po#39 [events.Ch1_Home_1F_Kitchen.misc_note.choice.Read it?]
+EN: "No"
+events_Ch1_Home_1F_Kitchen.po#40
+EN: "\"Your dad and I will be back on Monday."
+events_Ch1_Home_1F_Kitchen.po#41
+EN: "There's food in the fridge, make sure to heat it up."
+events_Ch1_Home_1F_Kitchen.po#42
+EN: "Call us at (195)-224#1 if there's any problem."
+events_Ch1_Home_1F_Kitchen.po#43
+EN: "- Mom\""
+events_Ch1_Home_1F_Kitchen.po#44
+EN: "The letter is gone."
+events_Ch1_Home_1F_Kitchen.po#45
+EN: "Didyousee?Didyouseeit?Yousawit.Youpretendedyoudidnt.Yousawit.Didyoupretend?Whydidyoupretend?Yousawallofit."
+events_Ch1_Home_1F_Kitchen.po#46
+EN: "Butyouforgotsomething.Doyouknowwhatyouforgot?Youforgotsomethingthere.Backthen.Don'tworry.Itookcareofit.Shetookcareofit.Shetakescareofiteverytime."
+events_Ch1_Home_1F_Kitchen.po#47
+EN: "A note from someone."
+events_Ch1_Home_1F_Kitchen.po#48
+EN: "\"_____ Ritual. What you'll need: Candles, a knife, a chunk of meat, a hiding place, an accomplice, a victim..."
+events_Ch1_Home_1F_Kitchen.po#49
+EN: "Wait... was that really how it went?\""
+events_Ch1_Home_1F_Kitchen.po#50
+EN: "The oven. You hardly ever use it."
+events_Ch1_Home_1F_Kitchen.po#51
+EN: "A tall, green plant."
+events_Ch1_Home_1F_Kitchen.po#52
+EN: "A very clean sink."
+events_Ch1_Home_1F_Kitchen.po#53
+EN: "Turn on the tap?"
+events_Ch1_Home_1F_Kitchen.po#54 [events.Ch1_Home_1F_Kitchen.misc_sink.choice.Turn on the tap?]
+EN: "Yes"
+events_Ch1_Home_1F_Kitchen.po#55 [events.Ch1_Home_1F_Kitchen.misc_sink.choice.Turn on the tap?]
+EN: "No"
+events_Ch1_Home_1F_Kitchen.po#56
+EN: "Turn off the tap?"
+events_Ch1_Home_1F_Kitchen.po#57 [events.Ch1_Home_1F_Kitchen.misc_sink.choice.Turn off the tap?]
+EN: "Yes"
+events_Ch1_Home_1F_Kitchen.po#58 [events.Ch1_Home_1F_Kitchen.misc_sink.choice.Turn off the tap?]
+EN: "No"
+events_Ch1_Home_1F_Kitchen.po#59
+EN: "A dining table. You sometimes eat here."
+events_Ch1_Home_1F_Kitchen.po#60
+EN: "A toaster."
+events_Ch1_Home_1F_Kitchen.po#61
+EN: "A trash can with nothing but the memory of bad kitchen smells."
+
+## FILE events_Ch1_Home_1F_Livingroom.po (68 entries)
+events_Ch1_Home_1F_Livingroom.po#0
+EN: "There's a pair of white shoes with red shoelaces."
+events_Ch1_Home_1F_Livingroom.po#1
+EN: "The shoelaces could be useful."
+events_Ch1_Home_1F_Livingroom.po#2
+EN: "Take ${item:ch1.shoelaces}?"
+events_Ch1_Home_1F_Livingroom.po#3 [events.Ch1_Home_1F_Livingroom.ch1_item_shoelaces_get.choice.Take ${item:ch1.shoelaces}?]
+EN: "Yes"
+events_Ch1_Home_1F_Livingroom.po#4 [events.Ch1_Home_1F_Livingroom.ch1_item_shoelaces_get.choice.Take ${item:ch1.shoelaces}?]
+EN: "No"
+events_Ch1_Home_1F_Livingroom.po#5 [events.Ch1_Home_1F_Livingroom.item_salt_on_door_back.dlg.narrator]
+EN: "It's already done."
+events_Ch1_Home_1F_Livingroom.po#6 [events.Ch1_Home_1F_Livingroom.item_salt_on_door_back.dlg.narrator]
+EN: "(You scattered salt on the entrance.)"
+events_Ch1_Home_1F_Livingroom.po#7 [events.Ch1_Home_1F_Livingroom.item_salt_on_door_front.dlg.narrator]
+EN: "It's already done."
+events_Ch1_Home_1F_Livingroom.po#8 [events.Ch1_Home_1F_Livingroom.item_salt_on_door_front.dlg.narrator]
+EN: "(You scattered salt on the entrance.)"
+events_Ch1_Home_1F_Livingroom.po#9
+EN: "Something is written here:"
+events_Ch1_Home_1F_Livingroom.po#10
+EN: "\"When was the last time you ate here? Have you forgotten?\""
+events_Ch1_Home_1F_Livingroom.po#11
+EN: "A bookshelf with random decorative books."
+events_Ch1_Home_1F_Livingroom.po#12
+EN: "There's also a few neatly-aligned office supplies."
+events_Ch1_Home_1F_Livingroom.po#13
+EN: "Red marker. Perfect."
+events_Ch1_Home_1F_Livingroom.po#14
+EN: "Take ${item:ch1.marker}?"
+events_Ch1_Home_1F_Livingroom.po#15 [events.Ch1_Home_1F_Livingroom.misc_bookshelf.choice.Take ${item:ch1.marker}?]
+EN: "Yes"
+events_Ch1_Home_1F_Livingroom.po#16 [events.Ch1_Home_1F_Livingroom.misc_bookshelf.choice.Take ${item:ch1.marker}?]
+EN: "No"
+events_Ch1_Home_1F_Livingroom.po#17
+EN: "A large sofa. Hiro often falls asleep here."
+events_Ch1_Home_1F_Livingroom.po#18
+EN: "A small couch that used to be your favorite."
+events_Ch1_Home_1F_Livingroom.po#19
+EN: "A box and a plant sit on top of the cupboard."
+events_Ch1_Home_1F_Livingroom.po#20
+EN: "A large cupboard that could fit a person."
+events_Ch1_Home_1F_Livingroom.po#21
+EN: "Some decorative plates."
+events_Ch1_Home_1F_Livingroom.po#22
+EN: "A painting of a sleeping cat."
+events_Ch1_Home_1F_Livingroom.po#23
+EN: "A painting of..."
+events_Ch1_Home_1F_Livingroom.po#24
+EN: "Huh? Wasn't this cat sleeping...?"
+events_Ch1_Home_1F_Livingroom.po#25
+EN: "A painting of a cat stares you down."
+events_Ch1_Home_1F_Livingroom.po#26
+EN: "Some bills."
+events_Ch1_Home_1F_Livingroom.po#27
+EN: "Some pictures of places around the world."
+events_Ch1_Home_1F_Livingroom.po#28
+EN: "Mother and father go on trips a lot..."
+events_Ch1_Home_1F_Livingroom.po#29
+EN: "I don't even know where they are right now."
+events_Ch1_Home_1F_Livingroom.po#30
+EN: "A tall plant."
+events_Ch1_Home_1F_Livingroom.po#31
+EN: "A pretty plant."
+events_Ch1_Home_1F_Livingroom.po#32
+EN: "A pink plant."
+events_Ch1_Home_1F_Livingroom.po#33
+EN: "The TV remote."
+events_Ch1_Home_1F_Livingroom.po#34
+EN: "Turn the TV on?"
+events_Ch1_Home_1F_Livingroom.po#35 [events.Ch1_Home_1F_Livingroom.misc_remote.choice.Turn the TV on?]
+EN: "Yes"
+events_Ch1_Home_1F_Livingroom.po#36 [events.Ch1_Home_1F_Livingroom.misc_remote.choice.Turn the TV on?]
+EN: "No"
+events_Ch1_Home_1F_Livingroom.po#37
+EN: "Turn the TV off?"
+events_Ch1_Home_1F_Livingroom.po#38 [events.Ch1_Home_1F_Livingroom.misc_remote.choice.Turn the TV off?]
+EN: "Yes"
+events_Ch1_Home_1F_Livingroom.po#39 [events.Ch1_Home_1F_Livingroom.misc_remote.choice.Turn the TV off?]
+EN: "No"
+events_Ch1_Home_1F_Livingroom.po#40
+EN: "A shelf containing mainly glassware."
+events_Ch1_Home_1F_Livingroom.po#41
+EN: "It would definitely hurt if this fell on top of somebody."
+events_Ch1_Home_1F_Livingroom.po#42
+EN: "Some books on gardening."
+events_Ch1_Home_1F_Livingroom.po#43
+EN: "A shoe rack, full of shoes of various colors."
+events_Ch1_Home_1F_Livingroom.po#44
+EN: "Slippers to change into."
+events_Ch1_Home_1F_Livingroom.po#45
+EN: "The footprints come from under the table..."
+events_Ch1_Home_1F_Livingroom.po#46
+EN: "But there's nothing there."
+events_Ch1_Home_1F_Livingroom.po#47
+EN: "The family dining table."
+events_Ch1_Home_1F_Livingroom.po#48
+EN: "We don't eat here as much anymore."
+events_Ch1_Home_1F_Livingroom.po#49
+EN: "A coffee table. The plants get in the way sometimes."
+events_Ch1_Home_1F_Livingroom.po#50
+EN: "Footprints leading outside. They don't look like normal feet..."
+events_Ch1_Home_1F_Livingroom.po#51
+EN: "A TV."
+events_Ch1_Home_1F_Livingroom.po#52
+EN: "It's a program about cars... Or is it a trailer for a video game?"
+events_Ch1_Home_1F_Livingroom.po#53
+EN: "Just animal videos, I guess."
+events_Ch1_Home_1F_Livingroom.po#54
+EN: "\"Give them bread and cats and they will never revolt.\""
+events_Ch1_Home_1F_Livingroom.po#55
+EN: "There's an anime about magical girls I recently started watching."
+events_Ch1_Home_1F_Livingroom.po#56
+EN: "People on the net say it gets dark... but I haven't seen anything bad so far."
+events_Ch1_Home_1F_Livingroom.po#57
+EN: "This is unsettling... Let's turn it off."
+events_Ch1_Home_1F_Livingroom.po#58
+EN: "..."
+events_Ch1_Home_1F_Livingroom.po#59
+EN: "An umbrella basket."
+events_Ch1_Home_1F_Livingroom.po#60
+EN: "An umbrella basket. It often gets kicked around by accident."
+events_Ch1_Home_1F_Livingroom.po#61 [events.Ch1_Home_1F_Livingroom.move_backyard.dlg.lacie]
+EN: "I've been outside enough for now."
+events_Ch1_Home_1F_Livingroom.po#62 [events.Ch1_Home_1F_Livingroom.move_exit.dlg.lacie]
+EN: "I've been outside enough for now."
+events_Ch1_Home_1F_Livingroom.po#63
+EN: "This is the laundry room."
+events_Ch1_Home_1F_Livingroom.po#64
+EN: "I'll never understand why doors around the house need to be locked."
+events_Ch1_Home_1F_Livingroom.po#65
+EN: "Maybe Hiro has the key..."
+events_Ch1_Home_1F_Livingroom.po#66
+EN: "...but I don't need anything from there."
+events_Ch1_Home_1F_Livingroom.po#67
+EN: "The laundry room. It's locked."
+
+## FILE events_Ch1_Home_2F_Bathroom.po (21 entries)
+events_Ch1_Home_2F_Bathroom.po#0
+EN: "There's some red lipstick."
+events_Ch1_Home_2F_Bathroom.po#1
+EN: "I wonder if I can use something like this to draw the symbol..."
+events_Ch1_Home_2F_Bathroom.po#2
+EN: "Take ${item:ch1.lipstick}?"
+events_Ch1_Home_2F_Bathroom.po#3
+EN: "Yes"
+events_Ch1_Home_2F_Bathroom.po#4
+EN: "No"
+events_Ch1_Home_2F_Bathroom.po#5
+EN: "A bathtub."
+events_Ch1_Home_2F_Bathroom.po#6
+EN: "A relaxing bathtub."
+events_Ch1_Home_2F_Bathroom.po#7
+EN: "The drawer contains various toiletries."
+events_Ch1_Home_2F_Bathroom.po#8
+EN: "The drawer contains a hair dryer and other appliances."
+events_Ch1_Home_2F_Bathroom.po#9
+EN: "It's just you."
+events_Ch1_Home_2F_Bathroom.po#10
+EN: "Even in the bathroom, there are plants."
+events_Ch1_Home_2F_Bathroom.po#11
+EN: "This one is fake, though."
+events_Ch1_Home_2F_Bathroom.po#12
+EN: "A plant."
+events_Ch1_Home_2F_Bathroom.po#13
+EN: "Soap, shampoo, conditioner."
+events_Ch1_Home_2F_Bathroom.po#14
+EN: "Some towels and a laundry basket."
+events_Ch1_Home_2F_Bathroom.po#15
+EN: "A stool."
+events_Ch1_Home_2F_Bathroom.po#16
+EN: "Thankfully, there's plenty of toilet paper."
+events_Ch1_Home_2F_Bathroom.po#17
+EN: "Toilet paper."
+events_Ch1_Home_2F_Bathroom.po#18
+EN: "A towel."
+events_Ch1_Home_2F_Bathroom.po#19
+EN: "A trash can."
+events_Ch1_Home_2F_Bathroom.po#20
+EN: "Nothing but air fills this trash can."
+
+## FILE events_Ch1_Home_2F_Bedroom_A.po (96 entries)
+events_Ch1_Home_2F_Bedroom_A.po#0
+EN: "As I thought... the internet is not working."
+events_Ch1_Home_2F_Bedroom_A.po#1
+EN: "Thankfully, I saved that post as a PDF."
+events_Ch1_Home_2F_Bedroom_A.po#2
+EN: "\"What to do if you mess up bus ritual\""
+events_Ch1_Home_2F_Bedroom_A.po#3
+EN: "[color=green]spikyTrap2, 1 year ago[/color]\ni was about to do the bus ritual, and saw that there are no clues about what to do if the bus doesnt come or something"
+events_Ch1_Home_2F_Bedroom_A.po#4
+EN: "someone here said that leaving a ritual half-done can be rly bad, so i'm just asking to be safe"
+events_Ch1_Home_2F_Bedroom_A.po#5
+EN: "[color=green]miko_baby, 1 year ago[/color]\nI don't guarantee this will work, as I haven't personally tried the bus ritual. But! My family works at a shrine so I have some experience with banishing spirits. The steps should be:"
+events_Ch1_Home_2F_Bedroom_A.po#6
+EN: "1) Untie the red string or thread or whatever you used from the phone.\n2) Take a whole bunch of salt, any salt, and pour it in front of any exit doors of your home (indoors)."
+events_Ch1_Home_2F_Bedroom_A.po#7
+EN: "Make sure to pour salt on EVERY exit (windows aren't necessary though).\nThat's all! Hope this helps!"
+events_Ch1_Home_2F_Bedroom_A.po#8
+EN: "[color=green]spikyTrap2, 1 year ago[/color]\nthanks!"
+events_Ch1_Home_2F_Bedroom_A.po#9
+EN: "[User marked this thread as solved]"
+events_Ch1_Home_2F_Bedroom_A.po#10
+EN: "In other words, remove the red string from the phone and scatter salt in front of the front door, the back door and the garage door."
+events_Ch1_Home_2F_Bedroom_A.po#11
+EN: "It sounds a little weak for a ritual but... it's better than nothing."
+events_Ch1_Home_2F_Bedroom_A.po#12
+EN: "I'd rather not change right now..."
+events_Ch1_Home_2F_Bedroom_A.po#13
+EN: "My digital alarm clock."
+events_Ch1_Home_2F_Bedroom_A.po#14
+EN: "I'm so used to pushing snooze on this thing-"
+events_Ch1_Home_2F_Bedroom_A.po#15
+EN: "I hope I don't do it again out of reflex and ruin the ritual."
+events_Ch1_Home_2F_Bedroom_A.po#16
+EN: "Set it for midnight?"
+events_Ch1_Home_2F_Bedroom_A.po#17 [events.Ch1_Home_2F_Bedroom_A.misc_alarmclock.choice.Set it for midnight?]
+EN: "Yes"
+events_Ch1_Home_2F_Bedroom_A.po#18 [events.Ch1_Home_2F_Bedroom_A.misc_alarmclock.choice.Set it for midnight?]
+EN: "No"
+events_Ch1_Home_2F_Bedroom_A.po#19
+EN: "It's done."
+events_Ch1_Home_2F_Bedroom_A.po#20
+EN: "It's set to ring at midnight."
+events_Ch1_Home_2F_Bedroom_A.po#21
+EN: "My bed."
+events_Ch1_Home_2F_Bedroom_A.po#22
+EN: "Go to sleep?"
+events_Ch1_Home_2F_Bedroom_A.po#23 [events.Ch1_Home_2F_Bedroom_A.misc_bed.choice.Go to sleep?]
+EN: "Yes"
+events_Ch1_Home_2F_Bedroom_A.po#24 [events.Ch1_Home_2F_Bedroom_A.misc_bed.choice.Go to sleep?]
+EN: "No"
+events_Ch1_Home_2F_Bedroom_A.po#25
+EN: "There's something I need to tell Hiro first."
+events_Ch1_Home_2F_Bedroom_A.po#26
+EN: "I should take the stuff I left by the window, or I'm going to forget it here."
+events_Ch1_Home_2F_Bedroom_A.po#27
+EN: "I need to finish cleaning up the ritual first..."
+events_Ch1_Home_2F_Bedroom_A.po#28
+EN: "A book on the occult."
+events_Ch1_Home_2F_Bedroom_A.po#29
+EN: "Read a passage?"
+events_Ch1_Home_2F_Bedroom_A.po#30 [events.Ch1_Home_2F_Bedroom_A.misc_book.choice.Read a passage?]
+EN: "Yes"
+events_Ch1_Home_2F_Bedroom_A.po#31 [events.Ch1_Home_2F_Bedroom_A.misc_book.choice.Read a passage?]
+EN: "No"
+events_Ch1_Home_2F_Bedroom_A.po#32
+EN: "\"Salt is important when dealing with demons. For best results, a handful must be thrown at the target.\""
+events_Ch1_Home_2F_Bedroom_A.po#33
+EN: "A bookshelf with school related books."
+events_Ch1_Home_2F_Bedroom_A.po#34
+EN: "Manga and other non-academic stuff gets to go in the bottom compartment."
+events_Ch1_Home_2F_Bedroom_A.po#35
+EN: "Blue... Pink... Looks like I don't have any red markers."
+events_Ch1_Home_2F_Bedroom_A.po#36
+EN: "Maybe in my parents' room?"
+events_Ch1_Home_2F_Bedroom_A.po#37
+EN: "Maybe downstairs?"
+events_Ch1_Home_2F_Bedroom_A.po#38
+EN: "My computer chair."
+events_Ch1_Home_2F_Bedroom_A.po#39
+EN: "The instructions are simple enough. No need to check again."
+events_Ch1_Home_2F_Bedroom_A.po#40
+EN: "Sit at the computer?"
+events_Ch1_Home_2F_Bedroom_A.po#41 [events.Ch1_Home_2F_Bedroom_A.misc_computer.choice.Sit at the computer?]
+EN: "Yes"
+events_Ch1_Home_2F_Bedroom_A.po#42 [events.Ch1_Home_2F_Bedroom_A.misc_computer.choice.Sit at the computer?]
+EN: "No"
+events_Ch1_Home_2F_Bedroom_A.po#43
+EN: "A gaming console."
+events_Ch1_Home_2F_Bedroom_A.po#44
+EN: "There's no time for games right now."
+events_Ch1_Home_2F_Bedroom_A.po#45
+EN: "My computer. It's always on."
+events_Ch1_Home_2F_Bedroom_A.po#46
+EN: "My desk."
+events_Ch1_Home_2F_Bedroom_A.po#47
+EN: "The mugs pile up here. The drawers contain school papers."
+events_Ch1_Home_2F_Bedroom_A.po#48
+EN: "Leftover orange juice."
+events_Ch1_Home_2F_Bedroom_A.po#49
+EN: "It's too warm to drink now."
+events_Ch1_Home_2F_Bedroom_A.po#50
+EN: "Some blank paper."
+events_Ch1_Home_2F_Bedroom_A.po#51
+EN: "I doodle sometimes."
+events_Ch1_Home_2F_Bedroom_A.po#52
+EN: "A plant."
+events_Ch1_Home_2F_Bedroom_A.po#53
+EN: "The best plant in this house."
+events_Ch1_Home_2F_Bedroom_A.po#54
+EN: "Some cute posters."
+events_Ch1_Home_2F_Bedroom_A.po#55
+EN: "A fancy glass table."
+events_Ch1_Home_2F_Bedroom_A.po#56
+EN: "An overflowing trash can."
+events_Ch1_Home_2F_Bedroom_A.po#57
+EN: "Since you're the one who filled it up, there's no point in emptying it."
+events_Ch1_Home_2F_Bedroom_A.po#58
+EN: "My trash can."
+events_Ch1_Home_2F_Bedroom_A.po#59
+EN: "A TV."
+events_Ch1_Home_2F_Bedroom_A.po#60
+EN: "This TV is solely used to dock the game console."
+events_Ch1_Home_2F_Bedroom_A.po#61
+EN: "It's too dark to see right now."
+events_Ch1_Home_2F_Bedroom_A.po#62
+EN: "A window."
+events_Ch1_Home_2F_Bedroom_A.po#63
+EN: "A cozy gaming space by the window."
+events_Ch1_Home_2F_Bedroom_A.po#64
+EN: "..."
+events_Ch1_Home_2F_Bedroom_A.po#65
+EN: "Various bows and hair decorations."
+events_Ch1_Home_2F_Bedroom_A.po#66
+EN: "There's some red ribbon here."
+events_Ch1_Home_2F_Bedroom_A.po#67
+EN: "Take ${item:ch1.ribbon}?"
+events_Ch1_Home_2F_Bedroom_A.po#68 [events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bows.choice.Take ${item:ch1.ribbon}?]
+EN: "Yes"
+events_Ch1_Home_2F_Bedroom_A.po#69 [events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bows.choice.Take ${item:ch1.ribbon}?]
+EN: "No"
+events_Ch1_Home_2F_Bedroom_A.po#70 [events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_1.dlg.lacie]
+EN: "Some clothes I got as a gift. It's not time to open them yet."
+events_Ch1_Home_2F_Bedroom_A.po#71 [events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_1.dlg.narrator]
+EN: "Some clothes."
+events_Ch1_Home_2F_Bedroom_A.po#72 [events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_2.dlg.lacie]
+EN: "Some clothes I got as a gift. It's not time to open them yet."
+events_Ch1_Home_2F_Bedroom_A.po#73 [events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_2.dlg.narrator]
+EN: "Some clothes."
+events_Ch1_Home_2F_Bedroom_A.po#74 [events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_3.dlg.lacie]
+EN: "Some clothes I got as a gift. It's not time to open them yet."
+events_Ch1_Home_2F_Bedroom_A.po#75 [events.Ch1_Home_2F_Bedroom_A.pnc_wardrobe_bundle_3.dlg.narrator]
+EN: "Some clothes."
+events_Ch1_Home_2F_Bedroom_A.po#76
+EN: "A calendar. It's still stuck in March, 6 months ago."
+events_Ch1_Home_2F_Bedroom_A.po#77
+EN: "Is there even a point in turning the pages?"
+events_Ch1_Home_2F_Bedroom_A.po#78
+EN: "The year is more or less over anyways."
+events_Ch1_Home_2F_Bedroom_A.po#79
+EN: "Lacie's diary."
+events_Ch1_Home_2F_Bedroom_A.po#80
+EN: "I don't feel like going through it right now."
+events_Ch1_Home_2F_Bedroom_A.po#81
+EN: "I should take all of this with me."
+events_Ch1_Home_2F_Bedroom_A.po#82
+EN: "My notebook, to organize my thoughts..."
+events_Ch1_Home_2F_Bedroom_A.po#83
+EN: "...the rune for the ritual..."
+events_Ch1_Home_2F_Bedroom_A.po#84
+EN: "...salt, for self defense..."
+events_Ch1_Home_2F_Bedroom_A.po#85
+EN: "...and finally, this thing."
+events_Ch1_Home_2F_Bedroom_A.po#86
+EN: "If the information I got is accurate, then this is my ticket back home."
+events_Ch1_Home_2F_Bedroom_A.po#87
+EN: "(You placed the letter and to-do list into the notebook.)"
+events_Ch1_Home_2F_Bedroom_A.po#88
+EN: "A happy little green plant."
+events_Ch1_Home_2F_Bedroom_A.po#89
+EN: "It doesn't need a lot of watering, thankfully..."
+events_Ch1_Home_2F_Bedroom_A.po#90
+EN: "Your TamaGhost™."
+events_Ch1_Home_2F_Bedroom_A.po#91
+EN: "I already fed it today."
+events_Ch1_Home_2F_Bedroom_A.po#92
+EN: "(You fed your TamaGhost™)."
+events_Ch1_Home_2F_Bedroom_A.po#93
+EN: "An umbrella."
+events_Ch1_Home_2F_Bedroom_A.po#94
+EN: "It's nice outside."
+events_Ch1_Home_2F_Bedroom_A.po#95
+EN: "But not nice enough to want to go back out."
+
+## FILE events_Ch1_Home_2F_Bedroom_C.po (29 entries)
+events_Ch1_Home_2F_Bedroom_C.po#0
+EN: "There are colored thread rolls inside."
+events_Ch1_Home_2F_Bedroom_C.po#1
+EN: "The red thread may be useful."
+events_Ch1_Home_2F_Bedroom_C.po#2
+EN: "Take ${item:ch1.thread}?"
+events_Ch1_Home_2F_Bedroom_C.po#3 [events.Ch1_Home_2F_Bedroom_C.ch1_item_thread_get.choice.Take ${item:ch1.thread}?]
+EN: "Yes"
+events_Ch1_Home_2F_Bedroom_C.po#4 [events.Ch1_Home_2F_Bedroom_C.ch1_item_thread_get.choice.Take ${item:ch1.thread}?]
+EN: "No"
+events_Ch1_Home_2F_Bedroom_C.po#5
+EN: "My parents' bed."
+events_Ch1_Home_2F_Bedroom_C.po#6
+EN: "A bookshelf with complicated books."
+events_Ch1_Home_2F_Bedroom_C.po#7
+EN: "Black... Black... No red markers here."
+events_Ch1_Home_2F_Bedroom_C.po#8
+EN: "Maybe in my room?"
+events_Ch1_Home_2F_Bedroom_C.po#9
+EN: "Maybe downstairs?"
+events_Ch1_Home_2F_Bedroom_C.po#10
+EN: "A classic alarm clock."
+events_Ch1_Home_2F_Bedroom_C.po#11
+EN: "Father doesn't trust the alarm app."
+events_Ch1_Home_2F_Bedroom_C.po#12
+EN: "A computer chair."
+events_Ch1_Home_2F_Bedroom_C.po#13
+EN: "A computer chair. Yours is better."
+events_Ch1_Home_2F_Bedroom_C.po#14
+EN: "An older computer."
+events_Ch1_Home_2F_Bedroom_C.po#15
+EN: "It's mostly for spreadsheets, so you can't game on it."
+events_Ch1_Home_2F_Bedroom_C.po#16
+EN: "A plant."
+events_Ch1_Home_2F_Bedroom_C.po#17
+EN: "A plant. We have several like this one."
+events_Ch1_Home_2F_Bedroom_C.po#18
+EN: "A sewing kit."
+events_Ch1_Home_2F_Bedroom_C.po#19
+EN: "A shelf with nothing of interest."
+events_Ch1_Home_2F_Bedroom_C.po#20
+EN: "The wardrobe. It doesn't close well anymore."
+events_Ch1_Home_2F_Bedroom_C.po#21
+EN: "Something is written on the door:"
+events_Ch1_Home_2F_Bedroom_C.po#22
+EN: "\"The wardrobe is stuffy, isn't it? You almost can't breathe in there."
+events_Ch1_Home_2F_Bedroom_C.po#23
+EN: "You almost stopped breathing. Take a deep breath, Lacie.\""
+events_Ch1_Home_2F_Bedroom_C.po#24
+EN: "Open it?"
+events_Ch1_Home_2F_Bedroom_C.po#25 [events.Ch1_Home_2F_Bedroom_C.misc_wardrobe.choice.Open it?]
+EN: "Yes"
+events_Ch1_Home_2F_Bedroom_C.po#26 [events.Ch1_Home_2F_Bedroom_C.misc_wardrobe.choice.Open it?]
+EN: "No"
+events_Ch1_Home_2F_Bedroom_C.po#27
+EN: "A cold breeze blows from inside."
+events_Ch1_Home_2F_Bedroom_C.po#28
+EN: "There's a few clothes inside."
+
+## FILE events_Ch1_Home_2F_Hallway.po (24 entries)
+events_Ch1_Home_2F_Hallway.po#0
+EN: "Hiro's room."
+events_Ch1_Home_2F_Hallway.po#1
+EN: "..."
+events_Ch1_Home_2F_Hallway.po#2
+EN: "I'd rather not go in without permission..."
+events_Ch1_Home_2F_Hallway.po#3
+EN: "You shouldn't go in."
+events_Ch1_Home_2F_Hallway.po#4
+EN: "You won't go in."
+events_Ch1_Home_2F_Hallway.po#5
+EN: "Some books and magazines."
+events_Ch1_Home_2F_Hallway.po#6
+EN: "No reading space would be complete without decorative books."
+events_Ch1_Home_2F_Hallway.po#7
+EN: "It's a decoration of some sorts. You don't really know."
+events_Ch1_Home_2F_Hallway.po#8
+EN: "It's a painting, similar to the one downstairs."
+events_Ch1_Home_2F_Hallway.po#9 [events.Ch1_Home_2F_Hallway.misc_painting.dlg.narrator]
+EN: "A painting."
+events_Ch1_Home_2F_Hallway.po#10
+EN: "It's a painting, identical to the one on the left."
+events_Ch1_Home_2F_Hallway.po#11 [events.Ch1_Home_2F_Hallway.misc_painting_2.dlg.narrator]
+EN: "A painting."
+events_Ch1_Home_2F_Hallway.po#12
+EN: "It's a painting, identical to the one on the right."
+events_Ch1_Home_2F_Hallway.po#13 [events.Ch1_Home_2F_Hallway.misc_painting_3.dlg.narrator]
+EN: "A painting."
+events_Ch1_Home_2F_Hallway.po#14
+EN: "Winter vacation photos. You're not in any of them."
+events_Ch1_Home_2F_Hallway.po#15
+EN: "A pretty plant. The buds are non-edible."
+events_Ch1_Home_2F_Hallway.po#16 [events.Ch1_Home_2F_Hallway.misc_plant.dlg.narrator]
+EN: "A plant."
+events_Ch1_Home_2F_Hallway.po#17 [events.Ch1_Home_2F_Hallway.misc_plant_2.dlg.narrator]
+EN: "A plant."
+events_Ch1_Home_2F_Hallway.po#18
+EN: "Some old family pictures."
+events_Ch1_Home_2F_Hallway.po#19
+EN: "The backyard can be seen from here."
+events_Ch1_Home_2F_Hallway.po#20
+EN: "Something is written on the door:"
+events_Ch1_Home_2F_Hallway.po#21
+EN: "\"What is this room? You spent a lot of time in there."
+events_Ch1_Home_2F_Hallway.po#22
+EN: "Always finding new places to hide away from the world."
+events_Ch1_Home_2F_Hallway.po#23
+EN: "Did you ever stop hiding?\""
+
+## FILE events_Ch1_Home_Exterior_Back.po (98 entries)
+events_Ch1_Home_Exterior_Back.po#0
+EN: "It makes me happy to see you carry your cellphone around."
+events_Ch1_Home_Exterior_Back.po#1
+EN: "Because you're the one that got it for me?"
+events_Ch1_Home_Exterior_Back.po#2
+EN: "That, but also..."
+events_Ch1_Home_Exterior_Back.po#3
+EN: "...how to put this..."
+events_Ch1_Home_Exterior_Back.po#4
+EN: "It would be easy to forget it in a drawer if you don't have much use for it."
+events_Ch1_Home_Exterior_Back.po#5
+EN: "...At the very least, it makes for a good flashlight."
+events_Ch1_Home_Exterior_Back.po#6
+EN: "Right! What matters is that you carry it with you."
+events_Ch1_Home_Exterior_Back.po#7
+EN: "Yeah."
+events_Ch1_Home_Exterior_Back.po#8
+EN: "You already have my number."
+events_Ch1_Home_Exterior_Back.po#9
+EN: "Or are you showing me your wallpaper?"
+events_Ch1_Home_Exterior_Back.po#10
+EN: "Look."
+events_Ch1_Home_Exterior_Back.po#11
+EN: "What's this?"
+events_Ch1_Home_Exterior_Back.po#12
+EN: "Apparently, it's my ticket back home."
+events_Ch1_Home_Exterior_Back.po#13
+EN: "Really?"
+events_Ch1_Home_Exterior_Back.po#14
+EN: "If this ritual ends up working..."
+events_Ch1_Home_Exterior_Back.po#15
+EN: "(...And this doorknob isn't just some online scam...)"
+events_Ch1_Home_Exterior_Back.po#16
+EN: "Then supposedly I can use this on a special door and it'll take me back home."
+events_Ch1_Home_Exterior_Back.po#17
+EN: "Really?!"
+events_Ch1_Home_Exterior_Back.po#18
+EN: "Yeah, well, I wasn't going to do this ritual without a plan."
+events_Ch1_Home_Exterior_Back.po#19
+EN: "Thank goodness."
+events_Ch1_Home_Exterior_Back.po#20
+EN: "All of my pestering worked."
+events_Ch1_Home_Exterior_Back.po#21
+EN: "Don't lose it!!"
+events_Ch1_Home_Exterior_Back.po#22
+EN: "Of course."
+events_Ch1_Home_Exterior_Back.po#23
+EN: "(This should reassure him a bit.)"
+events_Ch1_Home_Exterior_Back.po#24
+EN: "(Reassurance complete. No need to bring this back up.)"
+events_Ch1_Home_Exterior_Back.po#25
+EN: "Are you going to try on makeup?"
+events_Ch1_Home_Exterior_Back.po#26
+EN: "Or maybe..."
+events_Ch1_Home_Exterior_Back.po#27
+EN: "You want to put it on me???"
+events_Ch1_Home_Exterior_Back.po#28
+EN: "...I was just showing you..."
+events_Ch1_Home_Exterior_Back.po#29
+EN: "Oh..."
+events_Ch1_Home_Exterior_Back.po#30
+EN: "You sound almost... disappointed?"
+events_Ch1_Home_Exterior_Back.po#31
+EN: "Do you need help putting lipstick on?"
+events_Ch1_Home_Exterior_Back.po#32
+EN: "I-I'm not using it!"
+events_Ch1_Home_Exterior_Back.po#33
+EN: "You do know that you're supposed to do that while the person is asleep, right?"
+events_Ch1_Home_Exterior_Back.po#34
+EN: "You seemed so concentrated, I thought I could pull it off."
+events_Ch1_Home_Exterior_Back.po#35
+EN: "I think I'll be locking my room tonight..."
+events_Ch1_Home_Exterior_Back.po#36
+EN: "Drawing on Hiro's face will have to wait."
+events_Ch1_Home_Exterior_Back.po#37
+EN: "Lace, I don't know what you're planning with that,"
+events_Ch1_Home_Exterior_Back.po#38
+EN: "but it's gonna be really hard to wash off."
+events_Ch1_Home_Exterior_Back.po#39
+EN: "Yeah... I'm aware."
+events_Ch1_Home_Exterior_Back.po#40
+EN: "Um... do you need me to get up?"
+events_Ch1_Home_Exterior_Back.po#41
+EN: "Are you painting this bench?"
+events_Ch1_Home_Exterior_Back.po#42
+EN: "N-no... sorry."
+events_Ch1_Home_Exterior_Back.po#43
+EN: "Okay, turn around."
+events_Ch1_Home_Exterior_Back.po#44
+EN: "...Huh?"
+events_Ch1_Home_Exterior_Back.po#45
+EN: "You don't want me to tie your hair with the ribbon?"
+events_Ch1_Home_Exterior_Back.po#46
+EN: "Oh! I forgot we used to do that."
+events_Ch1_Home_Exterior_Back.po#47
+EN: "But I need it for something else, so no."
+events_Ch1_Home_Exterior_Back.po#48
+EN: "Bummer!"
+events_Ch1_Home_Exterior_Back.po#49
+EN: "Tying your hair will have to wait."
+events_Ch1_Home_Exterior_Back.po#50
+EN: "...This is...?"
+events_Ch1_Home_Exterior_Back.po#51
+EN: "A rune, for the ritual."
+events_Ch1_Home_Exterior_Back.po#52
+EN: "Oh... It's just a rock with a greek letter?"
+events_Ch1_Home_Exterior_Back.po#53
+EN: "It's not greek, but yeah, more or less."
+events_Ch1_Home_Exterior_Back.po#54
+EN: "Interesting."
+events_Ch1_Home_Exterior_Back.po#55
+EN: "No reason to show him again."
+events_Ch1_Home_Exterior_Back.po#56
+EN: "The salt goes on the inside only..."
+events_Ch1_Home_Exterior_Back.po#57
+EN: "Oh...? Lacie is learning to cook?"
+events_Ch1_Home_Exterior_Back.po#58
+EN: "No, not yet."
+events_Ch1_Home_Exterior_Back.po#59
+EN: "Aww... It could've been fun!"
+events_Ch1_Home_Exterior_Back.po#60
+EN: "Maybe some other time."
+events_Ch1_Home_Exterior_Back.po#61
+EN: "Hiro needs no further seasoning."
+events_Ch1_Home_Exterior_Back.po#62
+EN: "My shoelaces! It's going to take ages to lace those back!"
+events_Ch1_Home_Exterior_Back.po#63
+EN: "I'm sorry, it's necessary."
+events_Ch1_Home_Exterior_Back.po#64
+EN: "Those are my favorite, please don't lose them."
+events_Ch1_Home_Exterior_Back.po#65
+EN: "Lucky shoes? Or lucky shoelaces?"
+events_Ch1_Home_Exterior_Back.po#66
+EN: "Lucky nothing if you lose them!!"
+events_Ch1_Home_Exterior_Back.po#67
+EN: "I'll be careful!"
+events_Ch1_Home_Exterior_Back.po#68
+EN: "Here, take a look at them one last time."
+events_Ch1_Home_Exterior_Back.po#69
+EN: "Whaaat?"
+events_Ch1_Home_Exterior_Back.po#70
+EN: "I have to burn them for the ritual."
+events_Ch1_Home_Exterior_Back.po#71
+EN: "Can't you use different ones?"
+events_Ch1_Home_Exterior_Back.po#72
+EN: "They have to be red, and worn by a dummy."
+events_Ch1_Home_Exterior_Back.po#73
+EN: "There's no way it says that..."
+events_Ch1_Home_Exterior_Back.po#74
+EN: "Let's not tease him anymore."
+events_Ch1_Home_Exterior_Back.po#75
+EN: "Are you learning how to sew?"
+events_Ch1_Home_Exterior_Back.po#76
+EN: "Not this year."
+events_Ch1_Home_Exterior_Back.po#77
+EN: "I have a hole on this sweater you can practice on, you know."
+events_Ch1_Home_Exterior_Back.po#78
+EN: "And risk damaging the kitty pattern even further?"
+events_Ch1_Home_Exterior_Back.po#79
+EN: "I believe in you!"
+events_Ch1_Home_Exterior_Back.po#80
+EN: "Make me a new sweater or something."
+events_Ch1_Home_Exterior_Back.po#81
+EN: "This isn't yarn..."
+events_Ch1_Home_Exterior_Back.po#82
+EN: "Hiro isn't here."
+events_Ch1_Home_Exterior_Back.po#83
+EN: "A nice bench, isolated from the public gaze."
+events_Ch1_Home_Exterior_Back.po#84
+EN: "A bush."
+events_Ch1_Home_Exterior_Back.po#85
+EN: "A nice chair."
+events_Ch1_Home_Exterior_Back.po#86
+EN: "Some pretty flowers are lined up on the sides."
+events_Ch1_Home_Exterior_Back.po#87
+EN: "A pond surrounded by flowers."
+events_Ch1_Home_Exterior_Back.po#88
+EN: "I wish we had frogs here."
+events_Ch1_Home_Exterior_Back.po#89
+EN: "Lamps that look a lot nicer at night."
+events_Ch1_Home_Exterior_Back.po#90
+EN: "Another nice plant."
+events_Ch1_Home_Exterior_Back.po#91
+EN: "Some pretty flowers."
+events_Ch1_Home_Exterior_Back.po#92
+EN: "A potted plant. This one is called Jacques."
+events_Ch1_Home_Exterior_Back.po#93 [events.Ch1_Home_Exterior_Back.misc_pottedplant_2.dlg.narrator]
+EN: "A potted plant."
+events_Ch1_Home_Exterior_Back.po#94
+EN: "A potted plant. This one is called Lucardo."
+events_Ch1_Home_Exterior_Back.po#95 [events.Ch1_Home_Exterior_Back.misc_pottedplant_3.dlg.narrator]
+EN: "A potted plant."
+events_Ch1_Home_Exterior_Back.po#96
+EN: "A nice table."
+events_Ch1_Home_Exterior_Back.po#97
+EN: "A tree."
+
+## FILE events_Ch1_Home_Exterior_Front.po (55 entries)
+events_Ch1_Home_Exterior_Front.po#0
+EN: "The front door."
+events_Ch1_Home_Exterior_Front.po#1
+EN: "I need to paint a red symbol here..."
+events_Ch1_Home_Exterior_Front.po#2
+EN: "The front door. There's still no red symbol painted on it."
+events_Ch1_Home_Exterior_Front.po#3
+EN: "Go inside?"
+events_Ch1_Home_Exterior_Front.po#4 [events.Ch1_Home_Exterior_Front.event_paint_needed.choice.Go inside?]
+EN: "Yes"
+events_Ch1_Home_Exterior_Front.po#5 [events.Ch1_Home_Exterior_Front.event_paint_needed.choice.Go inside?]
+EN: "No"
+events_Ch1_Home_Exterior_Front.po#6
+EN: "(You filled up the bird food bowl inside.)"
+events_Ch1_Home_Exterior_Front.po#7
+EN: "I don't know if I can feed it directly... Let's fill the bird feeder instead."
+events_Ch1_Home_Exterior_Front.po#8
+EN: "The bird food goes in the bird house."
+events_Ch1_Home_Exterior_Front.po#9
+EN: "Let's try it..."
+events_Ch1_Home_Exterior_Front.po#10
+EN: "Oh... oh no... lipstick on wood doesn't work at all."
+events_Ch1_Home_Exterior_Front.po#11
+EN: "This thing is also completely ruined."
+events_Ch1_Home_Exterior_Front.po#12
+EN: "I hope mother won't get angry..."
+events_Ch1_Home_Exterior_Front.po#13
+EN: "...Nah. I'll get rid of it and pretend it never existed."
+events_Ch1_Home_Exterior_Front.po#14 [events.Ch1_Home_Exterior_Front.item_lipstick_on_door.dlg.narrator]
+EN: "It's already done."
+events_Ch1_Home_Exterior_Front.po#15
+EN: "Time to draw..."
+events_Ch1_Home_Exterior_Front.po#16
+EN: "What a strange symbol..."
+events_Ch1_Home_Exterior_Front.po#17
+EN: "Now the house will be even more cursed than it already was."
+events_Ch1_Home_Exterior_Front.po#18 [events.Ch1_Home_Exterior_Front.item_paint_on_door.dlg.narrator]
+EN: "It's already done."
+events_Ch1_Home_Exterior_Front.po#19
+EN: "I already salted the other door, that should be good enough."
+events_Ch1_Home_Exterior_Front.po#20
+EN: "The salt probably goes on the inner door, not here."
+events_Ch1_Home_Exterior_Front.po#21
+EN: "That wouldn't be good for the birds."
+events_Ch1_Home_Exterior_Front.po#22 [events.Ch1_Home_Exterior_Front.item_salt_on_door.dlg.lacie]
+EN: "The salt goes on the inside only..."
+events_Ch1_Home_Exterior_Front.po#23
+EN: "Also, I'll clean up the drawing tomorrow, since it's not in the instructions."
+events_Ch1_Home_Exterior_Front.po#24 [events.Ch1_Home_Exterior_Front.item_salt_on_garage_door.dlg.lacie]
+EN: "The salt goes on the inside only..."
+events_Ch1_Home_Exterior_Front.po#25
+EN: "The gates probably don't need salt."
+events_Ch1_Home_Exterior_Front.po#26
+EN: "A birdhouse."
+events_Ch1_Home_Exterior_Front.po#27
+EN: "We don't get many birds, but I leave food here for them in case."
+events_Ch1_Home_Exterior_Front.po#28
+EN: "Where did I put that bag..?"
+events_Ch1_Home_Exterior_Front.po#29
+EN: "Various red and blue flowers."
+events_Ch1_Home_Exterior_Front.po#30
+EN: "Bright blue flowers."
+events_Ch1_Home_Exterior_Front.po#31
+EN: "These lamps turn on automatically at night."
+events_Ch1_Home_Exterior_Front.po#32
+EN: "These lamps turn off automatically during the day."
+events_Ch1_Home_Exterior_Front.po#33
+EN: "The curtains prevent you from looking in."
+events_Ch1_Home_Exterior_Front.po#34
+EN: "The garage door. It requires a remote control to open from the outside."
+events_Ch1_Home_Exterior_Front.po#35
+EN: "A sturdy black gate meant for cars."
+events_Ch1_Home_Exterior_Front.po#36
+EN: "A small lamppost."
+events_Ch1_Home_Exterior_Front.po#37
+EN: "The neighbor's front yard is on the other side."
+events_Ch1_Home_Exterior_Front.po#38
+EN: "I shouldn't stare... and give them another reason to dislike me."
+events_Ch1_Home_Exterior_Front.po#39
+EN: "A crow keeps watch in front of your house."
+events_Ch1_Home_Exterior_Front.po#40
+EN: "Maybe it's waiting for some food?"
+events_Ch1_Home_Exterior_Front.po#41
+EN: "I brought the bird food with me, I just have to fill up the feeder."
+events_Ch1_Home_Exterior_Front.po#42
+EN: "The feeder is full, but it doesn't seem to care..."
+events_Ch1_Home_Exterior_Front.po#43
+EN: "A large tree."
+events_Ch1_Home_Exterior_Front.po#44
+EN: "Its leaves look nice in fall."
+events_Ch1_Home_Exterior_Front.po#45
+EN: "A small tree."
+events_Ch1_Home_Exterior_Front.po#46
+EN: "I'd rather go inside right now."
+events_Ch1_Home_Exterior_Front.po#47
+EN: "The front gate."
+events_Ch1_Home_Exterior_Front.po#48
+EN: "I don't want to go back outside..."
+events_Ch1_Home_Exterior_Front.po#49
+EN: "Get on the bus?"
+events_Ch1_Home_Exterior_Front.po#50 [events.Ch1_Home_Exterior_Front.move_exit.choice.Get on the bus?]
+EN: "Yes"
+events_Ch1_Home_Exterior_Front.po#51 [events.Ch1_Home_Exterior_Front.move_exit.choice.Get on the bus?]
+EN: "No"
+events_Ch1_Home_Exterior_Front.po#52
+EN: "The bus isn't here yet."
+events_Ch1_Home_Exterior_Front.po#53
+EN: "The bus isn't here so... Let's just clean up."
+events_Ch1_Home_Exterior_Front.po#54
+EN: "Where to?"
+
+## FILE events_Ch1_Library_Doorknob.po (27 entries)
+events_Ch1_Library_Doorknob.po#0
+EN: "Dozens of books are neatly organized on the shelves."
+events_Ch1_Library_Doorknob.po#1 [events.Ch1_Library_Doorknob.misc_books_1.choice]
+EN: "An untitled book stands out. Read a passage?"
+events_Ch1_Library_Doorknob.po#2 [events.Ch1_Library_Doorknob.misc_books_1.choice.An untitled book stands out. Read a passage?]
+EN: "Yes"
+events_Ch1_Library_Doorknob.po#3 [events.Ch1_Library_Doorknob.misc_books_1.choice.An untitled book stands out. Read a passage?]
+EN: "No"
+events_Ch1_Library_Doorknob.po#4
+EN: "Variations of rituals ______carefully documented ______ recipient."
+events_Ch1_Library_Doorknob.po#5
+EN: "Any human that enters ______ by way of a ritual is carefully tracked."
+events_Ch1_Library_Doorknob.po#6
+EN: "No accounts of humans infiltrating by their own means exist, _________ easily detected."
+events_Ch1_Library_Doorknob.po#7 [events.Ch1_Library_Doorknob.misc_books_2.choice]
+EN: "An untitled book stands out. Read a passage?"
+events_Ch1_Library_Doorknob.po#8 [events.Ch1_Library_Doorknob.misc_books_2.choice.An untitled book stands out. Read a passage?]
+EN: "Yes"
+events_Ch1_Library_Doorknob.po#9 [events.Ch1_Library_Doorknob.misc_books_2.choice.An untitled book stands out. Read a passage?]
+EN: "No"
+events_Ch1_Library_Doorknob.po#10
+EN: "Average recorded survival time of humans following ritual rules: 15 minutes."
+events_Ch1_Library_Doorknob.po#11
+EN: "Average survival time ________ breaching ritual rules: 140 minutes."
+events_Ch1_Library_Doorknob.po#12
+EN: "Average rate of adherence to the ritual rules: 98.31%"
+events_Ch1_Library_Doorknob.po#13 [events.Ch1_Library_Doorknob.misc_books_3.choice]
+EN: "An untitled book stands out. Read a passage?"
+events_Ch1_Library_Doorknob.po#14 [events.Ch1_Library_Doorknob.misc_books_3.choice.An untitled book stands out. Read a passage?]
+EN: "Yes"
+events_Ch1_Library_Doorknob.po#15 [events.Ch1_Library_Doorknob.misc_books_3.choice.An untitled book stands out. Read a passage?]
+EN: "No"
+events_Ch1_Library_Doorknob.po#16
+EN: "Demons can pick up on a human's soul from at least five meters away."
+events_Ch1_Library_Doorknob.po#17
+EN: "Exceptions exist ___________ as well as the elderly or the sick; they are less perceivable and less satiating."
+events_Ch1_Library_Doorknob.po#18
+EN: "Due to these factors, their value is considered to be negligible."
+events_Ch1_Library_Doorknob.po#19 [events.Ch1_Library_Doorknob.misc_books_4.choice]
+EN: "An untitled book stands out. Read a passage?"
+events_Ch1_Library_Doorknob.po#20 [events.Ch1_Library_Doorknob.misc_books_4.choice.An untitled book stands out. Read a passage?]
+EN: "Yes"
+events_Ch1_Library_Doorknob.po#21 [events.Ch1_Library_Doorknob.misc_books_4.choice.An untitled book stands out. Read a passage?]
+EN: "No"
+events_Ch1_Library_Doorknob.po#22
+EN: "Demons won't hesitate to kill and consume ______"
+events_Ch1_Library_Doorknob.po#23
+EN: "_____'s regulations don't allow free consumption of souls ________ must be reported."
+events_Ch1_Library_Doorknob.po#24
+EN: "Any demand ________ through the appropriate channels."
+events_Ch1_Library_Doorknob.po#25
+EN: "White grass is growing on the floor. It's soft to the touch."
+events_Ch1_Library_Doorknob.po#26
+EN: "You can spot some faint shapes in the window."
+
+## FILE events_Ch1_MK_B1F_Cages.po (16 entries)
+events_Ch1_MK_B1F_Cages.po#0
+EN: "The room where you were locked in is directly under you."
+events_Ch1_MK_B1F_Cages.po#1
+EN: "You can see Sai from here. He doesn't seem to be doing anything."
+events_Ch1_MK_B1F_Cages.po#2
+EN: "Empty bird cages."
+events_Ch1_MK_B1F_Cages.po#3
+EN: "There seems to be something strange inside the cage."
+events_Ch1_MK_B1F_Cages.po#4
+EN: "Try to get ${item:ch1.mk_hand_mirror}?"
+events_Ch1_MK_B1F_Cages.po#5 [events.Ch1_MK_B1F_Cages.misc_cage_mirror.choice.Try to get ${item:ch1.mk_hand_mirror}?]
+EN: "Yes"
+events_Ch1_MK_B1F_Cages.po#6 [events.Ch1_MK_B1F_Cages.misc_cage_mirror.choice.Try to get ${item:ch1.mk_hand_mirror}?]
+EN: "No"
+events_Ch1_MK_B1F_Cages.po#7
+EN: "There's nothing else in there."
+events_Ch1_MK_B1F_Cages.po#8
+EN: "The painting lady is gone."
+events_Ch1_MK_B1F_Cages.po#9
+EN: "A painting of a lady."
+events_Ch1_MK_B1F_Cages.po#10
+EN: "Her golden eye stands out..."
+events_Ch1_MK_B1F_Cages.po#11
+EN: "Pull it out?"
+events_Ch1_MK_B1F_Cages.po#12 [events.Ch1_MK_B1F_Cages.misc_painting.choice.Pull it out?]
+EN: "Yes"
+events_Ch1_MK_B1F_Cages.po#13 [events.Ch1_MK_B1F_Cages.misc_painting.choice.Pull it out?]
+EN: "No"
+events_Ch1_MK_B1F_Cages.po#14
+EN: "(You don't need an extra eye, so you discarded it.)"
+events_Ch1_MK_B1F_Cages.po#15
+EN: "Some abstract paintings."
+
+## FILE events_Ch1_MK_B1F_Hallway.po (100 entries)
+events_Ch1_MK_B1F_Hallway.po#0
+EN: "Psst..."
+events_Ch1_MK_B1F_Hallway.po#1
+EN: "Over here."
+events_Ch1_MK_B1F_Hallway.po#2
+EN: "Oh. A human."
+events_Ch1_MK_B1F_Hallway.po#3
+EN: "I see."
+events_Ch1_MK_B1F_Hallway.po#4
+EN: "Strange."
+events_Ch1_MK_B1F_Hallway.po#5
+EN: "How did you make it all the way here?"
+events_Ch1_MK_B1F_Hallway.po#6
+EN: "Um..."
+events_Ch1_MK_B1F_Hallway.po#7
+EN: "Well, no matter."
+events_Ch1_MK_B1F_Hallway.po#8
+EN: "This isn't ideal but..."
+events_Ch1_MK_B1F_Hallway.po#9
+EN: "...It'll do, I suppose."
+events_Ch1_MK_B1F_Hallway.po#10
+EN: "Who are you?"
+events_Ch1_MK_B1F_Hallway.po#11
+EN: "I do not have a name."
+events_Ch1_MK_B1F_Hallway.po#12
+EN: "(What was that..?)"
+events_Ch1_MK_B1F_Hallway.po#13
+EN: "Miss Knives is roaming around."
+events_Ch1_MK_B1F_Hallway.po#14
+EN: "Miss Knives..."
+events_Ch1_MK_B1F_Hallway.po#15
+EN: "I think I met her."
+events_Ch1_MK_B1F_Hallway.po#16
+EN: "Yes, I saw that."
+events_Ch1_MK_B1F_Hallway.po#17
+EN: "You really brought out the \"crazy\" in her."
+events_Ch1_MK_B1F_Hallway.po#18 [events.Ch1_MK_B1F_Hallway.event_meet_spidey.dlg.lacie]
+EN: "..."
+events_Ch1_MK_B1F_Hallway.po#19
+EN: "(I didn't exactly do anything...)"
+events_Ch1_MK_B1F_Hallway.po#20
+EN: "I need to find a way out of this place."
+events_Ch1_MK_B1F_Hallway.po#21
+EN: "I'm looking for a cursed door."
+events_Ch1_MK_B1F_Hallway.po#22
+EN: "Of course."
+events_Ch1_MK_B1F_Hallway.po#23
+EN: "We have a common goal."
+events_Ch1_MK_B1F_Hallway.po#24
+EN: "To avoid you wandering aimlessly until you get killed..."
+events_Ch1_MK_B1F_Hallway.po#25
+EN: "...I'll help you."
+events_Ch1_MK_B1F_Hallway.po#26
+EN: "Alright."
+events_Ch1_MK_B1F_Hallway.po#27
+EN: "So..."
+events_Ch1_MK_B1F_Hallway.po#28
+EN: "Why don't you have a name?"
+events_Ch1_MK_B1F_Hallway.po#29 [events.Ch1_MK_B1F_Hallway.event_meet_spidey.choice.So...]
+EN: "How do I get out of here?"
+events_Ch1_MK_B1F_Hallway.po#30
+EN: "My items are gone"
+events_Ch1_MK_B1F_Hallway.po#31
+EN: "You don't have a name?"
+events_Ch1_MK_B1F_Hallway.po#32
+EN: "I wasn't given one."
+events_Ch1_MK_B1F_Hallway.po#33
+EN: "But when you live a solitary life, you don't need a name."
+events_Ch1_MK_B1F_Hallway.po#34
+EN: "You're free to call me what you wish."
+events_Ch1_MK_B1F_Hallway.po#35
+EN: "You humans seem to want to name everything."
+events_Ch1_MK_B1F_Hallway.po#36
+EN: "I'll call you Spider."
+events_Ch1_MK_B1F_Hallway.po#37
+EN: "That's a terrible name."
+events_Ch1_MK_B1F_Hallway.po#38
+EN: "Do you call other humans \"Human\"?"
+events_Ch1_MK_B1F_Hallway.po#39 [events.Ch1_MK_B1F_Hallway.event_meet_spidey.dlg.lacie]
+EN: "How do I get out of here?"
+events_Ch1_MK_B1F_Hallway.po#40
+EN: "There are several strange objects scattered around this place."
+events_Ch1_MK_B1F_Hallway.po#41
+EN: "After you find them, you'll need to figure out how to unseal them."
+events_Ch1_MK_B1F_Hallway.po#42
+EN: "How will I know what I'm looking for?"
+events_Ch1_MK_B1F_Hallway.po#43
+EN: "You'll know it when you see it."
+events_Ch1_MK_B1F_Hallway.po#44
+EN: "...Okay."
+events_Ch1_MK_B1F_Hallway.po#45
+EN: "By the way..."
+events_Ch1_MK_B1F_Hallway.po#46
+EN: "I came in here with a lot of things but... they're all gone."
+events_Ch1_MK_B1F_Hallway.po#47
+EN: "If I don't get them back..."
+events_Ch1_MK_B1F_Hallway.po#48
+EN: "Don't worry. You'll have them if you get out of here."
+events_Ch1_MK_B1F_Hallway.po#49
+EN: "I hear her coming."
+events_Ch1_MK_B1F_Hallway.po#50
+EN: "You need to hide."
+events_Ch1_MK_B1F_Hallway.po#51
+EN: "Huh?"
+events_Ch1_MK_B1F_Hallway.po#52
+EN: "Go, now!"
+events_Ch1_MK_B1F_Hallway.po#53
+EN: "Oh..."
+events_Ch1_MK_B1F_Hallway.po#54
+EN: "The door is gone.."
+events_Ch1_MK_B1F_Hallway.po#55
+EN: "The door has no keyhole."
+events_Ch1_MK_B1F_Hallway.po#56
+EN: "Looks like a guest book. It has no signatures."
+events_Ch1_MK_B1F_Hallway.po#57
+EN: "A large couch."
+events_Ch1_MK_B1F_Hallway.po#58
+EN: "An empty flower vase."
+events_Ch1_MK_B1F_Hallway.po#59
+EN: "Purple flowers in a vase."
+events_Ch1_MK_B1F_Hallway.po#60
+EN: "I could use these flowers..."
+events_Ch1_MK_B1F_Hallway.po#61
+EN: "Bring the flowers to the plant?"
+events_Ch1_MK_B1F_Hallway.po#62 [events.Ch1_MK_B1F_Hallway.misc_flowers.choice.Bring the flowers to the plant?]
+EN: "Yes"
+events_Ch1_MK_B1F_Hallway.po#63 [events.Ch1_MK_B1F_Hallway.misc_flowers.choice.Bring the flowers to the plant?]
+EN: "No"
+events_Ch1_MK_B1F_Hallway.po#64
+EN: "\"Thank you.\""
+events_Ch1_MK_B1F_Hallway.po#65
+EN: "A coat hanger."
+events_Ch1_MK_B1F_Hallway.po#66
+EN: "I'm keeping mine on."
+events_Ch1_MK_B1F_Hallway.po#67
+EN: "A floor lamp."
+events_Ch1_MK_B1F_Hallway.po#68
+EN: "A portrait of a person with tentacles for a head."
+events_Ch1_MK_B1F_Hallway.po#69
+EN: "A portrait of a girl with very long nails."
+events_Ch1_MK_B1F_Hallway.po#70
+EN: "A portrait of a person with horns."
+events_Ch1_MK_B1F_Hallway.po#71
+EN: "A portrait of a person with a flower pot for a head."
+events_Ch1_MK_B1F_Hallway.po#72
+EN: "They must smell really nice."
+events_Ch1_MK_B1F_Hallway.po#73
+EN: "A portrait of a person with a butterfly on their face."
+events_Ch1_MK_B1F_Hallway.po#74
+EN: "Is the butterfly a part of their face? Or just resting on it?"
+events_Ch1_MK_B1F_Hallway.po#75
+EN: "A portrait of a person with one eye."
+events_Ch1_MK_B1F_Hallway.po#76
+EN: "A portrait of a person with blood running down their face."
+events_Ch1_MK_B1F_Hallway.po#77
+EN: "Can they see properly?"
+events_Ch1_MK_B1F_Hallway.po#78
+EN: "A portrait of a person with flowers for eyes."
+events_Ch1_MK_B1F_Hallway.po#79
+EN: "A portrait of several characters with big eyes."
+events_Ch1_MK_B1F_Hallway.po#80
+EN: "A portrait of a person with an octopus plush for a head."
+events_Ch1_MK_B1F_Hallway.po#81
+EN: "A portrait of a scary lady. There's a grinning person above it."
+events_Ch1_MK_B1F_Hallway.po#82
+EN: "Both look unsettling..."
+events_Ch1_MK_B1F_Hallway.po#83
+EN: "A painting that's mostly just blue."
+events_Ch1_MK_B1F_Hallway.po#84
+EN: "Touch it?"
+events_Ch1_MK_B1F_Hallway.po#85 [events.Ch1_MK_B1F_Hallway.misc_painting_blue.choice.Touch it?]
+EN: "Yes"
+events_Ch1_MK_B1F_Hallway.po#86 [events.Ch1_MK_B1F_Hallway.misc_painting_blue.choice.Touch it?]
+EN: "No"
+events_Ch1_MK_B1F_Hallway.po#87
+EN: "A bunch of blue powder sticks to your finger."
+events_Ch1_MK_B1F_Hallway.po#88
+EN: "It should be easy to scrap off and collect more, as long as you have something to carry it with."
+events_Ch1_MK_B1F_Hallway.po#89
+EN: "(You wipe it off.)"
+events_Ch1_MK_B1F_Hallway.po#90
+EN: "Creepy portraits adorn the walls."
+events_Ch1_MK_B1F_Hallway.po#91
+EN: "A broken pot where Spider was."
+events_Ch1_MK_B1F_Hallway.po#92
+EN: "There's something here..."
+events_Ch1_MK_B1F_Hallway.po#93
+EN: "Take ${item:ch1.rainbow_potion_tmp}?"
+events_Ch1_MK_B1F_Hallway.po#94 [events.Ch1_MK_B1F_Hallway.misc_pot.choice.Take ${item:ch1.rainbow_potion_tmp}?]
+EN: "Yes"
+events_Ch1_MK_B1F_Hallway.po#95
+EN: "A vase with a single flower."
+events_Ch1_MK_B1F_Hallway.po#96
+EN: "There's nothing here."
+events_Ch1_MK_B1F_Hallway.po#97
+EN: "It's no use... It's just a wall now."
+events_Ch1_MK_B1F_Hallway.po#98
+EN: "You can hear someone crying inside."
+events_Ch1_MK_B1F_Hallway.po#99
+EN: "You can hear someone singing on the other side."
+
+## FILE events_Ch1_MK_B1F_Paintings.po (5 entries)
+events_Ch1_MK_B1F_Paintings.po#0
+EN: "No need to mess with it anymore."
+events_Ch1_MK_B1F_Paintings.po#1
+EN: "The paintings have been destroyed..."
+events_Ch1_MK_B1F_Paintings.po#2
+EN: "Various paintings of a young girl are stored here."
+events_Ch1_MK_B1F_Paintings.po#3
+EN: "The hands are charred."
+events_Ch1_MK_B1F_Paintings.po#4
+EN: "The hands are on fire."
+
+## FILE events_Ch1_MK_B2F_Cages.po (146 entries)
+events_Ch1_MK_B2F_Cages.po#0
+EN: "Oh great, I needed something to kill time."
+events_Ch1_MK_B2F_Cages.po#1
+EN: "You got a crayon too?"
+events_Ch1_MK_B2F_Cages.po#2
+EN: "It's not for you."
+events_Ch1_MK_B2F_Cages.po#3
+EN: "What!?"
+events_Ch1_MK_B2F_Cages.po#4
+EN: "You about to start cleaning in here?"
+events_Ch1_MK_B2F_Cages.po#5
+EN: "What the hell are you waving that foot around for!?"
+events_Ch1_MK_B2F_Cages.po#6
+EN: "Did you cut it..?"
+events_Ch1_MK_B2F_Cages.po#7 [events.Ch1_MK_B2F_Cages.item_foot_on_sai.dlg.lacie]
+EN: "..."
+events_Ch1_MK_B2F_Cages.po#8
+EN: "I had to."
+events_Ch1_MK_B2F_Cages.po#9
+EN: "Mhmmm..."
+events_Ch1_MK_B2F_Cages.po#10
+EN: "It's true."
+events_Ch1_MK_B2F_Cages.po#11
+EN: "Yeah..."
+events_Ch1_MK_B2F_Cages.po#12
+EN: "It's a jar."
+events_Ch1_MK_B2F_Cages.po#13 [events.Ch1_MK_B2F_Cages.item_jar_on_sai.dlg.lacie]
+EN: "Yes."
+events_Ch1_MK_B2F_Cages.po#14
+EN: "It's empty."
+events_Ch1_MK_B2F_Cages.po#15
+EN: "...Yes."
+events_Ch1_MK_B2F_Cages.po#16
+EN: "Why are you showing it to me?"
+events_Ch1_MK_B2F_Cages.po#17
+EN: "Just wanted to see if you had any wise comments to make."
+events_Ch1_MK_B2F_Cages.po#18
+EN: "It seems you don't."
+events_Ch1_MK_B2F_Cages.po#19
+EN: "H-Hey!"
+events_Ch1_MK_B2F_Cages.po#20
+EN: "The key fits!"
+events_Ch1_MK_B2F_Cages.po#21
+EN: "Thanks!"
+events_Ch1_MK_B2F_Cages.po#22 [events.Ch1_MK_B2F_Cages.item_key_correct_on_sai.dlg.narrator]
+EN: "(Sai joined your party.)"
+events_Ch1_MK_B2F_Cages.po#23
+EN: "This cage doesn't have a keyhole."
+events_Ch1_MK_B2F_Cages.po#24
+EN: "The key does not fit."
+events_Ch1_MK_B2F_Cages.po#25
+EN: "Um... could you..."
+events_Ch1_MK_B2F_Cages.po#26
+EN: "What? You didn't even help me out of here and you want me to cut myself?"
+events_Ch1_MK_B2F_Cages.po#27
+EN: "Is this how you make friends?"
+events_Ch1_MK_B2F_Cages.po#28 [events.Ch1_MK_B2F_Cages.item_knife_blk_on_sai.dlg.lacie]
+EN: "..."
+events_Ch1_MK_B2F_Cages.po#29
+EN: "(Joke's on you... I don't make friends.)"
+events_Ch1_MK_B2F_Cages.po#30
+EN: "That's not gonna cut through this cage."
+events_Ch1_MK_B2F_Cages.po#31
+EN: "Are you sure you're not a pyromaniac?"
+events_Ch1_MK_B2F_Cages.po#32
+EN: "I won't judge, really."
+events_Ch1_MK_B2F_Cages.po#33
+EN: "...I'm not."
+events_Ch1_MK_B2F_Cages.po#34
+EN: "I found this, but I don't know how to use it."
+events_Ch1_MK_B2F_Cages.po#35
+EN: "Can you pick your own lock or something?"
+events_Ch1_MK_B2F_Cages.po#36
+EN: "Sure can!"
+events_Ch1_MK_B2F_Cages.po#37 [events.Ch1_MK_B2F_Cages.item_lockpick_on_sai.dlg.narrator]
+EN: "(Sai joined your party.)"
+events_Ch1_MK_B2F_Cages.po#38
+EN: "I still look pretty good, all things considered."
+events_Ch1_MK_B2F_Cages.po#39 [events.Ch1_MK_B2F_Cages.item_mirror_on_sai.dlg.lacie]
+EN: "..."
+events_Ch1_MK_B2F_Cages.po#40
+EN: "So you had time to manually craft paint, but not to get me out of here?"
+events_Ch1_MK_B2F_Cages.po#41 [events.Ch1_MK_B2F_Cages.item_paint_on_sai.dlg.lacie]
+EN: "..."
+events_Ch1_MK_B2F_Cages.po#42
+EN: "Correct."
+events_Ch1_MK_B2F_Cages.po#43
+EN: "A large cage."
+events_Ch1_MK_B2F_Cages.po#44
+EN: "A large cage hangs from the ceiling."
+events_Ch1_MK_B2F_Cages.po#45
+EN: "A small cage housing a crow."
+events_Ch1_MK_B2F_Cages.po#46
+EN: "How cruel, locking up a bird like this."
+events_Ch1_MK_B2F_Cages.po#47
+EN: "...Or is it just a regular pet?"
+events_Ch1_MK_B2F_Cages.po#48
+EN: "(There doesn't seem to be any way to free the bird.)"
+events_Ch1_MK_B2F_Cages.po#49
+EN: "The crow is dead."
+events_Ch1_MK_B2F_Cages.po#50
+EN: "Aw crap. The knives lady must have been in here."
+events_Ch1_MK_B2F_Cages.po#51
+EN: "How do you know?"
+events_Ch1_MK_B2F_Cages.po#52
+EN: "Well, in my experience, birds don't just combust."
+events_Ch1_MK_B2F_Cages.po#53
+EN: "A small cage. It's empty."
+events_Ch1_MK_B2F_Cages.po#54
+EN: "The cage you were trapped in."
+events_Ch1_MK_B2F_Cages.po#55
+EN: "It's closed from all sides, so it's impossible to get inside."
+events_Ch1_MK_B2F_Cages.po#56
+EN: "Let's be careful so I don't end up back in there."
+events_Ch1_MK_B2F_Cages.po#57
+EN: "So how'd you... get out?"
+events_Ch1_MK_B2F_Cages.po#58
+EN: "I'm not sure."
+events_Ch1_MK_B2F_Cages.po#59
+EN: "You were here, didn't you see it?"
+events_Ch1_MK_B2F_Cages.po#60
+EN: "I wasn't paying attention."
+events_Ch1_MK_B2F_Cages.po#61
+EN: "Good job getting out of that."
+events_Ch1_MK_B2F_Cages.po#62
+EN: "I didn't get to see what you did, but you must be really good at passing through solid steel bars."
+events_Ch1_MK_B2F_Cages.po#63
+EN: "Thanks."
+events_Ch1_MK_B2F_Cages.po#64
+EN: "Looks like you're in a bind yourself."
+events_Ch1_MK_B2F_Cages.po#65
+EN: "(If he was a demon, he could've just used his powers to escape... right?)"
+events_Ch1_MK_B2F_Cages.po#66
+EN: "(Or maybe he just doesn't care...?)"
+events_Ch1_MK_B2F_Cages.po#67
+EN: "Listen, you probably shouldn't stay here."
+events_Ch1_MK_B2F_Cages.po#68
+EN: "If that monster lady heard the noise you made and comes to check, you'll be in trouble, you know?"
+events_Ch1_MK_B2F_Cages.po#69
+EN: "Hmm... you're right."
+events_Ch1_MK_B2F_Cages.po#70
+EN: "Well, see you."
+events_Ch1_MK_B2F_Cages.po#71
+EN: "Where are you going?"
+events_Ch1_MK_B2F_Cages.po#72
+EN: "I'm going to look around a bit."
+events_Ch1_MK_B2F_Cages.po#73
+EN: "...and...?"
+events_Ch1_MK_B2F_Cages.po#74
+EN: "I should try to find an exit too."
+events_Ch1_MK_B2F_Cages.po#75
+EN: "...And nothing else...?"
+events_Ch1_MK_B2F_Cages.po#76
+EN: "...?"
+events_Ch1_MK_B2F_Cages.po#77
+EN: "Are you serious? Get me out of here!"
+events_Ch1_MK_B2F_Cages.po#78
+EN: "Ah, of course."
+events_Ch1_MK_B2F_Cages.po#79
+EN: "Sure, I'll try."
+events_Ch1_MK_B2F_Cages.po#80
+EN: "...Alright."
+events_Ch1_MK_B2F_Cages.po#81
+EN: "I lost all my items..."
+events_Ch1_MK_B2F_Cages.po#82
+EN: "Do you still have your belongings?"
+events_Ch1_MK_B2F_Cages.po#83
+EN: "My stuff? It's all gone."
+events_Ch1_MK_B2F_Cages.po#84
+EN: "I guess the demon lady took it."
+events_Ch1_MK_B2F_Cages.po#85
+EN: "I see..."
+events_Ch1_MK_B2F_Cages.po#86
+EN: "(That's really bad. I can't go back home without my things.)"
+events_Ch1_MK_B2F_Cages.po#87
+EN: "You're back."
+events_Ch1_MK_B2F_Cages.po#88
+EN: "Any clues?"
+events_Ch1_MK_B2F_Cages.po#89
+EN: "Yeah, I spoke to a spider."
+events_Ch1_MK_B2F_Cages.po#90
+EN: "You spoke to a spider...?"
+events_Ch1_MK_B2F_Cages.po#91
+EN: "And did the spider speak back?"
+events_Ch1_MK_B2F_Cages.po#92 [events.Ch1_MK_B2F_Cages.misc_cage_sai.dlg.lacie]
+EN: "Yes."
+events_Ch1_MK_B2F_Cages.po#93
+EN: "Ok, that's kinda intriguing."
+events_Ch1_MK_B2F_Cages.po#94
+EN: "He told me what to do to get out of here."
+events_Ch1_MK_B2F_Cages.po#95
+EN: "Really?"
+events_Ch1_MK_B2F_Cages.po#96
+EN: "Yes. I'll take care of it."
+events_Ch1_MK_B2F_Cages.po#97
+EN: "Aaaalright."
+events_Ch1_MK_B2F_Cages.po#98
+EN: "I'll just... be here."
+events_Ch1_MK_B2F_Cages.po#99 [events.Ch1_MK_B2F_Cages.misc_cage_sai.dlg.sai]
+EN: "..."
+events_Ch1_MK_B2F_Cages.po#100 [events.Ch1_MK_B2F_Cages.misc_cage_sai.dlg.lacie]
+EN: "..."
+events_Ch1_MK_B2F_Cages.po#101
+EN: "Well, see you later."
+events_Ch1_MK_B2F_Cages.po#102
+EN: "Got it."
+events_Ch1_MK_B2F_Cages.po#103
+EN: "If you want a lollipop I have more."
+events_Ch1_MK_B2F_Cages.po#104
+EN: "No thank you."
+events_Ch1_MK_B2F_Cages.po#105
+EN: "Be careful out there."
+events_Ch1_MK_B2F_Cages.po#106
+EN: "The cage Sai was in."
+events_Ch1_MK_B2F_Cages.po#107
+EN: "Sai isn't here anymore."
+events_Ch1_MK_B2F_Cages.po#108
+EN: "Hey hey... are you just gonna leave...?"
+events_Ch1_MK_B2F_Cages.po#109
+EN: "Wait."
+events_Ch1_MK_B2F_Cages.po#110
+EN: "Hm?"
+events_Ch1_MK_B2F_Cages.po#111
+EN: "What did you try to buy?"
+events_Ch1_MK_B2F_Cages.po#112
+EN: "...What?"
+events_Ch1_MK_B2F_Cages.po#113
+EN: "You said you tried to buy something at the store today."
+events_Ch1_MK_B2F_Cages.po#114
+EN: "...Why are you asking this now, of all times?"
+events_Ch1_MK_B2F_Cages.po#115
+EN: "Just curious."
+events_Ch1_MK_B2F_Cages.po#116
+EN: "...It was just a flan."
+events_Ch1_MK_B2F_Cages.po#117
+EN: "...It was just some macarons."
+events_Ch1_MK_B2F_Cages.po#118
+EN: "...It was just a chocolate eclair."
+events_Ch1_MK_B2F_Cages.po#119 [events.Ch1_MK_B2F_Cages.move_exit.dlg.sai]
+EN: "Huh."
+events_Ch1_MK_B2F_Cages.po#120
+EN: "So you like flan?"
+events_Ch1_MK_B2F_Cages.po#121
+EN: "So you like macarons?"
+events_Ch1_MK_B2F_Cages.po#122
+EN: "Do you like eclairs? Chocolate only?"
+events_Ch1_MK_B2F_Cages.po#123
+EN: "Is this really the time to have this discussion?"
+events_Ch1_MK_B2F_Cages.po#124
+EN: "When else? I'm bored now, not later."
+events_Ch1_MK_B2F_Cages.po#125
+EN: "It's not like I have much to think about in this cage."
+events_Ch1_MK_B2F_Cages.po#126
+EN: "...I'm leaving."
+events_Ch1_MK_B2F_Cages.po#127
+EN: "Wait, at least tell me your name, and I'll leave you in peace!"
+events_Ch1_MK_B2F_Cages.po#128
+EN: "...Sigh."
+events_Ch1_MK_B2F_Cages.po#129
+EN: "It's Lacie."
+events_Ch1_MK_B2F_Cages.po#130
+EN: "Will that be all?"
+events_Ch1_MK_B2F_Cages.po#131
+EN: "Yeah!"
+events_Ch1_MK_B2F_Cages.po#132
+EN: "I'll be going then."
+events_Ch1_MK_B2F_Cages.po#133
+EN: "Good luck, try not to get killed."
+events_Ch1_MK_B2F_Cages.po#134
+EN: "...Mhm."
+events_Ch1_MK_B2F_Cages.po#135 [events.Ch1_MK_B2F_Cages.move_exit.dlg.lacie]
+EN: "..."
+events_Ch1_MK_B2F_Cages.po#136
+EN: "I'm not sure where I am right now..."
+events_Ch1_MK_B2F_Cages.po#137
+EN: "But, all I have to do is find the exit without running into that monster."
+events_Ch1_MK_B2F_Cages.po#138
+EN: "...Or should I help that guy first?"
+events_Ch1_MK_B2F_Cages.po#139
+EN: "Um, so..."
+events_Ch1_MK_B2F_Cages.po#140
+EN: "The knives lady was here."
+events_Ch1_MK_B2F_Cages.po#141
+EN: "She pulverized that bird."
+events_Ch1_MK_B2F_Cages.po#142 [events.Ch1_MK_B2F_Cages.on_enter_sai_crow_react.dlg.lacie]
+EN: "..."
+events_Ch1_MK_B2F_Cages.po#143
+EN: "It was crazy, I thought I was toast."
+events_Ch1_MK_B2F_Cages.po#144
+EN: "Where did she go after?"
+events_Ch1_MK_B2F_Cages.po#145
+EN: "No clue."

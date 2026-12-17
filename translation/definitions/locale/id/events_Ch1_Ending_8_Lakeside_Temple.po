@@ -1,0 +1,20 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "A note details how to unclog some pipes..."
+msgstr "Catatan menjelaskan cara melancarkan pipa yang tersumbat..."
+
+msgid "...but you have bigger problems right now."
+msgstr "...tapi kamu punya masalah yang lebih besar sekarang."
+
+msgid "A shrine of some sorts."
+msgstr "Semacam kuil."
+
+msgid "There's no longer a goldfish inside the bowl."
+msgstr "Tidak ada lagi ikan mas di dalam mangkuknya."
+
+msgid "The goldfish sits unmoving at the bottom of the bowl."
+msgstr "Ikan mas itu diam tak bergerak di dasar mangkuk."
+
+msgid "The water has turned blood red."
+msgstr "Airnya berubah menjadi merah darah."

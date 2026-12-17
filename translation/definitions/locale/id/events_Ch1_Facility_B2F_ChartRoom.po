@@ -1,0 +1,102 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "We could use it to get out of this room."
+msgstr "Kita bisa memakainya untuk keluar dari ruangan ini."
+
+msgid "I could use this to get out of this room."
+msgstr "Aku bisa memakai ini untuk keluar dari ruangan ini."
+
+msgid "Place plank outside?"
+msgstr "Letakkan papan di luar?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "It's done."
+msgstr "Sudah selesai."
+
+msgid "The vent cover."
+msgstr "Penutup ventilasinya."
+
+msgid "It's not large enough to cross the hole outside."
+msgstr "Ukurannya nggak cukup besar untuk menyeberangi lubang di luar."
+
+msgid "Sketches of maps are displayed on the wall."
+msgstr "Sketsa peta dipajang di dinding."
+
+msgid "Sketches of maps are laying on the ground."
+msgstr "Sketsa peta tergeletak di lantai."
+
+msgid "There's a large plank on the floor."
+msgstr "Ada papan besar di lantai."
+
+msgctxt "events.Ch1_Facility_B2F_ChartRoom.misc_screens_1.dlg.narrator"
+msgid "A large screen composed of smaller screens."
+msgstr "Layar besar yang terdiri dari layar-layar lebih kecil."
+
+msgctxt "events.Ch1_Facility_B2F_ChartRoom.misc_screens_1.dlg.narrator"
+msgid "The screens seem to display the feed from security cameras somewhere."
+msgstr "Layar-layar itu sepertinya menampilkan rekaman kamera keamanan di suatu tempat."
+
+msgid "Looks like... hallways? With lots of doors."
+msgstr "Kelihatannya seperti... lorong? Dengan banyak pintu."
+
+msgid "Who comes up with this shit?"
+msgstr "Siapa yang membuat omong kosong ini?"
+
+msgid "There's blood too..."
+msgstr "Ada darah juga..."
+
+msgctxt "events.Ch1_Facility_B2F_ChartRoom.misc_screens_2.dlg.narrator"
+msgid "A large screen composed of smaller screens."
+msgstr "Layar besar yang terdiri dari layar-layar lebih kecil."
+
+msgctxt "events.Ch1_Facility_B2F_ChartRoom.misc_screens_2.dlg.narrator"
+msgid "The screens seem to display the feed from security cameras somewhere."
+msgstr "Layar-layar itu sepertinya menampilkan rekaman kamera keamanan di suatu tempat."
+
+msgid "Are those... sticky notes taped to the cameras?"
+msgstr "Apa itu... catatan tempel yang ditempel di kamera?"
+
+msgid "Someone didn't want to be spied on."
+msgstr "Seseorang nggak mau dimata-matai."
+
+msgid "Understandable."
+msgstr "Bisa dimengerti."
+
+msgid "Scrolls containing technical drawings of different locations."
+msgstr "Gulungan berisi gambar teknis berbagai lokasi."
+
+msgid "What's that?"
+msgstr "Apa itu?"
+
+msgid "I don't know."
+msgstr "Aku nggak tahu."
+
+msgid "It looks like it's just hallways."
+msgstr "Kelihatannya cuma lorong-lorong."
+
+msgid "But it's laid out like a labyrinth, and some rooms overlap each other."
+msgstr "Tapi tata letaknya seperti labirin, dan beberapa ruangan saling tumpang tindih."
+
+msgid "This map doesn't make any sense."
+msgstr "Peta ini nggak masuk akal sama sekali."
+
+msgid "A trashcan. It's full of neatly crumpled papers."
+msgstr "Tempat sampah. Penuh kertas yang diremas rapi."
+
+msgid "..."
+msgstr "..."
+
+msgid "I see."
+msgstr "Begitu."
+
+msgid "It's too far to jump."
+msgstr "Terlalu jauh untuk melompat."
+
+msgid "It's too high to reach."
+msgstr "Terlalu tinggi untuk dijangkau."

@@ -1,0 +1,961 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Alright, let's see..."
+msgstr "Oke, coba kulihat..."
+
+msgid "According to my notes..."
+msgstr "Menurut catatanku..."
+
+msgid "I need to move the desks to the sides in all three classrooms."
+msgstr "Aku harus memindahkan meja-meja ke sisi ruangan di ketiga kelas."
+
+msgid "Then I can draw a \"path\" in the middle of each one with chalk."
+msgstr "Lalu aku bisa menggambar \"jalur\" di tengah masing-masing kelas dengan kapur."
+
+msgid "Well, I'll leave the chalk drawing for last. I want to gather everything I need first."
+msgstr "Yah, gambar kapurnya terakhir saja. Aku mau mengumpulkan semua yang kubutuhkan dulu."
+
+msgid "Oh no..."
+msgstr "Oh tidak..."
+
+msgid "What are you doing...? Is this part of the ritual?"
+msgstr "Apa yang kamu lakukan...? Ini bagian dari ritualnya?"
+
+msgid "Um... what's wrong with you?"
+msgstr "Um... kamu kenapa?"
+
+msgid "If this ritual involves the mass genocide of harmless plants, then I want nothing to do with it."
+msgstr "Kalau ritual ini melibatkan genosida massal tanaman tak berdosa, aku tidak mau ikut-ikutan."
+
+msgid "Agreed."
+msgstr "Setuju."
+
+msgid "Are you seriously going to go around killing all the plants?"
+msgstr "Kamu serius mau berkeliling membunuh semua tanaman?"
+
+msgid "I knew you were a psychopath..."
+msgstr "Sudah kuduga kamu psikopat..."
+
+msgid "Sorry Kat, but we didn't sign up for this."
+msgstr "Maaf, Kat, tapi kami tidak mendaftar untuk ini."
+
+msgid "I don't like this ritual anymore..."
+msgstr "Aku tidak suka ritual ini lagi..."
+
+msgid "Don't worry Kaya, we're going home now."
+msgstr "Jangan khawatir, Kaya, kita pulang sekarang."
+
+msgid "Don't talk to us again."
+msgstr "Jangan bicara dengan kami lagi."
+
+msgid "Shelves for the students to place their school bags."
+msgstr "Rak untuk siswa menaruh tas sekolah mereka."
+
+msgid "There are no bags right now though."
+msgstr "Tapi sekarang tidak ada tas."
+
+msgid "Everything's ready."
+msgstr "Semuanya sudah siap."
+
+msgid "All that's left is to wait 5 minutes and then burn the hair."
+msgstr "Tinggal menunggu 5 menit lalu membakar rambutnya."
+
+msgctxt "events.Global.prologue_cutscene_ritual_1.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "This is going to be such a pain to clean up."
+msgstr "Ini bakal merepotkan sekali untuk dibersihkan."
+
+msgid "Seriously? Stop messing with things!"
+msgstr "Serius? Berhenti mengutak-atik segala hal!"
+
+msgid "But everything I \"mess with\" ends up being a scam."
+msgstr "Tapi semua yang ku\"utak-atik\" akhirnya ternyata penipuan."
+
+msgid "What if some day it isn't?"
+msgstr "Bagaimana kalau suatu hari nanti bukan penipuan?"
+
+msgid "What if you end up summoning some ghost or the devil and condemning your soul to an eternity in the netherworld?"
+msgstr "Bagaimana kalau kamu malah memanggil hantu atau iblis dan membuat jiwamu terkutuk selamanya di dunia bawah?"
+
+msgid "What if your soul is already damned!?"
+msgstr "Bagaimana kalau jiwamu memang sudah terkutuk!?"
+
+msgid "Then I guess that's what's waiting for me after I die."
+msgstr "Kalau begitu, kurasa itulah yang menantiku setelah mati."
+
+msgid "KAT!"
+msgstr "KAT!"
+
+msgid "It was a joke!"
+msgstr "Itu cuma bercanda!"
+
+msgid "You're not gonna find him this way, you know?"
+msgstr "Kamu tidak akan menemukan dia dengan cara ini, tahu?"
+
+msgctxt "events.Global.prologue_cutscene_ritual_1.dlg.annie"
+msgid "..."
+msgstr "..."
+
+msgid "You'll just do whatever you want no matter what I say, won't you?"
+msgstr "Kamu akan tetap melakukan apa pun yang kamu mau, apa pun yang kukatakan, kan?"
+
+msgid "It's possible."
+msgstr "Mungkin saja."
+
+msgid "Stubborn idiot."
+msgstr "Dasar keras kepala bodoh."
+
+msgid "I prefer \"ambitious idiot\"."
+msgstr "Aku lebih suka \"bodoh yang ambisius\"."
+
+msgid "So... will you tell me where the letter is?"
+msgstr "Jadi... mau memberi tahuku di mana suratnya?"
+
+msgid "You exhaust me Kat, you know that?"
+msgstr "Kamu membuatku lelah, Kat, tahu nggak?"
+
+msgid "And yet here we are."
+msgstr "Tapi nyatanya kita tetap di sini."
+
+msgid "Fine. You win. It's in the occult club."
+msgstr "Oke. Kamu menang. Suratnya di klub okultisme."
+
+msgid "There's a golden envelope in one of the drawers. But they won't let you sniff around since you're not a member."
+msgstr "Ada amplop emas di salah satu laci. Tapi mereka tidak akan membiarkanmu mengendus-endus karena kamu bukan anggota."
+
+msgid "Thanks, you're the best!"
+msgstr "Makasih, kamu memang yang terbaik!"
+
+msgctxt "events.Global.prologue_cutscene_ritual_1.dlg.kat"
+msgid "Huh?"
+msgstr "Hah?"
+
+msgid "(Is there somebody at the door..?)"
+msgstr "(Apa ada seseorang di pintu..?)"
+
+msgid "Alright, now I just have to blow the candles off. So let's-"
+msgstr "Oke, sekarang aku tinggal meniup lilinnya. Jadi ayo-"
+
+msgid "Huh? The candles... Did they just...?"
+msgstr "Hah? Lilinnya... Apa baru saja...?"
+
+msgctxt "events.Global.prologue_cutscene_ritual_2.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "...I guess I should count to 100..."
+msgstr "...Kurasa aku harus menghitung sampai 100..."
+
+msgctxt "events.Global.prologue_cutscene_ritual_2.dlg.kat"
+msgid "1, 2, 3, 4, 5..."
+msgstr "1, 2, 3, 4, 5..."
+
+msgctxt "events.Global.prologue_cutscene_ritual_2.dlg.kat"
+msgid "...28, 29, 30..."
+msgstr "...28, 29, 30..."
+
+msgid "(Why am I doing this? This ridiculous game couldn't possibly work.)"
+msgstr "(Kenapa aku melakukan ini? Permainan konyol ini tidak mungkin berhasil.)"
+
+msgctxt "events.Global.prologue_cutscene_ritual_2.dlg.kat"
+msgid "...55, 56, 57, 58..."
+msgstr "...55, 56, 57, 58..."
+
+msgid "(I wonder if mom is worried about me...)"
+msgstr "(Aku penasaran apa Ibu khawatir padaku...)"
+
+msgid "(Huh? What was that?)"
+msgstr "(Hah? Suara apa itu?)"
+
+msgctxt "events.Global.prologue_cutscene_ritual_2.dlg.kat"
+msgid "...79, 80, 81..."
+msgstr "...79, 80, 81..."
+
+msgid "(What's all that noise!?)"
+msgstr "(Suara berisik apa itu!?)"
+
+msgid "Is anyone there...?"
+msgstr "Apa ada orang di sana...?"
+
+msgid "...97, 98, 99..."
+msgstr "...97, 98, 99..."
+
+msgid "...100."
+msgstr "...100."
+
+msgid "So... I... open my eyes?"
+msgstr "Jadi... aku... membuka mata?"
+
+msgid "It... worked?"
+msgstr "Ini... berhasil?"
+
+msgid "It worked?"
+msgstr "Berhasil?"
+
+msgid "It worked!! I can't believe it!"
+msgstr "Berhasil!! Aku tidak percaya!"
+
+msgid "This is incredible!!"
+msgstr "Ini luar biasa!!"
+
+msgid "But... where am I?"
+msgstr "Tapi... aku di mana?"
+
+msgid "It's a... hallway? It definitely isn't the school."
+msgstr "Ini... lorong? Jelas bukan sekolah."
+
+msgid "This is unbelievable, how could it have worked?"
+msgstr "Ini tidak masuk akal, bagaimana bisa berhasil?"
+
+msgid "It doesn't make any logical sense. I was in the classroom a minute ago. Have I gone mad?"
+msgstr "Ini tidak masuk akal secara logika. Semenit lalu aku di kelas. Apa aku sudah gila?"
+
+msgid "THIS IS SO EXCITING, I CAN'T BELIEVE IT WORKED!"
+msgstr "INI SERU SEKALI, AKU TIDAK PERCAYA INI BERHASIL!"
+
+msgid "If I wake up from this and it turns out to be a dream... well... that would be disappointing, to say the least."
+msgstr "Kalau aku bangun dan ternyata ini cuma mimpi... yah... itu akan mengecewakan, paling tidak."
+
+msgid "Okay. I definitely need to check this place out."
+msgstr "Oke. Aku benar-benar harus memeriksa tempat ini."
+
+msgid "Do you wish to save your progress?"
+msgstr "Apa kamu ingin menyimpan progresmu?"
+
+msgctxt "events.Global.prologue_cutscene_ritual_2.choice.Do you wish to save your progress?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Global.prologue_cutscene_ritual_2.choice.Do you wish to save your progress?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Now what?"
+msgstr "Sekarang apa?"
+
+msgid "Now we just wait 5 minutes."
+msgstr "Sekarang kita tunggu 5 menit."
+
+msgid "Doing nothing?"
+msgstr "Jangan lakukan apa-apa?"
+
+msgid "Peace and quiet are not as bad as you imagine."
+msgstr "Kedamaian dan ketenangan tidak seburuk yang kamu bayangkan."
+
+msgctxt "events.Global.prologue_cutscene_ritual_girls.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgid "After that, I'll burn the hair and you help me blow out the candles one by one."
+msgstr "Setelah itu, aku akan membakar rambutnya dan kamu membantuku meniup lilinnya satu per satu."
+
+msgid "Burnt hair smells bad..."
+msgstr "Rambut terbakar baunya tidak enak..."
+
+msgid "It does."
+msgstr "Memang."
+
+msgid "But it's the last step, might as well do it right."
+msgstr "Tapi ini langkah terakhir, sekalian saja dilakukan dengan benar."
+
+msgid "What happens then?"
+msgstr "Lalu apa yang terjadi?"
+
+msgid "No idea."
+msgstr "Tidak tahu."
+
+msgid "Really?"
+msgstr "Serius?"
+
+msgid "We probably just clean up and go home. These rituals are a scam, you know?"
+msgstr "Kita mungkin cuma bersih-bersih lalu pulang. Ritual-ritual ini penipuan, tahu?"
+
+msgid "So... you're just making us make a mess, so that we can help you clean it up?"
+msgstr "Jadi... kamu membuat kami membuat kekacauan, supaya kami bisa membantumu membersihkannya?"
+
+msgid "What's the matter, are you not entertained?"
+msgstr "Kenapa, kamu tidak terhibur?"
+
+msgid "...Tsk."
+msgstr "...Cih."
+
+msgid "I think it's time."
+msgstr "Kurasa sudah waktunya."
+
+msgid "Finally!"
+msgstr "Akhirnya!"
+
+msgid "Now I just burn this..."
+msgstr "Sekarang aku bakar ini..."
+
+msgid "Quickly, put out the candles now!"
+msgstr "Cepat, padamkan lilinnya sekarang!"
+
+msgid "Now, shut your eyes and be quiet while I count to one hundred, okay?"
+msgstr "Sekarang, pejamkan mata dan diam sementara aku menghitung sampai seratus, oke?"
+
+msgid "Got it."
+msgstr "Siap."
+
+msgid "Alright then, I'll start."
+msgstr "Oke kalau begitu, aku mulai."
+
+msgctxt "events.Global.prologue_cutscene_ritual_girls.dlg.kat"
+msgid "1, 2, 3, 4, 5..."
+msgstr "1, 2, 3, 4, 5..."
+
+msgctxt "events.Global.prologue_cutscene_ritual_girls.dlg.kat"
+msgid "...28, 29, 30..."
+msgstr "...28, 29, 30..."
+
+msgctxt "events.Global.prologue_cutscene_ritual_girls.dlg.kat"
+msgid "...55, 56, 57, 58..."
+msgstr "...55, 56, 57, 58..."
+
+msgid "Shhh!"
+msgstr "Sst!"
+
+msgctxt "events.Global.prologue_cutscene_ritual_girls.dlg.kat"
+msgid "...79, 80, 81..."
+msgstr "...79, 80, 81..."
+
+msgid "(Huh...?)"
+msgstr "(Hah...?)"
+
+msgid "(What the hell was that!?)"
+msgstr "(Apa-apaan itu tadi!?)"
+
+msgid "...94, 95, 96, 97, 98, 99, 100!"
+msgstr "...94, 95, 96, 97, 98, 99, 100!"
+
+msgid "Huh...?"
+msgstr "Hah...?"
+
+msgid "What the...?"
+msgstr "Apa...?"
+
+msgid "Are those...?"
+msgstr "Apa itu...?"
+
+msgid "Well... my lines aren't perfect, but it should do the job!"
+msgstr "Yah... garis-garisku tidak sempurna, tapi seharusnya cukup!"
+
+msgid "I need to do this in all three rooms."
+msgstr "Aku harus melakukan ini di ketiga ruangan."
+
+msgid "Two down, one to go."
+msgstr "Dua selesai, satu lagi."
+
+msgid "That night... I got cold feet, I guess."
+msgstr "Malam itu... aku ciut, kurasa."
+
+msgid "I went home without completing the ritual."
+msgstr "Aku pulang tanpa menyelesaikan ritualnya."
+
+msgid "Despite that, I made plans to try again."
+msgstr "Meski begitu, aku berencana mencobanya lagi."
+
+msgid "However, both my notes and the letter had disappeared without a trace."
+msgstr "Namun, catatan dan suratku sama-sama menghilang tanpa jejak."
+
+msgid "I tried telling myself that maybe the ritual was a scam anyways..."
+msgstr "Aku mencoba meyakinkan diri bahwa mungkin ritual itu memang penipuan..."
+
+msgid "But now... how will I ever know?"
+msgstr "Tapi sekarang... bagaimana aku bisa tahu?"
+
+msgid "Dead End K2 - Cold Kat Feet"
+msgstr "Jalan Buntu K2 - Kat Ciut"
+
+msgid "What's... going on?"
+msgstr "Apa yang... terjadi?"
+
+msgid "These stairs are making no sense right now."
+msgstr "Tangga ini benar-benar tidak masuk akal sekarang."
+
+msgid "This building has only 3 floors. I've taken these stairs every day..."
+msgstr "Gedung ini hanya punya 3 lantai. Aku melewati tangga ini setiap hari..."
+
+msgctxt "events.Global.prologue_ending_k3.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "I must be really tired. I'll just go down without thinking."
+msgstr "Aku pasti sangat lelah. Aku turun saja tanpa berpikir."
+
+msgid "I can't... get anywhere..."
+msgstr "Aku tidak bisa... sampai ke mana pun..."
+
+msgid "Am I dreaming right now?"
+msgstr "Apa aku sedang bermimpi sekarang?"
+
+msgid "I think I'll just... rest here."
+msgstr "Kurasa aku akan... istirahat di sini saja."
+
+msgid "Tomorrow morning... someone will wake me up."
+msgstr "Besok pagi... seseorang akan membangunkanku."
+
+msgid "Hopefully at home, in my own bed."
+msgstr "Semoga di rumah, di tempat tidurku sendiri."
+
+msgid "The next time I woke up, I was still in the same place."
+msgstr "Saat aku bangun berikutnya, aku masih di tempat yang sama."
+
+msgid "I tried again. Going up, going down... it made no difference."
+msgstr "Aku mencoba lagi. Naik, turun... tidak ada bedanya."
+
+msgid "I decided to make an experiment with chalk."
+msgstr "Aku memutuskan membuat percobaan dengan kapur."
+
+msgid "Logic would dictate that this X isn't here if I go up or down a floor."
+msgstr "Secara logika, tanda X ini seharusnya tidak ada di sini kalau aku naik atau turun satu lantai."
+
+msgctxt "events.Global.prologue_ending_k3_pt2.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "I'm... trapped..."
+msgstr "Aku... terjebak..."
+
+msgid "I don't think I'm going to make it home tonight either..."
+msgstr "Kurasa malam ini pun aku tidak akan sampai rumah..."
+
+msgid "Sorry Mom."
+msgstr "Maaf, Bu."
+
+msgid "Dead End K3 - Academic Spiral"
+msgstr "Jalan Buntu K3 - Spiral Akademik"
+
+msgid "And so, we went home without completing the ritual."
+msgstr "Dan begitulah, kami pulang tanpa menyelesaikan ritualnya."
+
+msgid "For some reason, I lost interest after that."
+msgstr "Entah kenapa, setelah itu aku kehilangan minat."
+
+msgid "In exchange, I gained some new people to talk to."
+msgstr "Sebagai gantinya, aku mendapat beberapa orang baru untuk diajak bicara."
+
+msgid "Well, I suppose the ritual couldn't have been that important anyways."
+msgstr "Yah, kurasa ritual itu memang tidak sepenting itu."
+
+msgid "Dead End K4 - Nevermind Forever"
+msgstr "Jalan Buntu K4 - Lupakan Saja Selamanya"
+
+msgid "You know, despite the rules,"
+msgstr "Kamu tahu, meski ada aturannya,"
+
+msgid "every so often some moron thinks they can bring in an entire group."
+msgstr "sesekali ada saja orang bodoh yang mengira bisa membawa satu kelompok utuh."
+
+msgid "Huh? Who's there?"
+msgstr "Hah? Siapa di sana?"
+
+msgid "Where is this place...?"
+msgstr "Tempat apa ini...?"
+
+msgid "I would have at least made it interesting for you."
+msgstr "Setidaknya aku bisa membuatnya menarik untukmu."
+
+msgid "But now? Forget it."
+msgstr "Tapi sekarang? Lupakan saja."
+
+msgid "What? Wait-!"
+msgstr "Apa? Tunggu-!"
+
+msgid "Dead End K5 - Party Wipe"
+msgstr "Jalan Buntu K5 - Satu Kelompok Habis"
+
+msgid "Once they were gone, I felt a bit guilty so I went home as well."
+msgstr "Setelah mereka pergi, aku merasa sedikit bersalah, jadi aku pulang juga."
+
+msgid "Maybe I'll try the ritual again, some other time."
+msgstr "Mungkin aku akan mencoba ritualnya lagi lain kali."
+
+msgid "Next time, I hope not to run into anyone."
+msgstr "Lain kali, semoga aku tidak bertemu siapa pun."
+
+msgid "Dead End K6 - Snip snip"
+msgstr "Jalan Buntu K6 - Gunting-gunting"
+
+msgid "And so, we left the school and walked home."
+msgstr "Dan begitulah, kami meninggalkan sekolah dan berjalan pulang."
+
+msgid "No one said anything for a while."
+msgstr "Tidak ada yang bicara untuk beberapa saat."
+
+msgid "(I think Kat is feeling down...)"
+msgstr "(Kurasa Kat sedang murung...)"
+
+msgid "(Yeah.)"
+msgstr "(Iya.)"
+
+msgid "(Should we do something?)"
+msgstr "(Haruskah kita melakukan sesuatu?)"
+
+msgid "(What's on your mind?)"
+msgstr "(Kamu memikirkan apa?)"
+
+msgid "(I don't know...)"
+msgstr "(Aku tidak tahu...)"
+
+msgid "(Do you think Kat likes to sing?)"
+msgstr "(Menurutmu Kat suka menyanyi?)"
+
+msgid "(Hmmm...)"
+msgstr "(Hmm...)"
+
+msgid "(Good idea, Saki!)"
+msgstr "(Ide bagus, Saki!)"
+
+msgid "(Haven't seen you this excited about karaoke before, Kaya...)"
+msgstr "(Belum pernah kulihat kamu sesemangat ini soal karaoke, Kaya...)"
+
+msgid "(That's a yes, then?)"
+msgstr "(Berarti iya, ya?)"
+
+msgid "(Alright.)"
+msgstr "(Oke.)"
+
+msgid "So..."
+msgstr "Jadi..."
+
+msgctxt "events.Global.prologue_ending_k7.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "We were thinking of going to this place..."
+msgstr "Kami berpikir untuk pergi ke tempat ini..."
+
+msgctxt "events.Global.prologue_ending_k7.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgid "(I can't do this! She's ignoring me!)"
+msgstr "(Aku tidak bisa! Dia mengabaikanku!)"
+
+msgid "Kat!"
+msgstr "Kat!"
+
+msgid "Hmm?"
+msgstr "Hm?"
+
+msgid "Come with us."
+msgstr "Ikut dengan kami."
+
+msgctxt "events.Global.prologue_ending_k7.dlg.kat"
+msgid "Huh?"
+msgstr "Hah?"
+
+msgid "Just come."
+msgstr "Ikut saja."
+
+msgid "Sure, whatever."
+msgstr "Oke, terserah."
+
+msgid "(You're so good!)"
+msgstr "(Kamu hebat sekali!)"
+
+msgid "(Are they trying... to cheer me up...?)"
+msgstr "(Apa mereka mencoba... menghiburku...?)"
+
+msgid "(Maybe... things are better this way.)"
+msgstr "(Mungkin... begini lebih baik.)"
+
+msgid "(I need to believe that much, at least.)"
+msgstr "(Setidaknya, aku harus percaya itu.)"
+
+msgid "Dead End K7 - Girls' Night Out"
+msgstr "Jalan Buntu K7 - Malam Bareng Para Gadis"
+
+msgid "I didn't hear from the voice again."
+msgstr "Aku tidak mendengar suara itu lagi."
+
+msgid "But, no matter how much I wanted to, I didn't scream for help."
+msgstr "Tapi, seberapa pun aku menginginkannya, aku tidak berteriak minta tolong."
+
+msgid "Someone will come for me... eventually."
+msgstr "Seseorang akan datang untukku... pada akhirnya."
+
+msgid "I just know it."
+msgstr "Aku yakin itu."
+
+msgid "Dead End K8 - My Way"
+msgstr "Jalan Buntu K8 - Caraku Sendiri"
+
+msgid "We're... back here?"
+msgstr "Kita... kembali ke sini?"
+
+msgid "Maybe this is the school's way of saying \"You can't leave now.\""
+msgstr "Mungkin ini cara sekolah mengatakan \"Kamu tidak bisa pergi sekarang.\""
+
+msgid "How can you just say something like that?"
+msgstr "Bagaimana kamu bisa mengatakan hal seperti itu begitu saja?"
+
+msgid "Are we going home soon...?"
+msgstr "Apa kita akan pulang sebentar lagi...?"
+
+msgid "I think I'll pass on burning the school down today."
+msgstr "Kurasa hari ini aku tidak akan membakar sekolah."
+
+msgid "Wow, thank you for your generosity."
+msgstr "Wah, terima kasih atas kemurahan hatimu."
+
+msgid "What are you doing? I thought you were busy."
+msgstr "Apa yang kamu lakukan? Kukira kamu sibuk."
+
+msgid "I'm just taking a break."
+msgstr "Aku cuma istirahat sebentar."
+
+msgid "Is that so..."
+msgstr "Oh, begitu..."
+
+msgid "Are you scared? You're scared, aren't you?"
+msgstr "Kamu takut? Kamu takut, kan?"
+
+msgid "Did you come to us for comfort?"
+msgstr "Kamu datang ke kami untuk mencari kenyamanan?"
+
+msgid "The only scary thing here is that attitude of yours."
+msgstr "Satu-satunya hal menakutkan di sini adalah sikapmu itu."
+
+msgid "She's still upset at you messing up our night, as you can see."
+msgstr "Dia masih kesal karena kamu mengacaukan malam kami, seperti yang kamu lihat."
+
+msgid "It's okay to be scared..."
+msgstr "Tidak apa-apa kalau takut..."
+
+msgid "Oh, I know! Why don't you show us your ritual as an apology?"
+msgstr "Oh, aku tahu! Bagaimana kalau kamu menunjukkan ritualmu pada kami sebagai permintaan maaf?"
+
+msgid "I'm kind of interested, too."
+msgstr "Aku juga agak tertarik."
+
+msgid "Well, the rules say..."
+msgstr "Yah, aturannya bilang..."
+
+msgid "Oh come on, you don't ACTUALLY think it's gonna work, do you? It's just a game, as you said."
+msgstr "Oh, ayolah, kamu tidak BENAR-BENAR berpikir itu akan berhasil, kan? Ini cuma permainan, seperti katamu."
+
+msgid "The rules don't actually matter."
+msgstr "Aturannya sebenarnya tidak penting."
+
+msgctxt "events.Global.prologue_event_sit_with_girls.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "I suppose not."
+msgstr "Kurasa tidak."
+
+msgid "Then it's decided, we will tag along with you."
+msgstr "Kalau begitu sudah diputuskan, kami akan ikut denganmu."
+
+msgid "You're tasked with entertaining us now."
+msgstr "Sekarang tugasmu menghibur kami."
+
+msgid "Well, I suppose it can't be helped."
+msgstr "Yah, kurasa tidak ada pilihan lain."
+
+msgid "Let's go, then."
+msgstr "Ayo pergi kalau begitu."
+
+msgctxt "events.Global.prologue_hod_event_wake_up.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "I'm back in this hallway..."
+msgstr "Aku kembali di lorong ini..."
+
+msgid "I don't like this... I need to get out of here..."
+msgstr "Aku tidak suka ini... Aku harus keluar dari sini..."
+
+msgid "Whoa... weird dream."
+msgstr "Whoa... mimpi yang aneh."
+
+msgid "Everyone must be gone already."
+msgstr "Semua orang pasti sudah pergi."
+
+msgid "Looks like it's eleven... I should get to it."
+msgstr "Sepertinya sudah jam sebelas... Aku harus mulai."
+
+msgid "Ohhhh no..."
+msgstr "Ohhhh tidak..."
+
+msgid "You moved it!!"
+msgstr "Kamu menggerakkannya!!"
+
+msgid "I didn't, I swear! You know I hate this type of thing!"
+msgstr "Aku tidak melakukannya, sumpah! Kamu tahu aku benci hal seperti ini!"
+
+msgid "This can't possibly be happening..."
+msgstr "Ini tidak mungkin terjadi..."
+
+msgid "It spelled \"DIE\"!!-"
+msgstr "Itu mengeja \"DIE\"!!-"
+
+msgid "Oh my... Oh no..."
+msgstr "Ya ampun... Oh tidak..."
+
+msgid "Stop joking around!! This is serious!!"
+msgstr "Berhenti bercanda!! Ini serius!!"
+
+msgid "...Aah.... we should not have played this..."
+msgstr "...Aah.... kita seharusnya tidak memainkan ini..."
+
+msgid "I TOLD you we're going to be cursed!!"
+msgstr "Sudah KUBILANG kita akan dikutuk!!"
+
+msgid "WHAT WAS THAT!?"
+msgstr "SUARA APA ITU!?"
+
+msgid "Is that a ghost?? We summoned a ghost!"
+msgstr "Apa itu hantu?? Kita memanggil hantu!"
+
+msgid "oh my god oh my god oh my god oh my god-"
+msgstr "ya ampun ya ampun ya ampun ya ampun-"
+
+msgid "YOU'RE MAKING TOO MUCH NOISE"
+msgstr "KALIAN TERLALU BERISIK"
+
+msgid "Oh...It's just Kat..."
+msgstr "Oh... Ternyata cuma Kat..."
+
+msgid "What's with the crazy knocking? What was that for!?"
+msgstr "Kenapa mengetuk seperti orang gila? Untuk apa itu!?"
+
+msgid "Did that spook you? You're not supposed to be here, you know?"
+msgstr "Apa itu membuatmu kaget? Kalian seharusnya tidak ada di sini, tahu?"
+
+msgid "I could say the same about you. Why are YOU here?"
+msgstr "Aku bisa mengatakan hal yang sama padamu. Kenapa KAMU di sini?"
+
+msgid "Actually..."
+msgstr "Sebenarnya..."
+
+msgid "Say hello to the new member of the occult club!"
+msgstr "Sambut anggota baru klub okultisme!"
+
+msgid "I had the wonderful opportunity to meet all of the members yesterday."
+msgstr "Aku mendapat kesempatan menyenangkan untuk bertemu semua anggotanya kemarin."
+
+msgid "I don't recall seeing you there."
+msgstr "Aku tidak ingat melihatmu di sana."
+
+msgid "You three are not part of the club, are you?"
+msgstr "Kalian bertiga bukan anggota klub, kan?"
+
+msgid "That's funny. I didn't pin you of all people as the \"occult\" type, Kat."
+msgstr "Lucu juga. Aku tidak menyangka kamu, dari semua orang, adalah tipe \"okultisme\", Kat."
+
+msgid "That's because I'm not."
+msgstr "Itu karena aku memang bukan."
+
+msgid "H-Hey!! We were doing something here!"
+msgstr "H-Hei!! Kami sedang melakukan sesuatu di sini!"
+
+msgid "I'll save you the trouble. All three of you moved it."
+msgstr "Aku hemat tenagamu. Kalian bertiga yang menggerakkannya."
+
+msgid "Wha...?"
+msgstr "Ap...?"
+
+msgid "The planchette. From your game. You all moved it. There's no ghost in the room."
+msgstr "Planchette-nya. Dari permainan kalian. Kalian semua menggerakkannya. Tidak ada hantu di ruangan ini."
+
+msgid "There's a simple scientific explanation: it's called the ideomotor effect."
+msgstr "Ada penjelasan ilmiah sederhana: namanya efek ideomotor."
+
+msgid "Simply put, just like your body reacts to pain reflexively, it may also react to ideas and move on its own. It pretty much bypasses the part of the brain which we use for conscious behavior."
+msgstr "Singkatnya, sama seperti tubuhmu bereaksi terhadap rasa sakit secara refleks, tubuh juga bisa bereaksi terhadap ide dan bergerak sendiri. Itu hampir sepenuhnya melewati bagian otak yang kita gunakan untuk perilaku sadar."
+
+msgid "It's not all that different from blinking or breathing. The effect is even stronger when a bunch of gullible people who are desperate to believe in ghost stories get together and play."
+msgstr "Itu tidak jauh berbeda dari berkedip atau bernapas. Efeknya bahkan lebih kuat ketika sekelompok orang mudah percaya yang putus asa ingin percaya cerita hantu berkumpul dan bermain."
+
+msgid "There was an experiment where the players were blindfolded and suddenly the \"ghosts\" could no longer spell messages. You can try it if you don't believe me."
+msgstr "Ada eksperimen di mana para pemain ditutup matanya dan tiba-tiba \"hantu\" tidak lagi bisa mengeja pesan. Kamu bisa mencobanya kalau tidak percaya padaku."
+
+msgid "In other words, your mysterious answers from beyond... are really just your imagination playing tricks on you."
+msgstr "Dengan kata lain, jawaban misteriusmu dari alam lain... sebenarnya cuma imajinasimu yang mempermainkanmu."
+
+msgid "Great job killing the mood."
+msgstr "Kerja bagus merusak suasana."
+
+msgid "You must be fun at parties."
+msgstr "Kamu pasti menyenangkan di pesta."
+
+msgid "Thanks a lot, Kat."
+msgstr "Terima kasih banyak, Kat."
+
+msgid "Always a pleasure."
+msgstr "Senang bisa membantu."
+
+msgid "(Alright, time to search.)"
+msgstr "(Oke, waktunya mencari.)"
+
+msgid "(I should go over my notes to make sure I don't forget anything.)"
+msgstr "(Aku harus memeriksa catatanku untuk memastikan tidak ada yang terlupa.)"
+
+msgid "I already have enough chalk but... the more the merrier!"
+msgstr "Aku sudah punya cukup kapur tapi... semakin banyak semakin meriah!"
+
+msgid "What kind of ritual is this...?"
+msgstr "Ritual macam apa ini...?"
+
+msgid "Do I really need all of this chalk...?"
+msgstr "Apa aku benar-benar butuh kapur sebanyak ini...?"
+
+msgid "This window already has curtains."
+msgstr "Jendela ini sudah punya gorden."
+
+msgid "The thought of its burning beauty charms you."
+msgstr "Pikiran tentang keindahan apinya yang membara memesonamu."
+
+msgid "I really shouldn't, though."
+msgstr "Tapi aku benar-benar tidak seharusnya melakukannya."
+
+msgid "It looks like a private journal."
+msgstr "Kelihatannya seperti jurnal pribadi."
+
+msgid "This looks like that girl's private journal."
+msgstr "Ini kelihatannya seperti jurnal pribadi gadis itu."
+
+msgid "Look through it?"
+msgstr "Lihat isinya?"
+
+msgctxt "events.Global.prologue_item_notebook.choice.Look through it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Global.prologue_item_notebook.choice.Look through it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Let's see..."
+msgstr "Coba kulihat..."
+
+msgid "Blegh, it's just math problems... and girly doodles all over."
+msgstr "Blegh, isinya cuma soal matematika... dan coretan khas cewek di mana-mana."
+
+msgid "This isn't worth my time."
+msgstr "Ini tidak sepadan dengan waktuku."
+
+msgid "A math notebook. Nothing worth looking through."
+msgstr "Buku catatan matematika. Tidak ada yang layak dilihat."
+
+msgid "(Alright, so I need to search the school for the items first.)"
+msgstr "(Oke, jadi aku harus mencari barang-barangnya di sekolah dulu.)"
+
+msgid "(The rune should be in this room...)"
+msgstr "(Rune-nya seharusnya ada di ruangan ini...)"
+
+msgid "(...somewhere.)"
+msgstr "(...di suatu tempat.)"
+
+msgid "Well, I need a tuft of hair for the ritual..."
+msgstr "Yah, aku butuh seberkas rambut untuk ritualnya..."
+
+msgid "Should I cut my own hair?"
+msgstr "Haruskah aku memotong rambutku sendiri?"
+
+msgid "I guess..."
+msgstr "Kurasa..."
+
+msgid "Forget it"
+msgstr "Lupakan saja"
+
+msgid "Sigh..."
+msgstr "Hah..."
+
+msgid "Here I go, I suppose..."
+msgstr "Aku mulai, kurasa..."
+
+msgid "I never want to do that again."
+msgstr "Aku tidak mau melakukan itu lagi."
+
+msgid "You're so brave, Kat."
+msgstr "Kamu berani sekali, Kat."
+
+msgid "Of course not."
+msgstr "Tentu saja tidak."
+
+msgid "I already have enough hair."
+msgstr "Aku sudah punya cukup rambut."
+
+msgid "(Nah.)"
+msgstr "(Tidak usah.)"
+
+msgid "Um... any takers?"
+msgstr "Um... ada yang mau menyumbang?"
+
+msgid "What do you need?"
+msgstr "Kamu butuh apa?"
+
+msgid "Just a bit of hair."
+msgstr "Cuma sedikit rambut."
+
+msgctxt "events.Global.prologue_item_scissors.dlg.prologue_girl2"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Global.prologue_item_scissors.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgid "Why don't you cut your own?"
+msgstr "Kenapa tidak memotong rambutmu sendiri?"
+
+msgid "I thought you girls wanted to participate...?"
+msgstr "Kukira kalian ingin ikut berpartisipasi...?"
+
+msgid "I don't mind helping..."
+msgstr "Aku tidak keberatan membantu..."
+
+msgid "No Kaya, you don't have to do that."
+msgstr "Tidak, Kaya, kamu tidak perlu melakukan itu."
+
+msgid "It's alright, I'll give you mine."
+msgstr "Tidak apa-apa, aku akan memberikan rambutku."
+
+msgid "...!"
+msgstr "...!"
+
+msgid "There's no need for that. I'll just cut some of mine."
+msgstr "Tidak perlu. Aku potong rambutku saja."
+
+msgid "Are you sure?"
+msgstr "Kamu yakin?"
+
+msgid "Yeah, it would be a waste to use yours."
+msgstr "Iya, sayang kalau memakai rambutmu."
+
+msgid "Alright."
+msgstr "Oke."
+
+msgid "A tuft of hair from Saki. She gave it to me voluntarily."
+msgstr "Seberkas rambut dari Saki. Dia memberikannya padaku dengan sukarela."
+
+msgid "Thanks!"
+msgstr "Makasih!"
+
+msgid "Uuugh..."
+msgstr "Uuugh..."
+
+msgid "It's so dark..."
+msgstr "Gelap sekali..."
+
+msgid "Let's see what's behind this door."
+msgstr "Ayo lihat apa yang ada di balik pintu ini."
+
+msgid "Maybe we'll find exam answers!"
+msgstr "Mungkin kita akan menemukan jawaban ujian!"
+
+msgid "Or dead bodies!"
+msgstr "Atau mayat!"
+
+msgid "Or... maybe it's just a supply closet."
+msgstr "Atau... mungkin cuma lemari penyimpanan."
+
+msgid "Heh."
+msgstr "Heh."

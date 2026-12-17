@@ -1,0 +1,47 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Ah... here it is."
+msgstr "Ah... ini dia."
+
+msgid "I suppose these cursed doors must be fairly common."
+msgstr "Kurasa pintu terkutuk seperti ini cukup umum."
+
+msgid "Not that common. And they kinda suck."
+msgstr "Nggak seumum itu. Dan pintu-pintu itu agak menyebalkan."
+
+msgid "Sometimes you get stuck with no way to go back."
+msgstr "Kadang kamu terjebak tanpa jalan kembali."
+
+msgid "I see."
+msgstr "Begitu ya."
+
+msgid "So it's a dead end after all."
+msgstr "Jadi ini memang jalan buntu."
+
+msgid "Since there's no doorknobs here..."
+msgstr "Karena nggak ada gagang pintu di sini..."
+
+msgid "Looks like it."
+msgstr "Kelihatannya begitu."
+
+msgid "An empty slot."
+msgstr "Slot kosong."
+
+msgid "Place a doorknob?"
+msgstr "Pasang gagang pintu?"
+
+msgid "Gray Doorknob"
+msgstr "Gagang Pintu Abu-Abu"
+
+msgid "White Doorknob"
+msgstr "Gagang Pintu Putih"
+
+msgid "Return Doorknob"
+msgstr "Gagang Pintu Pulang"
+
+msgid "Do not"
+msgstr "Jangan"
+
+msgid "I guess it's finally time to use this."
+msgstr "Kurasa akhirnya saatnya memakai ini."

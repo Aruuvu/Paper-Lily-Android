@@ -1,0 +1,87 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgctxt "events.Ch1_BlackPass_Kitchen.chr_mom.dlg.ch1_blackpass_mom"
+msgid "A knife, Lacie."
+msgstr "Pisau, Lacie."
+
+msgid "A knife."
+msgstr "Pisau."
+
+msgid "Off you go."
+msgstr "Sana pergi."
+
+msgid "Hm...?"
+msgstr "Hm...?"
+
+msgid "Lacie, there you are."
+msgstr "Lacie, di situ rupanya kamu."
+
+msgid "I called you several times, didn't you hear me?"
+msgstr "Ibu memanggilmu beberapa kali, kamu nggak dengar?"
+
+msgctxt "events.Ch1_BlackPass_Kitchen.event_cutscene.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "I need you to go get me a _____."
+msgstr "Ibu perlu kamu mengambilkan _____ untuk Ibu."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "A... what?"
+msgstr "Sebuah... apa?"
+
+msgctxt "events.Ch1_BlackPass_Kitchen.event_cutscene.dlg.ch1_blackpass_mom"
+msgid "A knife, Lacie."
+msgstr "Pisau, Lacie."
+
+msgid "Oh."
+msgstr "Oh."
+
+msgid "It shouldn't be too hard to find. It's in the closet in the garage."
+msgstr "Seharusnya nggak sulit ditemukan. Ada di lemari di garasi."
+
+msgid "...Okay."
+msgstr "...Oke."
+
+msgid "Well done. Off you go."
+msgstr "Bagus. Sana pergi."
+
+msgctxt "events.Ch1_BlackPass_Kitchen.item_knife_on_mom.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "A kitchen counter. Mother seems to be preparing something."
+msgstr "Meja dapur. Ibu sepertinya sedang menyiapkan sesuatu."
+
+msgid "There's nothing on the counter."
+msgstr "Tidak ada apa-apa di meja dapur."
+
+msgid "None of this can be used."
+msgstr "Tidak ada satu pun dari ini yang bisa digunakan."
+
+msgid "The surfaces are completely flat, and there are no handles."
+msgstr "Permukaannya benar-benar rata, dan tidak ada gagangnya."
+
+msgid "It only looks like a kitchen on the surface..."
+msgstr "Ini hanya terlihat seperti dapur di permukaan..."
+
+msgid "Pick up ${item:global.reditem_2}?"
+msgstr "Ambil ${item:global.reditem_2}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "An empty dining table."
+msgstr "Meja makan kosong."
+
+msgid "The passageway has closed behind you."
+msgstr "Lorong di belakangmu sudah tertutup."
+
+msgid "It's locked."
+msgstr "Terkunci."

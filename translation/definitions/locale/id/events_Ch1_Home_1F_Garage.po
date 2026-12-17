@@ -1,0 +1,74 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's a can of red paint here."
+msgstr "Ada kaleng cat merah di sini."
+
+msgid "Take ${item:ch1.paint}?"
+msgstr "Ambil ${item:ch1.paint}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "It's already done."
+msgstr "Sudah selesai."
+
+msgid "(You scattered salt on the entrance.)"
+msgstr "(Kamu menaburkan garam di pintu masuk.)"
+
+msgid "Some boxes containing holiday decorations."
+msgstr "Beberapa kotak berisi dekorasi liburan."
+
+msgid "Some boxes that may or may not be empty."
+msgstr "Beberapa kotak yang mungkin kosong, mungkin juga tidak."
+
+msgid "A large pile of boxes."
+msgstr "Tumpukan kotak yang besar."
+
+msgid "An empty bucket. Not a trash can."
+msgstr "Ember kosong. Bukan tempat sampah."
+
+msgid "An empty bucket."
+msgstr "Ember kosong."
+
+msgid "A chair that's sometimes used to reach high places."
+msgstr "Kursi yang kadang dipakai untuk menjangkau tempat tinggi."
+
+msgid "A large cupboard. There's quite a bit of space inside."
+msgstr "Lemari besar. Ruang di dalamnya cukup luas."
+
+msgid "The garage door. It leads outside."
+msgstr "Pintu garasi. Pintu ini menuju ke luar."
+
+msgid "It opens with a remote control. My parents probably took it in the car with them."
+msgstr "Pintu ini dibuka dengan remote. Orang tuaku mungkin membawanya di mobil."
+
+msgid "An old lamp. It's not plugged in."
+msgstr "Lampu lama. Belum dicolokkan."
+
+msgid "A shelf unit filled with various tools, paint, and old manuals."
+msgstr "Rak yang dipenuhi berbagai perkakas, cat, dan buku panduan lama."
+
+msgid "There's nothing of use here."
+msgstr "Tidak ada yang berguna di sini."
+
+msgid "A shoe rack with no shoes."
+msgstr "Rak sepatu tanpa sepatu."
+
+msgid "A shoe rack."
+msgstr "Rak sepatu."
+
+msgid "An empty trash can. Not a bucket."
+msgstr "Tempat sampah kosong. Bukan ember."
+
+msgid "An empty trash can."
+msgstr "Tempat sampah kosong."
+
+msgid "An umbrella basket."
+msgstr "Keranjang payung."
+
+msgid "There was a discount for buying two of them."
+msgstr "Ada diskon kalau membeli dua."

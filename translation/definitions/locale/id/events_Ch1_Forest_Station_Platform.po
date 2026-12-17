@@ -1,0 +1,140 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The train schedule is posted here. It seems the train is currently out of service."
+msgstr "Jadwal kereta terpasang di sini. Sepertinya kereta saat ini tidak beroperasi."
+
+msgid "I don't quite understand these locations..."
+msgstr "Aku tidak begitu memahami lokasi-lokasi ini..."
+
+msgid "...but it seems this train loops around a really large area."
+msgstr "...tapi sepertinya kereta ini berputar mengelilingi area yang sangat luas."
+
+msgid "A map of the train stops is posted here."
+msgstr "Peta pemberhentian kereta terpasang di sini."
+
+msgid "The clock up there... makes no sense."
+msgstr "Jam di atas sana... tidak masuk akal."
+
+msgid "A sign warning passengers not to jump onto the train tracks."
+msgstr "Papan yang memperingatkan penumpang agar tidak melompat ke rel kereta."
+
+msgid "Nah, that ship has already sailed."
+msgstr "Nah, kesempatan itu sudah lewat."
+
+msgid "Or should I say... that train has left the station?"
+msgstr "Atau harus kukatakan... kereta itu sudah meninggalkan stasiun?"
+
+msgid "A \"missing person\" sign. The photo frame is empty."
+msgstr "Papan \"orang hilang\". Bingkai fotonya kosong."
+
+msgid "The sign pointing towards the [color=#8080FF]Daylight Gate[/color] has been restored to its former glory."
+msgstr "Papan yang menunjuk ke [color=#8080FF]Gerbang Siang Hari[/color] telah dipulihkan ke kejayaannya semula."
+
+msgid "This sign says [color=#8080FF]\"Daylight Gate\"[/color]."
+msgstr "Papan ini bertuliskan [color=#8080FF]\"Gerbang Siang Hari\"[/color]."
+
+msgid "It's fixed in place, so it cannot be rotated."
+msgstr "Papan itu terpasang tetap, jadi tidak bisa diputar."
+
+msgid "A wooden post."
+msgstr "Tiang kayu."
+
+msgid "Hm...? Wasn't there a sign here before...?"
+msgstr "Hm...? Bukankah sebelumnya ada papan di sini...?"
+
+msgid "A wooden post. The sign is missing."
+msgstr "Tiang kayu. Papannya hilang."
+
+msgid "A trash can. It's full of train tickets, pamphlets and such."
+msgstr "Tempat sampah. Penuh dengan tiket kereta, pamflet, dan semacamnya."
+
+msgid "Sadly, the tickets seem to be used."
+msgstr "Sayangnya, tiket-tiket itu sepertinya sudah terpakai."
+
+msgid "There's a coin, though."
+msgstr "Tapi ada koin."
+
+msgid "A trash can."
+msgstr "Tempat sampah."
+
+msgid "It seems to be filled with non-burnable trash."
+msgstr "Sepertinya penuh dengan sampah yang tidak bisa dibakar."
+
+msgid "None of it is useful to you."
+msgstr "Tidak ada yang berguna bagimu."
+
+msgid "A coin-operated vending machine. It's filled with normal-looking snacks."
+msgstr "Mesin penjual otomatis koin. Isinya camilan yang terlihat normal."
+
+msgid "Buy something?"
+msgstr "Beli sesuatu?"
+
+msgid "Potato chips (1 coin)"
+msgstr "Keripik kentang (1 koin)"
+
+msgid "Do not buy"
+msgstr "Tidak usah membeli"
+
+msgid "You don't have enough coins..."
+msgstr "Koinmu tidak cukup..."
+
+msgid "This... looks like a regular pack of chips."
+msgstr "Ini... terlihat seperti sebungkus keripik biasa."
+
+msgid "Eat the ${item:ch1.forest_harmless_snack}?"
+msgstr "Makan ${item:ch1.forest_harmless_snack}?"
+
+msgctxt "events.Ch1_Forest_Station_Platform.misc_vendingmachine.choice.Eat the ${item:ch1.forest_harmless_snack}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Platform.misc_vendingmachine.choice.Eat the ${item:ch1.forest_harmless_snack}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A large window. You can see an empty waiting room inside."
+msgstr "Jendela besar. Kamu bisa melihat ruang tunggu kosong di dalam."
+
+msgid "A large window. You can't see anything through it."
+msgstr "Jendela besar. Kamu tidak bisa melihat apa pun melaluinya."
+
+msgctxt "events.Ch1_Forest_Station_Platform.move_tracks_descend.dlg.narrator"
+msgid "There's no need to go back down."
+msgstr "Tidak perlu turun kembali."
+
+msgctxt "events.Ch1_Forest_Station_Platform.move_tracks_descend.dlg.narrator"
+msgid "It's not a good idea to go down there."
+msgstr "Tidak baik turun ke sana."
+
+msgctxt "events.Ch1_Forest_Station_Platform.move_tracks_descend.choice"
+msgid "Descend onto the train tracks?"
+msgstr "Turun ke rel kereta?"
+
+msgctxt "events.Ch1_Forest_Station_Platform.move_tracks_descend.choice.Descend onto the train tracks?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Platform.move_tracks_descend.choice.Descend onto the train tracks?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Forest_Station_Platform.move_tracks_descend_2.dlg.narrator"
+msgid "There's no need to go back down."
+msgstr "Tidak perlu turun kembali."
+
+msgctxt "events.Ch1_Forest_Station_Platform.move_tracks_descend_2.dlg.narrator"
+msgid "It's not a good idea to go down there."
+msgstr "Tidak baik turun ke sana."
+
+msgctxt "events.Ch1_Forest_Station_Platform.move_tracks_descend_2.choice"
+msgid "Descend onto the train tracks?"
+msgstr "Turun ke rel kereta?"
+
+msgctxt "events.Ch1_Forest_Station_Platform.move_tracks_descend_2.choice.Descend onto the train tracks?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Platform.move_tracks_descend_2.choice.Descend onto the train tracks?"
+msgid "No"
+msgstr "Tidak"

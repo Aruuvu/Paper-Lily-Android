@@ -1,0 +1,110 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "WARNING\n\nThis game may contain flashing lights and effects,\nas well as depictions of violence and strong language."
+msgstr "PERINGATAN\n\nGame ini mungkin mengandung lampu dan efek berkedip,\nserta gambaran kekerasan dan kata-kata kasar."
+
+msgid "Special Thanks"
+msgstr "Ucapan Terima Kasih Khusus"
+
+msgid "Everyone who made a video or stream"
+msgstr "Semua orang yang membuat video atau stream"
+
+msgid "Everyone who completed the survey"
+msgstr "Semua orang yang mengisi survei"
+
+msgid "Everyone who left a comment or rating"
+msgstr "Semua orang yang meninggalkan komentar atau penilaian"
+
+msgid "Our families and friends"
+msgstr "Keluarga dan teman-teman kami"
+
+msgid "And You!"
+msgstr "Dan Kamu!"
+
+msgid "Note from the devs:\nWe really appreciate you taking the time to play our little game! It means the world to us!\n\nWhat you have played is the prologue of Paper Lily, a larger project we are currently working on. Right now, Chapter 1 is out so we hope you'll give it a try!\n\nIf you liked what you played, it would help us a lot if you could leave a review!\n\nThank you so much!"
+msgstr "Catatan dari pengembang:\nKami sangat menghargai waktu yang kamu luangkan untuk memainkan game kecil kami! Itu sangat berarti bagi kami!\n\nYang baru kamu mainkan adalah prolog Paper Lily, proyek yang lebih besar yang sedang kami kerjakan. Saat ini Bab 1 sudah keluar, jadi kami harap kamu mau mencobanya!\n\nKalau kamu menyukai yang kamu mainkan, akan sangat membantu kami kalau kamu mau meninggalkan ulasan!\n\nTerima kasih banyak!"
+
+msgid "True End K1 - Curiosity Killed the Kat"
+msgstr "Akhir Sejati K1 - Rasa Penasaran Membunuh Kat"
+
+msgid "I need:"
+msgstr "Aku butuh:"
+
+msgid "Preparations:"
+msgstr "Persiapan:"
+
+msgid "After waiting:"
+msgstr "Setelah menunggu:"
+
+msgid "3 rooms"
+msgstr "3 ruangan"
+
+msgid "12 candles"
+msgstr "12 lilin"
+
+msgid "A lighter"
+msgstr "Korek api"
+
+msgid "A rune"
+msgstr "Sebuah rune"
+
+msgid "A tuft of hair"
+msgstr "Sejumput rambut"
+
+msgid "Chalk"
+msgstr "Kapur"
+
+msgid "1) Sort the desks in each classroom"
+msgstr "1) Rapikan meja di setiap ruang kelas"
+
+msgid "2) Turn off all the lights & draw the curtains in each classroom"
+msgstr "2) Matikan semua lampu & tutup gorden di setiap ruang kelas"
+
+msgid "3) Draw a path going through the 3 rooms (with chalk)"
+msgstr "3) Gambar jalur yang melewati 3 ruangan (dengan kapur)"
+
+msgid "4) In the middle room, place one candle on each desk"
+msgstr "4) Di ruang tengah, letakkan satu lilin di setiap meja"
+
+msgid "5) Light the candles & wait at least 5 minutes"
+msgstr "5) Nyalakan lilin & tunggu setidaknya 5 menit"
+
+msgid "6) Burn the tuft of hair on one of the candles"
+msgstr "6) Bakar sejumput rambut di salah satu lilin"
+
+msgid "7) Blow out all of the candles"
+msgstr "7) Tiup semua lilin sampai padam"
+
+msgid "8) Close your eyes and count to 100"
+msgstr "8) Tutup matamu dan hitung sampai 100"
+
+msgid "9) Open your eyes and then ?????????"
+msgstr "9) Buka matamu lalu ?????????"
+
+msgid "Something like this ??"
+msgstr "Seperti ini ??"
+
+msgid "Windows (CLOSE CURTAINS!!)"
+msgstr "Jendela (TUTUP GORDEN!!)"
+
+msgid "White chalk lines"
+msgstr "Garis kapur putih"
+
+msgid "Me"
+msgstr "Aku"
+
+msgid "Desks (candle on each)"
+msgstr "Meja (lilin di setiap meja)"
+
+msgid "???"
+msgstr "???"
+
+msgid "Ponytail Girl"
+msgstr "Gadis Berkuncir Kuda"
+
+msgid "Pretty Girl"
+msgstr "Gadis Cantik"
+
+msgid "Quiet Girl"
+msgstr "Gadis Pendiam"

@@ -1,0 +1,113 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgctxt "events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_1.dlg.narrator"
+msgid "That doesn't seem like a good idea."
+msgstr "Itu sepertinya bukan ide yang bagus."
+
+msgctxt "events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_1.dlg.narrator"
+msgid "The hole is big enough."
+msgstr "Lubangnya cukup besar."
+
+msgctxt "events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_1.dlg.narrator"
+msgid "There's no reason to go back."
+msgstr "Tidak ada alasan untuk kembali."
+
+msgctxt "events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_2.dlg.narrator"
+msgid "That doesn't seem like a good idea."
+msgstr "Itu sepertinya bukan ide yang bagus."
+
+msgctxt "events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_2.dlg.narrator"
+msgid "The hole is big enough."
+msgstr "Lubangnya cukup besar."
+
+msgctxt "events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_2.dlg.narrator"
+msgid "There's no reason to go back."
+msgstr "Tidak ada alasan untuk kembali."
+
+msgctxt "events.Ch1_Forest_LockedSite.item_boltcutter_on_fence_3.dlg.narrator"
+msgid "That doesn't seem like a good idea."
+msgstr "Itu sepertinya bukan ide yang bagus."
+
+msgid "There's no reason to do that."
+msgstr "Tidak ada alasan untuk melakukan itu."
+
+msgid "There's a gate nearby!"
+msgstr "Ada gerbang di dekat sini!"
+
+msgid "There's quite a bit of blood in this spot."
+msgstr "Ada cukup banyak darah di tempat ini."
+
+msgid "Someone's remains. You can't tell whether they're human or not."
+msgstr "Sisa-sisa seseorang. Kamu tidak bisa tahu apakah itu manusia atau bukan."
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_1.dlg.lacie"
+msgid "I'd rather not go back in there."
+msgstr "Aku lebih baik tidak kembali ke sana."
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_1.dlg.lacie"
+msgid "The grass is definitely greener on this side."
+msgstr "Rumput jelas lebih hijau di sisi ini."
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_1.dlg.narrator"
+msgid "A fence blocks your path."
+msgstr "Pagar menghalangi jalanmu."
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_1.choice"
+msgid "Use ${item:ch1.forest_bolt_cutter}?"
+msgstr "Gunakan ${item:ch1.forest_bolt_cutter}?"
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_1.choice.Use ${item:ch1.forest_bolt_cutter}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_1.choice.Use ${item:ch1.forest_bolt_cutter}?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_2.dlg.lacie"
+msgid "I'd rather not go back in there."
+msgstr "Aku lebih baik tidak kembali ke sana."
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_2.dlg.lacie"
+msgid "The grass is definitely greener on this side."
+msgstr "Rumput jelas lebih hijau di sisi ini."
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_2.dlg.narrator"
+msgid "A fence blocks your path."
+msgstr "Pagar menghalangi jalanmu."
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_2.choice"
+msgid "Use ${item:ch1.forest_bolt_cutter}?"
+msgstr "Gunakan ${item:ch1.forest_bolt_cutter}?"
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_2.choice.Use ${item:ch1.forest_bolt_cutter}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_2.choice.Use ${item:ch1.forest_bolt_cutter}?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_3.dlg.narrator"
+msgid "A fence blocks your path."
+msgstr "Pagar menghalangi jalanmu."
+
+msgid "A long fence."
+msgstr "Pagar panjang."
+
+msgctxt "events.Ch1_Forest_LockedSite.misc_fence_door.dlg.narrator"
+msgid "That doesn't seem like a good idea."
+msgstr "Itu sepertinya bukan ide yang bagus."
+
+msgid "There's no way I'm going back in there."
+msgstr "Tidak mungkin aku kembali ke sana."
+
+msgid "There's a note on the floor:"
+msgstr "Ada catatan di lantai:"
+
+msgid "The petal trail ends here."
+msgstr "Jejak kelopak berakhir di sini."
+
+msgid "They didn't make it to the exit..."
+msgstr "Mereka tidak sampai ke pintu keluar..."

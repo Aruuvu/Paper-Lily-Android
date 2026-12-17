@@ -1,0 +1,88 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "It seems to like the white tree."
+msgstr "Sepertinya dia menyukai pohon putih itu."
+
+msgid "Take ${item:ch1.doorknob_grave}?"
+msgstr "Ambil ${item:ch1.doorknob_grave}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_3.item_doorknob_get.choice.Take ${item:ch1.doorknob_grave}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_3.item_doorknob_get.choice.Take ${item:ch1.doorknob_grave}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Fallen white leaves surround the tree."
+msgstr "Daun-daun putih yang gugur mengelilingi pohon itu."
+
+msgid "Take some ${item:ch1.lakeside_petals_white}?"
+msgstr "Ambil beberapa ${item:ch1.lakeside_petals_white}?"
+
+msgctxt "events.Ch1_Forest_Lakeside_3.misc_leaves.choice.Take some ${item:ch1.lakeside_petals_white}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_3.misc_leaves.choice.Take some ${item:ch1.lakeside_petals_white}?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Forest_Lakeside_3.misc_log.dlg.narrator"
+msgid "A wooden log."
+msgstr "Sebatang kayu gelondongan."
+
+msgid "It's too short to use as a bridge."
+msgstr "Terlalu pendek untuk dijadikan jembatan."
+
+msgctxt "events.Ch1_Forest_Lakeside_3.misc_log_push.dlg.narrator"
+msgid "A wooden log."
+msgstr "Sebatang kayu gelondongan."
+
+msgid "I could use this to cross the river..."
+msgstr "Aku bisa memakai ini untuk menyeberangi sungai..."
+
+msgid "Push it into the water?"
+msgstr "Dorong ke air?"
+
+msgctxt "events.Ch1_Forest_Lakeside_3.misc_log_push.choice.Push it into the water?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Lakeside_3.misc_log_push.choice.Push it into the water?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Something's weird about this spot, but you don't know what it is."
+msgstr "Ada yang aneh dengan tempat ini, tapi kamu tidak tahu apa."
+
+msgid "It's just trees... right?"
+msgstr "Ini cuma pepohonan... kan?"
+
+msgid "The passage is camouflaged."
+msgstr "Jalan masuknya tersamar."
+
+msgid "There's no way to open it from this side."
+msgstr "Tidak ada cara membukanya dari sisi ini."
+
+msgid "A beautiful tree with white leaves."
+msgstr "Sebuah pohon indah berdaun putih."
+
+msgctxt "events.Ch1_Forest_Lakeside_3.misc_water.dlg.narrator"
+msgid "It's too far to jump."
+msgstr "Terlalu jauh untuk melompat."
+
+msgid "The river fades into obscurity."
+msgstr "Sungai itu menghilang ke dalam kegelapan."
+
+msgctxt "events.Ch1_Forest_Lakeside_3.move_cross_water_north.dlg.narrator"
+msgid "It's too far to jump."
+msgstr "Terlalu jauh untuk melompat."
+
+msgctxt "events.Ch1_Forest_Lakeside_3.move_cross_water_south.dlg.narrator"
+msgid "It's too far to jump."
+msgstr "Terlalu jauh untuk melompat."
+
+msgid "White leaves cover the ground."
+msgstr "Daun-daun putih menutupi tanah."

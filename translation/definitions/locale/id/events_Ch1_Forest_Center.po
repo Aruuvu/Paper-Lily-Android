@@ -1,0 +1,1461 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Welcome."
+msgstr "Selamat datang."
+
+msgid "5 coins each."
+msgstr "5 koin per ekor."
+
+msgid "Buy a fish?"
+msgstr "Beli ikan?"
+
+msgid "Buy"
+msgstr "Beli"
+
+msgid "Buy all"
+msgstr "Beli semuanya"
+
+msgid "Talk"
+msgstr "Ngobrol"
+
+msgctxt "events.Ch1_Forest_Center.chr_alba.choice.Buy a fish?"
+msgid "Never mind"
+msgstr "Nggak jadi"
+
+msgctxt "events.Ch1_Forest_Center.chr_alba.dlg.narrator"
+msgid "You don't have enough coins."
+msgstr "Koinmu nggak cukup."
+
+msgid "(She looks intimidating...)"
+msgstr "(Dia terlihat mengintimidasi...)"
+
+msgid "What're you staring at?"
+msgstr "Kamu menatap apa?"
+
+msgid "You heard me. 5 coins each, no haggling."
+msgstr "Kamu dengar aku. 5 koin per ekor, nggak bisa ditawar."
+
+msgid "Or, you could buy all my fish for 10 coins. It's a pretty good deal and I get to take the rest of the day off."
+msgstr "Atau, kamu bisa beli semua ikanku seharga 10 koin. Itu penawaran yang cukup bagus dan aku bisa libur sisa hari ini."
+
+msgid "(What kind of deal is that...?)"
+msgstr "(Penawaran macam apa itu...?)"
+
+msgid "I'll take one."
+msgstr "Aku ambil satu."
+
+msgid "I'll take all of them."
+msgstr "Aku ambil semuanya."
+
+msgid "I don't even have 5 coins."
+msgstr "Aku bahkan nggak punya 5 koin."
+
+msgid "No thanks"
+msgstr "Nggak, makasih"
+
+msgid "Does that sound like my problem? 5 coins each, no exceptions."
+msgstr "Apa itu kedengarannya seperti masalahku? 5 koin per ekor, nggak ada pengecualian."
+
+msgid "Ready to buy?"
+msgstr "Siap membeli?"
+
+msgid "What will I use the fish for?"
+msgstr "Ikan itu akan kupakai untuk apa?"
+
+msgid "What do I care?"
+msgstr "Memangnya aku peduli?"
+
+msgid "Will you at least grill it?"
+msgstr "Setidaknya mau memanggangnya?"
+
+msgid "Do I look like a buffet?! Scram."
+msgstr "Apa aku terlihat seperti prasmanan?! Pergi sana."
+
+msgid "Where can I find more coins?"
+msgstr "Di mana aku bisa menemukan lebih banyak koin?"
+
+msgid "Sorry...! Please forget about it."
+msgstr "Maaf...! Tolong lupakan saja."
+
+msgid "She doesn't seem like she wants to talk."
+msgstr "Kayaknya dia nggak mau ngobrol."
+
+msgid "Welcome~"
+msgstr "Selamat datang~"
+
+msgid "We're out of stock for today, so come back again soon."
+msgstr "Stok kami habis hari ini, jadi datang lagi lain kali."
+
+msgid "Business is booming. Today was a good day."
+msgstr "Bisnis lagi ramai. Hari ini hari yang bagus."
+
+msgid "You should have rotted down there."
+msgstr "Kamu seharusnya membusuk di bawah sana."
+
+msgid "Just like my fish."
+msgstr "Seperti ikanku."
+
+msgid "Alba is counting the money she earned today."
+msgstr "Alba sedang menghitung uang yang dia hasilkan hari ini."
+
+msgid "Aoi."
+msgstr "Aoi."
+
+msgid "Lacie!! Thank you!"
+msgstr "Lacie!! Makasih!"
+
+msgctxt "events.Ch1_Forest_Center.chr_aoi.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "(I was going to say that...)"
+msgstr "(Aku baru mau mengatakan itu...)"
+
+msgid "Thanks to your idea, we managed to get out!!"
+msgstr "Berkat idemu, kita berhasil keluar!!"
+
+msgid "Ah, No... thank you."
+msgstr "Ah, nggak... makasih."
+
+msgid "Um... also... with the fish lady..."
+msgstr "Um... juga... soal perempuan penjual ikan itu..."
+
+msgid "I mean... um..."
+msgstr "Maksudku... um..."
+
+msgctxt "events.Ch1_Forest_Center.chr_aoi.dlg.aoi"
+msgid "..."
+msgstr "..."
+
+msgid "You're nice."
+msgstr "Kamu baik."
+
+msgctxt "events.Ch1_Forest_Center.chr_aoi.dlg.aoi"
+msgid "...!"
+msgstr "...!"
+
+msgid "Heheh I'm glad I met you Lacie!"
+msgstr "Heheh, aku senang bertemu denganmu, Lacie!"
+
+msgid "And I'm glad you had those amazing scissors!"
+msgstr "Dan aku senang kamu punya gunting yang luar biasa itu!"
+
+msgid "They really saved us both."
+msgstr "Gunting itu benar-benar menyelamatkan kita berdua."
+
+msgid "I hope I'll be able to have such cool scissors some day too!"
+msgstr "Semoga suatu hari nanti aku juga bisa punya gunting sekeren itu!"
+
+msgid "Oh... yeah."
+msgstr "Oh... iya."
+
+msgid "You can keep them."
+msgstr "Kamu boleh menyimpannya."
+
+msgid "WHAAAT?!"
+msgstr "APAAA?!"
+
+msgid "But Lacie, what if you need them!"
+msgstr "Tapi Lacie, bagaimana kalau kamu membutuhkannya!"
+
+msgid "I'll be fine."
+msgstr "Aku akan baik-baik saja."
+
+msgid "Wow!!"
+msgstr "Wah!!"
+
+msgid "Thank you so much!"
+msgstr "Makasih banyak!"
+
+msgid "This is the best gift anyone's ever given me!"
+msgstr "Ini hadiah terbaik yang pernah diberikan siapa pun padaku!"
+
+msgid "What will you do now?"
+msgstr "Apa yang akan kamu lakukan sekarang?"
+
+msgid "Well... I'm... looking for something. Some answers, I guess."
+msgstr "Yah... aku... sedang mencari sesuatu. Beberapa jawaban, kurasa."
+
+msgid "For now, I need to go through the locked site."
+msgstr "Untuk saat ini, aku harus melewati situs terkunci itu."
+
+msgid "Ohh!"
+msgstr "Ohh!"
+
+msgid "Be careful in there."
+msgstr "Hati-hati di sana."
+
+msgid "I have a tip! Always hide in the bushes!"
+msgstr "Aku punya tips! Selalu bersembunyi di semak-semak!"
+
+msgid "Thank you."
+msgstr "Makasih."
+
+msgid "Are you leaving?"
+msgstr "Kamu mau pergi?"
+
+msgid "Oh, yeah, back to work for me heheh."
+msgstr "Oh, iya, aku kembali kerja, heheh."
+
+msgid "I've had enough adventures..."
+msgstr "Aku sudah cukup berpetualang..."
+
+msgid "Is that good?"
+msgstr "Apa itu bagus?"
+
+msgid "I'm not looking forward to it..."
+msgstr "Aku nggak menantikannya..."
+
+msgid "But.. it's where I live, so..."
+msgstr "Tapi.. di sanalah aku tinggal, jadi..."
+
+msgid "Maybe we'll meet again?"
+msgstr "Mungkin kita akan bertemu lagi?"
+
+msgid "Yeah."
+msgstr "Iya."
+
+msgid "(That would be nice.)"
+msgstr "(Itu akan menyenangkan.)"
+
+msgid "This isn't goodbye, okay!?"
+msgstr "Ini bukan selamat tinggal, oke!?"
+
+msgid "Oh, okay."
+msgstr "Oh, oke."
+
+msgid "Then..."
+msgstr "Kalau begitu..."
+
+msgid "See you later!"
+msgstr "Sampai jumpa lagi!"
+
+msgid "See you."
+msgstr "Sampai jumpa."
+
+msgid "(I feel like I should have said more... Why am I so bad with words?)"
+msgstr "(Rasanya aku seharusnya mengatakan lebih banyak... Kenapa aku seburuk ini dalam berkata-kata?)"
+
+msgid "(Sigh... I just have to make sure to say it next time we meet.)"
+msgstr "(Huh... aku harus memastikan untuk mengatakannya lain kali kita bertemu.)"
+
+msgid "Mee-mee-mee-"
+msgstr "Se-se-se-"
+
+msgctxt "events.Ch1_Forest_Center.chr_kozmo.dlg.lacie"
+msgid "...?"
+msgstr "...?"
+
+msgid "Mee-meet!"
+msgstr "Se-sen-sen-"
+
+msgctxt "events.Ch1_Forest_Center.chr_kozmo.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Uh...N-N-Nice to... meet..."
+msgstr "Uh... S-s-senang... bertemu..."
+
+msgctxt "events.Ch1_Forest_Center.chr_kozmo.dlg.kozmo"
+msgid "..."
+msgstr "..."
+
+msgid "A-a-apologies. I-I-I'm not very good at speaking under pressure."
+msgstr "M-m-maaf. A-a-aku nggak terlalu pandai bicara di bawah tekanan."
+
+msgid "(He's worse than me...)"
+msgstr "(Dia lebih buruk dariku...)"
+
+msgid "Kozmo."
+msgstr "Kozmo."
+
+msgid "...What?"
+msgstr "...Apa?"
+
+msgid "Oh... Y-y-you didn't ask for my name."
+msgstr "Oh... K-k-kamu nggak menanyakan namaku."
+
+msgid "Yeah... I didn't."
+msgstr "Iya... memang nggak."
+
+msgid "Th-This interaction is not enjoyable."
+msgstr "I-interaksi ini nggak menyenangkan."
+
+msgid "It's nice to meet you, Kozmo."
+msgstr "Senang bertemu denganmu, Kozmo."
+
+msgctxt "events.Ch1_Forest_Center.chr_kozmo.dlg.kozmo"
+msgid "...!"
+msgstr "...!"
+
+msgid "L-l-likewise, ...erm...?"
+msgstr "S-s-sama-sama, ...erm...?"
+
+msgid "Your-your..your-"
+msgstr "Namamu-namamu..namamu-"
+
+msgid "Your name is...?"
+msgstr "Namamu...?"
+
+msgctxt "events.Ch1_Forest_Center.chr_kozmo.dlg.lacie"
+msgid "Oh."
+msgstr "Oh."
+
+msgid "It's um... It's not important."
+msgstr "Um... Itu nggak penting."
+
+msgid "O-oh... okay..."
+msgstr "O-oh... oke..."
+
+msgid "So..."
+msgstr "Jadi..."
+
+msgid "Why are you so bad at speaking?"
+msgstr "Kenapa kamu seburuk itu dalam bicara?"
+
+msgid "What are you doing here?"
+msgstr "Apa yang kamu lakukan di sini?"
+
+msgid "(Knock on his head)"
+msgstr "(Ketuk kepalanya)"
+
+msgctxt "events.Ch1_Forest_Center.chr_kozmo.choice.So..."
+msgid "Never mind"
+msgstr "Nggak jadi"
+
+msgid "Y-y-y-you think I'm bad at speaking...?"
+msgstr "K-k-k-kamu pikir aku buruk dalam bicara...?"
+
+msgid "Well... you said it yourself, did you not?"
+msgstr "Yah... kamu sendiri yang bilang, kan?"
+
+msgid "Oh... w-well..."
+msgstr "Oh... y-yah..."
+
+msgid "Th-Th-The truth is..."
+msgstr "S-s-sebenarnya..."
+
+msgid "I-I-I've been told I sometimes....."
+msgstr "A-a-aku pernah dibilang aku kadang-kadang....."
+
+msgid "S-s-stutter...!"
+msgstr "G-g-gagap...!"
+
+msgid "Oh. I'm sorry to hear that."
+msgstr "Oh. Aku turut prihatin mendengarnya."
+
+msgid "D-d-d-do you think I stutter?!?"
+msgstr "A-a-a-apa menurutmu aku gagap?!?"
+
+msgid "(Do I think Kozmo stutters...?)"
+msgstr "(Apa menurutku Kozmo gagap...?)"
+
+msgid "It's not my place to say."
+msgstr "Bukan tempatku untuk mengatakannya."
+
+msgid "Yes, it's very obvious."
+msgstr "Iya, itu sangat jelas."
+
+msgid "O-oh... That's okay."
+msgstr "O-oh... Nggak apa-apa."
+
+msgid "M-m-maybe I've improved, and it's not so noticeable!"
+msgstr "M-m-mungkin aku sudah membaik, dan nggak terlalu kentara!"
+
+msgid "Maybe."
+msgstr "Mungkin."
+
+msgid "O-oh dear......"
+msgstr "O-oh, ya ampun......"
+
+msgid "Do you live here?"
+msgstr "Apa kamu tinggal di sini?"
+
+msgid "N-no.. Not many of us live in the forest."
+msgstr "N-nggak.. Nggak banyak dari kami yang tinggal di hutan."
+
+msgid "I-it's too distant, you see..."
+msgstr "I-ini terlalu jauh, kamu tahu..."
+
+msgid "Too distant to... what, exactly?"
+msgstr "Terlalu jauh untuk... apa, tepatnya?"
+
+msgid "T-t-the city, mainly."
+msgstr "K-k-kota, terutama."
+
+msgid "How do you get to the city from here?"
+msgstr "Bagaimana kamu pergi ke kota dari sini?"
+
+msgid "Is-is-is-is this a quiz?"
+msgstr "A-a-a-apa ini kuis?"
+
+msgid "No, I..."
+msgstr "Nggak, aku..."
+
+msgid "We-well... It's... um... y-y-you can... you can take the bus... o-o-or the train..."
+msgstr "Y-yah... Ini... um... k-k-kamu bisa... kamu bisa naik bus... a-a-atau kereta..."
+
+msgid "Don't you know this though?"
+msgstr "Bukankah kamu tahu ini?"
+
+msgid "Come to think of it, where are you from?"
+msgstr "Ngomong-ngomong, kamu dari mana?"
+
+msgid "I should be going."
+msgstr "Aku harus pergi."
+
+msgid "A-a-a-a don't do that! It's fragile!"
+msgstr "A-a-a-a jangan lakukan itu! Itu rapuh!"
+
+msgid "S-s-s-s-stop...!!"
+msgstr "B-b-b-b-berhenti...!!"
+
+msgid "Um... this isn't what I expected..."
+msgstr "Um... ini bukan yang kuharapkan..."
+
+msgid "Wh-wh-what have you done..!? Oh no, oh no, oh no."
+msgstr "A-a-apa yang sudah kamu lakukan..!? Oh nggak, oh nggak, oh nggak."
+
+msgid "Please help me!"
+msgstr "Tolong aku!"
+
+msgid "P-p-please find me a new head!"
+msgstr "T-t-tolong carikan aku kepala baru!"
+
+msgid "A new head..?"
+msgstr "Kepala baru..?"
+
+msgid "A-a-anything hollow can serve as one, please!"
+msgstr "A-a-apa pun yang berongga bisa jadi kepala, tolong!"
+
+msgid "H-h-h-hurry!"
+msgstr "C-c-c-cepat!"
+
+msgid "If it all escapes I'll...I'll-"
+msgstr "Kalau semuanya keluar, aku akan... aku-"
+
+msgid "Knock again?"
+msgstr "Ketuk lagi?"
+
+msgctxt "events.Ch1_Forest_Center.chr_kozmo.choice.Knock again?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Center.chr_kozmo.choice.Knock again?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A large amount of something leaks from Kozmo."
+msgstr "Sejumlah besar sesuatu bocor dari Kozmo."
+
+msgid "I should hurry."
+msgstr "Aku harus buru-buru."
+
+msgid "Kozmo sways left and right."
+msgstr "Kozmo bergoyang ke kiri dan ke kanan."
+
+msgid "Kozmo is sporting a new head."
+msgstr "Kozmo memakai kepala baru."
+
+msgid "P-p-p-p-p-please... give me a moment..."
+msgstr "T-t-t-t-t-tolong... beri aku waktu sebentar..."
+
+msgid "Apologize?"
+msgstr "Minta maaf?"
+
+msgctxt "events.Ch1_Forest_Center.chr_kozmo_2.choice.Apologize?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Center.chr_kozmo_2.choice.Apologize?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "I'm sorry if I was rude."
+msgstr "Maaf kalau aku kasar."
+
+msgid "I'm not very good at... interacting with people either."
+msgstr "Aku juga nggak terlalu pandai... berinteraksi dengan orang."
+
+msgid "I don't get much practice."
+msgstr "Aku nggak banyak berlatih."
+
+msgid "R-r-really?"
+msgstr "B-b-benarkah?"
+
+msgid "Mhm..."
+msgstr "Mhm..."
+
+msgid "I think it's okay that you stutter."
+msgstr "Menurutku nggak apa-apa kalau kamu gagap."
+
+msgid "At least you're still able to convey your feelings."
+msgstr "Setidaknya kamu masih bisa menyampaikan perasaanmu."
+
+msgid "Thank you for reassuring me!"
+msgstr "Makasih sudah menenangkanku!"
+
+msgid "(Phew...)"
+msgstr "(Fiuh...)"
+
+msgid "Kozmo's clothes remain here."
+msgstr "Pakaian Kozmo tetap di sini."
+
+msgid "Kozmo isn't here anymore."
+msgstr "Kozmo sudah nggak di sini lagi."
+
+msgid "A pleasure."
+msgstr "Senang bertemu denganmu."
+
+msgid "Huh?"
+msgstr "Hah?"
+
+msgid "You're not from around here."
+msgstr "Kamu bukan dari sekitar sini."
+
+msgid "How do you know?"
+msgstr "Bagaimana kamu tahu?"
+
+msgid "You wander around anxiously."
+msgstr "Kamu berkeliaran dengan cemas."
+
+msgid "Oh..."
+msgstr "Oh..."
+
+msgid "Sit if you wish... The fire is captivating."
+msgstr "Duduklah kalau mau... Apinya memikat."
+
+msgid "No... thank you."
+msgstr "Nggak... makasih."
+
+msgid "What should I say?"
+msgstr "Apa yang harus kukatakan?"
+
+msgid "\"Are you a bug?\""
+msgstr "\"Apa kamu serangga?\""
+
+msgid "\"Can you help me?\""
+msgstr "\"Bisakah kamu membantuku?\""
+
+msgid "About the reward"
+msgstr "Tentang hadiahnya"
+
+msgid "You have wings."
+msgstr "Kamu punya sayap."
+
+msgid "What of it?"
+msgstr "Memangnya kenapa?"
+
+msgid "Are you a butterfly?"
+msgstr "Apa kamu kupu-kupu?"
+
+msgid "...Disgusting."
+msgstr "...Menjijikkan."
+
+msgctxt "events.Ch1_Forest_Center.chr_milion.dlg.lacie"
+msgid "Oh."
+msgstr "Oh."
+
+msgid "A-a-a moth is the correct term. It-it-it must be your first encounter with one."
+msgstr "N-n-ngengat adalah istilah yang benar. I-i-ini pasti pertemuan pertamamu dengan ngengat."
+
+msgid "Th-Th-Th-They say if you meet all 9 moths you'll get a reward."
+msgstr "K-k-k-katanya kalau kamu bertemu semua 9 ngengat, kamu akan dapat hadiah."
+
+msgid "Folklore is all it is. Why would anyone give you a reward?"
+msgstr "Itu cuma cerita rakyat. Kenapa ada orang yang memberimu hadiah?"
+
+msgid "So-so-sometimes, you get rewarded for hard work. I-I-I've already met f-f-four."
+msgstr "K-k-kadang-kadang, kamu dapat hadiah karena kerja keras. A-a-aku sudah bertemu e-e-empat."
+
+msgid "What a fool. Nobody will reward you for a scavenger hunt. The world is not a playground."
+msgstr "Dasar bodoh. Nggak ada yang akan memberimu hadiah untuk permainan berburu benda. Dunia ini bukan taman bermain."
+
+msgid "... Y-y-you're too grim, Milion."
+msgstr "... K-k-kamu terlalu suram, Milion."
+
+msgid "Wh-what do you think, lady?"
+msgstr "A-a-apa menurutmu, Nona?"
+
+msgid "(What do I think...?)"
+msgstr "(Apa menurutku...?)"
+
+msgid "The world is really unfair"
+msgstr "Dunia ini benar-benar nggak adil"
+
+msgid "Hard work pays off"
+msgstr "Kerja keras membuahkan hasil"
+
+msgid "S-s-s-such pessimistic views..."
+msgstr "P-p-p-pandangan yang pesimis sekali..."
+
+msgid "It's wise to be realistic."
+msgstr "Bijak untuk bersikap realistis."
+
+msgid "W-w-w-well said!"
+msgstr "B-b-b-bagus sekali!"
+
+msgid "I envy your naivety."
+msgstr "Aku iri pada kepolosanmu."
+
+msgid "Just like this warm flame, your innocence too will soon be extinguished."
+msgstr "Seperti nyala api yang hangat ini, kepolosanmu pun akan segera padam."
+
+msgid "A moth, if you really care for such simplifications."
+msgstr "Ngengat, kalau kamu benar-benar peduli pada penyederhanaan seperti itu."
+
+msgid "I see..."
+msgstr "Aku mengerti..."
+
+msgid "I have a question."
+msgstr "Aku punya pertanyaan."
+
+msgid "Do you happen to know where I could lift a curse?"
+msgstr "Apa kamu tahu di mana aku bisa menghilangkan kutukan?"
+
+msgid "You must seek Red."
+msgstr "Kamu harus mencari Red."
+
+msgid "Yeah... This isn't the first time I've heard that name."
+msgstr "Iya... Ini bukan pertama kalinya aku mendengar nama itu."
+
+msgid "Everyone has heard that name."
+msgstr "Semua orang pernah mendengar nama itu."
+
+msgid "Red cures all sorts of ailments... For a hefty price."
+msgstr "Red menyembuhkan segala macam penyakit... Dengan harga yang mahal."
+
+msgid "..?"
+msgstr "..?"
+
+msgid "That one doesn't do anything for free."
+msgstr "Yang satu itu nggak melakukan apa pun secara gratis."
+
+msgid "The moth is entranced by the fire pit."
+msgstr "Ngengat itu terpesona oleh lubang api."
+
+msgid "So after I find 8 more moths I'll get rewarded?"
+msgstr "Jadi setelah aku menemukan 8 ngengat lagi, aku akan dapat hadiah?"
+
+msgid "As I stated, it's nothing but a myth."
+msgstr "Seperti yang sudah kukatakan, itu nggak lebih dari mitos."
+
+msgid "So... What kind of reward would it be?"
+msgstr "Jadi... Hadiahnya akan seperti apa?"
+
+msgid "I'll discuss no further with you."
+msgstr "Aku nggak akan membahasnya lebih jauh denganmu."
+
+msgid "Milion is ignoring you."
+msgstr "Milion mengabaikanmu."
+
+msgid "This is quite amusing."
+msgstr "Ini cukup menghibur."
+
+msgctxt "events.Ch1_Forest_Center.chr_milion_post_tree.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "It's been a while since anything interesting happened around here."
+msgstr "Sudah lama nggak ada hal menarik yang terjadi di sekitar sini."
+
+msgid "Milion is smiling."
+msgstr "Milion tersenyum."
+
+msgid "(I've only been here for a little while and I already have a lead.)"
+msgstr "(Aku baru sebentar di sini dan aku sudah dapat petunjuk.)"
+
+msgid "(I really didn't think this would be where I might find my answers...)"
+msgstr "(Aku benar-benar nggak menyangka di sinilah aku mungkin menemukan jawabanku...)"
+
+msgid "Finally..."
+msgstr "Akhirnya..."
+
+msgid "A curse, huh?"
+msgstr "Kutukan, ya?"
+
+msgid "It sounds probable, but how did it happen?"
+msgstr "Kedengarannya masuk akal, tapi bagaimana itu bisa terjadi?"
+
+msgid "And who... or what, cursed me?"
+msgstr "Dan siapa... atau apa, yang mengutukku?"
+
+msgid "And why?"
+msgstr "Dan kenapa?"
+
+msgid "There's too many questions."
+msgstr "Terlalu banyak pertanyaan."
+
+msgid "(I wonder if I can call Hiro from here.)"
+msgstr "(Aku penasaran apa aku bisa menelepon Hiro dari sini.)"
+
+msgid "(Looks like I have no reception... Should I try anyways?)"
+msgstr "(Kayaknya aku nggak dapat sinyal... Haruskah kucoba saja?)"
+
+msgid "(It works?!)"
+msgstr "(Berhasil?!)"
+
+msgid "LACIE?!"
+msgstr "LACIE?!"
+
+msgctxt "events.Ch1_Forest_Center.event_hiro_call.dlg.lacie"
+msgid "Hiro!"
+msgstr "Hiro!"
+
+msgid "Are you okay? How are you calling me? Are you back? Did you find out-"
+msgstr "Kamu baik-baik saja? Bagaimana kamu bisa meneleponku? Kamu sudah kembali? Apa kamu sudah tahu-"
+
+msgid "Wait-"
+msgstr "Tunggu-"
+
+msgid "ARE YOU HURT?! DO YOU NEED ME TO COME THERE? ARE YOU IN DANGER?"
+msgstr "KAMU TERLUKA?! APA KAMU BUTUH AKU DATANG KE SANA? APA KAMU DALAM BAHAYA?"
+
+msgid "I swear I'll get one of those letters and meet you in a jiffy! A jiffy!!-"
+msgstr "Aku bersumpah aku akan mendapatkan salah satu surat itu dan menemuimu secepatnya! Secepatnya!!-"
+
+msgid "I'm fine."
+msgstr "Aku baik-baik saja."
+
+msgid "Oh, thank goodness."
+msgstr "Oh, syukurlah."
+
+msgid "It seems to be safe where I am right now, so I just.. tried calling you."
+msgstr "Kayaknya aman di tempatku sekarang, jadi aku cuma.. mencoba meneleponmu."
+
+msgid "...and it worked."
+msgstr "...dan berhasil."
+
+msgid "Huh... that doesn't make much sense."
+msgstr "Hah... itu nggak terlalu masuk akal."
+
+msgid "It doesn't, does it..."
+msgstr "Memang nggak, ya..."
+
+msgid "Tell me everything, where are you?!"
+msgstr "Ceritakan semuanya padaku, kamu di mana?!"
+
+msgid "I'm... in a forest."
+msgstr "Aku... di hutan."
+
+msgid "A forest?! You didn't pack bug spray!"
+msgstr "Hutan?! Kamu nggak membawa semprotan anti serangga!"
+
+msgid "There's more dangerous things here than bugs."
+msgstr "Ada hal-hal yang lebih berbahaya di sini daripada serangga."
+
+msgid "But don't worry, I've got it handled."
+msgstr "Tapi jangan khawatir, aku bisa mengatasinya."
+
+msgid "I just need to find a light..."
+msgstr "Aku cuma perlu menemukan cahaya..."
+
+msgid "I just needed to find a light and..."
+msgstr "Aku cuma perlu menemukan cahaya dan..."
+
+msgid "Lacie no! Lights ATTRACT bugs!"
+msgstr "Lacie, jangan! Cahaya MENARIK serangga!"
+
+msgid "Hiro, I don't care about tiny bugs."
+msgstr "Hiro, aku nggak peduli soal serangga kecil."
+
+msgid "Just trying to lighten the mood~"
+msgstr "Aku cuma mencoba mencairkan suasana~"
+
+msgid "That's my job."
+msgstr "Itu tugasku."
+
+msgid "Mhm."
+msgstr "Mhm."
+
+msgid "Don't use up all your battery now."
+msgstr "Jangan habiskan bateraimu sekarang."
+
+msgid "Remember you can use the flashlight from your phone if you need a light."
+msgstr "Ingat, kamu bisa memakai senter dari ponselmu kalau butuh cahaya."
+
+msgid "That's true. How could I forget?"
+msgstr "Benar juga. Bagaimana aku bisa lupa?"
+
+msgid "But it will use up my battery... I might not be able to call you again if that's the case."
+msgstr "Tapi itu akan menghabiskan bateraiku... Aku mungkin nggak bisa meneleponmu lagi kalau begitu."
+
+msgid "It's up to you to decide if you need it."
+msgstr "Terserah kamu untuk memutuskan apakah kamu membutuhkannya."
+
+msgid "Alright, I'll go now."
+msgstr "Baiklah, aku pergi sekarang."
+
+msgid "You've got this!"
+msgstr "Kamu pasti bisa!"
+
+msgid "Cellphone"
+msgstr "Ponsel"
+
+msgid "My personal phone. Hiro bought it for me. It may be used as a flashlight."
+msgstr "Ponsel pribadiku. Hiro membelikannya untukku. Ponsel ini bisa dipakai sebagai senter."
+
+msgid "I-I-I wouldn't do that if I were you. Fairy demons are vile, the worst."
+msgstr "A-a-aku nggak akan melakukan itu kalau jadi kamu. Iblis peri itu keji, yang terburuk."
+
+msgctxt "events.Ch1_Forest_Center.event_milion_react_kozmo_dead.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "(I was too late.)"
+msgstr "(Aku terlambat.)"
+
+msgid "Um..."
+msgstr "Um..."
+
+msgid "Is he..."
+msgstr "Apa dia..."
+
+msgctxt "events.Ch1_Forest_Center.event_milion_react_kozmo_dead.dlg.milion"
+msgid "Hm?"
+msgstr "Hm?"
+
+msgid "Shouldn't you know? You're the sole cause of that."
+msgstr "Bukankah kamu seharusnya tahu? Kamulah satu-satunya penyebabnya."
+
+msgid "....."
+msgstr "....."
+
+msgid "That tree... is massive..."
+msgstr "Pohon itu... besar sekali..."
+
+msgid "This probably marks the center of this place. Which means..."
+msgstr "Ini mungkin menandai pusat tempat ini. Artinya..."
+
+msgid "This is where the search really begins."
+msgstr "Di sinilah pencarian benar-benar dimulai."
+
+msgid "(She's not a bug...)"
+msgstr "(Dia bukan serangga...)"
+
+msgctxt "events.Ch1_Forest_Center.item_bugnet_on_milion.dlg.milion"
+msgid "...?"
+msgstr "...?"
+
+msgid "U-um... It's nothing..."
+msgstr "U-um... Nggak ada apa-apa..."
+
+msgid "(The bug net is not large enough.)"
+msgstr "(Jaring serangganya nggak cukup besar.)"
+
+msgid "This is..."
+msgstr "Ini..."
+
+msgid "I know this craftsmanship."
+msgstr "Aku kenal kerajinan tangan ini."
+
+msgid "I could recognize it anywhere."
+msgstr "Aku bisa mengenalinya di mana pun."
+
+msgctxt "events.Ch1_Forest_Center.item_candle_blue_on_milion.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "What do you mean?"
+msgstr "Maksudmu apa?"
+
+msgid "It's nothing."
+msgstr "Nggak ada apa-apa."
+
+msgid "That didn't sound like nothing."
+msgstr "Itu nggak terdengar seperti nggak ada apa-apa."
+
+msgctxt "events.Ch1_Forest_Center.item_candle_blue_on_milion.dlg.milion"
+msgid "..."
+msgstr "..."
+
+msgid "The candle is already lit."
+msgstr "Lilinnya sudah menyala."
+
+msgid "A candle is not enough to light this campfire."
+msgstr "Sebatang lilin nggak cukup untuk menyalakan api unggun ini."
+
+msgid "There's no fire here."
+msgstr "Nggak ada api di sini."
+
+msgid "Is this a gift?"
+msgstr "Apa ini hadiah?"
+
+msgctxt "events.Ch1_Forest_Center.item_candle_on_milion.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "No."
+msgstr "Nggak."
+
+msgid "Pity."
+msgstr "Sayang sekali."
+
+msgid "What do you want?"
+msgstr "Kamu mau apa?"
+
+msgid "Can I get a refund?"
+msgstr "Bisakah aku minta pengembalian uang?"
+
+msgid "Absolutely not."
+msgstr "Sama sekali nggak bisa."
+
+msgid "That is one stinky fish."
+msgstr "Itu ikan yang bau sekali."
+
+msgctxt "events.Ch1_Forest_Center.item_fish_on_kozmo.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Ch1_Forest_Center.item_fish_on_kozmo.dlg.kozmo"
+msgid "Hm?"
+msgstr "Hm?"
+
+msgid "You didn't stutter?"
+msgstr "Kamu nggak gagap?"
+
+msgctxt "events.Ch1_Forest_Center.item_fish_on_kozmo.dlg.kozmo"
+msgid "...!"
+msgstr "...!"
+
+msgid "Is it a magic fish?!"
+msgstr "Apa itu ikan ajaib?!"
+
+msgid "Ah, you bought that from Alba's shop?"
+msgstr "Ah, kamu membeli itu dari toko Alba?"
+
+msgid "Yes."
+msgstr "Iya."
+
+msgid "Alba's merchandise is always top tier."
+msgstr "Barang dagangan Alba selalu kelas atas."
+
+msgid "Lovely gal."
+msgstr "Perempuan yang menawan."
+
+msgid "Flattery isn't going to get you anything, Milion."
+msgstr "Rayuan nggak akan memberimu apa-apa, Milion."
+
+msgid "What a shame."
+msgstr "Sayang sekali."
+
+msgid "(I seem to be interrupting something...)"
+msgstr "(Kayaknya aku mengganggu sesuatu...)"
+
+msgid "This tree has had enough fish for today."
+msgstr "Pohon ini sudah cukup makan ikan untuk hari ini."
+
+msgid "You're not doing that again."
+msgstr "Kamu nggak akan melakukan itu lagi."
+
+msgid "You hold out the fish in front of the mirror, like you just caught it."
+msgstr "Kamu mengulurkan ikan di depan cermin, seperti baru saja menangkapnya."
+
+msgid "You feel silly, so you stop."
+msgstr "Kamu merasa konyol, jadi kamu berhenti."
+
+msgid "Throw it down the hole?"
+msgstr "Lempar ke dalam lubang?"
+
+msgctxt "events.Ch1_Forest_Center.item_fish_on_mirror.choice.Throw it down the hole?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Center.item_fish_on_mirror.choice.Throw it down the hole?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "You listen for a while, but no impact sound can be heard this time."
+msgstr "Kamu mendengarkan sebentar, tapi kali ini nggak terdengar suara benturan."
+
+msgid "After six or so seconds, you hear the faint impact of the fish against something."
+msgstr "Setelah sekitar enam detik, kamu mendengar suara benturan ikan yang samar dengan sesuatu."
+
+msgid "Throw all your fish into the hole?"
+msgstr "Lempar semua ikanmu ke dalam lubang?"
+
+msgid "Throw all of them"
+msgstr "Lempar semuanya"
+
+msgid "Just throw one"
+msgstr "Lempar satu saja"
+
+msgid "Don't"
+msgstr "Jangan"
+
+msgid "You throw each and every fish into the hole."
+msgstr "Kamu melempar setiap ikan ke dalam lubang."
+
+msgid "Some of them make sounds when they hit the bottom, but many don't."
+msgstr "Sebagian mengeluarkan suara saat menghantam dasar, tapi banyak yang nggak."
+
+msgid "After a while, you run out of fish."
+msgstr "Setelah beberapa saat, ikanmu habis."
+
+msgid "Your hands smell terrible, and you feel like you accomplished nothing."
+msgstr "Tanganmu bau sekali, dan kamu merasa nggak mencapai apa-apa."
+
+msgid "No. You're not my type."
+msgstr "Nggak. Kamu bukan tipeku."
+
+msgid "(You're not her type.)"
+msgstr "(Kamu bukan tipenya.)"
+
+msgid "T-thanks! Y-you're a good person!"
+msgstr "M-makasih! K-kamu orang baik!"
+
+msgid "Is this head OK?"
+msgstr "Apa kepala ini oke?"
+
+msgid "T-t-this is... pretty good..."
+msgstr "I-i-ini... cukup bagus..."
+
+msgid "Glad that's solved."
+msgstr "Syukurlah itu selesai."
+
+msgid "Ju-just wondering though... where exactly did you get this?"
+msgstr "C-cuma penasaran... dari mana tepatnya kamu mendapatkan ini?"
+
+msgctxt "events.Ch1_Forest_Center.item_head_on_kozmo.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "I... I don't think the previous owner needs it anymore..."
+msgstr "Aku... kurasa pemilik sebelumnya nggak membutuhkannya lagi..."
+
+msgid "O-oh......."
+msgstr "O-oh......."
+
+msgid ".........."
+msgstr ".........."
+
+msgid "An empty lamp that fell from that post."
+msgstr "Lampu kosong yang jatuh dari tiang itu."
+
+msgid "Whatever was inside is gone."
+msgstr "Apa pun yang ada di dalamnya sudah hilang."
+
+msgid "Can I find a use for this?"
+msgstr "Bisakah aku menemukan kegunaan untuk ini?"
+
+msgid "Take ${item:ch1.forest_lamp_empty}?"
+msgstr "Ambil ${item:ch1.forest_lamp_empty}?"
+
+msgctxt "events.Ch1_Forest_Center.item_lamp_get.choice.Take ${item:ch1.forest_lamp_empty}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Center.item_lamp_get.choice.Take ${item:ch1.forest_lamp_empty}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "I can't reach up there."
+msgstr "Aku nggak bisa menjangkau ke atas sana."
+
+msgid "And even if I could, I can't see the point in fixing the lamp."
+msgstr "Dan kalaupun bisa, aku nggak melihat gunanya memperbaiki lampu itu."
+
+msgid "I still can't reach..."
+msgstr "Aku masih nggak bisa menjangkau..."
+
+msgid "Besides, it's not like a secret door will open just because I fixed this particular lamp."
+msgstr "Lagipula, bukan berarti pintu rahasia akan terbuka hanya karena aku memperbaiki lampu yang satu ini."
+
+msgid "There's seriously no point in that."
+msgstr "Benar-benar nggak ada gunanya."
+
+msgid "Fascinating creatures."
+msgstr "Makhluk yang menarik."
+
+msgid "Naturally emitting light can be a great asset to one's value."
+msgstr "Memancarkan cahaya secara alami bisa jadi aset besar bagi nilai seseorang."
+
+msgctxt "events.Ch1_Forest_Center.item_light_full_on_milion.dlg.lacie"
+msgid "...?"
+msgstr "...?"
+
+msgid "Is this OK?"
+msgstr "Apa ini oke?"
+
+msgid "I-I-I guess it could be worse..."
+msgstr "A-a-aku rasa ini bisa lebih buruk..."
+
+msgid "Thank you! I didn't think you would come back!"
+msgstr "Makasih! Aku nggak menyangka kamu akan kembali!"
+
+msgid "...It was my fault after all..."
+msgstr "...Bagaimanapun, itu salahku..."
+
+msgid "You're welcome, I suppose."
+msgstr "Sama-sama, kurasa."
+
+msgid "(Alba's eyes dart to your rune, so you quickly put it away.)"
+msgstr "(Mata Alba melirik ke runemu, jadi kamu cepat-cepat menyimpannya.)"
+
+msgid "Ooh! I-I-I also have a rock just like that. I b-b-buried it to keep it safe."
+msgstr "Ooh! A-a-aku juga punya batu seperti itu. A-a-aku menguburnya agar aman."
+
+msgid "Do you have nothing better to do than collecting rocks?"
+msgstr "Apa kamu nggak punya hal yang lebih baik untuk dilakukan selain mengumpulkan batu?"
+
+msgctxt "events.Ch1_Forest_Center.item_runes_on_milion.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Do you have nothing better to do than staring at a fire?"
+msgstr "Apa kamu nggak punya hal yang lebih baik untuk dilakukan selain menatap api?"
+
+msgctxt "events.Ch1_Forest_Center.item_runes_on_milion.dlg.milion"
+msgid "..."
+msgstr "..."
+
+msgid "You don't need that. My fish already taste great without it."
+msgstr "Kamu nggak butuh itu. Ikanku sudah enak tanpa itu."
+
+msgid "I-i-is that for me...?!"
+msgstr "A-a-apa itu untukku...?!"
+
+msgctxt "events.Ch1_Forest_Center.item_salt_on_kozmo.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "...No."
+msgstr "...Nggak."
+
+msgid "O-oh."
+msgstr "O-oh."
+
+msgid "Let's not provoke her."
+msgstr "Jangan memprovokasinya."
+
+msgid "Don't threaten me, kid."
+msgstr "Jangan ancam aku, bocah."
+
+msgid "I will shred you."
+msgstr "Aku akan mencabik-cabikmu."
+
+msgctxt "events.Ch1_Forest_Center.item_scissors_on_alba.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "I'd rather not go around cutting random cables."
+msgstr "Aku lebih suka nggak berkeliling memotong kabel sembarangan."
+
+msgid "P-p-please don't...! I'm fragile..."
+msgstr "T-t-tolong jangan...! Aku rapuh..."
+
+msgid "I would advise you not to challenge me."
+msgstr "Aku menyarankanmu untuk nggak menantangku."
+
+msgid "There's no need to break it."
+msgstr "Nggak perlu menghancurkannya."
+
+msgid "You could probably smash the mirror with this."
+msgstr "Kamu mungkin bisa menghancurkan cermin dengan ini."
+
+msgid "Break the mirror?"
+msgstr "Hancurkan cermin?"
+
+msgctxt "events.Ch1_Forest_Center.item_smash_mirror.choice.Break the mirror?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Center.item_smash_mirror.choice.Break the mirror?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "You prepare to break the mirror..."
+msgstr "Kamu bersiap menghancurkan cermin..."
+
+msgid "But you notice there's a door handle on it."
+msgstr "Tapi kamu menyadari ada gagang pintu di cermin itu."
+
+msgctxt "events.Ch1_Forest_Center.item_smash_mirror.dlg.narrator"
+msgid "It doesn't seem to be locked."
+msgstr "Kayaknya cermin itu nggak terkunci."
+
+msgid "I don't do barter."
+msgstr "Aku nggak menerima barter."
+
+msgid "N-n-no thank you."
+msgstr "N-n-nggak, makasih."
+
+msgid "I don't need it."
+msgstr "Aku nggak membutuhkannya."
+
+msgid "You may give it to someone who does."
+msgstr "Kamu boleh memberikannya pada seseorang yang membutuhkannya."
+
+msgid "Is this OK? I'm sorry, it's the only thing I could find..."
+msgstr "Apa ini oke? Maaf, ini satu-satunya yang bisa kutemukan..."
+
+msgid "W-Wow!! T-t-this is amazing...!!!"
+msgstr "W-Wah!! I-i-ini luar biasa...!!!"
+
+msgid "Thank you s-s-s-so much!"
+msgstr "Makasih b-b-b-banyak!"
+
+msgid "...You're... welcome...?"
+msgstr "...Sama... sama...?"
+
+msgid "(To each their own, I suppose)"
+msgstr "(Setiap orang punya seleranya sendiri, kurasa)"
+
+msgid "A bucket full of bones and other terrible-smelling organic garbage."
+msgstr "Ember penuh tulang dan sampah organik lain yang baunya mengerikan."
+
+msgid "A cable runs through here."
+msgstr "Sebuah kabel melintasi sini."
+
+msgid "The cable runs into the woods, against the cliff."
+msgstr "Kabel itu masuk ke hutan, menempel pada tebing."
+
+msgid "The cable runs into the woods."
+msgstr "Kabel itu masuk ke hutan."
+
+msgid "A campfire."
+msgstr "Api unggun."
+
+msgid "There's no fire, so right now it's just a camp."
+msgstr "Nggak ada api, jadi saat ini ini cuma perkemahan."
+
+msgid "A camp."
+msgstr "Sebuah perkemahan."
+
+msgid "The fire is on. It seems to produce heat too."
+msgstr "Apinya menyala. Kayaknya api itu juga menghasilkan panas."
+
+msgid "A crow standing on a stump."
+msgstr "Seekor gagak berdiri di atas tunggul pohon."
+
+msgid "They're everywhere, huh?"
+msgstr "Mereka ada di mana-mana, ya?"
+
+msgid "Now is not the time for that."
+msgstr "Sekarang bukan waktunya untuk itu."
+
+msgid "Small mushrooms surround a patch of dead grass."
+msgstr "Jamur-jamur kecil mengelilingi sepetak rumput mati."
+
+msgid "W-what..."
+msgstr "A-apa..."
+
+msgid "What happened? It was so sudden..."
+msgstr "Apa yang terjadi? Tiba-tiba sekali..."
+
+msgid "Am I trapped inside of something?"
+msgstr "Apa aku terjebak di dalam sesuatu?"
+
+msgid "I can barely move..."
+msgstr "Aku nyaris nggak bisa bergerak..."
+
+msgid "Ugh... it's all soggy and... squishy..."
+msgstr "Ugh... semuanya basah dan... lembek..."
+
+msgctxt "events.Ch1_Forest_Center.misc_fairyring_death.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "This is suffocating... I don't like closed spaces..."
+msgstr "Ini menyesakkan... Aku nggak suka ruang tertutup..."
+
+msgid "Aahh... I hate this... I'm going to be sick...!"
+msgstr "Aahh... aku benci ini... Aku akan muntah...!"
+
+msgid "Wait... calm down."
+msgstr "Tunggu... tenanglah."
+
+msgid "I can move my arms, somewhat."
+msgstr "Aku bisa menggerakkan lenganku, sedikit."
+
+msgid "Think."
+msgstr "Pikir."
+
+msgid "Let's see... do I have anything that could help me?"
+msgstr "Coba kulihat... apa aku punya sesuatu yang bisa membantuku?"
+
+msgid "Maybe something sharp..."
+msgstr "Mungkin sesuatu yang tajam..."
+
+msgid "Oh, scissors...!"
+msgstr "Oh, gunting...!"
+
+msgid "Sorry, but I don't feel like being eaten today."
+msgstr "Maaf, tapi aku nggak merasa ingin dimakan hari ini."
+
+msgid "I can cross off \"being digested alive\" from my to-do list."
+msgstr "Aku bisa mencoret \"dicerna hidup-hidup\" dari Daftar Keinginanku."
+
+msgid "Good thing I had those scissors... ugh..."
+msgstr "Untung aku punya gunting itu... ugh..."
+
+msgid "Now... where am I?"
+msgstr "Sekarang... aku di mana?"
+
+msgid "It's no good... I can't do anything..."
+msgstr "Nggak bisa... Aku nggak bisa melakukan apa-apa..."
+
+msgid "Am I going to die... inside this thing?"
+msgstr "Apa aku akan mati... di dalam benda ini?"
+
+msgid "Nobody will even find my body..."
+msgstr "Nggak akan ada yang menemukan mayatku..."
+
+msgid "Sigh... what a pointless way to go."
+msgstr "Huh... cara mati yang sia-sia sekali."
+
+msgid "What is this smell... it's making me want to puke..."
+msgstr "Bau apa ini... membuatku ingin muntah..."
+
+msgid "My legs... are also itching..."
+msgstr "Kakiku... juga gatal..."
+
+msgid "Wait, could it be...?"
+msgstr "Tunggu, jangan-jangan...?"
+
+msgid "Oh god... is this thing digesting me!?"
+msgstr "Ya ampun... apa benda ini sedang mencernaku!?"
+
+msgid "Nononono.... I don't want to die like that!!!"
+msgstr "Nggaknggaknggaknggak.... Aku nggak mau mati seperti itu!!!"
+
+msgid "I tried kicking around and fighting it as much as I could."
+msgstr "Aku mencoba menendang-nendang dan melawannya sebisaku."
+
+msgid "But soon enough, my skin started burning, confirming my fears."
+msgstr "Tapi tak lama kemudian, kulitku mulai terbakar, membenarkan ketakutanku."
+
+msgid "The more I squirmed, the more the digestive juices got all over me."
+msgstr "Semakin aku menggeliat, semakin banyak cairan pencerna mengenai tubuhku."
+
+msgid "The more I screamed, the more the gas burned my nose and throat from inside."
+msgstr "Semakin aku berteriak, semakin gas itu membakar hidung dan tenggorokanku dari dalam."
+
+msgid "It seems that the moment I stepped into that circle, my fate had been sealed."
+msgstr "Kayaknya sejak aku melangkah ke lingkaran itu, nasibku sudah ditentukan."
+
+msgid "A lamppost that's missing its lamp."
+msgstr "Tiang lampu yang lampunya hilang."
+
+msgid "Now it's just a post."
+msgstr "Sekarang ini cuma tiang."
+
+msgid "A post."
+msgstr "Sebuah tiang."
+
+msgid "A wooden log."
+msgstr "Sebatang kayu gelondongan."
+
+msgid "This is not the time to sit around."
+msgstr "Sekarang bukan waktunya untuk duduk-duduk."
+
+msgid "A big mirror is embedded in the tree trunk."
+msgstr "Cermin besar tertanam di batang pohon."
+
+msgid "A door handle can be seen."
+msgstr "Gagang pintu bisa terlihat."
+
+msgid "Your reflection stares anxiously back at you."
+msgstr "Bayanganmu menatap balik padamu dengan cemas."
+
+msgid "On a closer inspection, there's a door handle on the mirror."
+msgstr "Setelah diperiksa lebih dekat, ada gagang pintu di cermin itu."
+
+msgctxt "events.Ch1_Forest_Center.misc_mirror.dlg.narrator"
+msgid "It doesn't seem to be locked."
+msgstr "Kayaknya cermin itu nggak terkunci."
+
+msgid "Check behind the mirror?"
+msgstr "Periksa di balik cermin?"
+
+msgctxt "events.Ch1_Forest_Center.misc_mirror.choice.Check behind the mirror?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Center.misc_mirror.choice.Check behind the mirror?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Forest_Center.misc_mirror.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "The tree... is hollow...?"
+msgstr "Pohonnya... berongga...?"
+
+msgid "Has anything changed now that I threw all those fish in?"
+msgstr "Apa ada yang berubah sekarang setelah aku melempar semua ikan itu ke dalam?"
+
+msgid "I can't see the bottom, but it's really deep."
+msgstr "Aku nggak bisa melihat dasarnya, tapi ini dalam sekali."
+
+msgid "Why is the inside of the tree like this?"
+msgstr "Kenapa bagian dalam pohonnya seperti ini?"
+
+msgid "Doesn't seem like it."
+msgstr "Kayaknya nggak."
+
+msgid "The roots of a massive tree. There's blue mushrooms everywhere."
+msgstr "Akar-akar pohon raksasa. Ada jamur biru di mana-mana."
+
+msgid "It reads: \"STOP! Do not walk inside the fairy ring.\""
+msgstr "Tertulis: \"BERHENTI! Jangan berjalan di dalam lingkaran peri.\""
+
+msgid "\"But if you do, please ask them to take their business elsewhere.\""
+msgstr "\"Tapi kalau kamu melakukannya, tolong minta mereka menjalankan urusan mereka di tempat lain.\""
+
+msgid "South-West: Sculptor's House.\nWest: Red's Treehouse."
+msgstr "Barat Daya: Rumah Pemahat.\nBarat: Rumah Pohon Red."
+
+msgid "South: Train Station.\nEast: Locked Site."
+msgstr "Selatan: Stasiun Kereta.\nTimur: Situs Terkunci."
+
+msgid "The sign says \"Alba's Shop\""
+msgstr "Papan tanda itu bertuliskan \"Toko Alba\""
+
+msgid "A curtain covers the stand."
+msgstr "Gorden menutupi lapak itu."
+
+msgid "Peek behind curtain?"
+msgstr "Mengintip di balik gorden?"
+
+msgctxt "events.Ch1_Forest_Center.misc_stand.choice.Peek behind curtain?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Center.misc_stand.choice.Peek behind curtain?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's some trays aligned for display, but there's nothing on them."
+msgstr "Ada beberapa nampan yang berjajar untuk pajangan, tapi nggak ada apa-apa di atasnya."
+
+msgid "You decided to save your curiosity for later."
+msgstr "Kamu memutuskan untuk menyimpan rasa penasaranmu untuk nanti."
+
+msgid "A stand lined up with fish of various sizes."
+msgstr "Lapak yang berjajar dengan ikan berbagai ukuran."
+
+msgid "The shop is closed for today."
+msgstr "Toko itu tutup hari ini."
+
+msgid "A massive crater that you caused."
+msgstr "Kawah besar yang kamu sebabkan."
+
+msgid "I don't think there's anything this way that will help Kozmo..."
+msgstr "Kurasa nggak ada apa-apa di arah ini yang akan membantu Kozmo..."
+
+msgid "I need to get this to Kozmo as soon as possible..."
+msgstr "Aku harus membawa ini ke Kozmo secepat mungkin..."
+
+msgid "Continue down this path?"
+msgstr "Lanjutkan menyusuri jalan ini?"
+
+msgctxt "events.Ch1_Forest_Center.move_back.choice.Continue down this path?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Center.move_back.choice.Continue down this path?"
+msgid "No"
+msgstr "Tidak"

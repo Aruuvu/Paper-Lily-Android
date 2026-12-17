@@ -1,0 +1,254 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "What's this supposed to be? Do you guys sleep here?"
+msgstr "Ini apa? Kalian tidur di sini?"
+
+msgid "Obviously not."
+msgstr "Tentu saja nggak."
+
+msgid "I can't believe this, are you five years old?"
+msgstr "Aku nggak percaya ini, kamu umur lima tahun?"
+
+msgid "Isn't it interesting how electronics work?"
+msgstr "Menarik ya, bagaimana elektronik bekerja?"
+
+msgid "But they DON'T work! Not anymore!"
+msgstr "Tapi elektroniknya NGGAK bekerja! Nggak lagi!"
+
+msgid "I think you're wasting your breath..."
+msgstr "Kurasa kamu membuang-buang napas..."
+
+msgid "\"Roses are red\nViolets are probably violet\""
+msgstr "\"Mawar itu merah\nViolet mungkin ungu\""
+
+msgid "\"My love for you sparkles\nLike the glow of a diamond\""
+msgstr "\"Cintaku padamu berkilau\nSeperti cahaya berlian\""
+
+msgid "\"I watch you every day\nI watch you every night\""
+msgstr "\"Aku mengawasimu setiap hari\nAku mengawasimu setiap malam\""
+
+msgid "\"I watch you\""
+msgstr "\"Aku mengawasimu\""
+
+msgid "\"I watch you I watch you I watch you I watch you I watch you I watch you\""
+msgstr "\"Aku mengawasimu aku mengawasimu aku mengawasimu aku mengawasimu aku mengawasimu aku mengawasimu\""
+
+msgid "The other side of the paper is filled with black scribbles."
+msgstr "Sisi lain kertasnya penuh coretan hitam."
+
+msgid "That... doesn't sound right."
+msgstr "Itu... kedengarannya nggak benar."
+
+msgid "Is... everyone in your club okay?"
+msgstr "Apa... semua orang di klubmu baik-baik saja?"
+
+msgid "Right now, I'm not sure..."
+msgstr "Saat ini, aku nggak yakin..."
+
+msgid "I'd rather people didn't find out I was here."
+msgstr "Aku lebih suka orang-orang nggak tahu aku ada di sini."
+
+msgid "Please don't mess up this room..."
+msgstr "Tolong jangan berantaki ruangan ini..."
+
+msgid "A pile of neatly folded drapes."
+msgstr "Tumpukan gorden yang terlipat rapi."
+
+msgid "Take them?"
+msgstr "Ambil?"
+
+msgctxt "events.Prologue_Club_Theater.item_curtains_get.choice.Take them?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Theater.item_curtains_get.choice.Take them?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "This could be useful."
+msgstr "Ini bisa berguna."
+
+msgid "You don't need this anymore."
+msgstr "Kamu nggak butuh ini lagi."
+
+msgid "Those poor boxes probably don't deserve it."
+msgstr "Kotak-kotak malang itu mungkin nggak pantas mendapatkannya."
+
+msgid "Oh how I wish..."
+msgstr "Oh, andai saja..."
+
+msgctxt "events.Prologue_Club_Theater.item_lighter_on_rack_clothes.dlg.prologue_girl1"
+msgid "..."
+msgstr "..."
+
+msgid "Alright, let's see..."
+msgstr "Baiklah, coba kulihat..."
+
+msgid "There's a ton of useless objects in the boxes and..... a letter."
+msgstr "Ada banyak benda nggak berguna di kotak-kotak itu dan..... sepucuk surat."
+
+msgid "Read it?"
+msgstr "Baca?"
+
+msgctxt "events.Prologue_Club_Theater.item_scissors_on_boxes_bottom.choice.Read it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Theater.item_scissors_on_boxes_bottom.choice.Read it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "They're already open."
+msgstr "Kotak-kotak itu sudah terbuka."
+
+msgid "There's no point in brandishing your scissors at them. They're already open."
+msgstr "Nggak ada gunanya mengacungkan guntingmu ke mereka. Mereka sudah terbuka."
+
+msgid "Some blankets are sprawled all over the floor."
+msgstr "Beberapa selimut berserakan di lantai."
+
+msgid "They are too heavy to use as curtains."
+msgstr "Selimut itu terlalu berat untuk dipakai sebagai gorden."
+
+msgid "A large pile of cardboard boxes sealed with tape."
+msgstr "Tumpukan besar kotak kardus yang disegel lakban."
+
+msgid "There's nothing else of interest in them."
+msgstr "Nggak ada lagi yang menarik di dalamnya."
+
+msgid "Read the letter?"
+msgstr "Baca suratnya?"
+
+msgctxt "events.Prologue_Club_Theater.misc_boxes_bottom.choice.Read the letter?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Theater.misc_boxes_bottom.choice.Read the letter?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Some cardboard boxes full of neatly folded costumes."
+msgstr "Beberapa kotak kardus penuh kostum yang terlipat rapi."
+
+msgid "Chairs. No time to rest right now."
+msgstr "Kursi-kursi. Nggak ada waktu istirahat sekarang."
+
+msgid "A chalkboard. There's a smiley face drawn on it."
+msgstr "Papan tulis. Ada wajah tersenyum digambar di sana."
+
+msgid "A chalkboard. The letter F is written on it."
+msgstr "Papan tulis. Huruf F tertulis di sana."
+
+msgid "A chalkboard. I can't tell what's drawn on it."
+msgstr "Papan tulis. Aku nggak bisa tahu apa yang digambar di sana."
+
+msgid "A chalkboard. There are stars drawn on it."
+msgstr "Papan tulis. Ada bintang-bintang digambar di sana."
+
+msgid "Did you draw this?"
+msgstr "Kamu yang menggambar ini?"
+
+msgid "Do I look like the only member of this club?"
+msgstr "Memangnya aku kelihatan seperti satu-satunya anggota klub ini?"
+
+msgid "So... did you draw this?"
+msgstr "Jadi... kamu yang menggambar ini?"
+
+msgid "...Maybe I did."
+msgstr "...Mungkin iya."
+
+msgid "A chalkboard. The word \"THIEF\" is written on it."
+msgstr "Papan tulis. Kata \"PENCURI\" tertulis di sana."
+
+msgctxt "events.Prologue_Club_Theater.misc_chalkboard.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "A chalkboard. There's... something drawn on it."
+msgstr "Papan tulis. Ada... sesuatu digambar di sana."
+
+msgid "Where did they find red chalk...?"
+msgstr "Di mana mereka menemukan kapur merah...?"
+
+msgctxt "events.Prologue_Club_Theater.misc_curtain_left.dlg.narrator"
+msgid "A soft red curtain."
+msgstr "Gorden merah yang lembut."
+
+msgid "Draw curtain?"
+msgstr "Tarik gorden?"
+
+msgctxt "events.Prologue_Club_Theater.misc_curtain_left.choice.Draw curtain?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Theater.misc_curtain_left.choice.Draw curtain?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Prologue_Club_Theater.misc_curtain_left.choice"
+msgid "Take them out?"
+msgstr "Keluarkan?"
+
+msgctxt "events.Prologue_Club_Theater.misc_curtain_left.choice.Take them out?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Theater.misc_curtain_left.choice.Take them out?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Prologue_Club_Theater.misc_curtain_right.dlg.narrator"
+msgid "A soft red curtain."
+msgstr "Gorden merah yang lembut."
+
+msgctxt "events.Prologue_Club_Theater.misc_curtain_right.choice"
+msgid "Take them out?"
+msgstr "Keluarkan?"
+
+msgctxt "events.Prologue_Club_Theater.misc_curtain_right.choice.Take them out?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Prologue_Club_Theater.misc_curtain_right.choice.Take them out?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "There's some paint and brushes in the drawer."
+msgstr "Ada cat dan kuas di laci."
+
+msgid "There are various makeup kits and accessories in the drawer."
+msgstr "Ada berbagai set rias dan aksesori di laci."
+
+msgid "It's not working."
+msgstr "Nggak berfungsi."
+
+msgid "It's not working anymore."
+msgstr "Nggak berfungsi lagi."
+
+msgid "Several hand made costumes are hanging from the rack."
+msgstr "Beberapa kostum buatan tangan tergantung di rak."
+
+msgid "Blegh, they have poor taste in clothes."
+msgstr "Blegh, selera pakaian mereka buruk."
+
+msgid "You DO know these are for acting, right...?"
+msgstr "Kamu TAHU ini untuk akting, kan...?"
+
+msgid "A rack with various hats and scarves."
+msgstr "Rak dengan berbagai topi dan syal."
+
+msgid "A table with a blank sheet of poster paper and some colored pencils."
+msgstr "Meja dengan selembar kertas poster kosong dan beberapa pensil warna."
+
+msgid "Is this what you do here?"
+msgstr "Ini yang kalian lakukan di sini?"
+
+msgid "If it's a drawing club, maybe I'll join, too."
+msgstr "Kalau ini klub menggambar, mungkin aku ikut juga."
+
+msgid "Please don't."
+msgstr "Tolong jangan."
+
+msgid "There's really no incentive to check out the contents of the trash can."
+msgstr "Benar-benar nggak ada alasan untuk memeriksa isi tempat sampah."

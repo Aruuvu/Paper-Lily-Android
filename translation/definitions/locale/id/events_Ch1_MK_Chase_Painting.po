@@ -1,0 +1,32 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Try Again?"
+msgstr "Coba Lagi?"
+
+msgid "Retry"
+msgstr "Coba Lagi"
+
+msgid "Skip"
+msgstr "Lewati"
+
+msgid "Give Up"
+msgstr "Menyerah"
+
+msgid "The way back has turned into a wall."
+msgstr "Jalan kembali sudah berubah menjadi dinding."
+
+msgid "*huff* *puff*"
+msgstr "*hah* *hah*"
+
+msgid "We barely got away..."
+msgstr "Kita nyaris nggak bisa lolos..."
+
+msgid "Remind me not to mess with creepy paintings in the future."
+msgstr "Ingatkan aku untuk nggak usil dengan lukisan menyeramkan lagi nanti."
+
+msgid "I barely got away..."
+msgstr "Aku nyaris nggak bisa lolos..."
+
+msgid "I need to be more careful with the things I touch..."
+msgstr "Aku harus lebih hati-hati dengan benda-benda yang kusentuh..."

@@ -1,0 +1,639 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "So..."
+msgstr "Jadi..."
+
+msgid "What is this place?"
+msgstr "Tempat apa ini?"
+
+msgid "What do I do about the primals?"
+msgstr "Apa yang harus kulakukan soal para primal?"
+
+msgid "How do you know Sai?"
+msgstr "Bagaimana kamu mengenal Sai?"
+
+msgctxt "events.Ch1_Facility_Main_Hall.chr_rune.choice.So..."
+msgid "Never mind"
+msgstr "Tidak jadi"
+
+msgid "What exactly is this place?"
+msgstr "Sebenarnya tempat apa ini?"
+
+msgid "Dunno!"
+msgstr "Entahlah!"
+
+msgid "Nobody's been here for hundreds of years though."
+msgstr "Tapi tidak ada yang datang ke sini selama ratusan tahun."
+
+msgid "Interesting."
+msgstr "Menarik."
+
+msgid "There's... shadowy-looking demons roaming around this place."
+msgstr "Ada... iblis seperti bayangan berkeliaran di tempat ini."
+
+msgctxt "events.Ch1_Facility_Main_Hall.chr_rune.dlg.rune"
+msgid "Indeed!"
+msgstr "Benar sekali!"
+
+msgid "They are called primals."
+msgstr "Mereka disebut primal."
+
+msgid "Best not to approach them."
+msgstr "Sebaiknya jangan mendekati mereka."
+
+msgid "Told you so."
+msgstr "Sudah kubilang."
+
+msgid "You two said you've had several encounters with each other?"
+msgstr "Kalian bilang sudah beberapa kali bertemu?"
+
+msgid "I do a lot of rituals."
+msgstr "Aku melakukan banyak ritual."
+
+msgid "A lot of rituals?"
+msgstr "Banyak ritual?"
+
+msgid "And... you've survived?"
+msgstr "Dan... kamu selamat?"
+
+msgid "You almost look disappointed."
+msgstr "Kamu hampir kelihatan kecewa."
+
+msgid "Rune bounces up and down."
+msgstr "Rune memantul naik turun."
+
+msgid "By the way..."
+msgstr "Ngomong-ngomong..."
+
+msgid "The way to go \"deeper\" seems to be flooded."
+msgstr "Jalan untuk pergi \"lebih dalam\" tampaknya terendam banjir."
+
+msgctxt "events.Ch1_Facility_Main_Hall.chr_rune_extra.dlg.rune"
+msgid "Indeed!"
+msgstr "Benar sekali!"
+
+msgid "Do I have to swim...?"
+msgstr "Apa aku harus berenang...?"
+
+msgid "Do you? I wonder!"
+msgstr "Masa sih? Aku juga penasaran!"
+
+msgid "Sigh..."
+msgstr "Haaah..."
+
+msgid "Miss Lacie!"
+msgstr "Nona Lacie!"
+
+msgid "Have you misplaced Mr. Sai?"
+msgstr "Apa kamu menghilangkan Tuan Sai?"
+
+msgid "Uh..."
+msgstr "Uh..."
+
+msgid "Something like that."
+msgstr "Kurang lebih begitu."
+
+msgid "How come?"
+msgstr "Kenapa bisa?"
+
+msgctxt "events.Ch1_Facility_Main_Hall.chr_rune_nosai.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "I'm just more comfortable being alone."
+msgstr "Aku cuma lebih nyaman sendirian."
+
+msgid "Ooh! I feel the same!"
+msgstr "Ooh! Aku juga begitu!"
+
+msgid "Anyway..."
+msgstr "Ngomong-ngomong..."
+
+msgid "How did I miss the lighthouse?"
+msgstr "Kok aku bisa nggak melihat mercusuarnya?"
+
+msgid "How will you get out of here?"
+msgstr "Bagaimana kamu akan keluar dari sini?"
+
+msgid "Tell me more about Sai."
+msgstr "Ceritakan lebih banyak soal Sai."
+
+msgctxt "events.Ch1_Facility_Main_Hall.chr_rune_nosai.choice.Anyway..."
+msgid "Never mind"
+msgstr "Tidak jadi"
+
+msgid "So... I went north, but somehow I didn't come across the lighthouse."
+msgstr "Jadi... aku pergi ke utara, tapi entah bagaimana aku nggak menemukan mercusuarnya."
+
+msgid "Where did I go wrong?"
+msgstr "Di mana aku salah jalan?"
+
+msgid "Hmm..."
+msgstr "Hmm..."
+
+msgid "Did you reach the lake?"
+msgstr "Kamu sampai ke danau?"
+
+msgid "Yes."
+msgstr "Ya."
+
+msgid "Did you cross the lake?"
+msgstr "Kamu menyeberangi danau?"
+
+msgid "Yes, I took a boat."
+msgstr "Ya, aku naik perahu."
+
+msgid "You should have been able to spot it from there!"
+msgstr "kamu seharusnya bisa melihatnya dari sana!"
+
+msgid "Oh, I couldn't see much because of the fog, so I just tried to keep rowing in the same direction."
+msgstr "Oh, aku nggak bisa melihat banyak karena kabut, jadi aku cuma berusaha mendayung ke arah yang sama."
+
+msgid "I must have taken a wrong turn somewhere..."
+msgstr "Aku pasti salah belok di suatu tempat..."
+
+msgid "That's too bad."
+msgstr "Sayang sekali."
+
+msgid "If this place is a dead end, how do you intend to leave?"
+msgstr "Kalau tempat ini jalan buntu, bagaimana rencanamu untuk pergi?"
+
+msgid "I will stick around here for a bit longer!"
+msgstr "Aku akan tinggal di sini sebentar lagi!"
+
+msgid "But after that?"
+msgstr "Tapi setelah itu?"
+
+msgid "After that what?"
+msgstr "Setelah itu apa?"
+
+msgid "How do you plan to get out?"
+msgstr "Bagaimana rencanamu keluar?"
+
+msgid "I don't plan to get out for the moment! I will stick around for a bit longer!"
+msgstr "Aku tidak berencana keluar untuk saat ini! Aku akan tinggal sebentar lagi!"
+
+msgid "But..."
+msgstr "Tapi..."
+
+msgid "Miss Lacie, I will stick around here for a bit longer!"
+msgstr "Nona Lacie, aku akan tinggal di sini sebentar lagi!"
+
+msgctxt "events.Ch1_Facility_Main_Hall.chr_rune_nosai.dlg.lacie"
+msgid "I see..."
+msgstr "Aku mengerti..."
+
+msgid "Do you know anything else about Sai? What kind of person is he?"
+msgstr "Apa kamu tahu hal lain soal Sai? Orang seperti apa dia?"
+
+msgid "Hmmm..."
+msgstr "Hmmm..."
+
+msgid "I don't know."
+msgstr "Aku tidak tahu."
+
+msgid "He never talks about himself."
+msgstr "Dia tidak pernah membicarakan dirinya sendiri."
+
+msgid "And he never gives me runes."
+msgstr "Dan dia tidak pernah memberi aku rune."
+
+msgid "Is he a demon?"
+msgstr "Apa dia iblis?"
+
+msgid "He's not!"
+msgstr "Dia bukan!"
+
+msgid "Oh... really?"
+msgstr "Oh... benarkah?"
+
+msgid "Although there is something different about him."
+msgstr "Meskipun ada sesuatu yang berbeda darinya."
+
+msgid "Much like you, Miss Lacie, I couldn't tell right away that he's human."
+msgstr "Sama seperti kamu, Nona Lacie, aku tidak langsung bisa tahu kalau dia manusia."
+
+msgid "Normally I can smell it from quite far!"
+msgstr "Biasanya aku bisa menciumnya dari cukup jauh!"
+
+msgctxt "events.Ch1_Facility_Main_Hall.chr_rune_nosai.dlg.lacie"
+msgid "Oh."
+msgstr "Oh."
+
+msgid "Strange."
+msgstr "Aneh."
+
+msgid "The way forward is blocked by some sort of door."
+msgstr "Jalan ke depan terhalang semacam pintu."
+
+msgid "This wasn't here before..."
+msgstr "Ini sebelumnya nggak ada di sini..."
+
+msgid "(It's dead...?)"
+msgstr "(Benda itu mati...?)"
+
+msgid "Good riddance."
+msgstr "Syukurlah."
+
+msgctxt "events.Ch1_Facility_Main_Hall.event_ending_13_primals.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Another one..?"
+msgstr "Satu lagi..?"
+
+msgid "That makes two."
+msgstr "Itu jadi dua."
+
+msgid "(What killed it...?)"
+msgstr "(Apa yang membunuhnya...?)"
+
+msgid "Are you sensing a pattern here or is it just me?"
+msgstr "Kamu merasa ada polanya, atau cuma aku?"
+
+msgid "(Really... what happened here?)"
+msgstr "(Serius... apa yang terjadi di sini?)"
+
+msgctxt "events.Ch1_Facility_Main_Hall.event_ending_13_primals.dlg.sai"
+msgid "..."
+msgstr "..."
+
+msgid "Must be my imagination."
+msgstr "Pasti cuma perasaanku saja."
+
+msgctxt "events.Ch1_Facility_Main_Hall.event_rune_facility.dlg.rune"
+msgid "Ooh!"
+msgstr "Ooh!"
+
+msgid "Miss L-"
+msgstr "Nona L-"
+
+msgid "Shh!"
+msgstr "Sst!"
+
+msgid "...?"
+msgstr "...?"
+
+msgid "I don't give my name to just anyone, Rune."
+msgstr "Aku nggak memberi namaku ke sembarang orang, Rune."
+
+msgid "Very wise!"
+msgstr "Sangat bijaksana!"
+
+msgid "What?!"
+msgstr "Apa?!"
+
+msgid "You told this goblin your name but not me?"
+msgstr "Kamu memberi tahu goblin ini namamu, tapi nggak memberi tahuku?"
+
+msgid "You're still suspicious."
+msgstr "Kamu masih mencurigakan."
+
+msgid "Suspicious?"
+msgstr "Mencurigakan?"
+
+msgid "What can I even do with your name? This is ridiculous."
+msgstr "Memangnya aku bisa apa dengan namamu? Ini konyol."
+
+msgid "I read of a curse that can kill someone just by writing their name in a notebook."
+msgstr "Aku pernah membaca kutukan yang bisa membunuh seseorang hanya dengan menulis namanya di buku catatan."
+
+msgid "Is that the same place you read about the salt?"
+msgstr "Apa itu tempat yang sama dengan tempat kamu membaca soal garam?"
+
+msgctxt "events.Ch1_Facility_Main_Hall.event_rune_facility.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Hello Mr. Sai!"
+msgstr "Halo, Tuan Sai!"
+
+msgid "Yo."
+msgstr "Yo."
+
+msgid "Rune, you know him?"
+msgstr "Rune, kamu mengenalnya?"
+
+msgid "Yes! Though my encounters with Mr. Sai are often brief, as he does not provide me with runes."
+msgstr "Ya! Meskipun pertemuan aku dengan Tuan Sai sering singkat, karena dia tidak memberi aku rune."
+
+msgctxt "events.Ch1_Facility_Main_Hall.event_rune_facility.dlg.lacie"
+msgid "Oh."
+msgstr "Oh."
+
+msgid "Give me a break man, it's not like those things are just lying around."
+msgstr "Beri aku kelonggaran, kawan, benda-benda itu nggak tergeletak begitu saja di mana-mana."
+
+msgid "(I guess that's true...)"
+msgstr "(Kurasa itu benar...)"
+
+msgid "(Well, I did find one...)"
+msgstr "(Yah, aku memang menemukan satu...)"
+
+msgid "(They kind of are, though...)"
+msgstr "(Sebenarnya benda-benda itu memang tergeletak begitu saja, sih...)"
+
+msgid "How did you get here?"
+msgstr "Bagaimana kamu sampai di sini?"
+
+msgid "I walked."
+msgstr "Aku berjalan."
+
+msgid "I see."
+msgstr "Begitu ya."
+
+msgid "Unfortunately, I'm still looking for the lighthouse."
+msgstr "Sayangnya, aku masih mencari mercusuarnya."
+
+msgid "Ooh."
+msgstr "Ooh."
+
+msgid "The lighthouse isn't here! You must have taken a wrong turn somewhere."
+msgstr "Mercusuarnya tidak ada di sini! kamu pasti salah belok di suatu tempat."
+
+msgid "And there's no way to go back outside from here."
+msgstr "Dan tidak ada jalan untuk kembali keluar dari sini."
+
+msgid "What?"
+msgstr "Apa?"
+
+msgid "We're stuck here?"
+msgstr "Kita terjebak di sini?"
+
+msgid "Possibly. Some doorknobs are one-way only."
+msgstr "Mungkin. Beberapa gagang pintu hanya satu arah."
+
+msgid "Rune, do you have any idea where I could go from here to reach the lighthouse?"
+msgstr "Rune, apa kamu tahu ke mana aku bisa pergi dari sini untuk mencapai mercusuar?"
+
+msgid "The only way forward is by going deeper down."
+msgstr "Satu-satunya jalan ke depan adalah turun lebih dalam."
+
+msgid "The stairs are right there, in fact!"
+msgstr "Tangganya tepat di sana!"
+
+msgid "That looks like a dead end."
+msgstr "Itu kelihatan seperti jalan buntu."
+
+msgid "Yes, death is highly probable at all times!"
+msgstr "Ya, kematian sangat mungkin terjadi setiap saat!"
+
+msgid "But, I heard there's a cursed door down there somewhere."
+msgstr "Tapi, aku dengar ada pintu terkutuk di bawah sana, di suatu tempat."
+
+msgid "If you're lucky, it might lead you somewhere!"
+msgstr "Kalau kamu beruntung, pintu itu mungkin membawa kamu ke suatu tempat!"
+
+msgid "Or if you're unlucky, it might not!"
+msgstr "Atau kalau kamu tidak beruntung, mungkin tidak!"
+
+msgid "(Another cursed door huh...)"
+msgstr "(Pintu terkutuk lagi, ya...)"
+
+msgid "(If there's a cursed door, then maybe there's a way out of here.)"
+msgstr "(Kalau ada pintu terkutuk, mungkin ada jalan keluar dari sini.)"
+
+msgid "(Or at the very least, I could still go home if I'm stuck.)"
+msgstr "(Atau setidaknya, aku masih bisa pulang kalau terjebak.)"
+
+msgid "(I have the doorknob, after all.)"
+msgstr "(Bagaimanapun, aku punya gagang pintunya.)"
+
+msgid "(That doorknob... When I got it in the mail, it came with instructions. Almost like a ritual.)"
+msgstr "(Gagang pintu itu... Saat aku menerimanya lewat surat, ada instruksinya. Hampir seperti ritual.)"
+
+msgid "(It involved folding my ritual letter into an origami lily, and placing it in some vase.)"
+msgstr "(Instruksinya melibatkan melipat surat ritualku menjadi lili origami, dan meletakkannya di semacam vas.)"
+
+msgid "(I thought it was a joke, but...)"
+msgstr "(Kukira itu lelucon, tapi...)"
+
+msgid "\"It's imperative that you learn how to fold it, if you don't, you'll regret it.\""
+msgstr "\"Penting sekali kamu belajar cara melipatnya, kalau tidak, kamu akan menyesal.\""
+
+msgid "(Anyways, I brought the folding instructions with me, just in case.)"
+msgstr "(Ngomong-ngomong, aku membawa instruksi lipatnya, untuk berjaga-jaga.)"
+
+msgid "Yo, you there? You're spacing out."
+msgstr "Yo, kamu di sana? Kamu melamun."
+
+msgid "Ah... yeah."
+msgstr "Ah... iya."
+
+msgid "Good luck on your quest!"
+msgstr "Semoga pencarianmu berhasil!"
+
+msgctxt "events.Ch1_Facility_Main_Hall.event_rune_give_rune.dlg.rune"
+msgid "Ooh!"
+msgstr "Ooh!"
+
+msgid "I have just the thing for you!"
+msgstr "Aku punya benda yang tepat untuk kamu!"
+
+msgid "It's a map!"
+msgstr "Ini peta!"
+
+msgid "A map...?"
+msgstr "Peta...?"
+
+msgid "Let's see, here you go!"
+msgstr "Nah, ini untukmu!"
+
+msgid "I love runes!"
+msgstr "Aku suka rune!"
+
+msgid "Yay! Today is my lucky day!"
+msgstr "Hore! Hari ini hari beruntungku!"
+
+msgctxt "events.Ch1_Facility_Main_Hall.item_bucket_on_water.dlg.sai"
+msgid "Oh."
+msgstr "Oh."
+
+msgid "Are we doing my idea?!"
+msgstr "Apa kita akan menjalankan ideku?!"
+
+msgctxt "events.Ch1_Facility_Main_Hall.item_bucket_on_water.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Ch1_Facility_Main_Hall.item_bucket_on_water.dlg.lacie"
+msgid "No."
+msgstr "Nggak."
+
+msgid "But it might work!"
+msgstr "Tapi mungkin berhasil!"
+
+msgid "We just have to pick up water from here and empty it somewhere."
+msgstr "Kita cuma harus mengambil air dari sini dan mengosongkannya di suatu tempat."
+
+msgid "And just repeat that a couple of times."
+msgstr "Lalu ulangi beberapa kali."
+
+msgid "Or, a lot of times."
+msgstr "Atau, banyak kali."
+
+msgid "Right?"
+msgstr "Kan?"
+
+msgid "We just need, like..."
+msgstr "Kita cuma butuh, seperti..."
+
+msgid "A bathtub or a sink or something."
+msgstr "Bak mandi atau wastafel atau semacamnya."
+
+msgid "Eventually, the water level will be lower."
+msgstr "Lama-lama, permukaan airnya akan turun."
+
+msgid "This is ridiculous."
+msgstr "Ini konyol."
+
+msgid "Here, I can carry that for you."
+msgstr "Ini, aku bisa membawakan itu untukmu."
+
+msgid "I can do it."
+msgstr "Aku bisa sendiri."
+
+msgid "Alriiight."
+msgstr "Okeee."
+
+msgid "What are you doing?"
+msgstr "Apa yang sedang kalian lakukan?"
+
+msgid "Nothing."
+msgstr "Nggak ada."
+
+msgid "We're lowering the water level."
+msgstr "Kami menurunkan permukaan air."
+
+msgid "Oooh..."
+msgstr "Oooh..."
+
+msgid "This looks highly inefficient!"
+msgstr "Ini kelihatan sangat tidak efisien!"
+
+msgid "Yeah, well, why don't you help then?"
+msgstr "Ya, kalau begitu kenapa kamu nggak membantu saja?"
+
+msgid "It'll go faster."
+msgstr "Akan lebih cepat."
+
+msgid "That's okay!"
+msgstr "Tidak apa-apa!"
+
+msgid "I'm satisfied over here."
+msgstr "Aku puas di sini saja."
+
+msgid "Hey!"
+msgstr "Hei!"
+
+msgid "I think the water level already went down a bit!"
+msgstr "Kurasa permukaan airnya sudah turun sedikit!"
+
+msgid "(It hasn't moved at all...)"
+msgstr "(Permukaannya nggak bergerak sama sekali...)"
+
+msgid "Oh, you can keep it!"
+msgstr "Oh, kamu boleh menyimpannya!"
+
+msgid "Rune doesn't need it back."
+msgstr "Rune tidak membutuhkannya kembali."
+
+msgid "A cursed artifact from the depths, best left forgotten."
+msgstr "Artefak terkutuk dari kedalaman, sebaiknya dilupakan."
+
+msgid "Please, I don't want to see this thing ever again."
+msgstr "Tolong, aku nggak ingin melihat benda ini lagi."
+
+msgid "It's a button. It probably controls the gate."
+msgstr "Ini tombol. Mungkin tombol ini mengendalikan gerbang."
+
+msgid "Press the button?"
+msgstr "Tekan tombolnya?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "Nothing happens."
+msgstr "Nggak terjadi apa-apa."
+
+msgid "A large gate blocks your path."
+msgstr "Gerbang besar menghalangi jalanmu."
+
+msgid "A crow standing on a white tree stump."
+msgstr "Burung gagak berdiri di tunggul pohon putih."
+
+msgid "I can't tell if it's the same one... but I'm glad to see it."
+msgstr "Aku nggak tahu apakah itu gagak yang sama... tapi aku senang melihatnya."
+
+msgid "Are you friends with the crows?"
+msgstr "Apa kamu berteman dengan para gagak?"
+
+msgid "Sorta. They appear here and there like save points."
+msgstr "Lumayan. Mereka muncul di sana-sini seperti save point."
+
+msgid "?????"
+msgstr "?????"
+
+msgid "The crow isn't here right now."
+msgstr "Gagaknya sedang nggak ada di sini."
+
+msgid "A tree that seems to be growing out of the concrete floor."
+msgstr "Pohon yang tampaknya tumbuh dari lantai beton."
+
+msgid "(Unusual place for a tree.)"
+msgstr "(Tempat yang nggak biasa untuk pohon.)"
+
+msgid "The path forward is flooded."
+msgstr "Jalan ke depan terendam banjir."
+
+msgid "(Deeper down... do we have to go this way?)"
+msgstr "(Lebih dalam... apa kita harus lewat jalan ini?)"
+
+msgid "(That's impossible... does Rune expect us to swim?)"
+msgstr "(Itu mustahil... apa Rune mengharapkan kita berenang?)"
+
+msgid "Hear me out."
+msgstr "Dengarkan dulu."
+
+msgid "What if we took all this water..."
+msgstr "Bagaimana kalau kita mengambil semua air ini..."
+
+msgid "And put it somewhere else?"
+msgstr "Dan memindahkannya ke tempat lain?"
+
+msgctxt "events.Ch1_Facility_Main_Hall.misc_water.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Do you have a screw loose?"
+msgstr "Apa ada sekrup yang lepas di kepalamu?"
+
+msgid "Look, I know it sounds crazy!"
+msgstr "Dengar, aku tahu kedengarannya gila!"
+
+msgid "And we'd need a bucket..."
+msgstr "Dan kita butuh ember..."
+
+msgid "It's impossible."
+msgstr "Itu mustahil."
+
+msgid "And it would take a lot of trips..."
+msgstr "Dan butuh banyak perjalanan bolak-balik..."
+
+msgid "I can't believe I'm hearing this."
+msgstr "Aku nggak percaya aku mendengar ini."
+
+msgid "(But maybe... we can lower the water level somehow?)"
+msgstr "(Tapi mungkin... kita bisa menurunkan permukaan airnya dengan cara lain?)"
+
+msgctxt "events.Ch1_Facility_Main_Hall.move_door_tl.dlg.narrator"
+msgid "It's locked."
+msgstr "Terkunci."
+
+msgctxt "events.Ch1_Facility_Main_Hall.move_door_tr.dlg.narrator"
+msgid "It's locked."
+msgstr "Terkunci."

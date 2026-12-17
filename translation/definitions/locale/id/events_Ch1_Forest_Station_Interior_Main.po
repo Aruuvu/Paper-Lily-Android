@@ -1,0 +1,96 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "..."
+msgstr "..."
+
+msgid "There's no one behind the window."
+msgstr "Tidak ada siapa-siapa di balik jendela."
+
+msgid "Ads. Don't acknowledge them."
+msgstr "Iklan. Jangan hiraukan."
+
+msgid "It says \"No cutting in line.\""
+msgstr "Tulisannya \"Dilarang menyerobot antrean.\""
+
+msgid "Cutting in front of who? There's nobody here!"
+msgstr "Menyerobot siapa? Tidak ada siapa-siapa di sini!"
+
+msgid "Looks like ticket prices."
+msgstr "Kelihatannya harga tiket."
+
+msgid "A regular ticket is 20 coins."
+msgstr "Tiket reguler seharga 20 koin."
+
+msgid "...That's a lot of coins... for me at least."
+msgstr "...Itu banyak sekali koinnya... setidaknya bagiku."
+
+msgid "A number dispenser."
+msgstr "Mesin nomor antrean."
+
+msgid "It looks like the numbers ran out, though."
+msgstr "Tapi sepertinya nomornya sudah habis."
+
+msgid "A half-withered plant."
+msgstr "Tanaman yang setengah layu."
+
+msgid "A dead plant."
+msgstr "Tanaman mati."
+
+msgid "A trash can."
+msgstr "Tempat sampah."
+
+msgid "It's missing the pedal thingy, so you can't open it to check the contents."
+msgstr "Pedalnya hilang, jadi kamu tidak bisa membukanya untuk memeriksa isinya."
+
+msgid "Touching the lid with your bare hands is out of the question."
+msgstr "Menyentuh tutupnya dengan tangan kosong tidak mungkin."
+
+msgid "A coin-operated vending machine. It says \"OUT OF ORDER\"."
+msgstr "Mesin penjual otomatis koin. Tulisannya \"RUSAK\"."
+
+msgid "Insert a coin anyways?"
+msgstr "Tetap masukkan koin?"
+
+msgctxt "events.Ch1_Forest_Station_Interior_Main.misc_vendingmachine.choice.Insert a coin anyways?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Interior_Main.misc_vendingmachine.choice.Insert a coin anyways?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "The machine took the coin, but nothing's happening."
+msgstr "Mesin itu mengambil koinnya, tapi tidak terjadi apa-apa."
+
+msgid "A coin-eating, evil vending machine."
+msgstr "Mesin penjual otomatis pemakan koin yang jahat."
+
+msgid "What should I do, put another coin?"
+msgstr "Apa yang harus kulakukan, masukkan koin lagi?"
+
+msgid "This upsets me..."
+msgstr "Ini membuatku kesal..."
+
+msgid "A coin-swallowing, useless vending machine."
+msgstr "Mesin penjual otomatis penelan koin yang tidak berguna."
+
+msgid "Kick it?"
+msgstr "Tendang?"
+
+msgctxt "events.Ch1_Forest_Station_Interior_Main.misc_vendingmachine.choice.Kick it?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Forest_Station_Interior_Main.misc_vendingmachine.choice.Kick it?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Today, violence was the answer."
+msgstr "Hari ini, kekerasan adalah jawabannya."
+
+msgid "A broken vending machine."
+msgstr "Mesin penjual otomatis yang rusak."
+
+msgid "A coin-spitting vending machine that got what it deserved."
+msgstr "Mesin penjual otomatis pemuntah koin yang mendapatkan balasan setimpal."

@@ -1,0 +1,1486 @@
+# Batch 05 files: events_Ch1_Facility_B2F_Dungeon_1.po, events_Ch1_Facility_B2F_Dungeon_2.po, events_Ch1_Facility_B2F_Hallway_East.po, events_Ch1_Facility_B2F_Hallway_West.po, events_Ch1_Facility_B2F_Lab.po, events_Ch1_Facility_B3F_East.po, events_Ch1_Facility_B3F_Exit.po, events_Ch1_Facility_B3F_Hallway.po, events_Ch1_Facility_B3F_MK.po, events_Ch1_Facility_Elevator.po, events_Ch1_Facility_Main_Hall.po, events_Ch1_FairyRing_B1F_Bus.po, events_Ch1_FairyRing_B1F_Entrance.po
+
+
+## FILE events_Ch1_Facility_B2F_Dungeon_1.po (50 entries)
+events_Ch1_Facility_B2F_Dungeon_1.po#0
+EN: "...This door doesn't seem to open."
+events_Ch1_Facility_B2F_Dungeon_1.po#1
+EN: "So I AM trapped here after all, just not in that tiny cell."
+events_Ch1_Facility_B2F_Dungeon_1.po#2
+EN: "I suppose that's less bad..."
+events_Ch1_Facility_B2F_Dungeon_1.po#3
+EN: "Alright, vent it is."
+events_Ch1_Facility_B2F_Dungeon_1.po#4
+EN: "Let's hope there's another way out."
+events_Ch1_Facility_B2F_Dungeon_1.po#5
+EN: "The door won't open."
+events_Ch1_Facility_B2F_Dungeon_1.po#6
+EN: "Looks like human bones."
+events_Ch1_Facility_B2F_Dungeon_1.po#7 [events.Ch1_Facility_B2F_Dungeon_1.misc_cell_1.dlg.narrator]
+EN: "..."
+events_Ch1_Facility_B2F_Dungeon_1.po#8
+EN: "It doesn't open. Something seems to be holding it from the other side."
+events_Ch1_Facility_B2F_Dungeon_1.po#9
+EN: "\"Subject 66. Age: 38. Sex: Female. Status: Incapacitated. Extraction scheduled. Priority: Medium.\""
+events_Ch1_Facility_B2F_Dungeon_1.po#10
+EN: "That's not me. Someone else must've been kept in here."
+events_Ch1_Facility_B2F_Dungeon_1.po#11
+EN: "It was just... open?"
+events_Ch1_Facility_B2F_Dungeon_1.po#12
+EN: "\"Subject 41. Age: 53. Sex: Male. Status: Incapacitated. Extraction scheduled. Priority: Low.\""
+events_Ch1_Facility_B2F_Dungeon_1.po#13
+EN: "\"Subject 37. Age: 13. Sex: Male. Status: Incapacitated. Extraction on hold. Awaiting further results. Follow-up tests scheduled. Priority: High.\""
+events_Ch1_Facility_B2F_Dungeon_1.po#14 [events.Ch1_Facility_B2F_Dungeon_1.misc_cell_5.dlg.narrator]
+EN: "..."
+events_Ch1_Facility_B2F_Dungeon_1.po#15
+EN: "It doesn't open anymore. Something seems to be holding it from the other side."
+events_Ch1_Facility_B2F_Dungeon_1.po#16
+EN: "These are my things... most of it anyway."
+events_Ch1_Facility_B2F_Dungeon_1.po#17
+EN: "I hadn't even noticed I had lost them."
+events_Ch1_Facility_B2F_Dungeon_1.po#18
+EN: "Why are they here...?"
+events_Ch1_Facility_B2F_Dungeon_1.po#19
+EN: "(You got your items back.)"
+events_Ch1_Facility_B2F_Dungeon_1.po#20
+EN: "There's nothing else on the desk."
+events_Ch1_Facility_B2F_Dungeon_1.po#21 [events.Ch1_Facility_B2F_Dungeon_1.misc_desk_left.dlg.narrator]
+EN: "The drawers are empty."
+events_Ch1_Facility_B2F_Dungeon_1.po#22 [events.Ch1_Facility_B2F_Dungeon_1.misc_desk_right.dlg.narrator]
+EN: "The drawers are empty."
+events_Ch1_Facility_B2F_Dungeon_1.po#23
+EN: "A huge hole."
+events_Ch1_Facility_B2F_Dungeon_1.po#24
+EN: "I hope the floor is stable..."
+events_Ch1_Facility_B2F_Dungeon_1.po#25
+EN: "This vent is suspicious."
+events_Ch1_Facility_B2F_Dungeon_1.po#26
+EN: "Maybe I could escape through here?"
+events_Ch1_Facility_B2F_Dungeon_1.po#27
+EN: "It's almost like it's inviting me in."
+events_Ch1_Facility_B2F_Dungeon_1.po#28
+EN: "It's too high to reach."
+events_Ch1_Facility_B2F_Dungeon_1.po#29
+EN: "Wait, there's something on the desk."
+events_Ch1_Facility_B2F_Dungeon_1.po#30
+EN: "Climb the box and remove the vent cover?"
+events_Ch1_Facility_B2F_Dungeon_1.po#31 [events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Climb the box and remove the vent cover?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Dungeon_1.po#32 [events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Climb the box and remove the vent cover?]
+EN: "No"
+events_Ch1_Facility_B2F_Dungeon_1.po#33
+EN: "Crawl into the vents?"
+events_Ch1_Facility_B2F_Dungeon_1.po#34 [events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Crawl into the vents?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Dungeon_1.po#35 [events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Crawl into the vents?]
+EN: "No"
+events_Ch1_Facility_B2F_Dungeon_1.po#36
+EN: "No... at that point, it would just be silly."
+events_Ch1_Facility_B2F_Dungeon_1.po#37
+EN: "That guy is waiting for me outside..."
+events_Ch1_Facility_B2F_Dungeon_1.po#38
+EN: "If I go through here right now, it would take him a while to realize I left."
+events_Ch1_Facility_B2F_Dungeon_1.po#39
+EN: "I could get rid of him that way, I think."
+events_Ch1_Facility_B2F_Dungeon_1.po#40
+EN: "Go through the vent and leave Sai behind?"
+events_Ch1_Facility_B2F_Dungeon_1.po#41 [events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Go through the vent and leave Sai behind?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Dungeon_1.po#42 [events.Ch1_Facility_B2F_Dungeon_1.move_climb.choice.Go through the vent and leave Sai behind?]
+EN: "No"
+events_Ch1_Facility_B2F_Dungeon_1.po#43
+EN: "No... that would probably be pretty rude."
+events_Ch1_Facility_B2F_Dungeon_1.po#44 [events.Ch1_Facility_B2F_Dungeon_1.move_climb.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B2F_Dungeon_1.po#45
+EN: "Having fun?"
+events_Ch1_Facility_B2F_Dungeon_1.po#46
+EN: "...Yep, plenty."
+events_Ch1_Facility_B2F_Dungeon_1.po#47
+EN: "Let's go then?"
+events_Ch1_Facility_B2F_Dungeon_1.po#48
+EN: "Safe!"
+events_Ch1_Facility_B2F_Dungeon_1.po#49
+EN: "(Sai joined your party.)"
+
+## FILE events_Ch1_Facility_B2F_Dungeon_2.po (16 entries)
+events_Ch1_Facility_B2F_Dungeon_2.po#0
+EN: "A broken, bloody baseball bat lies next to a skeleton."
+events_Ch1_Facility_B2F_Dungeon_2.po#1
+EN: "A \"W\" is carved into it."
+events_Ch1_Facility_B2F_Dungeon_2.po#2
+EN: "The door is unreachable."
+events_Ch1_Facility_B2F_Dungeon_2.po#3
+EN: "\"Subject D5. Age: 100-150. Status: Dormant. Awaiting further tests.\""
+events_Ch1_Facility_B2F_Dungeon_2.po#4
+EN: "\"Subject D8. Age: Unknown. Status: Highly active. Awaiting further tests.\""
+events_Ch1_Facility_B2F_Dungeon_2.po#5 [events.Ch1_Facility_B2F_Dungeon_2.misc_cell_eyes.dlg.narrator]
+EN: "A confinement door. It's locked."
+events_Ch1_Facility_B2F_Dungeon_2.po#6
+EN: "There's something inside..."
+events_Ch1_Facility_B2F_Dungeon_2.po#7 [events.Ch1_Facility_B2F_Dungeon_2.misc_cell_noeyes.dlg.narrator]
+EN: "A confinement door. It's locked."
+events_Ch1_Facility_B2F_Dungeon_2.po#8
+EN: "Nothing of interest on the desk."
+events_Ch1_Facility_B2F_Dungeon_2.po#9
+EN: "There's nothing else in the drawer."
+events_Ch1_Facility_B2F_Dungeon_2.po#10
+EN: "There's a valve handle in the drawer."
+events_Ch1_Facility_B2F_Dungeon_2.po#11
+EN: "Take ${item:ch1.facility_handle_diamond}?"
+events_Ch1_Facility_B2F_Dungeon_2.po#12
+EN: "Yes"
+events_Ch1_Facility_B2F_Dungeon_2.po#13
+EN: "No"
+events_Ch1_Facility_B2F_Dungeon_2.po#14
+EN: "A hole on the floor."
+events_Ch1_Facility_B2F_Dungeon_2.po#15
+EN: "(Sai joined your party.)"
+
+## FILE events_Ch1_Facility_B2F_Hallway_East.po (28 entries)
+events_Ch1_Facility_B2F_Hallway_East.po#0
+EN: "(If I pass through there, that guy might see me...)"
+events_Ch1_Facility_B2F_Hallway_East.po#1
+EN: "(Um...)"
+events_Ch1_Facility_B2F_Hallway_East.po#2
+EN: "(Did I adopt a stray?)"
+events_Ch1_Facility_B2F_Hallway_East.po#3
+EN: "Are you following me?"
+events_Ch1_Facility_B2F_Hallway_East.po#4
+EN: "Yep."
+events_Ch1_Facility_B2F_Hallway_East.po#5
+EN: "We stand a better chance together, right?"
+events_Ch1_Facility_B2F_Hallway_East.po#6
+EN: "Don't worry, I won't be dead weight."
+events_Ch1_Facility_B2F_Hallway_East.po#7
+EN: "Well, unless I'm actually dead..."
+events_Ch1_Facility_B2F_Hallway_East.po#8
+EN: "But then you can just leave me there."
+events_Ch1_Facility_B2F_Hallway_East.po#9
+EN: "..."
+events_Ch1_Facility_B2F_Hallway_East.po#10
+EN: "Look, you can just pretend I'm not here if you want."
+events_Ch1_Facility_B2F_Hallway_East.po#11
+EN: "See?"
+events_Ch1_Facility_B2F_Hallway_East.po#12
+EN: "(That guy might still be waiting for me...)"
+events_Ch1_Facility_B2F_Hallway_East.po#13
+EN: "(Should I just return to where he is?)"
+events_Ch1_Facility_B2F_Hallway_East.po#14
+EN: "Yes"
+events_Ch1_Facility_B2F_Hallway_East.po#15
+EN: "No"
+events_Ch1_Facility_B2F_Hallway_East.po#16
+EN: "*Sigh*"
+events_Ch1_Facility_B2F_Hallway_East.po#17
+EN: "Uhm..."
+events_Ch1_Facility_B2F_Hallway_East.po#18
+EN: "Huh? Oh... what's up?"
+events_Ch1_Facility_B2F_Hallway_East.po#19
+EN: "There was nothing important in there, let's go."
+events_Ch1_Facility_B2F_Hallway_East.po#20
+EN: "Wait, how did you-"
+events_Ch1_Facility_B2F_Hallway_East.po#21
+EN: "Hurry up."
+events_Ch1_Facility_B2F_Hallway_East.po#22
+EN: "A gate. It's locked."
+events_Ch1_Facility_B2F_Hallway_East.po#23
+EN: "A gate. There's probably no point in closing it."
+events_Ch1_Facility_B2F_Hallway_East.po#24
+EN: "The grate you kicked out of the way earlier."
+events_Ch1_Facility_B2F_Hallway_East.po#25
+EN: "It's too high to reach."
+events_Ch1_Facility_B2F_Hallway_East.po#26 [events.Ch1_Facility_B2F_Hallway_East.move_dungeon_1.dlg.narrator]
+EN: "[color=#90EE90](Sai left the party.)[/color]"
+events_Ch1_Facility_B2F_Hallway_East.po#27 [events.Ch1_Facility_B2F_Hallway_East.move_dungeon_2.dlg.narrator]
+EN: "[color=#90EE90](Sai left the party.)[/color]"
+
+## FILE events_Ch1_Facility_B2F_Hallway_West.po (25 entries)
+events_Ch1_Facility_B2F_Hallway_West.po#0
+EN: "I don't have the brain power for this right now."
+events_Ch1_Facility_B2F_Hallway_West.po#1
+EN: "You know... I could just jump over those boxes and get you the thingy."
+events_Ch1_Facility_B2F_Hallway_West.po#2
+EN: "Still not interested?"
+events_Ch1_Facility_B2F_Hallway_West.po#3
+EN: "Ask Sai to get the shiny?"
+events_Ch1_Facility_B2F_Hallway_West.po#4 [events.Ch1_Facility_B2F_Hallway_West.event_react_fail_puzzle.choice.Ask Sai to get the shiny?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Hallway_West.po#5 [events.Ch1_Facility_B2F_Hallway_West.event_react_fail_puzzle.choice.Ask Sai to get the shiny?]
+EN: "No"
+events_Ch1_Facility_B2F_Hallway_West.po#6
+EN: "Alright... knock yourself out."
+events_Ch1_Facility_B2F_Hallway_West.po#7
+EN: "Be right back!"
+events_Ch1_Facility_B2F_Hallway_West.po#8
+EN: "Moments later..."
+events_Ch1_Facility_B2F_Hallway_West.po#9
+EN: "Easy peasy."
+events_Ch1_Facility_B2F_Hallway_West.po#10
+EN: "Still not interested."
+events_Ch1_Facility_B2F_Hallway_West.po#11
+EN: "No, I want to do it myself."
+events_Ch1_Facility_B2F_Hallway_West.po#12
+EN: "The key fits!"
+events_Ch1_Facility_B2F_Hallway_West.po#13
+EN: "Nothing happens."
+events_Ch1_Facility_B2F_Hallway_West.po#14
+EN: "An elevator door."
+events_Ch1_Facility_B2F_Hallway_West.po#15
+EN: "There's a massive gap on the floor. You can't reach the door."
+events_Ch1_Facility_B2F_Hallway_West.po#16
+EN: "The plank allows you to cross freely."
+events_Ch1_Facility_B2F_Hallway_West.po#17
+EN: "I've seen another hole that could use a plank like this..."
+events_Ch1_Facility_B2F_Hallway_West.po#18
+EN: "Move the plank to the other hole?"
+events_Ch1_Facility_B2F_Hallway_West.po#19 [events.Ch1_Facility_B2F_Hallway_West.misc_unreachable_door.choice.Move the plank to the other hole?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Hallway_West.po#20 [events.Ch1_Facility_B2F_Hallway_West.misc_unreachable_door.choice.Move the plank to the other hole?]
+EN: "No"
+events_Ch1_Facility_B2F_Hallway_West.po#21
+EN: "Uugh... This is really heavy..."
+events_Ch1_Facility_B2F_Hallway_West.po#22
+EN: "Hey, let me carry that."
+events_Ch1_Facility_B2F_Hallway_West.po#23
+EN: "Since you removed the plank, you can't cross anymore."
+events_Ch1_Facility_B2F_Hallway_West.po#24
+EN: "It's locked."
+
+## FILE events_Ch1_Facility_B2F_Lab.po (76 entries)
+events_Ch1_Facility_B2F_Lab.po#0
+EN: "Didn't catch your name earlier."
+events_Ch1_Facility_B2F_Lab.po#1 [events.Ch1_Facility_B2F_Lab.chr_sai.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B2F_Lab.po#2
+EN: "Yeah... I see."
+events_Ch1_Facility_B2F_Lab.po#3
+EN: "What's up?"
+events_Ch1_Facility_B2F_Lab.po#4
+EN: "What... what was that thing?"
+events_Ch1_Facility_B2F_Lab.po#5
+EN: "Huh, you can talk."
+events_Ch1_Facility_B2F_Lab.po#6
+EN: "I dunno. They call it a primal demon."
+events_Ch1_Facility_B2F_Lab.po#7
+EN: "Primal?"
+events_Ch1_Facility_B2F_Lab.po#8
+EN: "Well, if you consider all these lively fellows you encountered \"demons\"..."
+events_Ch1_Facility_B2F_Lab.po#9
+EN: "...then that would make those shadowy ones \"primal demons\"."
+events_Ch1_Facility_B2F_Lab.po#10
+EN: "(Hm...)"
+events_Ch1_Facility_B2F_Lab.po#11
+EN: "What else do you know?"
+events_Ch1_Facility_B2F_Lab.po#12
+EN: "I know lots of stuff."
+events_Ch1_Facility_B2F_Lab.po#13
+EN: "About primal demons?"
+events_Ch1_Facility_B2F_Lab.po#14
+EN: "Ahh, about that..."
+events_Ch1_Facility_B2F_Lab.po#15
+EN: "Not much."
+events_Ch1_Facility_B2F_Lab.po#16
+EN: "I know they'll kill whatever crosses their path."
+events_Ch1_Facility_B2F_Lab.po#17
+EN: "Contrary to other demons, which will mostly only kill you if you're human."
+events_Ch1_Facility_B2F_Lab.po#18
+EN: "Hm..."
+events_Ch1_Facility_B2F_Lab.po#19
+EN: "Let's wait here a bit longer."
+events_Ch1_Facility_B2F_Lab.po#20
+EN: "It might be gone."
+events_Ch1_Facility_B2F_Lab.po#21
+EN: "It's up to you when you wanna go back out."
+events_Ch1_Facility_B2F_Lab.po#22
+EN: "Are you going outside?"
+events_Ch1_Facility_B2F_Lab.po#23 [events.Ch1_Facility_B2F_Lab.event_leave_lab.choice.Are you going outside?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Lab.po#24 [events.Ch1_Facility_B2F_Lab.event_leave_lab.choice.Are you going outside?]
+EN: "No"
+events_Ch1_Facility_B2F_Lab.po#25 [events.Ch1_Facility_B2F_Lab.event_leave_lab.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B2F_Lab.po#26
+EN: "I guess the coast is clear."
+events_Ch1_Facility_B2F_Lab.po#27
+EN: "(Will I find any clues in a place like this...?)"
+events_Ch1_Facility_B2F_Lab.po#28
+EN: "(Maybe I should focus on getting out of here.)"
+events_Ch1_Facility_B2F_Lab.po#29
+EN: "(Alright.)"
+events_Ch1_Facility_B2F_Lab.po#30
+EN: "You still use a flip phone?!"
+events_Ch1_Facility_B2F_Lab.po#31
+EN: "Why??"
+events_Ch1_Facility_B2F_Lab.po#32 [events.Ch1_Facility_B2F_Lab.item_cellphone_on_sai.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B2F_Lab.po#33
+EN: "(It's just fun to flip it open...)"
+events_Ch1_Facility_B2F_Lab.po#34
+EN: "Cool, you've got one of those doorknobs."
+events_Ch1_Facility_B2F_Lab.po#35
+EN: "It's pretty fun to see where they take you."
+events_Ch1_Facility_B2F_Lab.po#36
+EN: "Ooh, it's one of those cool rocks."
+events_Ch1_Facility_B2F_Lab.po#37
+EN: "Did you know they glow in the dark?"
+events_Ch1_Facility_B2F_Lab.po#38
+EN: "Really?"
+events_Ch1_Facility_B2F_Lab.po#39
+EN: "No."
+events_Ch1_Facility_B2F_Lab.po#40 [events.Ch1_Facility_B2F_Lab.item_runes_on_sai.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B2F_Lab.po#41
+EN: "But you totally fell for that!"
+events_Ch1_Facility_B2F_Lab.po#42
+EN: "A bloody bag. It smells putrid."
+events_Ch1_Facility_B2F_Lab.po#43
+EN: "An operating table. It has faint blood stains."
+events_Ch1_Facility_B2F_Lab.po#44
+EN: "An operating table."
+events_Ch1_Facility_B2F_Lab.po#45
+EN: "(What's with the strange shape of this bed...?)"
+events_Ch1_Facility_B2F_Lab.po#46
+EN: "Looks like human bones."
+events_Ch1_Facility_B2F_Lab.po#47
+EN: "A fallen book."
+events_Ch1_Facility_B2F_Lab.po#48
+EN: "Read a passage?"
+events_Ch1_Facility_B2F_Lab.po#49 [events.Ch1_Facility_B2F_Lab.misc_book.choice.Read a passage?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Lab.po#50 [events.Ch1_Facility_B2F_Lab.misc_book.choice.Read a passage?]
+EN: "No"
+events_Ch1_Facility_B2F_Lab.po#51
+EN: "\"The soul does not reside in a specific physical location."
+events_Ch1_Facility_B2F_Lab.po#52
+EN: "The torso must be dissected in its entirety in order for extraction to be successful.\""
+events_Ch1_Facility_B2F_Lab.po#53
+EN: "A broken container. Whatever was inside is long gone."
+events_Ch1_Facility_B2F_Lab.po#54
+EN: "A cage filled with bones."
+events_Ch1_Facility_B2F_Lab.po#55 [events.Ch1_Facility_B2F_Lab.misc_counter_left.dlg.narrator]
+EN: "Medication bottles and small bones fill the countertop."
+events_Ch1_Facility_B2F_Lab.po#56 [events.Ch1_Facility_B2F_Lab.misc_counter_right.dlg.narrator]
+EN: "Medication bottles and small bones fill the countertop."
+events_Ch1_Facility_B2F_Lab.po#57
+EN: "There's something in the drawer."
+events_Ch1_Facility_B2F_Lab.po#58
+EN: "There's nothing else of use."
+events_Ch1_Facility_B2F_Lab.po#59
+EN: "There's a gate here, but it's locked."
+events_Ch1_Facility_B2F_Lab.po#60
+EN: "Strange goop surrounds the well. It looks like it could come alive."
+events_Ch1_Facility_B2F_Lab.po#61
+EN: "...Indeed, the expected outcome of a light switch."
+events_Ch1_Facility_B2F_Lab.po#62
+EN: "The lights aren't working right now."
+events_Ch1_Facility_B2F_Lab.po#63
+EN: "Let's not do that."
+events_Ch1_Facility_B2F_Lab.po#64
+EN: "A closet for medical supplies."
+events_Ch1_Facility_B2F_Lab.po#65
+EN: "It's empty, save for some dirty rags."
+events_Ch1_Facility_B2F_Lab.po#66
+EN: "(It smells...really bad.)"
+events_Ch1_Facility_B2F_Lab.po#67
+EN: "An incubator of some sort. It's warm to the touch."
+events_Ch1_Facility_B2F_Lab.po#68
+EN: "An incubator of some sort. It's broken and nothing's left inside."
+events_Ch1_Facility_B2F_Lab.po#69
+EN: "A well."
+events_Ch1_Facility_B2F_Lab.po#70
+EN: "There's probably nothing else of use in there."
+events_Ch1_Facility_B2F_Lab.po#71
+EN: "Rotate the lever?"
+events_Ch1_Facility_B2F_Lab.po#72 [events.Ch1_Facility_B2F_Lab.misc_well.choice.Rotate the lever?]
+EN: "Yes"
+events_Ch1_Facility_B2F_Lab.po#73 [events.Ch1_Facility_B2F_Lab.misc_well.choice.Rotate the lever?]
+EN: "No"
+events_Ch1_Facility_B2F_Lab.po#74
+EN: "A whiteboard that has been mostly erased. Only a few sticky notes with strange symbols remain."
+events_Ch1_Facility_B2F_Lab.po#75
+EN: "Don't go out, it's still there."
+
+## FILE events_Ch1_Facility_B3F_East.po (66 entries)
+events_Ch1_Facility_B3F_East.po#0
+EN: "I'm sorry for disturbing you."
+events_Ch1_Facility_B3F_East.po#1
+EN: "(She's crying...)"
+events_Ch1_Facility_B3F_East.po#2
+EN: "How long has she been locked up in here?"
+events_Ch1_Facility_B3F_East.po#3
+EN: "I don't know."
+events_Ch1_Facility_B3F_East.po#4
+EN: "No hard feelings."
+events_Ch1_Facility_B3F_East.po#5
+EN: "You're food, after all."
+events_Ch1_Facility_B3F_East.po#6
+EN: "What are your thoughts?"
+events_Ch1_Facility_B3F_East.po#7 [events.Ch1_Facility_B3F_East.event_spider_force_meet.dlg.ch1_spider]
+EN: "Go take a look."
+events_Ch1_Facility_B3F_East.po#8
+EN: "Psst..."
+events_Ch1_Facility_B3F_East.po#9
+EN: "Over here."
+events_Ch1_Facility_B3F_East.po#10
+EN: "A small toy."
+events_Ch1_Facility_B3F_East.po#11 [events.Ch1_Facility_B3F_East.misc_gate_mk.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B3F_East.po#12
+EN: "Is that... Miss Knives?"
+events_Ch1_Facility_B3F_East.po#13
+EN: "Is this what she actually looks like..?"
+events_Ch1_Facility_B3F_East.po#14
+EN: "Whoa."
+events_Ch1_Facility_B3F_East.po#15
+EN: "She looks like a used napkin."
+events_Ch1_Facility_B3F_East.po#16 [events.Ch1_Facility_B3F_East.misc_gate_mk.choice]
+EN: "It looks like this gate could be opened. Open it?"
+events_Ch1_Facility_B3F_East.po#17 [events.Ch1_Facility_B3F_East.misc_gate_mk.choice.It looks like this gate could be opened. Open it?]
+EN: "Yes"
+events_Ch1_Facility_B3F_East.po#18 [events.Ch1_Facility_B3F_East.misc_gate_mk.choice.It looks like this gate could be opened. Open it?]
+EN: "No"
+events_Ch1_Facility_B3F_East.po#19 [events.Ch1_Facility_B3F_East.misc_gate_spidey.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B3F_East.po#20
+EN: "You're... Spider?"
+events_Ch1_Facility_B3F_East.po#21
+EN: "Good work back there. Didn't think you'd actually do it."
+events_Ch1_Facility_B3F_East.po#22
+EN: "It feels good to see this place again."
+events_Ch1_Facility_B3F_East.po#23
+EN: "How's this good? You're locked up."
+events_Ch1_Facility_B3F_East.po#24
+EN: "I don't need much to be content."
+events_Ch1_Facility_B3F_East.po#25
+EN: "My cell neighbor keeps me entertained."
+events_Ch1_Facility_B3F_East.po#26
+EN: "...?"
+events_Ch1_Facility_B3F_East.po#27 [events.Ch1_Facility_B3F_East.misc_gate_spidey.dlg.ch1_spider]
+EN: "Go take a look."
+events_Ch1_Facility_B3F_East.po#28
+EN: "You mean Miss Knives...?"
+events_Ch1_Facility_B3F_East.po#29
+EN: "About Miss Knives..."
+events_Ch1_Facility_B3F_East.po#30
+EN: "Are you surprised?"
+events_Ch1_Facility_B3F_East.po#31
+EN: "Well... kind of."
+events_Ch1_Facility_B3F_East.po#32
+EN: "She's seen better days."
+events_Ch1_Facility_B3F_East.po#33
+EN: "But she'll be fine. She's just like a spider."
+events_Ch1_Facility_B3F_East.po#34
+EN: "After a little while, she'll make a new web and entangle everyone in it again."
+events_Ch1_Facility_B3F_East.po#35
+EN: "I'm curious to see what it will look like next time."
+events_Ch1_Facility_B3F_East.po#36
+EN: "Huh."
+events_Ch1_Facility_B3F_East.po#37 [events.Ch1_Facility_B3F_East.misc_gate_spidey.dlg.lacie]
+EN: "I see..."
+events_Ch1_Facility_B3F_East.po#38
+EN: "Besides. She does get a visitor every so often."
+events_Ch1_Facility_B3F_East.po#39
+EN: "Really?"
+events_Ch1_Facility_B3F_East.po#40
+EN: "Yes. An intriguing one by the name of Red."
+events_Ch1_Facility_B3F_East.po#41
+EN: "...!"
+events_Ch1_Facility_B3F_East.po#42
+EN: "Don't look so excited."
+events_Ch1_Facility_B3F_East.po#43
+EN: "Red won't be back here anytime soon."
+events_Ch1_Facility_B3F_East.po#44
+EN: "I see."
+events_Ch1_Facility_B3F_East.po#45
+EN: "Is Red the lighthouse person?"
+events_Ch1_Facility_B3F_East.po#46
+EN: "Yes..."
+events_Ch1_Facility_B3F_East.po#47
+EN: "Ah, damn."
+events_Ch1_Facility_B3F_East.po#48
+EN: "Interesting."
+events_Ch1_Facility_B3F_East.po#49
+EN: "If the lighthouse is what you're searching for, perhaps this is of use to you."
+events_Ch1_Facility_B3F_East.po#50
+EN: "Is this... a doorknob to the lighthouse?"
+events_Ch1_Facility_B3F_East.po#51
+EN: "What remains of it."
+events_Ch1_Facility_B3F_East.po#52
+EN: "That's fine, I... I think I know how to fix it."
+events_Ch1_Facility_B3F_East.po#53
+EN: "This is a big help, Spider."
+events_Ch1_Facility_B3F_East.po#54
+EN: "Thank you. I appreciate it, even if it's broken."
+events_Ch1_Facility_B3F_East.po#55
+EN: "Then consider our debts settled."
+events_Ch1_Facility_B3F_East.po#56
+EN: "Spider seems at peace in its cell."
+events_Ch1_Facility_B3F_East.po#57 [events.Ch1_Facility_B3F_East.misc_gate_spidey.choice]
+EN: "It looks like this gate could be opened. Open it?"
+events_Ch1_Facility_B3F_East.po#58 [events.Ch1_Facility_B3F_East.misc_gate_spidey.choice.It looks like this gate could be opened. Open it?]
+EN: "Yes"
+events_Ch1_Facility_B3F_East.po#59 [events.Ch1_Facility_B3F_East.misc_gate_spidey.choice.It looks like this gate could be opened. Open it?]
+EN: "No"
+events_Ch1_Facility_B3F_East.po#60
+EN: "Crayons and children's drawings."
+events_Ch1_Facility_B3F_East.po#61
+EN: "Denomination: G8. Potential: Questionable. Training interrupted."
+events_Ch1_Facility_B3F_East.po#62
+EN: "Requesting installation of an anti-distortion field."
+events_Ch1_Facility_B3F_East.po#63
+EN: "An old, crusty pillow."
+events_Ch1_Facility_B3F_East.po#64
+EN: "Denomination: G11. Potential: High. Training ongoing."
+events_Ch1_Facility_B3F_East.po#65
+EN: "A set of four toy plants."
+
+## FILE events_Ch1_Facility_B3F_Exit.po (15 entries)
+events_Ch1_Facility_B3F_Exit.po#0
+EN: "Ah... here it is."
+events_Ch1_Facility_B3F_Exit.po#1
+EN: "I suppose these cursed doors must be fairly common."
+events_Ch1_Facility_B3F_Exit.po#2
+EN: "Not that common. And they kinda suck."
+events_Ch1_Facility_B3F_Exit.po#3
+EN: "Sometimes you get stuck with no way to go back."
+events_Ch1_Facility_B3F_Exit.po#4
+EN: "I see."
+events_Ch1_Facility_B3F_Exit.po#5
+EN: "So it's a dead end after all."
+events_Ch1_Facility_B3F_Exit.po#6
+EN: "Since there's no doorknobs here..."
+events_Ch1_Facility_B3F_Exit.po#7
+EN: "Looks like it."
+events_Ch1_Facility_B3F_Exit.po#8
+EN: "An empty slot."
+events_Ch1_Facility_B3F_Exit.po#9
+EN: "Place a doorknob?"
+events_Ch1_Facility_B3F_Exit.po#10
+EN: "Gray Doorknob"
+events_Ch1_Facility_B3F_Exit.po#11
+EN: "White Doorknob"
+events_Ch1_Facility_B3F_Exit.po#12
+EN: "Return Doorknob"
+events_Ch1_Facility_B3F_Exit.po#13
+EN: "Do not"
+events_Ch1_Facility_B3F_Exit.po#14
+EN: "I guess it's finally time to use this."
+
+## FILE events_Ch1_Facility_B3F_Hallway.po (7 entries)
+events_Ch1_Facility_B3F_Hallway.po#0
+EN: "A heavy-looking door."
+events_Ch1_Facility_B3F_Hallway.po#1
+EN: "Are we underwater...?"
+events_Ch1_Facility_B3F_Hallway.po#2
+EN: "Looks like it."
+events_Ch1_Facility_B3F_Hallway.po#3
+EN: "The other side seems flooded."
+events_Ch1_Facility_B3F_Hallway.po#4
+EN: "Nothing happens."
+events_Ch1_Facility_B3F_Hallway.po#5
+EN: "An elevator door."
+events_Ch1_Facility_B3F_Hallway.po#6
+EN: "There are stairs that go further down, but it's completely flooded."
+
+## FILE events_Ch1_Facility_B3F_MK.po (13 entries)
+events_Ch1_Facility_B3F_MK.po#0
+EN: "A house?"
+events_Ch1_Facility_B3F_MK.po#1
+EN: "Why's there a house so deep underground?"
+events_Ch1_Facility_B3F_MK.po#2 [events.Ch1_Facility_B3F_MK.event_first_time.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_B3F_MK.po#3
+EN: "Oh!"
+events_Ch1_Facility_B3F_MK.po#4
+EN: "Maybe someone lives here."
+events_Ch1_Facility_B3F_MK.po#5
+EN: "But if there's an entrance to a house down here, maybe there's also an exit on the other side."
+events_Ch1_Facility_B3F_MK.po#6
+EN: "Don't you think?"
+events_Ch1_Facility_B3F_MK.po#7
+EN: "Well, no way to go but forward."
+events_Ch1_Facility_B3F_MK.po#8
+EN: "A mailbox. It's empty."
+events_Ch1_Facility_B3F_MK.po#9
+EN: "You can't see anything through the window."
+events_Ch1_Facility_B3F_MK.po#10
+EN: "A solid wall has appeared where the hallway was."
+events_Ch1_Facility_B3F_MK.po#11
+EN: "Huh...? What?"
+events_Ch1_Facility_B3F_MK.po#12
+EN: "We're getting trapped deeper and deeper... I really hope we find that door soon."
+
+## FILE events_Ch1_Facility_Elevator.po (12 entries)
+events_Ch1_Facility_Elevator.po#0
+EN: "A floor indicator."
+events_Ch1_Facility_Elevator.po#1
+EN: "The elevator has no power, so the indicator lights are off."
+events_Ch1_Facility_Elevator.po#2
+EN: "Where to?"
+events_Ch1_Facility_Elevator.po#3
+EN: "B1F"
+events_Ch1_Facility_Elevator.po#4
+EN: "B2F"
+events_Ch1_Facility_Elevator.po#5
+EN: "B3F"
+events_Ch1_Facility_Elevator.po#6
+EN: "B4F"
+events_Ch1_Facility_Elevator.po#7
+EN: "Never mind"
+events_Ch1_Facility_Elevator.po#8
+EN: "Nothing happens."
+events_Ch1_Facility_Elevator.po#9
+EN: "The button is not responding."
+events_Ch1_Facility_Elevator.po#10
+EN: "An emblem that looks like an eye of some sort."
+events_Ch1_Facility_Elevator.po#11
+EN: "The doors are stuck..."
+
+## FILE events_Ch1_Facility_Main_Hall.po (206 entries)
+events_Ch1_Facility_Main_Hall.po#0
+EN: "So..."
+events_Ch1_Facility_Main_Hall.po#1
+EN: "What is this place?"
+events_Ch1_Facility_Main_Hall.po#2
+EN: "What do I do about the primals?"
+events_Ch1_Facility_Main_Hall.po#3
+EN: "How do you know Sai?"
+events_Ch1_Facility_Main_Hall.po#4 [events.Ch1_Facility_Main_Hall.chr_rune.choice.So...]
+EN: "Never mind"
+events_Ch1_Facility_Main_Hall.po#5
+EN: "What exactly is this place?"
+events_Ch1_Facility_Main_Hall.po#6
+EN: "Dunno!"
+events_Ch1_Facility_Main_Hall.po#7
+EN: "Nobody's been here for hundreds of years though."
+events_Ch1_Facility_Main_Hall.po#8
+EN: "Interesting."
+events_Ch1_Facility_Main_Hall.po#9
+EN: "There's... shadowy-looking demons roaming around this place."
+events_Ch1_Facility_Main_Hall.po#10 [events.Ch1_Facility_Main_Hall.chr_rune.dlg.rune]
+EN: "Indeed!"
+events_Ch1_Facility_Main_Hall.po#11
+EN: "They are called primals."
+events_Ch1_Facility_Main_Hall.po#12
+EN: "Best not to approach them."
+events_Ch1_Facility_Main_Hall.po#13
+EN: "Told you so."
+events_Ch1_Facility_Main_Hall.po#14
+EN: "You two said you've had several encounters with each other?"
+events_Ch1_Facility_Main_Hall.po#15
+EN: "I do a lot of rituals."
+events_Ch1_Facility_Main_Hall.po#16
+EN: "A lot of rituals?"
+events_Ch1_Facility_Main_Hall.po#17
+EN: "And... you've survived?"
+events_Ch1_Facility_Main_Hall.po#18
+EN: "You almost look disappointed."
+events_Ch1_Facility_Main_Hall.po#19
+EN: "Rune bounces up and down."
+events_Ch1_Facility_Main_Hall.po#20
+EN: "By the way..."
+events_Ch1_Facility_Main_Hall.po#21
+EN: "The way to go \"deeper\" seems to be flooded."
+events_Ch1_Facility_Main_Hall.po#22 [events.Ch1_Facility_Main_Hall.chr_rune_extra.dlg.rune]
+EN: "Indeed!"
+events_Ch1_Facility_Main_Hall.po#23
+EN: "Do I have to swim...?"
+events_Ch1_Facility_Main_Hall.po#24
+EN: "Do you? I wonder!"
+events_Ch1_Facility_Main_Hall.po#25
+EN: "Sigh..."
+events_Ch1_Facility_Main_Hall.po#26
+EN: "Miss Lacie!"
+events_Ch1_Facility_Main_Hall.po#27
+EN: "Have you misplaced Mr. Sai?"
+events_Ch1_Facility_Main_Hall.po#28
+EN: "Uh..."
+events_Ch1_Facility_Main_Hall.po#29
+EN: "Something like that."
+events_Ch1_Facility_Main_Hall.po#30
+EN: "How come?"
+events_Ch1_Facility_Main_Hall.po#31 [events.Ch1_Facility_Main_Hall.chr_rune_nosai.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_Main_Hall.po#32
+EN: "I'm just more comfortable being alone."
+events_Ch1_Facility_Main_Hall.po#33
+EN: "Ooh! I feel the same!"
+events_Ch1_Facility_Main_Hall.po#34
+EN: "Anyway..."
+events_Ch1_Facility_Main_Hall.po#35
+EN: "How did I miss the lighthouse?"
+events_Ch1_Facility_Main_Hall.po#36
+EN: "How will you get out of here?"
+events_Ch1_Facility_Main_Hall.po#37
+EN: "Tell me more about Sai."
+events_Ch1_Facility_Main_Hall.po#38 [events.Ch1_Facility_Main_Hall.chr_rune_nosai.choice.Anyway...]
+EN: "Never mind"
+events_Ch1_Facility_Main_Hall.po#39
+EN: "So... I went north, but somehow I didn't come across the lighthouse."
+events_Ch1_Facility_Main_Hall.po#40
+EN: "Where did I go wrong?"
+events_Ch1_Facility_Main_Hall.po#41
+EN: "Hmm..."
+events_Ch1_Facility_Main_Hall.po#42
+EN: "Did you reach the lake?"
+events_Ch1_Facility_Main_Hall.po#43
+EN: "Yes."
+events_Ch1_Facility_Main_Hall.po#44
+EN: "Did you cross the lake?"
+events_Ch1_Facility_Main_Hall.po#45
+EN: "Yes, I took a boat."
+events_Ch1_Facility_Main_Hall.po#46
+EN: "You should have been able to spot it from there!"
+events_Ch1_Facility_Main_Hall.po#47
+EN: "Oh, I couldn't see much because of the fog, so I just tried to keep rowing in the same direction."
+events_Ch1_Facility_Main_Hall.po#48
+EN: "I must have taken a wrong turn somewhere..."
+events_Ch1_Facility_Main_Hall.po#49
+EN: "That's too bad."
+events_Ch1_Facility_Main_Hall.po#50
+EN: "If this place is a dead end, how do you intend to leave?"
+events_Ch1_Facility_Main_Hall.po#51
+EN: "I will stick around here for a bit longer!"
+events_Ch1_Facility_Main_Hall.po#52
+EN: "But after that?"
+events_Ch1_Facility_Main_Hall.po#53
+EN: "After that what?"
+events_Ch1_Facility_Main_Hall.po#54
+EN: "How do you plan to get out?"
+events_Ch1_Facility_Main_Hall.po#55
+EN: "I don't plan to get out for the moment! I will stick around for a bit longer!"
+events_Ch1_Facility_Main_Hall.po#56
+EN: "But..."
+events_Ch1_Facility_Main_Hall.po#57
+EN: "Miss Lacie, I will stick around here for a bit longer!"
+events_Ch1_Facility_Main_Hall.po#58 [events.Ch1_Facility_Main_Hall.chr_rune_nosai.dlg.lacie]
+EN: "I see..."
+events_Ch1_Facility_Main_Hall.po#59
+EN: "Do you know anything else about Sai? What kind of person is he?"
+events_Ch1_Facility_Main_Hall.po#60
+EN: "Hmmm..."
+events_Ch1_Facility_Main_Hall.po#61
+EN: "I don't know."
+events_Ch1_Facility_Main_Hall.po#62
+EN: "He never talks about himself."
+events_Ch1_Facility_Main_Hall.po#63
+EN: "And he never gives me runes."
+events_Ch1_Facility_Main_Hall.po#64
+EN: "Is he a demon?"
+events_Ch1_Facility_Main_Hall.po#65
+EN: "He's not!"
+events_Ch1_Facility_Main_Hall.po#66
+EN: "Oh... really?"
+events_Ch1_Facility_Main_Hall.po#67
+EN: "Although there is something different about him."
+events_Ch1_Facility_Main_Hall.po#68
+EN: "Much like you, Miss Lacie, I couldn't tell right away that he's human."
+events_Ch1_Facility_Main_Hall.po#69
+EN: "Normally I can smell it from quite far!"
+events_Ch1_Facility_Main_Hall.po#70 [events.Ch1_Facility_Main_Hall.chr_rune_nosai.dlg.lacie]
+EN: "Oh."
+events_Ch1_Facility_Main_Hall.po#71
+EN: "Strange."
+events_Ch1_Facility_Main_Hall.po#72
+EN: "The way forward is blocked by some sort of door."
+events_Ch1_Facility_Main_Hall.po#73
+EN: "This wasn't here before..."
+events_Ch1_Facility_Main_Hall.po#74
+EN: "(It's dead...?)"
+events_Ch1_Facility_Main_Hall.po#75
+EN: "Good riddance."
+events_Ch1_Facility_Main_Hall.po#76 [events.Ch1_Facility_Main_Hall.event_ending_13_primals.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_Main_Hall.po#77
+EN: "Another one..?"
+events_Ch1_Facility_Main_Hall.po#78
+EN: "That makes two."
+events_Ch1_Facility_Main_Hall.po#79
+EN: "(What killed it...?)"
+events_Ch1_Facility_Main_Hall.po#80
+EN: "Are you sensing a pattern here or is it just me?"
+events_Ch1_Facility_Main_Hall.po#81
+EN: "(Really... what happened here?)"
+events_Ch1_Facility_Main_Hall.po#82 [events.Ch1_Facility_Main_Hall.event_ending_13_primals.dlg.sai]
+EN: "..."
+events_Ch1_Facility_Main_Hall.po#83
+EN: "Must be my imagination."
+events_Ch1_Facility_Main_Hall.po#84 [events.Ch1_Facility_Main_Hall.event_rune_facility.dlg.rune]
+EN: "Ooh!"
+events_Ch1_Facility_Main_Hall.po#85
+EN: "Miss L-"
+events_Ch1_Facility_Main_Hall.po#86
+EN: "Shh!"
+events_Ch1_Facility_Main_Hall.po#87
+EN: "...?"
+events_Ch1_Facility_Main_Hall.po#88
+EN: "I don't give my name to just anyone, Rune."
+events_Ch1_Facility_Main_Hall.po#89
+EN: "Very wise!"
+events_Ch1_Facility_Main_Hall.po#90
+EN: "What?!"
+events_Ch1_Facility_Main_Hall.po#91
+EN: "You told this goblin your name but not me?"
+events_Ch1_Facility_Main_Hall.po#92
+EN: "You're still suspicious."
+events_Ch1_Facility_Main_Hall.po#93
+EN: "Suspicious?"
+events_Ch1_Facility_Main_Hall.po#94
+EN: "What can I even do with your name? This is ridiculous."
+events_Ch1_Facility_Main_Hall.po#95
+EN: "I read of a curse that can kill someone just by writing their name in a notebook."
+events_Ch1_Facility_Main_Hall.po#96
+EN: "Is that the same place you read about the salt?"
+events_Ch1_Facility_Main_Hall.po#97 [events.Ch1_Facility_Main_Hall.event_rune_facility.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_Main_Hall.po#98
+EN: "Hello Mr. Sai!"
+events_Ch1_Facility_Main_Hall.po#99
+EN: "Yo."
+events_Ch1_Facility_Main_Hall.po#100
+EN: "Rune, you know him?"
+events_Ch1_Facility_Main_Hall.po#101
+EN: "Yes! Though my encounters with Mr. Sai are often brief, as he does not provide me with runes."
+events_Ch1_Facility_Main_Hall.po#102 [events.Ch1_Facility_Main_Hall.event_rune_facility.dlg.lacie]
+EN: "Oh."
+events_Ch1_Facility_Main_Hall.po#103
+EN: "Give me a break man, it's not like those things are just lying around."
+events_Ch1_Facility_Main_Hall.po#104
+EN: "(I guess that's true...)"
+events_Ch1_Facility_Main_Hall.po#105
+EN: "(Well, I did find one...)"
+events_Ch1_Facility_Main_Hall.po#106
+EN: "(They kind of are, though...)"
+events_Ch1_Facility_Main_Hall.po#107
+EN: "How did you get here?"
+events_Ch1_Facility_Main_Hall.po#108
+EN: "I walked."
+events_Ch1_Facility_Main_Hall.po#109
+EN: "I see."
+events_Ch1_Facility_Main_Hall.po#110
+EN: "Unfortunately, I'm still looking for the lighthouse."
+events_Ch1_Facility_Main_Hall.po#111
+EN: "Ooh."
+events_Ch1_Facility_Main_Hall.po#112
+EN: "The lighthouse isn't here! You must have taken a wrong turn somewhere."
+events_Ch1_Facility_Main_Hall.po#113
+EN: "And there's no way to go back outside from here."
+events_Ch1_Facility_Main_Hall.po#114
+EN: "What?"
+events_Ch1_Facility_Main_Hall.po#115
+EN: "We're stuck here?"
+events_Ch1_Facility_Main_Hall.po#116
+EN: "Possibly. Some doorknobs are one-way only."
+events_Ch1_Facility_Main_Hall.po#117
+EN: "Rune, do you have any idea where I could go from here to reach the lighthouse?"
+events_Ch1_Facility_Main_Hall.po#118
+EN: "The only way forward is by going deeper down."
+events_Ch1_Facility_Main_Hall.po#119
+EN: "The stairs are right there, in fact!"
+events_Ch1_Facility_Main_Hall.po#120
+EN: "That looks like a dead end."
+events_Ch1_Facility_Main_Hall.po#121
+EN: "Yes, death is highly probable at all times!"
+events_Ch1_Facility_Main_Hall.po#122
+EN: "But, I heard there's a cursed door down there somewhere."
+events_Ch1_Facility_Main_Hall.po#123
+EN: "If you're lucky, it might lead you somewhere!"
+events_Ch1_Facility_Main_Hall.po#124
+EN: "Or if you're unlucky, it might not!"
+events_Ch1_Facility_Main_Hall.po#125
+EN: "(Another cursed door huh...)"
+events_Ch1_Facility_Main_Hall.po#126
+EN: "(If there's a cursed door, then maybe there's a way out of here.)"
+events_Ch1_Facility_Main_Hall.po#127
+EN: "(Or at the very least, I could still go home if I'm stuck.)"
+events_Ch1_Facility_Main_Hall.po#128
+EN: "(I have the doorknob, after all.)"
+events_Ch1_Facility_Main_Hall.po#129
+EN: "(That doorknob... When I got it in the mail, it came with instructions. Almost like a ritual.)"
+events_Ch1_Facility_Main_Hall.po#130
+EN: "(It involved folding my ritual letter into an origami lily, and placing it in some vase.)"
+events_Ch1_Facility_Main_Hall.po#131
+EN: "(I thought it was a joke, but...)"
+events_Ch1_Facility_Main_Hall.po#132
+EN: "\"It's imperative that you learn how to fold it, if you don't, you'll regret it.\""
+events_Ch1_Facility_Main_Hall.po#133
+EN: "(Anyways, I brought the folding instructions with me, just in case.)"
+events_Ch1_Facility_Main_Hall.po#134
+EN: "Yo, you there? You're spacing out."
+events_Ch1_Facility_Main_Hall.po#135
+EN: "Ah... yeah."
+events_Ch1_Facility_Main_Hall.po#136
+EN: "Good luck on your quest!"
+events_Ch1_Facility_Main_Hall.po#137 [events.Ch1_Facility_Main_Hall.event_rune_give_rune.dlg.rune]
+EN: "Ooh!"
+events_Ch1_Facility_Main_Hall.po#138
+EN: "I have just the thing for you!"
+events_Ch1_Facility_Main_Hall.po#139
+EN: "It's a map!"
+events_Ch1_Facility_Main_Hall.po#140
+EN: "A map...?"
+events_Ch1_Facility_Main_Hall.po#141
+EN: "Let's see, here you go!"
+events_Ch1_Facility_Main_Hall.po#142
+EN: "I love runes!"
+events_Ch1_Facility_Main_Hall.po#143
+EN: "Yay! Today is my lucky day!"
+events_Ch1_Facility_Main_Hall.po#144 [events.Ch1_Facility_Main_Hall.item_bucket_on_water.dlg.sai]
+EN: "Oh."
+events_Ch1_Facility_Main_Hall.po#145
+EN: "Are we doing my idea?!"
+events_Ch1_Facility_Main_Hall.po#146 [events.Ch1_Facility_Main_Hall.item_bucket_on_water.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_Main_Hall.po#147 [events.Ch1_Facility_Main_Hall.item_bucket_on_water.dlg.lacie]
+EN: "No."
+events_Ch1_Facility_Main_Hall.po#148
+EN: "But it might work!"
+events_Ch1_Facility_Main_Hall.po#149
+EN: "We just have to pick up water from here and empty it somewhere."
+events_Ch1_Facility_Main_Hall.po#150
+EN: "And just repeat that a couple of times."
+events_Ch1_Facility_Main_Hall.po#151
+EN: "Or, a lot of times."
+events_Ch1_Facility_Main_Hall.po#152
+EN: "Right?"
+events_Ch1_Facility_Main_Hall.po#153
+EN: "We just need, like..."
+events_Ch1_Facility_Main_Hall.po#154
+EN: "A bathtub or a sink or something."
+events_Ch1_Facility_Main_Hall.po#155
+EN: "Eventually, the water level will be lower."
+events_Ch1_Facility_Main_Hall.po#156
+EN: "This is ridiculous."
+events_Ch1_Facility_Main_Hall.po#157
+EN: "Here, I can carry that for you."
+events_Ch1_Facility_Main_Hall.po#158
+EN: "I can do it."
+events_Ch1_Facility_Main_Hall.po#159
+EN: "Alriiight."
+events_Ch1_Facility_Main_Hall.po#160
+EN: "What are you doing?"
+events_Ch1_Facility_Main_Hall.po#161
+EN: "Nothing."
+events_Ch1_Facility_Main_Hall.po#162
+EN: "We're lowering the water level."
+events_Ch1_Facility_Main_Hall.po#163
+EN: "Oooh..."
+events_Ch1_Facility_Main_Hall.po#164
+EN: "This looks highly inefficient!"
+events_Ch1_Facility_Main_Hall.po#165
+EN: "Yeah, well, why don't you help then?"
+events_Ch1_Facility_Main_Hall.po#166
+EN: "It'll go faster."
+events_Ch1_Facility_Main_Hall.po#167
+EN: "That's okay!"
+events_Ch1_Facility_Main_Hall.po#168
+EN: "I'm satisfied over here."
+events_Ch1_Facility_Main_Hall.po#169
+EN: "Hey!"
+events_Ch1_Facility_Main_Hall.po#170
+EN: "I think the water level already went down a bit!"
+events_Ch1_Facility_Main_Hall.po#171
+EN: "(It hasn't moved at all...)"
+events_Ch1_Facility_Main_Hall.po#172
+EN: "Oh, you can keep it!"
+events_Ch1_Facility_Main_Hall.po#173
+EN: "Rune doesn't need it back."
+events_Ch1_Facility_Main_Hall.po#174
+EN: "A cursed artifact from the depths, best left forgotten."
+events_Ch1_Facility_Main_Hall.po#175
+EN: "Please, I don't want to see this thing ever again."
+events_Ch1_Facility_Main_Hall.po#176
+EN: "It's a button. It probably controls the gate."
+events_Ch1_Facility_Main_Hall.po#177
+EN: "Press the button?"
+events_Ch1_Facility_Main_Hall.po#178
+EN: "Yes"
+events_Ch1_Facility_Main_Hall.po#179
+EN: "No"
+events_Ch1_Facility_Main_Hall.po#180
+EN: "Nothing happens."
+events_Ch1_Facility_Main_Hall.po#181
+EN: "A large gate blocks your path."
+events_Ch1_Facility_Main_Hall.po#182
+EN: "A crow standing on a white tree stump."
+events_Ch1_Facility_Main_Hall.po#183
+EN: "I can't tell if it's the same one... but I'm glad to see it."
+events_Ch1_Facility_Main_Hall.po#184
+EN: "Are you friends with the crows?"
+events_Ch1_Facility_Main_Hall.po#185
+EN: "Sorta. They appear here and there like save points."
+events_Ch1_Facility_Main_Hall.po#186
+EN: "?????"
+events_Ch1_Facility_Main_Hall.po#187
+EN: "The crow isn't here right now."
+events_Ch1_Facility_Main_Hall.po#188
+EN: "A tree that seems to be growing out of the concrete floor."
+events_Ch1_Facility_Main_Hall.po#189
+EN: "(Unusual place for a tree.)"
+events_Ch1_Facility_Main_Hall.po#190
+EN: "The path forward is flooded."
+events_Ch1_Facility_Main_Hall.po#191
+EN: "(Deeper down... do we have to go this way?)"
+events_Ch1_Facility_Main_Hall.po#192
+EN: "(That's impossible... does Rune expect us to swim?)"
+events_Ch1_Facility_Main_Hall.po#193
+EN: "Hear me out."
+events_Ch1_Facility_Main_Hall.po#194
+EN: "What if we took all this water..."
+events_Ch1_Facility_Main_Hall.po#195
+EN: "And put it somewhere else?"
+events_Ch1_Facility_Main_Hall.po#196 [events.Ch1_Facility_Main_Hall.misc_water.dlg.lacie]
+EN: "..."
+events_Ch1_Facility_Main_Hall.po#197
+EN: "Do you have a screw loose?"
+events_Ch1_Facility_Main_Hall.po#198
+EN: "Look, I know it sounds crazy!"
+events_Ch1_Facility_Main_Hall.po#199
+EN: "And we'd need a bucket..."
+events_Ch1_Facility_Main_Hall.po#200
+EN: "It's impossible."
+events_Ch1_Facility_Main_Hall.po#201
+EN: "And it would take a lot of trips..."
+events_Ch1_Facility_Main_Hall.po#202
+EN: "I can't believe I'm hearing this."
+events_Ch1_Facility_Main_Hall.po#203
+EN: "(But maybe... we can lower the water level somehow?)"
+events_Ch1_Facility_Main_Hall.po#204 [events.Ch1_Facility_Main_Hall.move_door_tl.dlg.narrator]
+EN: "It's locked."
+events_Ch1_Facility_Main_Hall.po#205 [events.Ch1_Facility_Main_Hall.move_door_tr.dlg.narrator]
+EN: "It's locked."
+
+## FILE events_Ch1_FairyRing_B1F_Bus.po (111 entries)
+events_Ch1_FairyRing_B1F_Bus.po#0
+EN: "This is so fun, I haven't waited for the bus in ages!"
+events_Ch1_FairyRing_B1F_Bus.po#1
+EN: "(There's nothing fun in waiting for the bus...)"
+events_Ch1_FairyRing_B1F_Bus.po#2
+EN: "Anyways, you know how fairy rings gradually expand and cover more area?"
+events_Ch1_FairyRing_B1F_Bus.po#3
+EN: "I hear once they eat enough, they kinda open up and swallow the surface!"
+events_Ch1_FairyRing_B1F_Bus.po#4
+EN: "So when that happened, one of them swallowed the station and a whole bus."
+events_Ch1_FairyRing_B1F_Bus.po#5
+EN: "(Apparently Glen was really unhappy so they destroyed most of the fairy rings.)"
+events_Ch1_FairyRing_B1F_Bus.po#6
+EN: "(Glen?)"
+events_Ch1_FairyRing_B1F_Bus.po#7
+EN: "Wait... why don't they just destroy all of them?"
+events_Ch1_FairyRing_B1F_Bus.po#8
+EN: "I dunno."
+events_Ch1_FairyRing_B1F_Bus.po#9
+EN: "They usually remove some of them, every few years..."
+events_Ch1_FairyRing_B1F_Bus.po#10
+EN: "...Now that you mention it, I'm not sure why they don't just remove them all."
+events_Ch1_FairyRing_B1F_Bus.po#11
+EN: "Maybe it's too much work to remove the fairy rings..?"
+events_Ch1_FairyRing_B1F_Bus.po#12
+EN: "Hmm... I wonder..."
+events_Ch1_FairyRing_B1F_Bus.po#13 [events.Ch1_FairyRing_B1F_Bus.chr_aoi.dlg.lacie]
+EN: "..."
+events_Ch1_FairyRing_B1F_Bus.po#14
+EN: "Oh I know!"
+events_Ch1_FairyRing_B1F_Bus.po#15
+EN: "Maybe there's something even more terrible underneath, so they're using the fairy rings to seal it away!"
+events_Ch1_FairyRing_B1F_Bus.po#16 [events.Ch1_FairyRing_B1F_Bus.chr_aoi.dlg.aoi]
+EN: "..."
+events_Ch1_FairyRing_B1F_Bus.po#17
+EN: "No, that can't be it."
+events_Ch1_FairyRing_B1F_Bus.po#18
+EN: "I'll keep thinking."
+events_Ch1_FairyRing_B1F_Bus.po#19
+EN: "Aoi is thinking."
+events_Ch1_FairyRing_B1F_Bus.po#20
+EN: "Hm?"
+events_Ch1_FairyRing_B1F_Bus.po#21
+EN: "Is that...the bus stop?"
+events_Ch1_FairyRing_B1F_Bus.po#22
+EN: "Not the current one."
+events_Ch1_FairyRing_B1F_Bus.po#23
+EN: "But we must be right under the current one."
+events_Ch1_FairyRing_B1F_Bus.po#24
+EN: "Wow, we sure walked a long way!"
+events_Ch1_FairyRing_B1F_Bus.po#25
+EN: "(Did I walk all the way back to where I started...!?)"
+events_Ch1_FairyRing_B1F_Bus.po#26
+EN: "So... what brings you here?"
+events_Ch1_FairyRing_B1F_Bus.po#27
+EN: "What brings me... down here?"
+events_Ch1_FairyRing_B1F_Bus.po#28
+EN: "I stepped into the fairy ring."
+events_Ch1_FairyRing_B1F_Bus.po#29
+EN: "Ah. Right."
+events_Ch1_FairyRing_B1F_Bus.po#30
+EN: "Classic."
+events_Ch1_FairyRing_B1F_Bus.po#31
+EN: "I also stepped into it."
+events_Ch1_FairyRing_B1F_Bus.po#32
+EN: "Yes, of course."
+events_Ch1_FairyRing_B1F_Bus.po#33
+EN: "So what brings you to these parts of the forest?"
+events_Ch1_FairyRing_B1F_Bus.po#34
+EN: "Um..."
+events_Ch1_FairyRing_B1F_Bus.po#35
+EN: "(Actually, I wonder if they can they tell I'm human?)"
+events_Ch1_FairyRing_B1F_Bus.po#36
+EN: "(It's best not to say anything about that...)"
+events_Ch1_FairyRing_B1F_Bus.po#37
+EN: "I'm looking for a lighthouse."
+events_Ch1_FairyRing_B1F_Bus.po#38
+EN: "Ooh."
+events_Ch1_FairyRing_B1F_Bus.po#39
+EN: "What for?"
+events_Ch1_FairyRing_B1F_Bus.po#40
+EN: "Meeting... someone..?"
+events_Ch1_FairyRing_B1F_Bus.po#41
+EN: "(Aoi definitely can't help me with my problem... this is basically a child we're talking about.)"
+events_Ch1_FairyRing_B1F_Bus.po#42
+EN: "(So there's no point in elaborating much, I think.)"
+events_Ch1_FairyRing_B1F_Bus.po#43
+EN: "I'm just looking for someone to help me with a problem."
+events_Ch1_FairyRing_B1F_Bus.po#44
+EN: "Someone like a doctor? Or like an assassin?"
+events_Ch1_FairyRing_B1F_Bus.po#45 [events.Ch1_FairyRing_B1F_Bus.event_walk_2.dlg.lacie]
+EN: "....."
+events_Ch1_FairyRing_B1F_Bus.po#46
+EN: "...Probably more like a doctor, I guess."
+events_Ch1_FairyRing_B1F_Bus.po#47
+EN: "Oh... are you sick, Lacie?"
+events_Ch1_FairyRing_B1F_Bus.po#48
+EN: "No, It's nothing serious, probably."
+events_Ch1_FairyRing_B1F_Bus.po#49
+EN: "I guess I'll be able to tell once I meet them."
+events_Ch1_FairyRing_B1F_Bus.po#50
+EN: "Ooh!"
+events_Ch1_FairyRing_B1F_Bus.po#51
+EN: "I had a friend I used to meet all the time!"
+events_Ch1_FairyRing_B1F_Bus.po#52
+EN: "But it wasn't at a lighthouse, it was..."
+events_Ch1_FairyRing_B1F_Bus.po#53
+EN: "But..."
+events_Ch1_FairyRing_B1F_Bus.po#54
+EN: "...It was in the supply closet..."
+events_Ch1_FairyRing_B1F_Bus.po#55
+EN: "...in secret..."
+events_Ch1_FairyRing_B1F_Bus.po#56
+EN: "???"
+events_Ch1_FairyRing_B1F_Bus.po#57
+EN: "...But then they died."
+events_Ch1_FairyRing_B1F_Bus.po#58 [events.Ch1_FairyRing_B1F_Bus.event_walk_2.dlg.lacie]
+EN: "..."
+events_Ch1_FairyRing_B1F_Bus.po#59
+EN: "And now I'll die too....."
+events_Ch1_FairyRing_B1F_Bus.po#60
+EN: "W-what brings YOU to the forest?"
+events_Ch1_FairyRing_B1F_Bus.po#61
+EN: "Oh, I'm on vacation!"
+events_Ch1_FairyRing_B1F_Bus.po#62
+EN: "Oh, that's nice."
+events_Ch1_FairyRing_B1F_Bus.po#63
+EN: "(Phew...)"
+events_Ch1_FairyRing_B1F_Bus.po#64
+EN: "That looks heavy..."
+events_Ch1_FairyRing_B1F_Bus.po#65
+EN: "You're prepared for anything, aren't you?"
+events_Ch1_FairyRing_B1F_Bus.po#66
+EN: "I also like bug-catching!"
+events_Ch1_FairyRing_B1F_Bus.po#67
+EN: "The small ones, at least..."
+events_Ch1_FairyRing_B1F_Bus.po#68
+EN: "What's that?"
+events_Ch1_FairyRing_B1F_Bus.po#69
+EN: "Hmm... I'll show you someday."
+events_Ch1_FairyRing_B1F_Bus.po#70
+EN: "Aww... alright."
+events_Ch1_FairyRing_B1F_Bus.po#71
+EN: "You'll show Aoi someday. Maybe."
+events_Ch1_FairyRing_B1F_Bus.po#72
+EN: "Are you tired?"
+events_Ch1_FairyRing_B1F_Bus.po#73
+EN: "There's a bench right there, I guess."
+events_Ch1_FairyRing_B1F_Bus.po#74
+EN: "I give it at least 10 more years before it will be fully swallowed!"
+events_Ch1_FairyRing_B1F_Bus.po#75
+EN: "Oh, I also have one of those!"
+events_Ch1_FairyRing_B1F_Bus.po#76
+EN: "I heard they taste great, but I'm afraid to try them since they're poisonous and all..."
+events_Ch1_FairyRing_B1F_Bus.po#77
+EN: "Or... are you suggesting something???"
+events_Ch1_FairyRing_B1F_Bus.po#78
+EN: "(Best not to spoil Aoi too much.)"
+events_Ch1_FairyRing_B1F_Bus.po#79
+EN: "Aww! Thanks!"
+events_Ch1_FairyRing_B1F_Bus.po#80
+EN: "It's good that you have a light, in case it gets dark in here."
+events_Ch1_FairyRing_B1F_Bus.po#81
+EN: "I really hope it doesn't..."
+events_Ch1_FairyRing_B1F_Bus.po#82
+EN: "Ah... those rocks..."
+events_Ch1_FairyRing_B1F_Bus.po#83
+EN: "Sorry, I don't know what those do... You can keep it."
+events_Ch1_FairyRing_B1F_Bus.po#84
+EN: "Oh oh, are we cooking something?"
+events_Ch1_FairyRing_B1F_Bus.po#85
+EN: "No, this is for self-defense."
+events_Ch1_FairyRing_B1F_Bus.po#86
+EN: "?????"
+events_Ch1_FairyRing_B1F_Bus.po#87
+EN: "Y-yes... I'll cut it off..."
+events_Ch1_FairyRing_B1F_Bus.po#88
+EN: "I'm sorry..."
+events_Ch1_FairyRing_B1F_Bus.po#89
+EN: "Let's not traumatize Aoi any further."
+events_Ch1_FairyRing_B1F_Bus.po#90
+EN: "A bus. It has seen better days."
+events_Ch1_FairyRing_B1F_Bus.po#91
+EN: "Isn't that cool?!"
+events_Ch1_FairyRing_B1F_Bus.po#92
+EN: "Do you think they ever got the passengers out?"
+events_Ch1_FairyRing_B1F_Bus.po#93
+EN: "I can't see inside, so... I guess we'll never know."
+events_Ch1_FairyRing_B1F_Bus.po#94
+EN: "Maybe it's best that way."
+events_Ch1_FairyRing_B1F_Bus.po#95
+EN: "I think it would ruin my day if we found corpses in there."
+events_Ch1_FairyRing_B1F_Bus.po#96
+EN: "(Is your day not already ruined by being trapped in this place?)"
+events_Ch1_FairyRing_B1F_Bus.po#97
+EN: "Looks like pieces of asphalt."
+events_Ch1_FairyRing_B1F_Bus.po#98
+EN: "A signpost. It's bent."
+events_Ch1_FairyRing_B1F_Bus.po#99
+EN: "(The schedule seems to show quite a few buses coming every day.)"
+events_Ch1_FairyRing_B1F_Bus.po#100
+EN: "Strange... the other schedule I saw was empty."
+events_Ch1_FairyRing_B1F_Bus.po#101
+EN: "Oh! Back in the day, the bus used to come more often... this is probably an old schedule."
+events_Ch1_FairyRing_B1F_Bus.po#102
+EN: "The other schedule you saw must be the updated one."
+events_Ch1_FairyRing_B1F_Bus.po#103
+EN: "Nowadays it's very rare..."
+events_Ch1_FairyRing_B1F_Bus.po#104
+EN: "So if you're lucky enough to see the bus, you should definitely ride it!"
+events_Ch1_FairyRing_B1F_Bus.po#105
+EN: "That's what everyone does, at least. I never saw it myself..."
+events_Ch1_FairyRing_B1F_Bus.po#106
+EN: "(It's just a bus, though...)"
+events_Ch1_FairyRing_B1F_Bus.po#107
+EN: "A bus stop."
+events_Ch1_FairyRing_B1F_Bus.po#108
+EN: "The poster here is too faded to read."
+events_Ch1_FairyRing_B1F_Bus.po#109
+EN: "It looks like a dead end."
+events_Ch1_FairyRing_B1F_Bus.po#110
+EN: "We just walked quite a bit to get here, let's at least look around."
+
+## FILE events_Ch1_FairyRing_B1F_Entrance.po (104 entries)
+events_Ch1_FairyRing_B1F_Entrance.po#0
+EN: "There's probably no point, this one didn't even do anything."
+events_Ch1_FairyRing_B1F_Entrance.po#1
+EN: "Nothing good can come out of stabbing every single plant you see."
+events_Ch1_FairyRing_B1F_Entrance.po#2
+EN: "(Is this plant eating something... or someone?)"
+events_Ch1_FairyRing_B1F_Entrance.po#3
+EN: "(Should I really risk opening it?)"
+events_Ch1_FairyRing_B1F_Entrance.po#4
+EN: "Yes"
+events_Ch1_FairyRing_B1F_Entrance.po#5
+EN: "No"
+events_Ch1_FairyRing_B1F_Entrance.po#6
+EN: "(Probably best not to...)"
+events_Ch1_FairyRing_B1F_Entrance.po#7
+EN: "(It's a person.)"
+events_Ch1_FairyRing_B1F_Entrance.po#8
+EN: "(Are they... alright? They seem asleep.)"
+events_Ch1_FairyRing_B1F_Entrance.po#9
+EN: "(Wait... that might be a demon. Maybe I'd better leave them alone.)"
+events_Ch1_FairyRing_B1F_Entrance.po#10
+EN: "(Well... I'll look around while they wake up.)"
+events_Ch1_FairyRing_B1F_Entrance.po#11
+EN: "AH!"
+events_Ch1_FairyRing_B1F_Entrance.po#12
+EN: "...!?"
+events_Ch1_FairyRing_B1F_Entrance.po#13
+EN: "Ahh... AHH!"
+events_Ch1_FairyRing_B1F_Entrance.po#14
+EN: "Get it off get it off get it off!!!"
+events_Ch1_FairyRing_B1F_Entrance.po#15
+EN: "Oh god... oh god... gaaaah!"
+events_Ch1_FairyRing_B1F_Entrance.po#16 [events.Ch1_FairyRing_B1F_Entrance.item_scissors_on_plants_aoi.dlg.lacie]
+EN: "..."
+events_Ch1_FairyRing_B1F_Entrance.po#17 [events.Ch1_FairyRing_B1F_Entrance.item_scissors_on_plants_aoi.dlg.aoi]
+EN: "..."
+events_Ch1_FairyRing_B1F_Entrance.po#18 [events.Ch1_FairyRing_B1F_Entrance.item_scissors_on_plants_aoi.dlg.aoi]
+EN: "...!"
+events_Ch1_FairyRing_B1F_Entrance.po#19
+EN: "Did you just save me?!?"
+events_Ch1_FairyRing_B1F_Entrance.po#20
+EN: "Everything was so dark and so gross, I thought I was gonna die for real this time!"
+events_Ch1_FairyRing_B1F_Entrance.po#21
+EN: "That gooey stuff was eating away at my skin, it's so itchy, uuugh I still feel it!!!"
+events_Ch1_FairyRing_B1F_Entrance.po#22
+EN: "I don't want it to eat me!!!"
+events_Ch1_FairyRing_B1F_Entrance.po#23
+EN: "Oh god, I didn't plan to get digested today, this is NOT how I pictured my death!"
+events_Ch1_FairyRing_B1F_Entrance.po#24
+EN: "WHAT IS THIS PLACE?!?"
+events_Ch1_FairyRing_B1F_Entrance.po#25
+EN: "Oh."
+events_Ch1_FairyRing_B1F_Entrance.po#26
+EN: "Hahaha no..."
+events_Ch1_FairyRing_B1F_Entrance.po#27
+EN: "We're in the fairy ring aren't we?!"
+events_Ch1_FairyRing_B1F_Entrance.po#28
+EN: "Noooo! There's no way to get out of here!!"
+events_Ch1_FairyRing_B1F_Entrance.po#29
+EN: "This is it. WE'RE DEAD!"
+events_Ch1_FairyRing_B1F_Entrance.po#30
+EN: "I might as well go back in the plant, at least it will be faster."
+events_Ch1_FairyRing_B1F_Entrance.po#31
+EN: "Nooo I don't want it to end this way!!!"
+events_Ch1_FairyRing_B1F_Entrance.po#32
+EN: "Hey."
+events_Ch1_FairyRing_B1F_Entrance.po#33 [events.Ch1_FairyRing_B1F_Entrance.item_scissors_on_plants_aoi.dlg.aoi]
+EN: "...?"
+events_Ch1_FairyRing_B1F_Entrance.po#34 [events.Ch1_FairyRing_B1F_Entrance.item_scissors_on_plants_aoi.dlg.lacie]
+EN: "Cut it off."
+events_Ch1_FairyRing_B1F_Entrance.po#35
+EN: "...W-what...?"
+events_Ch1_FairyRing_B1F_Entrance.po#36
+EN: "I said: cut it off."
+events_Ch1_FairyRing_B1F_Entrance.po#37
+EN: "Ah, s-sorry..."
+events_Ch1_FairyRing_B1F_Entrance.po#38
+EN: "(Is that supposed to be... a joke?)"
+events_Ch1_FairyRing_B1F_Entrance.po#39
+EN: "You know, I'm actually okay with dying."
+events_Ch1_FairyRing_B1F_Entrance.po#40
+EN: "But I feel like being eaten alive isn't really the way to go, you know?"
+events_Ch1_FairyRing_B1F_Entrance.po#41
+EN: "I see... I guess so."
+events_Ch1_FairyRing_B1F_Entrance.po#42
+EN: "My name's Aoi."
+events_Ch1_FairyRing_B1F_Entrance.po#43
+EN: "...I see."
+events_Ch1_FairyRing_B1F_Entrance.po#44
+EN: "Lacie."
+events_Ch1_FairyRing_B1F_Entrance.po#45
+EN: "Hehe... Were you trapped in one of those things too?"
+events_Ch1_FairyRing_B1F_Entrance.po#46
+EN: "Yeah."
+events_Ch1_FairyRing_B1F_Entrance.po#47
+EN: "How'd you get out?"
+events_Ch1_FairyRing_B1F_Entrance.po#48
+EN: "${item:ch1.scissors}."
+events_Ch1_FairyRing_B1F_Entrance.po#49
+EN: "Whoa."
+events_Ch1_FairyRing_B1F_Entrance.po#50
+EN: "If I get out of here I'll always carry scissors on me!"
+events_Ch1_FairyRing_B1F_Entrance.po#51
+EN: "I promise you-"
+events_Ch1_FairyRing_B1F_Entrance.po#52
+EN: "No!"
+events_Ch1_FairyRing_B1F_Entrance.po#53
+EN: "I SWEAR to you."
+events_Ch1_FairyRing_B1F_Entrance.po#54
+EN: "O-okay..."
+events_Ch1_FairyRing_B1F_Entrance.po#55
+EN: "(What am I supposed to say to that...?)"
+events_Ch1_FairyRing_B1F_Entrance.po#56
+EN: "So um..."
+events_Ch1_FairyRing_B1F_Entrance.po#57
+EN: "H-how do we get out..."
+events_Ch1_FairyRing_B1F_Entrance.po#58
+EN: "I don't know."
+events_Ch1_FairyRing_B1F_Entrance.po#59
+EN: "WE'RE ABSOLUTELY NEVER GETTING OUT WHAT ARE WE GOING TO DO!?!"
+events_Ch1_FairyRing_B1F_Entrance.po#60
+EN: "Should I go back and get eaten by that plant instead?"
+events_Ch1_FairyRing_B1F_Entrance.po#61
+EN: "That might actually be better than losing my mind as I walk endlessly through this hellish place..."
+events_Ch1_FairyRing_B1F_Entrance.po#62
+EN: "Can you imagine it???"
+events_Ch1_FairyRing_B1F_Entrance.po#63
+EN: "We would go insane!"
+events_Ch1_FairyRing_B1F_Entrance.po#64
+EN: "I hear the fairy ring slowly digests you, even if you're not caught in a plant."
+events_Ch1_FairyRing_B1F_Entrance.po#65
+EN: "Eventually the skin on our feet will start chipping away from walking through this visceral floor."
+events_Ch1_FairyRing_B1F_Entrance.po#66
+EN: "Then we'll start crawling, when our feet no longer work, hoping for the sweet release of death."
+events_Ch1_FairyRing_B1F_Entrance.po#67
+EN: "We might even wind up eating each other..."
+events_Ch1_FairyRing_B1F_Entrance.po#68
+EN: "Aoi."
+events_Ch1_FairyRing_B1F_Entrance.po#69
+EN: "R-right..."
+events_Ch1_FairyRing_B1F_Entrance.po#70
+EN: "Sorry."
+events_Ch1_FairyRing_B1F_Entrance.po#71
+EN: "I'll look around first."
+events_Ch1_FairyRing_B1F_Entrance.po#72
+EN: "I want to take another look at the next room."
+events_Ch1_FairyRing_B1F_Entrance.po#73
+EN: "I haven't even left this room yet."
+events_Ch1_FairyRing_B1F_Entrance.po#74
+EN: "OKAY!"
+events_Ch1_FairyRing_B1F_Entrance.po#75
+EN: "Can I follow you?"
+events_Ch1_FairyRing_B1F_Entrance.po#76
+EN: "No thank you."
+events_Ch1_FairyRing_B1F_Entrance.po#77
+EN: "Y-you'll leave me alone?!"
+events_Ch1_FairyRing_B1F_Entrance.po#78
+EN: "Please let me come with you, I promise I'll be useful!"
+events_Ch1_FairyRing_B1F_Entrance.po#79
+EN: "...uh..."
+events_Ch1_FairyRing_B1F_Entrance.po#80
+EN: "PLEASE!!!"
+events_Ch1_FairyRing_B1F_Entrance.po#81
+EN: "Okay... okay."
+events_Ch1_FairyRing_B1F_Entrance.po#82
+EN: "(It's probably a bad idea, but...)"
+events_Ch1_FairyRing_B1F_Entrance.po#83
+EN: "(This... boy... or girl? They don't seem dangerous.)"
+events_Ch1_FairyRing_B1F_Entrance.po#84
+EN: "(Maybe it's best not to be alone in this place.)"
+events_Ch1_FairyRing_B1F_Entrance.po#85
+EN: "...Yes, I don't see why not."
+events_Ch1_FairyRing_B1F_Entrance.po#86
+EN: "Yay!"
+events_Ch1_FairyRing_B1F_Entrance.po#87
+EN: "I promise I'll be useful!"
+events_Ch1_FairyRing_B1F_Entrance.po#88
+EN: "Sure. Pleased to make your acquaintance."
+events_Ch1_FairyRing_B1F_Entrance.po#89
+EN: "(I wonder if this girl... or boy... can help me with my problem.)"
+events_Ch1_FairyRing_B1F_Entrance.po#90
+EN: "(Were they... melting? They might be a spirit or something...)"
+events_Ch1_FairyRing_B1F_Entrance.po#91
+EN: "(For now, let's focus on getting out of this place.)"
+events_Ch1_FairyRing_B1F_Entrance.po#92
+EN: "There's no one else to rescue in there."
+events_Ch1_FairyRing_B1F_Entrance.po#93
+EN: "It probably learned its lesson, I think."
+events_Ch1_FairyRing_B1F_Entrance.po#94 [events.Ch1_FairyRing_B1F_Entrance.misc_plants.dlg.narrator]
+EN: "Various plants, similar to the one that caught you."
+events_Ch1_FairyRing_B1F_Entrance.po#95 [events.Ch1_FairyRing_B1F_Entrance.misc_plant_aoi.dlg.narrator]
+EN: "Various plants, similar to the one that caught you."
+events_Ch1_FairyRing_B1F_Entrance.po#96
+EN: "This one seems to be digesting something..."
+events_Ch1_FairyRing_B1F_Entrance.po#97
+EN: "The thing that almost ate Aoi. It's wide open."
+events_Ch1_FairyRing_B1F_Entrance.po#98 [events.Ch1_FairyRing_B1F_Entrance.misc_plant_mine.dlg.narrator]
+EN: "The plant I was trapped in."
+events_Ch1_FairyRing_B1F_Entrance.po#99
+EN: "It's not nice in there."
+events_Ch1_FairyRing_B1F_Entrance.po#100 [events.Ch1_FairyRing_B1F_Entrance.misc_plant_mine_aoi.dlg.narrator]
+EN: "The plant I was trapped in."
+events_Ch1_FairyRing_B1F_Entrance.po#101
+EN: "Does this even classify as a plant?"
+events_Ch1_FairyRing_B1F_Entrance.po#102
+EN: "Not sure..."
+events_Ch1_FairyRing_B1F_Entrance.po#103
+EN: "It kinda looks like one."

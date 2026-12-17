@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "(Huh... A bathroom?)"
+msgstr "(Hah... Kamar mandi?)"
+
+msgid "Um... excuse me."
+msgstr "Um... permisi."
+
+msgid "Could you wait outside?"
+msgstr "Bisa kamu tunggu di luar?"
+
+msgid "Wha-? Oh. Of course."
+msgstr "Ap-? Oh. Tentu."
+
+msgid "I- ...I guess I'll stay out there."
+msgstr "A- ...Kayaknya aku akan menunggu di luar sana."
+
+msgid "Scream if you need me."
+msgstr "Teriak kalau kamu butuh aku."
+
+msgid "...I won't."
+msgstr "...Aku nggak akan teriak."
+
+msgid "(Now I get to have some time away from that guy.)"
+msgstr "(Sekarang aku bisa menjauh sebentar dari pria itu.)"
+
+msgid "(Is it really safe to have him around?)"
+msgstr "(Apa benar-benar aman membiarkannya di dekatku?)"
+
+msgid "(A bathroom?)"
+msgstr "(Kamar mandi?)"
+
+msgid "(I hope that guy won't find me here.)"
+msgstr "(Semoga pria itu nggak menemukanku di sini.)"
+
+msgid "(I don't really trust him... Hopefully he's not searching for me...)"
+msgstr "(Aku nggak terlalu percaya padanya... Semoga dia nggak mencariku...)"
+
+msgid "(Hiro would tell me to have a bit of faith in others, but...)"
+msgstr "(Hiro akan bilang aku harus sedikit percaya pada orang lain, tapi...)"
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.event_hiro_call.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "(I wonder if I could ask Hiro.)"
+msgstr "(Apa aku bisa bertanya ke Hiro?)"
+
+msgid "(Is it even possible to call from here?)"
+msgstr "(Apa mungkin menelepon dari sini?)"
+
+msgid "(I still have no signal... but... that didn't matter last time.)"
+msgstr "(Aku masih nggak dapat sinyal... tapi... itu nggak masalah waktu itu.)"
+
+msgid "Oh... I'm out of battery."
+msgstr "Oh... bateraiku habis."
+
+msgid "That's not good... I suppose using it as a flashlight killed it."
+msgstr "Gawat... Kayaknya memakainya sebagai senter menghabiskan baterainya."
+
+msgid "...Oh well."
+msgstr "...Ya sudah."
+
+msgid "I'll give it a try."
+msgstr "Aku coba saja."
+
+msgid "Lace!"
+msgstr "Lace!"
+
+msgid "Oh good..."
+msgstr "Oh, syukurlah..."
+
+msgid "Thank goodness I can reach you, Hiro..."
+msgstr "Syukurlah aku bisa menghubungimu, Hiro..."
+
+msgid "Are you alright!?"
+msgstr "Kamu baik-baik saja!?"
+
+msgid "What happened!?"
+msgstr "Apa yang terjadi!?"
+
+msgid "Are you safe!?"
+msgstr "Kamu aman!?"
+
+msgid "Yes, I'm okay."
+msgstr "Ya, aku baik-baik saja."
+
+msgid "(Though I did fall down the stairs and wake up in some sort of dungeon...)"
+msgstr "(Meski aku jatuh dari tangga dan bangun di semacam penjara bawah tanah...)"
+
+msgid "(and there's a strange guy following me everywhere...)"
+msgstr "(dan ada pria aneh yang mengikutiku ke mana-mana...)"
+
+msgid "(...and there was a strange guy following me everywhere...)"
+msgstr "(...dan tadi ada pria aneh yang mengikutiku ke mana-mana...)"
+
+msgid "(...and Rune said there's no way out.)"
+msgstr "(...dan Rune bilang nggak ada jalan keluar.)"
+
+msgid "Everything is okay, don't worry."
+msgstr "Semuanya baik-baik saja, jangan khawatir."
+
+msgid "Thank god."
+msgstr "Syukurlah."
+
+msgid "Is everything alright? Why are you whispering?"
+msgstr "Semuanya baik-baik saja? Kenapa kamu berbisik?"
+
+msgid "Because there's someone right outside, and..."
+msgstr "Karena ada seseorang tepat di luar, dan..."
+
+msgid "Because someone might be looking for me."
+msgstr "Karena mungkin ada yang mencariku."
+
+msgid "An enemy!?"
+msgstr "Musuh!?"
+
+msgid "No, well... he says he's not."
+msgstr "Nggak, yah... katanya dia bukan musuh."
+
+msgid "And now he's following me around."
+msgstr "Dan sekarang dia mengikutiku ke mana-mana."
+
+msgid "You made a friend!?"
+msgstr "Kamu dapat teman!?"
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.event_hiro_call.dlg.lacie"
+msgid "No."
+msgstr "Nggak."
+
+msgid "I don't really trust him."
+msgstr "Aku nggak terlalu percaya padanya."
+
+msgid "But maybe it's better to have company! He might be willing to tag along and help!"
+msgstr "Tapi mungkin lebih baik ada teman! Dia mungkin mau ikut dan membantu!"
+
+msgid "But... that's why it's strange."
+msgstr "Tapi... justru itu yang aneh."
+
+msgid "Why is he willing to tag along?"
+msgstr "Kenapa dia mau ikut?"
+
+msgid "...You know how people act around me, Hiro..."
+msgstr "...Kamu tahu bagaimana orang bersikap di dekatku, Hiro..."
+
+msgid "And he's just acting...like nothing is wrong with me."
+msgstr "Dan dia bersikap...seolah nggak ada yang salah denganku."
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.event_hiro_call.dlg.hiro"
+msgid "Hmmm..."
+msgstr "Hmmm..."
+
+msgid "You sound conflicted."
+msgstr "Kamu kedengaran bimbang."
+
+msgid "Well... I don't really care, I just..."
+msgstr "Yah... aku nggak terlalu peduli, aku cuma..."
+
+msgid "He's just shady."
+msgstr "Dia mencurigakan saja."
+
+msgid "Well, tell you what. It's your choice."
+msgstr "Begini saja. Itu pilihanmu."
+
+msgid "You can have him tag along and see how it plays out..."
+msgstr "Kamu bisa membiarkannya ikut dan lihat bagaimana jadinya..."
+
+msgid "...or you can ditch him."
+msgstr "...atau kamu bisa meninggalkannya."
+
+msgid "No, well... he said he's not."
+msgstr "Nggak, yah... katanya dia bukan musuh."
+
+msgid "But... it doesn't matter. I already got rid of him."
+msgstr "Tapi... nggak masalah. Aku sudah menyingkirkannya."
+
+msgid "Well, I can't condone murder but..."
+msgstr "Yah, aku nggak bisa membenarkan pembunuhan, tapi..."
+
+msgid "No! Not like that! Hiro!"
+msgstr "Nggak! Bukan begitu! Hiro!"
+
+msgid "He's still somewhere around... I just slipped away for a bit."
+msgstr "Dia masih ada di suatu tempat... Aku cuma menyelinap pergi sebentar."
+
+msgid "Well, tell you what."
+msgstr "Begini saja."
+
+msgid "Next time he finds you, you could try locking him up somewhere."
+msgstr "Lain kali dia menemukanmu, kamu bisa mencoba mengurungnya di suatu tempat."
+
+msgid "Huh... it's not like you to suggest something like that."
+msgstr "Hah... nggak seperti kamu menyarankan hal seperti itu."
+
+msgid "Well, I personally think you should have a bit of faith in him! But it's up to you."
+msgstr "Yah, menurutku pribadi kamu harus sedikit percaya padanya! Tapi terserah kamu."
+
+msgid "Well, I personally think you could go back and apologize."
+msgstr "Yah, menurutku pribadi kamu bisa kembali dan minta maaf."
+
+msgid "Nothing wrong with making a friend, right? Still, it's up to you."
+msgstr "Nggak ada salahnya berteman, kan? Tetap saja, terserah kamu."
+
+msgid "(Yeah... that's more like it.)"
+msgstr "(Ya... itu baru lebih mirip dia.)"
+
+msgid "I should go."
+msgstr "Aku harus pergi."
+
+msgid "Be careful, Lace."
+msgstr "Hati-hati, Lace."
+
+msgid "Get back home safely."
+msgstr "Pulanglah dengan selamat."
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.event_hiro_call.dlg.lacie"
+msgid "Yeah."
+msgstr "Ya."
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.item_bucket_on_drain.dlg.sai"
+msgid "..."
+msgstr "..."
+
+msgid "I can't believe I'm entertaining this idea."
+msgstr "Nggak percaya aku menuruti ide ini."
+
+msgid "This is the stupidest thing I've ever done."
+msgstr "Ini hal terbodoh yang pernah kulakukan."
+
+msgid "Just a few more trips!"
+msgstr "Tinggal beberapa kali perjalanan lagi!"
+
+msgid "This'll work, you'll see."
+msgstr "Ini akan berhasil, lihat saja."
+
+msgid "There's no way."
+msgstr "Nggak mungkin."
+
+msgid "At least this is a good workout."
+msgstr "Setidaknya ini olahraga yang bagus."
+
+msgid "(I'm not fit enough for this...)"
+msgstr "(Aku nggak cukup bugar untuk ini...)"
+
+msgid "Sigh... What makes you think the drain isn't connected to the water we're removing..."
+msgstr "Hah... Apa yang membuatmu berpikir saluran pembuangannya nggak terhubung ke air yang kita buang..."
+
+msgid "Hm... I don't know."
+msgstr "Hm... Nggak tahu."
+
+msgid "Well, too late to consider that now."
+msgstr "Yah, sudah terlambat memikirkan itu sekarang."
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.item_bucket_on_drain.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "(What possessed me to agree to this?)"
+msgstr "(Apa yang merasukiku sampai menyetujui ini?)"
+
+msgid "We're really bonding over this, don't you think?"
+msgstr "Kita benar-benar jadi akrab karena ini, menurutmu nggak?"
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.item_bucket_on_drain.dlg.lacie"
+msgid "....."
+msgstr "....."
+
+msgid "One Eternity Later..."
+msgstr "Satu Keabadian Kemudian..."
+
+msgid "You actually did it."
+msgstr "Kamu benar-benar melakukannya."
+
+msgid "Congratulations!"
+msgstr "Selamat!"
+
+msgid "This is nothing. Just wait until you hear my other ideas."
+msgstr "Ini bukan apa-apa. Tunggu sampai kamu dengar ide-ideku yang lain."
+
+msgid "I very much look forward to it!"
+msgstr "Aku sangat menantikannya!"
+
+msgid "Will she be okay?"
+msgstr "Apa dia akan baik-baik saja?"
+
+msgid "She'll be fine."
+msgstr "Dia akan baik-baik saja."
+
+msgid "See? She's still breathing."
+msgstr "Lihat? Dia masih bernapas."
+
+msgid "Um... will you be okay?"
+msgstr "Um... kamu akan baik-baik saja?"
+
+msgid "Nice! You're sturdy, aren't you?"
+msgstr "Keren! Kamu kuat juga, ya?"
+
+msgid "You ready to go?"
+msgstr "Kamu siap pergi?"
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.item_bucket_on_drain.dlg.lacie"
+msgid "Yeah."
+msgstr "Ya."
+
+msgid "A mop. It looks like it's never been used."
+msgstr "Pel. Kelihatannya belum pernah dipakai."
+
+msgid "Everything here has been gathering dust for a really long time."
+msgstr "Semuanya di sini sudah berdebu sangat lama."
+
+msgid "There's something on this shelf."
+msgstr "Ada sesuatu di rak ini."
+
+msgid "There's nothing else of use."
+msgstr "Tidak ada lagi yang berguna."
+
+msgid "A rusted sink."
+msgstr "Wastafel berkarat."
+
+msgid "A bathroom stall. It's occupied."
+msgstr "Bilik kamar mandi. Sedang dipakai."
+
+msgid "Try to open it anyways?"
+msgstr "Coba buka juga?"
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.misc_stall_6.choice.Try to open it anyways?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.misc_stall_6.choice.Try to open it anyways?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Something shiny can be seen at the bottom of the toilet bowl."
+msgstr "Sesuatu yang berkilau bisa terlihat di dasar mangkuk toilet."
+
+msgid "Fish it out?"
+msgstr "Ambil dengan tangan?"
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.misc_toilet_3_coin.choice.Fish it out?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.misc_toilet_3_coin.choice.Fish it out?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A small hand towel."
+msgstr "Handuk tangan kecil."
+
+msgid "That took a million years."
+msgstr "Itu rasanya sejuta tahun."
+
+msgid "Were you talking to someone in there?"
+msgstr "Apa kamu bicara dengan seseorang di dalam sana?"
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.move_exit_sai.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.move_exit_sai.dlg.lacie"
+msgid "No."
+msgstr "Nggak."
+
+msgid "(Did he overhear anything...?)"
+msgstr "(Apa dia mendengar sesuatu...?)"
+
+msgid "It kinda sounded like it."
+msgstr "Kedengarannya seperti itu."
+
+msgid "I wasn't."
+msgstr "Aku nggak bicara."
+
+msgid "Oh."
+msgstr "Oh."
+
+msgid "It's cool, I talk to myself sometimes too."
+msgstr "Nggak apa-apa, aku kadang juga bicara sendiri."
+
+msgid "Like having a little narrator, right?"
+msgstr "Seperti punya narator kecil, kan?"
+
+msgctxt "events.Ch1_Facility_B2F_Bathroom.move_exit_sai.dlg.lacie"
+msgid "....."
+msgstr "....."
+
+msgid "Find anything cool?"
+msgstr "Menemukan sesuatu yang keren?"
+
+msgid "Nope."
+msgstr "Nggak."
+
+msgid "...Where did you get that?"
+msgstr "...Kamu dapat itu dari mana?"
+
+msgid "The lollipop? I had 'em with me."
+msgstr "Permen lolinya? Aku membawanya."
+
+msgid "Want some?"
+msgstr "Mau?"
+
+msgid "I don't accept candy from strangers."
+msgstr "Aku nggak menerima permen dari orang asing."
+
+msgid "(Sai joined your party.)"
+msgstr "(Sai bergabung dengan kelompokmu.)"

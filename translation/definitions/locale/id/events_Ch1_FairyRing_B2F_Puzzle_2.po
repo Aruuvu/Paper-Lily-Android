@@ -1,0 +1,29 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Can we do this?"
+msgstr "Kita bisa melakukan ini?"
+
+msgid "Yes, I think so."
+msgstr "Ya, kurasa bisa."
+
+msgid "At least we haven't seen the bodies of the fairies around..."
+msgstr "Setidaknya kita belum melihat badan para peri di sekitar sini..."
+
+msgid "A fairy head, or something."
+msgstr "Kepala peri, atau semacamnya."
+
+msgid "It has both nostrils and a mouth..."
+msgstr "Ia punya lubang hidung dan mulut..."
+
+msgid "It has both eyes and a mouth..."
+msgstr "Ia punya mata dan mulut..."
+
+msgid "This one has nostrils AND a mouth."
+msgstr "Yang ini punya lubang hidung DAN mulut."
+
+msgid "This one has both eyes AND a mouth."
+msgstr "Yang ini punya mata DAN mulut."
+
+msgid "Does it mean it can see both in front and to the sides?"
+msgstr "Apa itu berarti ia bisa melihat ke depan dan ke samping?"

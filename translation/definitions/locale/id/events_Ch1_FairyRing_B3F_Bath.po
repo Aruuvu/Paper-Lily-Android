@@ -1,0 +1,257 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "It's... a dead end?"
+msgstr "Ini... jalan buntu?"
+
+msgctxt "events.Ch1_FairyRing_B3F_Bath.event_end.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "What now?"
+msgstr "Sekarang bagaimana?"
+
+msgid "We're gonna die here, aren't we?"
+msgstr "Kita akan mati di sini, ya?"
+
+msgid "I don't know."
+msgstr "Aku nggak tahu."
+
+msgid "Oh god... I really hoped I wouldn't be right."
+msgstr "Ya ampun... aku benar-benar berharap aku salah."
+
+msgid "I should have known. Of course it's a dead end."
+msgstr "Seharusnya aku tahu. Tentu saja ini jalan buntu."
+
+msgid "But I felt more confident walking around with you... so I thought..."
+msgstr "Tapi aku merasa lebih percaya diri berjalan bersamamu... jadi kupikir..."
+
+msgid "Please, let me think."
+msgstr "Tolong, biarkan aku berpikir."
+
+msgid "(Think Lacie...)"
+msgstr "(Pikir, Lacie...)"
+
+msgid "(Is there really no way out..?)"
+msgstr "(Apa benar-benar nggak ada jalan keluar..?)"
+
+msgid "Can't we break the ground above us and just climb out?"
+msgstr "Bisakah kita menghancurkan tanah di atas kita dan memanjat keluar begitu saja?"
+
+msgid "How?"
+msgstr "Bagaimana caranya?"
+
+msgid "Well...."
+msgstr "Yah...."
+
+msgid "...I don't know."
+msgstr "...Aku nggak tahu."
+
+msgid "Sorry, that was stupid."
+msgstr "Maaf, itu bodoh."
+
+msgid "(Can I call someone?)"
+msgstr "(Bisakah aku menelepon seseorang?)"
+
+msgid "(There's no signal though...)"
+msgstr "(Tapi nggak ada sinyal...)"
+
+msgid "(But... it worked before...)"
+msgstr "(Tapi... sebelumnya bisa...)"
+
+msgid "(It doesn't work...)"
+msgstr "(Nggak bisa...)"
+
+msgid "Say..."
+msgstr "Ngomong-ngomong..."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Will you tell me your name? Since we might be dying anyway..."
+msgstr "Maukah kamu memberitahuku namamu? Karena kita mungkin akan mati juga..."
+
+msgid "It's Lacie."
+msgstr "Namaku Lacie."
+
+msgid "Oh... that's such a nice name."
+msgstr "Oh... nama yang bagus sekali."
+
+msgid "...Thanks."
+msgstr "...Makasih."
+
+msgctxt "events.Ch1_FairyRing_B3F_Bath.event_end.dlg.aoi"
+msgid "..."
+msgstr "..."
+
+msgid "After that, we stayed in silence for a few minutes."
+msgstr "Setelah itu, kami terdiam selama beberapa menit."
+
+msgid "I tried thinking of options at first, but quickly ran out of alternatives."
+msgstr "Awalnya aku mencoba memikirkan pilihan-pilihan, tapi cepat kehabisan alternatif."
+
+msgid "Maybe there really was no way out this time."
+msgstr "Mungkin kali ini memang benar-benar nggak ada jalan keluar."
+
+msgid "Through all of this, Aoi was awfully quiet."
+msgstr "Sepanjang waktu itu, Aoi diam sekali."
+
+msgid "Um... hey."
+msgstr "Um... hei."
+
+msgid "Mhm..?"
+msgstr "Mhm..?"
+
+msgid "Don't panic. It won't solve anything."
+msgstr "Jangan panik. Itu nggak akan menyelesaikan apa-apa."
+
+msgid "What makes you think I'm panicking?"
+msgstr "Apa yang membuatmu berpikir aku panik?"
+
+msgid "You're melting."
+msgstr "Kamu meleleh."
+
+msgid "O-Oh right..."
+msgstr "O-Oh, benar..."
+
+msgid "No panic... no panic..."
+msgstr "Jangan panik... jangan panik..."
+
+msgid "Wait... you're melting."
+msgstr "Tunggu... kamu meleleh."
+
+msgid "YES, I KNOW!"
+msgstr "IYA, AKU TAHU!"
+
+msgid "I can't stop!!!"
+msgstr "Aku nggak bisa berhenti!!!"
+
+msgid "No, Aoi!"
+msgstr "Nggak, Aoi!"
+
+msgid "I have an idea."
+msgstr "Aku punya ide."
+
+msgid "Huh!?"
+msgstr "Hah!?"
+
+msgid "There's a drain."
+msgstr "Ada saluran pembuangan."
+
+msgid "...AND!?"
+msgstr "...LALU!?"
+
+msgid "Where do you think it leads?"
+msgstr "Menurutmu saluran itu menuju ke mana?"
+
+msgid "You want me..."
+msgstr "Kamu mau aku..."
+
+msgid "You want me to go through the drain!?"
+msgstr "Kamu mau aku melewati saluran pembuangan!?"
+
+msgid "Even if I do... you can't come with me."
+msgstr "Kalaupun aku melakukannya... kamu nggak bisa ikut denganku."
+
+msgid "...Yeah."
+msgstr "...Iya."
+
+msgid "I-I got it, don't worry! If this leads anywhere, I'll find a way to get you out!"
+msgstr "A-aku mengerti, jangan khawatir! Kalau ini menuju ke suatu tempat, aku akan mencari cara untuk mengeluarkanmu!"
+
+msgid "Just stay put!"
+msgstr "Tetap di sini saja!"
+
+msgid "Really?"
+msgstr "Benarkah?"
+
+msgid "YEAH!"
+msgstr "IYA!"
+
+msgid "Well, let's hope there's a way."
+msgstr "Yah, semoga ada jalan."
+
+msgid "There's gotta be a way!"
+msgstr "Pasti ada jalan!"
+
+msgid "Okay... well... Here goes."
+msgstr "Oke... yah... Aku pergi."
+
+msgid "(Was that a good idea...?)"
+msgstr "(Apa itu ide yang bagus...?)"
+
+msgid "How long has it been..."
+msgstr "Sudah berapa lama..."
+
+msgid "Did I seriously just trust a demon with my life?"
+msgstr "Apa aku benar-benar baru saja mempercayakan nyawaku pada iblis?"
+
+msgid "Did I seriously just trust a spirit with my life?"
+msgstr "Apa aku benar-benar baru saja mempercayakan nyawaku pada roh?"
+
+msgid "Aoi might not even come back."
+msgstr "Aoi mungkin bahkan nggak akan kembali."
+
+msgid "Wait, Aoi could have died for all I know..."
+msgstr "Tunggu, Aoi bisa saja sudah mati, siapa tahu..."
+
+msgid "What did I do..."
+msgstr "Apa yang sudah kulakukan..."
+
+msgid "Did I seriously just send Aoi down the drain to die..."
+msgstr "Apa aku benar-benar baru saja mengirim Aoi turun ke saluran pembuangan untuk mati..."
+
+msgid "I should have said goodbye to Hiro when I had the chance..."
+msgstr "Seharusnya aku mengucapkan selamat tinggal pada Hiro selagi ada kesempatan..."
+
+msgid "It felt like days have gone by."
+msgstr "Rasanya sudah berhari-hari berlalu."
+
+msgid "I don't know exactly how long it's been."
+msgstr "Aku nggak tahu persis sudah berapa lama."
+
+msgid "But my phone battery died a long time ago..."
+msgstr "Tapi baterai ponselku sudah mati sejak lama..."
+
+msgid "...And I fell asleep for a while too."
+msgstr "...Dan aku juga sempat tertidur sebentar."
+
+msgid "Despite this... I don't feel hungry or thirsty..."
+msgstr "Meskipun begitu... aku nggak merasa lapar atau haus..."
+
+msgid "I don't have hope that Aoi will come back anymore."
+msgstr "Aku nggak berharap Aoi akan kembali lagi."
+
+msgid "I don't think anyone will come."
+msgstr "Kurasa nggak akan ada yang datang."
+
+msgid "I can't believe it... I threw in everything I had..."
+msgstr "Aku nggak percaya... aku sudah melemparkan semua yang kupunya..."
+
+msgid "I even threw in the fish that was here, I have nothing else I can use..."
+msgstr "Aku bahkan melemparkan ikan yang ada di sini, aku nggak punya apa-apa lagi yang bisa kupakai..."
+
+msgid "Is there really nothing I can feed this thing...? Is there nothing I can do to save Lacie?"
+msgstr "Apa benar-benar nggak ada yang bisa kuberikan untuk memberi makan benda ini...? Apa nggak ada yang bisa kulakukan untuk menyelamatkan Lacie?"
+
+msgctxt "events.Ch1_FairyRing_B3F_Bath.event_end.dlg.aoi"
+msgid "There's always a way..."
+msgstr "Selalu ada jalan..."
+
+msgid "Think... think..."
+msgstr "Pikir... pikir..."
+
+msgid "Oh... oh god..."
+msgstr "Oh... ya ampun..."
+
+msgid "A bath tub."
+msgstr "Sebuah bak mandi."
+
+msgid "Why is there a bathtub in a place like this?"
+msgstr "Kenapa ada bak mandi di tempat seperti ini?"
+
+msgid "Maybe the faeries take baths here?"
+msgstr "Mungkin para peri mandi di sini?"
+
+msgid "At least it's not full of blood or something."
+msgstr "Setidaknya baknya nggak penuh darah atau semacamnya."

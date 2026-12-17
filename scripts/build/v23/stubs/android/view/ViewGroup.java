@@ -1,0 +1,1 @@
+package android.view; import android.content.*; public class ViewGroup extends View{public static class LayoutParams{public int width,height; public LayoutParams(int w,int h){width=w;height=h;}} public ViewGroup(){} public ViewGroup(Context c){super(c);} public void addView(View v,LayoutParams p){}}

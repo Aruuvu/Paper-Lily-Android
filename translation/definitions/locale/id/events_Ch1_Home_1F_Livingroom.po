@@ -1,0 +1,220 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's a pair of white shoes with red shoelaces."
+msgstr "Ada sepasang sepatu putih dengan tali sepatu merah."
+
+msgid "The shoelaces could be useful."
+msgstr "Tali sepatunya mungkin berguna."
+
+msgid "Take ${item:ch1.shoelaces}?"
+msgstr "Ambil ${item:ch1.shoelaces}?"
+
+msgctxt "events.Ch1_Home_1F_Livingroom.ch1_item_shoelaces_get.choice.Take ${item:ch1.shoelaces}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Livingroom.ch1_item_shoelaces_get.choice.Take ${item:ch1.shoelaces}?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Home_1F_Livingroom.item_salt_on_door_back.dlg.narrator"
+msgid "It's already done."
+msgstr "Sudah selesai."
+
+msgctxt "events.Ch1_Home_1F_Livingroom.item_salt_on_door_back.dlg.narrator"
+msgid "(You scattered salt on the entrance.)"
+msgstr "(Kamu menaburkan garam di pintu masuk.)"
+
+msgctxt "events.Ch1_Home_1F_Livingroom.item_salt_on_door_front.dlg.narrator"
+msgid "It's already done."
+msgstr "Sudah selesai."
+
+msgctxt "events.Ch1_Home_1F_Livingroom.item_salt_on_door_front.dlg.narrator"
+msgid "(You scattered salt on the entrance.)"
+msgstr "(Kamu menaburkan garam di pintu masuk.)"
+
+msgid "Something is written here:"
+msgstr "Ada tulisan di sini:"
+
+msgid "\"When was the last time you ate here? Have you forgotten?\""
+msgstr "\"Kapan terakhir kali kamu makan di sini? Apa kamu lupa?\""
+
+msgid "A bookshelf with random decorative books."
+msgstr "Rak buku dengan buku-buku dekorasi acak."
+
+msgid "There's also a few neatly-aligned office supplies."
+msgstr "Ada juga beberapa perlengkapan kantor yang tertata rapi."
+
+msgid "Red marker. Perfect."
+msgstr "Spidol merah. Sempurna."
+
+msgid "Take ${item:ch1.marker}?"
+msgstr "Ambil ${item:ch1.marker}?"
+
+msgctxt "events.Ch1_Home_1F_Livingroom.misc_bookshelf.choice.Take ${item:ch1.marker}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Livingroom.misc_bookshelf.choice.Take ${item:ch1.marker}?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A large sofa. Hiro often falls asleep here."
+msgstr "Sofa besar. Hiro sering tertidur di sini."
+
+msgid "A small couch that used to be your favorite."
+msgstr "Sofa kecil yang dulu jadi favoritmu."
+
+msgid "A box and a plant sit on top of the cupboard."
+msgstr "Kotak dan tanaman diletakkan di atas lemari."
+
+msgid "A large cupboard that could fit a person."
+msgstr "Lemari besar yang bisa memuat seseorang."
+
+msgid "Some decorative plates."
+msgstr "Beberapa piring dekorasi."
+
+msgid "A painting of a sleeping cat."
+msgstr "Lukisan kucing yang sedang tidur."
+
+msgid "A painting of..."
+msgstr "Lukisan..."
+
+msgid "Huh? Wasn't this cat sleeping...?"
+msgstr "Hah? Bukannya kucing ini tadi tidur...?"
+
+msgid "A painting of a cat stares you down."
+msgstr "Lukisan kucing menatapmu tajam."
+
+msgid "Some bills."
+msgstr "Beberapa tagihan."
+
+msgid "Some pictures of places around the world."
+msgstr "Beberapa foto tempat-tempat di seluruh dunia."
+
+msgid "Mother and father go on trips a lot..."
+msgstr "Ibu dan Ayah sering bepergian..."
+
+msgid "I don't even know where they are right now."
+msgstr "Aku bahkan tidak tahu mereka di mana sekarang."
+
+msgid "A tall plant."
+msgstr "Tanaman tinggi."
+
+msgid "A pretty plant."
+msgstr "Tanaman yang cantik."
+
+msgid "A pink plant."
+msgstr "Tanaman merah muda."
+
+msgid "The TV remote."
+msgstr "Remote TV."
+
+msgid "Turn the TV on?"
+msgstr "Nyalakan TV-nya?"
+
+msgctxt "events.Ch1_Home_1F_Livingroom.misc_remote.choice.Turn the TV on?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Livingroom.misc_remote.choice.Turn the TV on?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "Turn the TV off?"
+msgstr "Matikan TV-nya?"
+
+msgctxt "events.Ch1_Home_1F_Livingroom.misc_remote.choice.Turn the TV off?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Home_1F_Livingroom.misc_remote.choice.Turn the TV off?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A shelf containing mainly glassware."
+msgstr "Rak yang isinya kebanyakan peralatan gelas."
+
+msgid "It would definitely hurt if this fell on top of somebody."
+msgstr "Pasti sakit kalau ini jatuh menimpa seseorang."
+
+msgid "Some books on gardening."
+msgstr "Beberapa buku tentang berkebun."
+
+msgid "A shoe rack, full of shoes of various colors."
+msgstr "Rak sepatu, penuh sepatu berbagai warna."
+
+msgid "Slippers to change into."
+msgstr "Sandal untuk berganti alas kaki."
+
+msgid "The footprints come from under the table..."
+msgstr "Jejak kakinya berasal dari bawah meja..."
+
+msgid "But there's nothing there."
+msgstr "Tapi tidak ada apa-apa di sana."
+
+msgid "The family dining table."
+msgstr "Meja makan keluarga."
+
+msgid "We don't eat here as much anymore."
+msgstr "Kami sudah tidak sesering dulu makan di sini."
+
+msgid "A coffee table. The plants get in the way sometimes."
+msgstr "Meja kopi. Tanamannya kadang menghalangi."
+
+msgid "Footprints leading outside. They don't look like normal feet..."
+msgstr "Jejak kaki menuju ke luar. Bentuknya tidak seperti kaki biasa..."
+
+msgid "A TV."
+msgstr "TV."
+
+msgid "It's a program about cars... Or is it a trailer for a video game?"
+msgstr "Ini acara tentang mobil... Atau trailer video game?"
+
+msgid "Just animal videos, I guess."
+msgstr "Cuma video hewan, kayaknya."
+
+msgid "\"Give them bread and cats and they will never revolt.\""
+msgstr "\"Beri mereka roti dan kucing, dan mereka tidak akan pernah memberontak.\""
+
+msgid "There's an anime about magical girls I recently started watching."
+msgstr "Ada anime tentang gadis penyihir yang baru-baru ini mulai kutonton."
+
+msgid "People on the net say it gets dark... but I haven't seen anything bad so far."
+msgstr "Orang-orang di internet bilang ceritanya jadi gelap... tapi sejauh ini aku belum melihat yang buruk."
+
+msgid "This is unsettling... Let's turn it off."
+msgstr "Ini menyeramkan... Matikan saja."
+
+msgid "..."
+msgstr "..."
+
+msgid "An umbrella basket."
+msgstr "Keranjang payung."
+
+msgid "An umbrella basket. It often gets kicked around by accident."
+msgstr "Keranjang payung. Sering tidak sengaja tertendang."
+
+msgctxt "events.Ch1_Home_1F_Livingroom.move_backyard.dlg.lacie"
+msgid "I've been outside enough for now."
+msgstr "Aku sudah cukup lama di luar untuk sekarang."
+
+msgctxt "events.Ch1_Home_1F_Livingroom.move_exit.dlg.lacie"
+msgid "I've been outside enough for now."
+msgstr "Aku sudah cukup lama di luar untuk sekarang."
+
+msgid "This is the laundry room."
+msgstr "Ini ruang cuci."
+
+msgid "I'll never understand why doors around the house need to be locked."
+msgstr "Aku tidak akan pernah paham kenapa pintu-pintu di rumah ini harus dikunci."
+
+msgid "Maybe Hiro has the key..."
+msgstr "Mungkin Hiro punya kuncinya..."
+
+msgid "...but I don't need anything from there."
+msgstr "...tapi aku tidak butuh apa-apa dari sana."
+
+msgid "The laundry room. It's locked."
+msgstr "Ruang cuci. Terkunci."

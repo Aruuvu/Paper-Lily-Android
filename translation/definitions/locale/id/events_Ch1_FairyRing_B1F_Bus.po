@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "This is so fun, I haven't waited for the bus in ages!"
+msgstr "Ini seru banget, aku sudah lama nggak menunggu bus!"
+
+msgid "(There's nothing fun in waiting for the bus...)"
+msgstr "(Nggak ada yang seru dari menunggu bus...)"
+
+msgid "Anyways, you know how fairy rings gradually expand and cover more area?"
+msgstr "Ngomong-ngomong, kamu tahu bagaimana lingkaran peri perlahan membesar dan menutupi area yang lebih luas?"
+
+msgid "I hear once they eat enough, they kinda open up and swallow the surface!"
+msgstr "Kudengar setelah mereka makan cukup banyak, mereka semacam terbuka dan menelan permukaan!"
+
+msgid "So when that happened, one of them swallowed the station and a whole bus."
+msgstr "Jadi saat itu terjadi, salah satunya menelan stasiun dan satu bus utuh."
+
+msgid "(Apparently Glen was really unhappy so they destroyed most of the fairy rings.)"
+msgstr "(Rupanya Glen sangat tidak senang, jadi mereka menghancurkan sebagian besar lingkaran peri.)"
+
+msgid "(Glen?)"
+msgstr "(Glen?)"
+
+msgid "Wait... why don't they just destroy all of them?"
+msgstr "Tunggu... kenapa mereka nggak menghancurkan semuanya saja?"
+
+msgid "I dunno."
+msgstr "Entahlah."
+
+msgid "They usually remove some of them, every few years..."
+msgstr "Mereka biasanya menyingkirkan sebagian, setiap beberapa tahun..."
+
+msgid "...Now that you mention it, I'm not sure why they don't just remove them all."
+msgstr "...Setelah kamu menyebutnya, aku nggak yakin kenapa mereka nggak menyingkirkan semuanya saja."
+
+msgid "Maybe it's too much work to remove the fairy rings..?"
+msgstr "Mungkin menyingkirkan lingkaran peri itu terlalu banyak pekerjaan..?"
+
+msgid "Hmm... I wonder..."
+msgstr "Hmm... aku penasaran..."
+
+msgctxt "events.Ch1_FairyRing_B1F_Bus.chr_aoi.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "Oh I know!"
+msgstr "Oh, aku tahu!"
+
+msgid "Maybe there's something even more terrible underneath, so they're using the fairy rings to seal it away!"
+msgstr "Mungkin ada sesuatu yang lebih mengerikan di bawah sana, jadi mereka memakai lingkaran peri untuk menyegelnya!"
+
+msgctxt "events.Ch1_FairyRing_B1F_Bus.chr_aoi.dlg.aoi"
+msgid "..."
+msgstr "..."
+
+msgid "No, that can't be it."
+msgstr "Nggak, nggak mungkin itu."
+
+msgid "I'll keep thinking."
+msgstr "Aku akan terus memikirkannya."
+
+msgid "Aoi is thinking."
+msgstr "Aoi sedang berpikir."
+
+msgid "Hm?"
+msgstr "Hm?"
+
+msgid "Is that...the bus stop?"
+msgstr "Itu... halte busnya?"
+
+msgid "Not the current one."
+msgstr "Bukan yang sekarang."
+
+msgid "But we must be right under the current one."
+msgstr "Tapi kita pasti tepat di bawah yang sekarang."
+
+msgid "Wow, we sure walked a long way!"
+msgstr "Wah, kita berjalan jauh sekali!"
+
+msgid "(Did I walk all the way back to where I started...!?)"
+msgstr "(Apa aku berjalan kembali ke tempat aku mulai...!?)"
+
+msgid "So... what brings you here?"
+msgstr "Jadi... apa yang membawamu ke sini?"
+
+msgid "What brings me... down here?"
+msgstr "Apa yang membawaku... ke bawah sini?"
+
+msgid "I stepped into the fairy ring."
+msgstr "Aku melangkah masuk ke lingkaran peri."
+
+msgid "Ah. Right."
+msgstr "Ah. Benar."
+
+msgid "Classic."
+msgstr "Klasik."
+
+msgid "I also stepped into it."
+msgstr "Aku juga melangkah masuk."
+
+msgid "Yes, of course."
+msgstr "Ya, tentu saja."
+
+msgid "So what brings you to these parts of the forest?"
+msgstr "Jadi apa yang membawamu ke bagian hutan ini?"
+
+msgid "Um..."
+msgstr "Um..."
+
+msgid "(Actually, I wonder if they can they tell I'm human?)"
+msgstr "(Sebenarnya, aku penasaran apa mereka bisa tahu aku manusia?)"
+
+msgid "(It's best not to say anything about that...)"
+msgstr "(Sebaiknya nggak mengatakan apa-apa soal itu...)"
+
+msgid "I'm looking for a lighthouse."
+msgstr "Aku mencari mercusuar."
+
+msgid "Ooh."
+msgstr "Ooh."
+
+msgid "What for?"
+msgstr "Untuk apa?"
+
+msgid "Meeting... someone..?"
+msgstr "Bertemu... seseorang..?"
+
+msgid "(Aoi definitely can't help me with my problem... this is basically a child we're talking about.)"
+msgstr "(Aoi pasti nggak bisa membantuku dengan masalahku... ini pada dasarnya anak kecil.)"
+
+msgid "(So there's no point in elaborating much, I think.)"
+msgstr "(Jadi kurasa nggak ada gunanya menjelaskan banyak-banyak.)"
+
+msgid "I'm just looking for someone to help me with a problem."
+msgstr "Aku cuma mencari seseorang yang bisa membantuku mengatasi masalah."
+
+msgid "Someone like a doctor? Or like an assassin?"
+msgstr "Seseorang seperti dokter? Atau seperti pembunuh bayaran?"
+
+msgctxt "events.Ch1_FairyRing_B1F_Bus.event_walk_2.dlg.lacie"
+msgid "....."
+msgstr "....."
+
+msgid "...Probably more like a doctor, I guess."
+msgstr "...Mungkin lebih seperti dokter, kurasa."
+
+msgid "Oh... are you sick, Lacie?"
+msgstr "Oh... apa kamu sakit, Lacie?"
+
+msgid "No, It's nothing serious, probably."
+msgstr "Nggak, nggak ada yang serius, mungkin."
+
+msgid "I guess I'll be able to tell once I meet them."
+msgstr "Kurasa aku akan tahu setelah bertemu mereka."
+
+msgid "Ooh!"
+msgstr "Ooh!"
+
+msgid "I had a friend I used to meet all the time!"
+msgstr "Aku punya teman yang dulu sering kutemui!"
+
+msgid "But it wasn't at a lighthouse, it was..."
+msgstr "Tapi bukan di mercusuar, melainkan..."
+
+msgid "But..."
+msgstr "Tapi..."
+
+msgid "...It was in the supply closet..."
+msgstr "...Di lemari persediaan..."
+
+msgid "...in secret..."
+msgstr "...secara rahasia..."
+
+msgid "???"
+msgstr "???"
+
+msgid "...But then they died."
+msgstr "...Tapi kemudian mereka mati."
+
+msgctxt "events.Ch1_FairyRing_B1F_Bus.event_walk_2.dlg.lacie"
+msgid "..."
+msgstr "..."
+
+msgid "And now I'll die too....."
+msgstr "Dan sekarang aku juga akan mati....."
+
+msgid "W-what brings YOU to the forest?"
+msgstr "K-kalau kamu, apa yang membawamu ke hutan?"
+
+msgid "Oh, I'm on vacation!"
+msgstr "Oh, aku sedang liburan!"
+
+msgid "Oh, that's nice."
+msgstr "Oh, menyenangkan."
+
+msgid "(Phew...)"
+msgstr "(Fiuh...)"
+
+msgid "That looks heavy..."
+msgstr "Itu kelihatan berat..."
+
+msgid "You're prepared for anything, aren't you?"
+msgstr "Kamu siap untuk apa pun, ya?"
+
+msgid "I also like bug-catching!"
+msgstr "Aku juga suka menangkap serangga!"
+
+msgid "The small ones, at least..."
+msgstr "Yang kecil-kecil, setidaknya..."
+
+msgid "What's that?"
+msgstr "Apa itu?"
+
+msgid "Hmm... I'll show you someday."
+msgstr "Hmm... akan kutunjukkan suatu hari nanti."
+
+msgid "Aww... alright."
+msgstr "Yah... baiklah."
+
+msgid "You'll show Aoi someday. Maybe."
+msgstr "Kamu akan menunjukkannya ke Aoi suatu hari nanti. Mungkin."
+
+msgid "Are you tired?"
+msgstr "Apa kamu lelah?"
+
+msgid "There's a bench right there, I guess."
+msgstr "Ada bangku di sana, kurasa."
+
+msgid "I give it at least 10 more years before it will be fully swallowed!"
+msgstr "Kurasa butuh setidaknya 10 tahun lagi sebelum tempat ini sepenuhnya tertelan!"
+
+msgid "Oh, I also have one of those!"
+msgstr "Oh, aku juga punya benda seperti itu!"
+
+msgid "I heard they taste great, but I'm afraid to try them since they're poisonous and all..."
+msgstr "Kudengar rasanya enak, tapi aku takut mencobanya karena beracun dan sebagainya..."
+
+msgid "Or... are you suggesting something???"
+msgstr "Atau... apa kamu menyiratkan sesuatu???"
+
+msgid "(Best not to spoil Aoi too much.)"
+msgstr "(Sebaiknya jangan terlalu memanjakan Aoi.)"
+
+msgid "Aww! Thanks!"
+msgstr "Wah! Makasih!"
+
+msgid "It's good that you have a light, in case it gets dark in here."
+msgstr "Bagus kamu punya lampu, kalau-kalau gelap di sini."
+
+msgid "I really hope it doesn't..."
+msgstr "Aku benar-benar berharap nggak gelap..."
+
+msgid "Ah... those rocks..."
+msgstr "Ah... batu-batu itu..."
+
+msgid "Sorry, I don't know what those do... You can keep it."
+msgstr "Maaf, aku nggak tahu kegunaannya... Kamu boleh menyimpannya."
+
+msgid "Oh oh, are we cooking something?"
+msgstr "Oh oh, apa kita akan memasak sesuatu?"
+
+msgid "No, this is for self-defense."
+msgstr "Nggak, ini untuk membela diri."
+
+msgid "?????"
+msgstr "?????"
+
+msgid "Y-yes... I'll cut it off..."
+msgstr "I-iya... akan kupotong..."
+
+msgid "I'm sorry..."
+msgstr "Maaf..."
+
+msgid "Let's not traumatize Aoi any further."
+msgstr "Sebaiknya jangan membuat Aoi trauma lebih jauh."
+
+msgid "A bus. It has seen better days."
+msgstr "Bus. Kondisinya pernah lebih baik."
+
+msgid "Isn't that cool?!"
+msgstr "Bukankah itu keren?!"
+
+msgid "Do you think they ever got the passengers out?"
+msgstr "Menurutmu mereka berhasil mengeluarkan para penumpangnya?"
+
+msgid "I can't see inside, so... I guess we'll never know."
+msgstr "Aku nggak bisa melihat ke dalam, jadi... kurasa kita nggak akan pernah tahu."
+
+msgid "Maybe it's best that way."
+msgstr "Mungkin lebih baik begitu."
+
+msgid "I think it would ruin my day if we found corpses in there."
+msgstr "Kurasa hariku akan rusak kalau kita menemukan mayat di sana."
+
+msgid "(Is your day not already ruined by being trapped in this place?)"
+msgstr "(Apa harimu belum rusak karena terjebak di tempat ini?)"
+
+msgid "Looks like pieces of asphalt."
+msgstr "Kelihatannya potongan aspal."
+
+msgid "A signpost. It's bent."
+msgstr "Papan penunjuk. Bengkok."
+
+msgid "(The schedule seems to show quite a few buses coming every day.)"
+msgstr "(Jadwalnya tampaknya menunjukkan cukup banyak bus datang setiap hari.)"
+
+msgid "Strange... the other schedule I saw was empty."
+msgstr "Aneh... jadwal lain yang kulihat kosong."
+
+msgid "Oh! Back in the day, the bus used to come more often... this is probably an old schedule."
+msgstr "Oh! Dulu bus datang lebih sering... ini mungkin jadwal lama."
+
+msgid "The other schedule you saw must be the updated one."
+msgstr "Jadwal lain yang kamu lihat pasti yang sudah diperbarui."
+
+msgid "Nowadays it's very rare..."
+msgstr "Sekarang bus sangat jarang datang..."
+
+msgid "So if you're lucky enough to see the bus, you should definitely ride it!"
+msgstr "Jadi kalau kamu cukup beruntung melihat busnya, kamu harus naik!"
+
+msgid "That's what everyone does, at least. I never saw it myself..."
+msgstr "Setidaknya itu yang dilakukan semua orang. Aku sendiri belum pernah melihatnya..."
+
+msgid "(It's just a bus, though...)"
+msgstr "(Padahal itu cuma bus...)"
+
+msgid "A bus stop."
+msgstr "Halte bus."
+
+msgid "The poster here is too faded to read."
+msgstr "Poster di sini terlalu pudar untuk dibaca."
+
+msgid "It looks like a dead end."
+msgstr "Kelihatannya jalan buntu."
+
+msgid "We just walked quite a bit to get here, let's at least look around."
+msgstr "Kita sudah berjalan cukup jauh untuk sampai sini, setidaknya ayo lihat-lihat dulu."

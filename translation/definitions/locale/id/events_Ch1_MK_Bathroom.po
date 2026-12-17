@@ -1,0 +1,54 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "A little cactus."
+msgstr "Kaktus kecil."
+
+msgid "An empty flower vase."
+msgstr "Vas bunga kosong."
+
+msgid "Pink flowers in a vase."
+msgstr "Bunga-bunga merah muda di dalam vas."
+
+msgid "I could use these flowers..."
+msgstr "Aku bisa pakai bunga-bunga ini..."
+
+msgid "Bring the flowers to the plant?"
+msgstr "Bawa bunga-bunga itu ke tanaman?"
+
+msgctxt "events.Ch1_MK_Bathroom.misc_flowers.choice.Bring the flowers to the plant?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Bathroom.misc_flowers.choice.Bring the flowers to the plant?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "\"Thank you.\""
+msgstr "\"Terima kasih.\""
+
+msgid "A shelf. Nothing of interest."
+msgstr "Rak. Nggak ada yang menarik."
+
+msgid "A bathtub filled with a black liquid."
+msgstr "Bak mandi yang penuh cairan hitam."
+
+msgid "It's so big... you could fit like... four of me in there."
+msgstr "Besar banget... muat kayak... empat orang sepertiku di dalamnya."
+
+msgid "Check if there's anything useful inside?"
+msgstr "Periksa apakah ada sesuatu yang berguna di dalamnya?"
+
+msgctxt "events.Ch1_MK_Bathroom.misc_tub.choice.Check if there's anything useful inside?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_MK_Bathroom.misc_tub.choice.Check if there's anything useful inside?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "A beautiful night sky."
+msgstr "Langit malam yang indah."
+
+msgid "Three moons... ?"
+msgstr "Tiga bulan... ?"

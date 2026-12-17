@@ -1,0 +1,1432 @@
+# Batch 10 files: events_Ch1_MK_B2F_Hallway.po, events_Ch1_MK_Bathroom.po, events_Ch1_MK_Bedroom.po, events_Ch1_MK_Chase_Painting.po, events_Ch1_MK_Kitchen.po, events_Ch1_MK_Library.po, events_Ch1_MK_Livingroom.po, events_Ch1_MK_Stairway.po, events_Ch1_MK_StressRoom.po, events_Ch1_MK_Wisteria.po
+
+
+## FILE events_Ch1_MK_B2F_Hallway.po (39 entries)
+events_Ch1_MK_B2F_Hallway.po#0
+EN: "The key fits!"
+events_Ch1_MK_B2F_Hallway.po#1
+EN: "You don't know how to use it..."
+events_Ch1_MK_B2F_Hallway.po#2
+EN: "A portrait of a person with a brain for a head."
+events_Ch1_MK_B2F_Hallway.po#3
+EN: "A portrait of a scary-looking person."
+events_Ch1_MK_B2F_Hallway.po#4 [events.Ch1_MK_B2F_Hallway.misc_painting_10.dlg.lacie]
+EN: "..."
+events_Ch1_MK_B2F_Hallway.po#5
+EN: "A portrait of a person with a gaping mouth."
+events_Ch1_MK_B2F_Hallway.po#6
+EN: "...I don't like this one."
+events_Ch1_MK_B2F_Hallway.po#7
+EN: "His head looks like a spoon."
+events_Ch1_MK_B2F_Hallway.po#8 [events.Ch1_MK_B2F_Hallway.misc_painting_11.dlg.lacie]
+EN: "..."
+events_Ch1_MK_B2F_Hallway.po#9
+EN: "A portrait of a pretty-looking lady."
+events_Ch1_MK_B2F_Hallway.po#10
+EN: "She looks like she's made of porcelain."
+events_Ch1_MK_B2F_Hallway.po#11 [events.Ch1_MK_B2F_Hallway.misc_painting_13.dlg.narrator]
+EN: "A portrait of a person with an animal skull for a head."
+events_Ch1_MK_B2F_Hallway.po#12 [events.Ch1_MK_B2F_Hallway.misc_painting_14.dlg.narrator]
+EN: "A portrait of a person with an animal skull for a head."
+events_Ch1_MK_B2F_Hallway.po#13
+EN: "A portrait of a person with many eyes."
+events_Ch1_MK_B2F_Hallway.po#14
+EN: "Various strange portraits adorn the walls."
+events_Ch1_MK_B2F_Hallway.po#15
+EN: "A portrait of a girl with horns growing out of her face."
+events_Ch1_MK_B2F_Hallway.po#16
+EN: "A portrait of a grandma."
+events_Ch1_MK_B2F_Hallway.po#17
+EN: "She looks nice... Maybe."
+events_Ch1_MK_B2F_Hallway.po#18
+EN: "A portrait of a person with knifes floating above their head."
+events_Ch1_MK_B2F_Hallway.po#19
+EN: "A portrait of a person with a heart for a head."
+events_Ch1_MK_B2F_Hallway.po#20
+EN: "A portrait of a person with a crow for a head."
+events_Ch1_MK_B2F_Hallway.po#21
+EN: "It looks nothing like those cute crows I've been seeing around."
+events_Ch1_MK_B2F_Hallway.po#22
+EN: "A portrait of a happy-looking girl."
+events_Ch1_MK_B2F_Hallway.po#23
+EN: "A portrait of a person with a goat for a head."
+events_Ch1_MK_B2F_Hallway.po#24
+EN: "Creepy portraits adorn the walls."
+events_Ch1_MK_B2F_Hallway.po#25
+EN: "A painting that's mostly just red."
+events_Ch1_MK_B2F_Hallway.po#26 [events.Ch1_MK_B2F_Hallway.misc_painting_red.choice]
+EN: "Touch it?"
+events_Ch1_MK_B2F_Hallway.po#27 [events.Ch1_MK_B2F_Hallway.misc_painting_red.choice.Touch it?]
+EN: "Yes"
+events_Ch1_MK_B2F_Hallway.po#28 [events.Ch1_MK_B2F_Hallway.misc_painting_red.choice.Touch it?]
+EN: "No"
+events_Ch1_MK_B2F_Hallway.po#29
+EN: "A bunch of red powder sticks to your finger."
+events_Ch1_MK_B2F_Hallway.po#30 [events.Ch1_MK_B2F_Hallway.misc_painting_red.dlg.narrator]
+EN: "It should be easy to scrap off and collect more, as long as you have something to carry it with."
+events_Ch1_MK_B2F_Hallway.po#31 [events.Ch1_MK_B2F_Hallway.misc_painting_red.dlg.narrator]
+EN: "(You wipe it off.)"
+events_Ch1_MK_B2F_Hallway.po#32
+EN: "A painting that's mostly just yellow."
+events_Ch1_MK_B2F_Hallway.po#33 [events.Ch1_MK_B2F_Hallway.misc_painting_yellow.choice]
+EN: "Touch it?"
+events_Ch1_MK_B2F_Hallway.po#34 [events.Ch1_MK_B2F_Hallway.misc_painting_yellow.choice.Touch it?]
+EN: "Yes"
+events_Ch1_MK_B2F_Hallway.po#35 [events.Ch1_MK_B2F_Hallway.misc_painting_yellow.choice.Touch it?]
+EN: "No"
+events_Ch1_MK_B2F_Hallway.po#36
+EN: "A bunch of yellow powder sticks to your finger."
+events_Ch1_MK_B2F_Hallway.po#37 [events.Ch1_MK_B2F_Hallway.misc_painting_yellow.dlg.narrator]
+EN: "It should be easy to scrap off and collect more, as long as you have something to carry it with."
+events_Ch1_MK_B2F_Hallway.po#38 [events.Ch1_MK_B2F_Hallway.misc_painting_yellow.dlg.narrator]
+EN: "(You wipe it off.)"
+
+## FILE events_Ch1_MK_Bathroom.po (16 entries)
+events_Ch1_MK_Bathroom.po#0
+EN: "A little cactus."
+events_Ch1_MK_Bathroom.po#1
+EN: "An empty flower vase."
+events_Ch1_MK_Bathroom.po#2
+EN: "Pink flowers in a vase."
+events_Ch1_MK_Bathroom.po#3
+EN: "I could use these flowers..."
+events_Ch1_MK_Bathroom.po#4
+EN: "Bring the flowers to the plant?"
+events_Ch1_MK_Bathroom.po#5 [events.Ch1_MK_Bathroom.misc_flowers.choice.Bring the flowers to the plant?]
+EN: "Yes"
+events_Ch1_MK_Bathroom.po#6 [events.Ch1_MK_Bathroom.misc_flowers.choice.Bring the flowers to the plant?]
+EN: "No"
+events_Ch1_MK_Bathroom.po#7
+EN: "\"Thank you.\""
+events_Ch1_MK_Bathroom.po#8
+EN: "A shelf. Nothing of interest."
+events_Ch1_MK_Bathroom.po#9
+EN: "A bathtub filled with a black liquid."
+events_Ch1_MK_Bathroom.po#10
+EN: "It's so big... you could fit like... four of me in there."
+events_Ch1_MK_Bathroom.po#11
+EN: "Check if there's anything useful inside?"
+events_Ch1_MK_Bathroom.po#12 [events.Ch1_MK_Bathroom.misc_tub.choice.Check if there's anything useful inside?]
+EN: "Yes"
+events_Ch1_MK_Bathroom.po#13 [events.Ch1_MK_Bathroom.misc_tub.choice.Check if there's anything useful inside?]
+EN: "No"
+events_Ch1_MK_Bathroom.po#14
+EN: "A beautiful night sky."
+events_Ch1_MK_Bathroom.po#15
+EN: "Three moons... ?"
+
+## FILE events_Ch1_MK_Bedroom.po (32 entries)
+events_Ch1_MK_Bedroom.po#0
+EN: "The box remains locked..."
+events_Ch1_MK_Bedroom.po#1
+EN: "The box opens!"
+events_Ch1_MK_Bedroom.po#2
+EN: "There's a key inside."
+events_Ch1_MK_Bedroom.po#3
+EN: "There's some kind of black rag here."
+events_Ch1_MK_Bedroom.po#4
+EN: "Take ${item:ch1.mk_compress}?"
+events_Ch1_MK_Bedroom.po#5 [events.Ch1_MK_Bedroom.item_compress_get.choice.Take ${item:ch1.mk_compress}?]
+EN: "Yes"
+events_Ch1_MK_Bedroom.po#6 [events.Ch1_MK_Bedroom.item_compress_get.choice.Take ${item:ch1.mk_compress}?]
+EN: "No"
+events_Ch1_MK_Bedroom.po#7
+EN: "A large basket filled with toys."
+events_Ch1_MK_Bedroom.po#8
+EN: "What is all of this..?"
+events_Ch1_MK_Bedroom.po#9
+EN: "Any remote-controlled cars or stuff in there?"
+events_Ch1_MK_Bedroom.po#10
+EN: "Mmm... no."
+events_Ch1_MK_Bedroom.po#11
+EN: "That's oddly specific."
+events_Ch1_MK_Bedroom.po#12
+EN: "They're fun."
+events_Ch1_MK_Bedroom.po#13
+EN: "An oversized bed."
+events_Ch1_MK_Bedroom.po#14
+EN: "(This bed is too large, even for that demon.)"
+events_Ch1_MK_Bedroom.po#15
+EN: "Wow, what a luxury."
+events_Ch1_MK_Bedroom.po#16
+EN: "There's nothing else in the box."
+events_Ch1_MK_Bedroom.po#17
+EN: "There's a box on top of the vanity table. It uses a combination lock."
+events_Ch1_MK_Bedroom.po#18
+EN: "(There's a drawing of a key on the box...)"
+events_Ch1_MK_Bedroom.po#19
+EN: "Try to unlock the box?"
+events_Ch1_MK_Bedroom.po#20 [events.Ch1_MK_Bedroom.misc_box.choice.Try to unlock the box?]
+EN: "Yes"
+events_Ch1_MK_Bedroom.po#21 [events.Ch1_MK_Bedroom.misc_box.choice.Try to unlock the box?]
+EN: "No"
+events_Ch1_MK_Bedroom.po#22
+EN: "A simple coat hanger."
+events_Ch1_MK_Bedroom.po#23
+EN: "A small bedside table."
+events_Ch1_MK_Bedroom.po#24
+EN: "(It's clearly too small, especially for this bed.)"
+events_Ch1_MK_Bedroom.po#25
+EN: "A vanity table. The drawers are filled with several cosmetics."
+events_Ch1_MK_Bedroom.po#26
+EN: "Why bother with makeup if you look like a monster?"
+events_Ch1_MK_Bedroom.po#27
+EN: "That's not nice."
+events_Ch1_MK_Bedroom.po#28
+EN: "She locked me in a cage."
+events_Ch1_MK_Bedroom.po#29
+EN: "I'd say she's not nice."
+events_Ch1_MK_Bedroom.po#30
+EN: "A painting of a window."
+events_Ch1_MK_Bedroom.po#31
+EN: "Must be stuffy in here without any actual windows."
+
+## FILE events_Ch1_MK_Chase_Painting.po (10 entries)
+events_Ch1_MK_Chase_Painting.po#0
+EN: "Try Again?"
+events_Ch1_MK_Chase_Painting.po#1
+EN: "Retry"
+events_Ch1_MK_Chase_Painting.po#2
+EN: "Skip"
+events_Ch1_MK_Chase_Painting.po#3
+EN: "Give Up"
+events_Ch1_MK_Chase_Painting.po#4
+EN: "The way back has turned into a wall."
+events_Ch1_MK_Chase_Painting.po#5
+EN: "*huff* *puff*"
+events_Ch1_MK_Chase_Painting.po#6
+EN: "We barely got away..."
+events_Ch1_MK_Chase_Painting.po#7
+EN: "Remind me not to mess with creepy paintings in the future."
+events_Ch1_MK_Chase_Painting.po#8
+EN: "I barely got away..."
+events_Ch1_MK_Chase_Painting.po#9
+EN: "I need to be more careful with the things I touch..."
+
+## FILE events_Ch1_MK_Kitchen.po (51 entries)
+events_Ch1_MK_Kitchen.po#0 [events.Ch1_MK_Kitchen.misc_barrel.dlg.narrator]
+EN: "A storage compartment filled with various types of food."
+events_Ch1_MK_Kitchen.po#1
+EN: "There's a key in there as well."
+events_Ch1_MK_Kitchen.po#2 [events.Ch1_MK_Kitchen.misc_barrel_2.dlg.narrator]
+EN: "A storage compartment filled with various types of food."
+events_Ch1_MK_Kitchen.po#3
+EN: "A large cauldron."
+events_Ch1_MK_Kitchen.po#4
+EN: "Is this where she cooks children?"
+events_Ch1_MK_Kitchen.po#5
+EN: "It wouldn't surprise me, after the day I've had."
+events_Ch1_MK_Kitchen.po#6
+EN: "It looks like some sort of stew."
+events_Ch1_MK_Kitchen.po#7
+EN: "It's cold and it doesn't seem to have been looked after in a long time."
+events_Ch1_MK_Kitchen.po#8
+EN: "There's a black thing sticking out from the stew."
+events_Ch1_MK_Kitchen.po#9
+EN: "Take it with you?"
+events_Ch1_MK_Kitchen.po#10 [events.Ch1_MK_Kitchen.misc_cauldron_ladder.choice.Take it with you?]
+EN: "Yes"
+events_Ch1_MK_Kitchen.po#11 [events.Ch1_MK_Kitchen.misc_cauldron_ladder.choice.Take it with you?]
+EN: "No"
+events_Ch1_MK_Kitchen.po#12
+EN: "...It seems to be part of something bigger."
+events_Ch1_MK_Kitchen.po#13
+EN: "You can't take all of it."
+events_Ch1_MK_Kitchen.po#14
+EN: "There's nothing else of interest."
+events_Ch1_MK_Kitchen.po#15
+EN: "Stir it up?"
+events_Ch1_MK_Kitchen.po#16 [events.Ch1_MK_Kitchen.misc_cauldron_ladder.choice.Stir it up?]
+EN: "Yes"
+events_Ch1_MK_Kitchen.po#17 [events.Ch1_MK_Kitchen.misc_cauldron_ladder.choice.Stir it up?]
+EN: "No"
+events_Ch1_MK_Kitchen.po#18
+EN: "A kitchen counter."
+events_Ch1_MK_Kitchen.po#19
+EN: "A cutting board."
+events_Ch1_MK_Kitchen.po#20
+EN: "Nothing on the shelves above looks useful."
+events_Ch1_MK_Kitchen.po#21
+EN: "A cookie jar."
+events_Ch1_MK_Kitchen.po#22
+EN: "There's something inside that doesn't belong."
+events_Ch1_MK_Kitchen.po#23
+EN: "Take it?"
+events_Ch1_MK_Kitchen.po#24 [events.Ch1_MK_Kitchen.misc_shelf2.choice.Take it?]
+EN: "Yes"
+events_Ch1_MK_Kitchen.po#25 [events.Ch1_MK_Kitchen.misc_shelf2.choice.Take it?]
+EN: "No"
+events_Ch1_MK_Kitchen.po#26 [events.Ch1_MK_Kitchen.misc_shelf2.dlg.lacie]
+EN: "Maybe I could feed this to the plant..."
+events_Ch1_MK_Kitchen.po#27
+EN: "Bring the cookies to the plant?"
+events_Ch1_MK_Kitchen.po#28 [events.Ch1_MK_Kitchen.misc_shelf2.choice.Bring the cookies to the plant?]
+EN: "Yes"
+events_Ch1_MK_Kitchen.po#29 [events.Ch1_MK_Kitchen.misc_shelf2.choice.Bring the cookies to the plant?]
+EN: "No"
+events_Ch1_MK_Kitchen.po#30
+EN: "The plant rejects the cookies..."
+events_Ch1_MK_Kitchen.po#31 [events.Ch1_MK_Kitchen.misc_shelf2_sai_react.dlg.sai]
+EN: "Whoa neat! Can I have one?"
+events_Ch1_MK_Kitchen.po#32
+EN: "There was an eyeball in there."
+events_Ch1_MK_Kitchen.po#33
+EN: "Ah. So, no cookie?"
+events_Ch1_MK_Kitchen.po#34
+EN: "There's an eyeball in there."
+events_Ch1_MK_Kitchen.po#35
+EN: "Well, not the eyeball, I meant the cookie."
+events_Ch1_MK_Kitchen.po#36 [events.Ch1_MK_Kitchen.misc_shelf2_sai_react.dlg.lacie]
+EN: "..."
+events_Ch1_MK_Kitchen.po#37
+EN: "I don't think you should eat that."
+events_Ch1_MK_Kitchen.po#38
+EN: "Bummer."
+events_Ch1_MK_Kitchen.po#39
+EN: "A green frog."
+events_Ch1_MK_Kitchen.po#40
+EN: "Is that a frog?"
+events_Ch1_MK_Kitchen.po#41
+EN: "Is it alive?"
+events_Ch1_MK_Kitchen.po#42
+EN: "Yes."
+events_Ch1_MK_Kitchen.po#43
+EN: "Maybe the knives lady will cook it."
+events_Ch1_MK_Kitchen.po#44 [events.Ch1_MK_Kitchen.misc_shelf3.dlg.lacie]
+EN: "..."
+events_Ch1_MK_Kitchen.po#45
+EN: "An empty, frog-less spot on the shelf."
+events_Ch1_MK_Kitchen.po#46 [events.Ch1_MK_Kitchen.misc_shelf3.dlg.lacie]
+EN: "Maybe I could feed this to the plant..."
+events_Ch1_MK_Kitchen.po#47
+EN: "Bring the frog to the plant?"
+events_Ch1_MK_Kitchen.po#48 [events.Ch1_MK_Kitchen.misc_shelf3.choice.Bring the frog to the plant?]
+EN: "Yes"
+events_Ch1_MK_Kitchen.po#49 [events.Ch1_MK_Kitchen.misc_shelf3.choice.Bring the frog to the plant?]
+EN: "No"
+events_Ch1_MK_Kitchen.po#50
+EN: "\"Thank you.\""
+
+## FILE events_Ch1_MK_Library.po (64 entries)
+events_Ch1_MK_Library.po#0
+EN: "The key fits!"
+events_Ch1_MK_Library.po#1
+EN: "You don't know how to use it..."
+events_Ch1_MK_Library.po#2 [events.Ch1_MK_Library.misc_bookpile_large.dlg.narrator]
+EN: "A pile of books."
+events_Ch1_MK_Library.po#3
+EN: "A pile of books, taller than you."
+events_Ch1_MK_Library.po#4 [events.Ch1_MK_Library.misc_bookpile_massive.dlg.narrator]
+EN: "A pile of books."
+events_Ch1_MK_Library.po#5
+EN: "A massive pile of books. If they fell on you, it would hurt."
+events_Ch1_MK_Library.po#6 [events.Ch1_MK_Library.misc_bookpile_small.dlg.narrator]
+EN: "A pile of books."
+events_Ch1_MK_Library.po#7
+EN: "A pile of books, shorter than you."
+events_Ch1_MK_Library.po#8
+EN: "A bookshelf housing hundreds of books."
+events_Ch1_MK_Library.po#9 [events.Ch1_MK_Library.misc_bookshelf_3.dlg.narrator]
+EN: "One of them stands out."
+events_Ch1_MK_Library.po#10 [events.Ch1_MK_Library.misc_bookshelf_3.choice]
+EN: "Read a passage?"
+events_Ch1_MK_Library.po#11 [events.Ch1_MK_Library.misc_bookshelf_3.choice.Read a passage?]
+EN: "Yes"
+events_Ch1_MK_Library.po#12 [events.Ch1_MK_Library.misc_bookshelf_3.choice.Read a passage?]
+EN: "No"
+events_Ch1_MK_Library.po#13
+EN: "I don't think you should be testing on her anymore."
+events_Ch1_MK_Library.po#14
+EN: "Her powers hold potential, I wish to entertain this idea a little longer."
+events_Ch1_MK_Library.po#15
+EN: "She's incapable of any sort of coherent thought."
+events_Ch1_MK_Library.po#16
+EN: "We're just wasting souls on her."
+events_Ch1_MK_Library.po#17 [events.Ch1_MK_Library.misc_bookshelf_5.dlg.narrator]
+EN: "One of them stands out."
+events_Ch1_MK_Library.po#18 [events.Ch1_MK_Library.misc_bookshelf_5.choice]
+EN: "Read a passage?"
+events_Ch1_MK_Library.po#19 [events.Ch1_MK_Library.misc_bookshelf_5.choice.Read a passage?]
+EN: "Yes"
+events_Ch1_MK_Library.po#20 [events.Ch1_MK_Library.misc_bookshelf_5.choice.Read a passage?]
+EN: "No"
+events_Ch1_MK_Library.po#21 [events.Ch1_MK_Library.misc_bookshelf_5.dlg.narrator]
+EN: "..."
+events_Ch1_MK_Library.po#22
+EN: "I don't know why I've decided to talk to you."
+events_Ch1_MK_Library.po#23
+EN: "Maybe it's because you look really pitiful."
+events_Ch1_MK_Library.po#24
+EN: "You're so worthless that no matter what tests they put you through, you fail them all."
+events_Ch1_MK_Library.po#25
+EN: "If I had just left you alone that day. You wouldn't be wasting all of our time."
+events_Ch1_MK_Library.po#26
+EN: "You wouldn't be wasting your own time here."
+events_Ch1_MK_Library.po#27
+EN: "Tomorrow, Glen will discontinue your tests."
+events_Ch1_MK_Library.po#28
+EN: "You better thank me. I'm the one who told him to."
+events_Ch1_MK_Library.po#29
+EN: "I'm just sick of seeing you."
+events_Ch1_MK_Library.po#30 [events.Ch1_MK_Library.misc_bookshelf_6.dlg.narrator]
+EN: "One of them stands out."
+events_Ch1_MK_Library.po#31 [events.Ch1_MK_Library.misc_bookshelf_6.choice]
+EN: "Read a passage?"
+events_Ch1_MK_Library.po#32 [events.Ch1_MK_Library.misc_bookshelf_6.choice.Read a passage?]
+EN: "Yes"
+events_Ch1_MK_Library.po#33 [events.Ch1_MK_Library.misc_bookshelf_6.choice.Read a passage?]
+EN: "No"
+events_Ch1_MK_Library.po#34
+EN: "The 36th experiment has failed as well."
+events_Ch1_MK_Library.po#35
+EN: "I'm TELLING YOU, she's practically just a used tissue."
+events_Ch1_MK_Library.po#36
+EN: "Useless, USELESS demon. WE'RE WASTING OUR TIME!"
+events_Ch1_MK_Library.po#37
+EN: "Calm down. I can't work when you're so noisy."
+events_Ch1_MK_Library.po#38
+EN: "Go play with your other dolls."
+events_Ch1_MK_Library.po#39
+EN: "Maybe I WILL."
+events_Ch1_MK_Library.po#40 [events.Ch1_MK_Library.misc_bookshelf_8.dlg.narrator]
+EN: "One of them stands out."
+events_Ch1_MK_Library.po#41 [events.Ch1_MK_Library.misc_bookshelf_8.choice]
+EN: "Read a passage?"
+events_Ch1_MK_Library.po#42 [events.Ch1_MK_Library.misc_bookshelf_8.choice.Read a passage?]
+EN: "Yes"
+events_Ch1_MK_Library.po#43 [events.Ch1_MK_Library.misc_bookshelf_8.choice.Read a passage?]
+EN: "No"
+events_Ch1_MK_Library.po#44
+EN: "Are you upset?"
+events_Ch1_MK_Library.po#45
+EN: "No, of course not."
+events_Ch1_MK_Library.po#46
+EN: "You look like you're deep in thought."
+events_Ch1_MK_Library.po#47
+EN: "You are the one who did this to her, after all."
+events_Ch1_MK_Library.po#48
+EN: "Glen, back off."
+events_Ch1_MK_Library.po#49
+EN: "Heh."
+events_Ch1_MK_Library.po#50
+EN: "If I'm correct, you're getting yourself into a messy situation."
+events_Ch1_MK_Library.po#51
+EN: "I'll be fine."
+events_Ch1_MK_Library.po#52
+EN: "A large couch."
+events_Ch1_MK_Library.po#53
+EN: "Maybe we should take a rest."
+events_Ch1_MK_Library.po#54
+EN: "You just rested."
+events_Ch1_MK_Library.po#55
+EN: "In the cage."
+events_Ch1_MK_Library.po#56
+EN: "That wasn't rest, it was uncomfortable!"
+events_Ch1_MK_Library.po#57 [events.Ch1_MK_Library.misc_couch.dlg.lacie]
+EN: "..."
+events_Ch1_MK_Library.po#58
+EN: "There's something inside the lamp."
+events_Ch1_MK_Library.po#59
+EN: "Reach for it?"
+events_Ch1_MK_Library.po#60 [events.Ch1_MK_Library.misc_goldeneye.choice.Reach for it?]
+EN: "Yes"
+events_Ch1_MK_Library.po#61 [events.Ch1_MK_Library.misc_goldeneye.choice.Reach for it?]
+EN: "No"
+events_Ch1_MK_Library.po#62
+EN: "There's a eyeball inside the lamp, but you no longer need it."
+events_Ch1_MK_Library.po#63
+EN: "A reading table."
+
+## FILE events_Ch1_MK_Livingroom.po (123 entries)
+events_Ch1_MK_Livingroom.po#0
+EN: "This illusion should break apart now, shouldn't it?"
+events_Ch1_MK_Livingroom.po#1
+EN: "Too bad, I was starting to like this place."
+events_Ch1_MK_Livingroom.po#2 [events.Ch1_MK_Livingroom.event_ending_12.dlg.lacie]
+EN: "..."
+events_Ch1_MK_Livingroom.po#3
+EN: "That's probably not good..."
+events_Ch1_MK_Livingroom.po#4
+EN: "Did you see that? The painting opened its eyes!"
+events_Ch1_MK_Livingroom.po#5
+EN: "Um... did you burn the things in the right order?"
+events_Ch1_MK_Livingroom.po#6
+EN: "I... think... so?"
+events_Ch1_MK_Livingroom.po#7
+EN: "Did I do something wrong...?"
+events_Ch1_MK_Livingroom.po#8
+EN: "Was the illusion supposed to LITERALLY break apart?"
+events_Ch1_MK_Livingroom.po#9
+EN: "I don't know...!"
+events_Ch1_MK_Livingroom.po#10
+EN: "Maybe we should leave..."
+events_Ch1_MK_Livingroom.po#11
+EN: "Oh crap, the doors are gone!"
+events_Ch1_MK_Livingroom.po#12
+EN: "What do I do...? I need to get out of here!"
+events_Ch1_MK_Livingroom.po#13
+EN: "Hey, be careful."
+events_Ch1_MK_Livingroom.po#14
+EN: "....."
+events_Ch1_MK_Livingroom.po#15 [events.Ch1_MK_Livingroom.event_ending_12.dlg.lacie]
+EN: "(My foot... it hurts...!)"
+events_Ch1_MK_Livingroom.po#16
+EN: "(Where are we...?)"
+events_Ch1_MK_Livingroom.po#17
+EN: "We need to find a way out..."
+events_Ch1_MK_Livingroom.po#18
+EN: "Yeahh.... WELL..."
+events_Ch1_MK_Livingroom.po#19
+EN: "About that..."
+events_Ch1_MK_Livingroom.po#20
+EN: "I..."
+events_Ch1_MK_Livingroom.po#21
+EN: "...might have landed on something hard."
+events_Ch1_MK_Livingroom.po#22
+EN: "Doesn't look great."
+events_Ch1_MK_Livingroom.po#23
+EN: "...W-what do we do...?"
+events_Ch1_MK_Livingroom.po#24
+EN: "If you can still move, go on ahead."
+events_Ch1_MK_Livingroom.po#25
+EN: "I need a moment."
+events_Ch1_MK_Livingroom.po#26
+EN: "O-okay..."
+events_Ch1_MK_Livingroom.po#27
+EN: "Uh... hey..."
+events_Ch1_MK_Livingroom.po#28
+EN: "You'll uh.... You'll come back, right?"
+events_Ch1_MK_Livingroom.po#29
+EN: "Yes."
+events_Ch1_MK_Livingroom.po#30
+EN: "Thanks."
+events_Ch1_MK_Livingroom.po#31
+EN: "(Where am I...?)"
+events_Ch1_MK_Livingroom.po#32
+EN: "I need to find a way out..."
+events_Ch1_MK_Livingroom.po#33
+EN: "This item is yet to be unsealed."
+events_Ch1_MK_Livingroom.po#34
+EN: "The fire needs to be lit first."
+events_Ch1_MK_Livingroom.po#35
+EN: "Light the fireplace?"
+events_Ch1_MK_Livingroom.po#36 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.Light the fireplace?]
+EN: "Yes"
+events_Ch1_MK_Livingroom.po#37 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.Light the fireplace?]
+EN: "No"
+events_Ch1_MK_Livingroom.po#38
+EN: "I don't have all 5 items ready to burn yet..."
+events_Ch1_MK_Livingroom.po#39
+EN: "If I light this on, I'll just lure that lady here for no reason."
+events_Ch1_MK_Livingroom.po#40
+EN: "(What should I burn first?)"
+events_Ch1_MK_Livingroom.po#41 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.(What should I burn first?)]
+EN: "The knife"
+events_Ch1_MK_Livingroom.po#42 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.(What should I burn first?)]
+EN: "The foot"
+events_Ch1_MK_Livingroom.po#43 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.(What should I burn first?)]
+EN: "The sketchbook"
+events_Ch1_MK_Livingroom.po#44 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.(What should I burn first?)]
+EN: "The mirror"
+events_Ch1_MK_Livingroom.po#45 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.(What should I burn first?)]
+EN: "The cold compress"
+events_Ch1_MK_Livingroom.po#46
+EN: "(What should I burn next?)"
+events_Ch1_MK_Livingroom.po#47 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.(What should I burn next?)]
+EN: "The knife"
+events_Ch1_MK_Livingroom.po#48 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.(What should I burn next?)]
+EN: "The foot"
+events_Ch1_MK_Livingroom.po#49 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.(What should I burn next?)]
+EN: "The sketchbook"
+events_Ch1_MK_Livingroom.po#50 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.(What should I burn next?)]
+EN: "The mirror"
+events_Ch1_MK_Livingroom.po#51 [events.Ch1_MK_Livingroom.item_lighter_on_fireplace.choice.(What should I burn next?)]
+EN: "The cold compress"
+events_Ch1_MK_Livingroom.po#52
+EN: "And finally... the knife."
+events_Ch1_MK_Livingroom.po#53
+EN: "And finally... the foot."
+events_Ch1_MK_Livingroom.po#54
+EN: "And finally... the sketchbook."
+events_Ch1_MK_Livingroom.po#55
+EN: "And finally... the mirror."
+events_Ch1_MK_Livingroom.po#56
+EN: "And finally... the cold compress."
+events_Ch1_MK_Livingroom.po#57
+EN: "Take ${item:ch1.lockpick}?"
+events_Ch1_MK_Livingroom.po#58 [events.Ch1_MK_Livingroom.item_lockpick_get.choice.Take ${item:ch1.lockpick}?]
+EN: "Yes"
+events_Ch1_MK_Livingroom.po#59 [events.Ch1_MK_Livingroom.item_lockpick_get.choice.Take ${item:ch1.lockpick}?]
+EN: "No"
+events_Ch1_MK_Livingroom.po#60
+EN: "You pour some liquid onto the rag..."
+events_Ch1_MK_Livingroom.po#61
+EN: "It's already wet enough."
+events_Ch1_MK_Livingroom.po#62
+EN: "\"Alcohol tastes just like water.\""
+events_Ch1_MK_Livingroom.po#63 [events.Ch1_MK_Livingroom.item_water_on_plant4.dlg.narrator]
+EN: "\"Thank you.\""
+events_Ch1_MK_Livingroom.po#64 [events.Ch1_MK_Livingroom.item_water_on_plant4.dlg.narrator]
+EN: "(You watered the plant.)"
+events_Ch1_MK_Livingroom.po#65
+EN: "(You pour water into the empty pot...)"
+events_Ch1_MK_Livingroom.po#66
+EN: "(...but nothing happens.)"
+events_Ch1_MK_Livingroom.po#67 [events.Ch1_MK_Livingroom.item_water_on_plants.dlg.narrator]
+EN: "(You watered the plant.)"
+events_Ch1_MK_Livingroom.po#68
+EN: "Various useless trinkets are displayed on these shelves."
+events_Ch1_MK_Livingroom.po#69
+EN: "A teapot, full of some liquid. Seems to be water."
+events_Ch1_MK_Livingroom.po#70
+EN: "I could use this..."
+events_Ch1_MK_Livingroom.po#71
+EN: "Bring water to the plant?"
+events_Ch1_MK_Livingroom.po#72 [events.Ch1_MK_Livingroom.misc_cart.choice.Bring water to the plant?]
+EN: "Yes"
+events_Ch1_MK_Livingroom.po#73 [events.Ch1_MK_Livingroom.misc_cart.choice.Bring water to the plant?]
+EN: "No"
+events_Ch1_MK_Livingroom.po#74 [events.Ch1_MK_Livingroom.misc_cart.dlg.narrator]
+EN: "\"Thank you.\""
+events_Ch1_MK_Livingroom.po#75 [events.Ch1_MK_Livingroom.misc_fireplace.dlg.narrator]
+EN: "A fireplace."
+events_Ch1_MK_Livingroom.po#76
+EN: "There's no fire, so it's just... a place."
+events_Ch1_MK_Livingroom.po#77
+EN: "Haha, good one!"
+events_Ch1_MK_Livingroom.po#78 [events.Ch1_MK_Livingroom.misc_fireplace.dlg.lacie]
+EN: "..."
+events_Ch1_MK_Livingroom.po#79
+EN: "A place."
+events_Ch1_MK_Livingroom.po#80
+EN: "An old gramophone."
+events_Ch1_MK_Livingroom.po#81
+EN: "What to do?"
+events_Ch1_MK_Livingroom.po#82
+EN: "Play music"
+events_Ch1_MK_Livingroom.po#83
+EN: "Stop the music"
+events_Ch1_MK_Livingroom.po#84
+EN: "Do nothing"
+events_Ch1_MK_Livingroom.po#85
+EN: "A floor lamp."
+events_Ch1_MK_Livingroom.po#86
+EN: "A rotary phone."
+events_Ch1_MK_Livingroom.po#87
+EN: "It's old... but there's a certain charm to it."
+events_Ch1_MK_Livingroom.po#88
+EN: "There's no dial tone."
+events_Ch1_MK_Livingroom.po#89
+EN: "A tall plant."
+events_Ch1_MK_Livingroom.po#90
+EN: "A tall, pretty plant."
+events_Ch1_MK_Livingroom.po#91
+EN: "An empty flower vase."
+events_Ch1_MK_Livingroom.po#92
+EN: "Purple flowers in a vase."
+events_Ch1_MK_Livingroom.po#93
+EN: "I could use these flowers..."
+events_Ch1_MK_Livingroom.po#94
+EN: "Bring the flowers to the plant?"
+events_Ch1_MK_Livingroom.po#95 [events.Ch1_MK_Livingroom.misc_plant1.choice.Bring the flowers to the plant?]
+EN: "Yes"
+events_Ch1_MK_Livingroom.po#96 [events.Ch1_MK_Livingroom.misc_plant1.choice.Bring the flowers to the plant?]
+EN: "No"
+events_Ch1_MK_Livingroom.po#97 [events.Ch1_MK_Livingroom.misc_plant1.dlg.narrator]
+EN: "\"Thank you.\""
+events_Ch1_MK_Livingroom.po#98 [events.Ch1_MK_Livingroom.misc_plant2.dlg.narrator]
+EN: "It's dead."
+events_Ch1_MK_Livingroom.po#99 [events.Ch1_MK_Livingroom.misc_plant2.dlg.narrator]
+EN: "A plant with a tag attached. It says:"
+events_Ch1_MK_Livingroom.po#100 [events.Ch1_MK_Livingroom.misc_plant2.dlg.narrator]
+EN: "\"Thank you.\""
+events_Ch1_MK_Livingroom.po#101
+EN: "\"It was good while it lasted.\""
+events_Ch1_MK_Livingroom.po#102
+EN: "\"Requires medium light."
+events_Ch1_MK_Livingroom.po#103
+EN: "For enrichment, provide music.\""
+events_Ch1_MK_Livingroom.po#104 [events.Ch1_MK_Livingroom.misc_plant3.dlg.narrator]
+EN: "It's dead."
+events_Ch1_MK_Livingroom.po#105 [events.Ch1_MK_Livingroom.misc_plant3.dlg.narrator]
+EN: "A plant with a tag attached. It says:"
+events_Ch1_MK_Livingroom.po#106 [events.Ch1_MK_Livingroom.misc_plant3.dlg.narrator]
+EN: "\"Thank you.\""
+events_Ch1_MK_Livingroom.po#107 [events.Ch1_MK_Livingroom.misc_plant3.dlg.narrator]
+EN: "\"Requires dim light."
+events_Ch1_MK_Livingroom.po#108
+EN: "Feed it once a day to avoid irritability. Appropriate diet includes meat of various kinds.\""
+events_Ch1_MK_Livingroom.po#109 [events.Ch1_MK_Livingroom.misc_plant4.dlg.narrator]
+EN: "It's dead."
+events_Ch1_MK_Livingroom.po#110 [events.Ch1_MK_Livingroom.misc_plant4.dlg.narrator]
+EN: "A plant with a tag attached. It says:"
+events_Ch1_MK_Livingroom.po#111 [events.Ch1_MK_Livingroom.misc_plant4.dlg.narrator]
+EN: "\"Thank you.\""
+events_Ch1_MK_Livingroom.po#112
+EN: "\"Requires medium light. Provide alcohol twice daily to keep its leaves moist."
+events_Ch1_MK_Livingroom.po#113
+EN: "Water is a valid substitute, as it can't tell the difference.\""
+events_Ch1_MK_Livingroom.po#114
+EN: "The pot has been destroyed."
+events_Ch1_MK_Livingroom.po#115
+EN: "An empty pot."
+events_Ch1_MK_Livingroom.po#116 [events.Ch1_MK_Livingroom.misc_plant6.dlg.narrator]
+EN: "It's dead."
+events_Ch1_MK_Livingroom.po#117 [events.Ch1_MK_Livingroom.misc_plant6.dlg.narrator]
+EN: "A plant with a tag attached. It says:"
+events_Ch1_MK_Livingroom.po#118 [events.Ch1_MK_Livingroom.misc_plant6.dlg.narrator]
+EN: "\"Thank you.\""
+events_Ch1_MK_Livingroom.po#119 [events.Ch1_MK_Livingroom.misc_plant6.dlg.narrator]
+EN: "\"Requires dim light."
+events_Ch1_MK_Livingroom.po#120
+EN: "For enrichment, give it a flower crown once a month.\""
+events_Ch1_MK_Livingroom.po#121
+EN: "A warning sign."
+events_Ch1_MK_Livingroom.po#122
+EN: "It doesn't say what the warning is for."
+
+## FILE events_Ch1_MK_Stairway.po (8 entries)
+events_Ch1_MK_Stairway.po#0
+EN: "(You discarded the extra eye.)"
+events_Ch1_MK_Stairway.po#1
+EN: "Enter the painting?"
+events_Ch1_MK_Stairway.po#2
+EN: "Yes"
+events_Ch1_MK_Stairway.po#3
+EN: "No"
+events_Ch1_MK_Stairway.po#4
+EN: "A large painting. It seems to be missing both eyes."
+events_Ch1_MK_Stairway.po#5
+EN: "A spooky painting. It seems to be missing an eye."
+events_Ch1_MK_Stairway.po#6
+EN: "One eye is plenty."
+events_Ch1_MK_Stairway.po#7
+EN: "..."
+
+## FILE events_Ch1_MK_StressRoom.po (9 entries)
+events_Ch1_MK_StressRoom.po#0
+EN: "I think this doll has been stabbed enough times."
+events_Ch1_MK_StressRoom.po#1
+EN: "The lighter doesn't seem to work on it..."
+events_Ch1_MK_StressRoom.po#2
+EN: "The burnt doll blocks your path."
+events_Ch1_MK_StressRoom.po#3
+EN: "Someone is tied to the stake, with black knives all over their body."
+events_Ch1_MK_StressRoom.po#4
+EN: "Pull out ${item:ch1.mk_knife}?"
+events_Ch1_MK_StressRoom.po#5
+EN: "Yes"
+events_Ch1_MK_StressRoom.po#6
+EN: "No"
+events_Ch1_MK_StressRoom.po#7
+EN: "When you pulled out a knife, the rest of them crumbled apart."
+events_Ch1_MK_StressRoom.po#8
+EN: "Someone is tied to the stake."
+
+## FILE events_Ch1_MK_Wisteria.po (353 entries)
+events_Ch1_MK_Wisteria.po#0
+EN: "You're done."
+events_Ch1_MK_Wisteria.po#1
+EN: "Good work."
+events_Ch1_MK_Wisteria.po#2
+EN: "What now?"
+events_Ch1_MK_Wisteria.po#3
+EN: "Now, all of these objects need to be burned in the correct order."
+events_Ch1_MK_Wisteria.po#4
+EN: "What's the order?"
+events_Ch1_MK_Wisteria.po#5
+EN: "That's for you to figure out. The hands over there might provide a clue."
+events_Ch1_MK_Wisteria.po#6
+EN: "I see..."
+events_Ch1_MK_Wisteria.po#7
+EN: "Make sure you have a way to light the fireplace as well."
+events_Ch1_MK_Wisteria.po#8
+EN: "Oh, that's true..."
+events_Ch1_MK_Wisteria.po#9
+EN: "(Are there any places I haven't checked yet...?)"
+events_Ch1_MK_Wisteria.po#10
+EN: "Lastly... this whole thing tends to culminate with candles going out."
+events_Ch1_MK_Wisteria.po#11
+EN: "Therefore, if you see any candles, put them out."
+events_Ch1_MK_Wisteria.po#12
+EN: "Understood."
+events_Ch1_MK_Wisteria.po#13
+EN: "One more thing."
+events_Ch1_MK_Wisteria.po#14
+EN: "I couldn't help but notice how weak you look."
+events_Ch1_MK_Wisteria.po#15
+EN: "The challenges ahead might be beyond your capabilities."
+events_Ch1_MK_Wisteria.po#16
+EN: "There's an object inside my old hiding spot that can help with that."
+events_Ch1_MK_Wisteria.po#17
+EN: "Spider is just dangling there."
+events_Ch1_MK_Wisteria.po#18
+EN: "Psst..."
+events_Ch1_MK_Wisteria.po#19
+EN: "Over here."
+events_Ch1_MK_Wisteria.po#20
+EN: "Here. On the wall."
+events_Ch1_MK_Wisteria.po#21 [events.Ch1_MK_Wisteria.event_spider.dlg.lacie]
+EN: "..."
+events_Ch1_MK_Wisteria.po#22
+EN: "Spider...?"
+events_Ch1_MK_Wisteria.po#23
+EN: "Yes."
+events_Ch1_MK_Wisteria.po#24
+EN: "Is that really you?"
+events_Ch1_MK_Wisteria.po#25
+EN: "Huh... you really meant it when you said you talked to a spider."
+events_Ch1_MK_Wisteria.po#26
+EN: "He looked different last time, but it's still basically a spider."
+events_Ch1_MK_Wisteria.po#27
+EN: "Oh. There's two of you now."
+events_Ch1_MK_Wisteria.po#28
+EN: "Well, no matter."
+events_Ch1_MK_Wisteria.po#29
+EN: "You look... different."
+events_Ch1_MK_Wisteria.po#30
+EN: "...But I can't quite put my finger on it."
+events_Ch1_MK_Wisteria.po#31
+EN: "I don't appreciate your humor."
+events_Ch1_MK_Wisteria.po#32
+EN: "Miss Knives discovered my hiding spot."
+events_Ch1_MK_Wisteria.po#33
+EN: "She's not fond of my presence."
+events_Ch1_MK_Wisteria.po#34
+EN: "So she turned me into... this."
+events_Ch1_MK_Wisteria.po#35
+EN: "It's pathetic."
+events_Ch1_MK_Wisteria.po#36
+EN: "Damn, she must have crazy powers."
+events_Ch1_MK_Wisteria.po#37
+EN: "Is she really that powerful?"
+events_Ch1_MK_Wisteria.po#38
+EN: "Not quite."
+events_Ch1_MK_Wisteria.po#39
+EN: "You both must have had some time to look around this place by now."
+events_Ch1_MK_Wisteria.po#40
+EN: "You must have had some time to look around this place by now."
+events_Ch1_MK_Wisteria.po#41
+EN: "Did you figure out anything strange?"
+events_Ch1_MK_Wisteria.po#42
+EN: "You mean aside from... everything?"
+events_Ch1_MK_Wisteria.po#43
+EN: "Kind of a tall order, pal."
+events_Ch1_MK_Wisteria.po#44
+EN: "...Well..."
+events_Ch1_MK_Wisteria.po#45
+EN: "The location of this house is strange."
+events_Ch1_MK_Wisteria.po#46
+EN: "The walls are filled with creepy paintings."
+events_Ch1_MK_Wisteria.po#47
+EN: "It's all very purple, I guess."
+events_Ch1_MK_Wisteria.po#48 [events.Ch1_MK_Wisteria.event_spider.dlg.ch1_spider]
+EN: "..."
+events_Ch1_MK_Wisteria.po#49
+EN: "...Maybe humans are just slow."
+events_Ch1_MK_Wisteria.po#50 [events.Ch1_MK_Wisteria.event_spider.dlg.sai]
+EN: "..."
+events_Ch1_MK_Wisteria.po#51
+EN: "None of what you're seeing is real."
+events_Ch1_MK_Wisteria.po#52
+EN: "Huh?"
+events_Ch1_MK_Wisteria.po#53 [events.Ch1_MK_Wisteria.event_spider.dlg.lacie]
+EN: "What?"
+events_Ch1_MK_Wisteria.po#54
+EN: "Miss Knives is a strange case."
+events_Ch1_MK_Wisteria.po#55
+EN: "She created this place out of her own desires."
+events_Ch1_MK_Wisteria.po#56
+EN: "But the house doesn't actually exist."
+events_Ch1_MK_Wisteria.po#57
+EN: "Convenient."
+events_Ch1_MK_Wisteria.po#58
+EN: "So then... it's an illusion?"
+events_Ch1_MK_Wisteria.po#59
+EN: "To an extent, yes."
+events_Ch1_MK_Wisteria.po#60
+EN: "That's also why I look like this."
+events_Ch1_MK_Wisteria.po#61
+EN: "Miss Knives only sees what she wants to see."
+events_Ch1_MK_Wisteria.po#62
+EN: "So she sees you as... a little spider on the wall?"
+events_Ch1_MK_Wisteria.po#63
+EN: "It would seem so."
+events_Ch1_MK_Wisteria.po#64
+EN: "I see."
+events_Ch1_MK_Wisteria.po#65
+EN: "Then... to escape..."
+events_Ch1_MK_Wisteria.po#66
+EN: "You have to break the illusion."
+events_Ch1_MK_Wisteria.po#67
+EN: "Remind her who she is."
+events_Ch1_MK_Wisteria.po#68
+EN: "Or rather... who she isn't."
+events_Ch1_MK_Wisteria.po#69
+EN: "That's where those objects you need to collect come into play."
+events_Ch1_MK_Wisteria.po#70
+EN: "They seem to have some sort of connection to her memories."
+events_Ch1_MK_Wisteria.po#71
+EN: "Once you find and unseal them all, come back and see me."
+events_Ch1_MK_Wisteria.po#72
+EN: "If you need help with the burning order..."
+events_Ch1_MK_Wisteria.po#73
+EN: "The painting with the hands might provide you with a hint."
+events_Ch1_MK_Wisteria.po#74
+EN: "That seems to be already unsealed."
+events_Ch1_MK_Wisteria.po#75
+EN: "You don't need to do anything else with it."
+events_Ch1_MK_Wisteria.po#76
+EN: "(The hands reject the item... it needs to be unsealed first.)"
+events_Ch1_MK_Wisteria.po#77
+EN: "My mother got worse one day."
+events_Ch1_MK_Wisteria.po#78
+EN: "Father thinks she might die."
+events_Ch1_MK_Wisteria.po#79
+EN: "I don't want mom to die."
+events_Ch1_MK_Wisteria.po#80
+EN: "I brought her a cold compress to lower the fever."
+events_Ch1_MK_Wisteria.po#81
+EN: "Mother always said that water provides the best healing."
+events_Ch1_MK_Wisteria.po#82
+EN: "That night, I said a prayer to try to help her."
+events_Ch1_MK_Wisteria.po#83
+EN: "I wished for her to get better, and I wished for our family to go back to normal, at least."
+events_Ch1_MK_Wisteria.po#84
+EN: "The [color=#90EE90]third blessing[/color] came as a surprise to everyone in the village."
+events_Ch1_MK_Wisteria.po#85
+EN: "The morning after my prayer, my mother was out of bed, and cooking."
+events_Ch1_MK_Wisteria.po#86
+EN: "She said she felt much better, she even had strength to go to the market."
+events_Ch1_MK_Wisteria.po#87
+EN: "You see? The cold compress did the job!"
+events_Ch1_MK_Wisteria.po#88
+EN: "Clean water is the purest thing we have."
+events_Ch1_MK_Wisteria.po#89
+EN: "Are you sure you should be out of bed?"
+events_Ch1_MK_Wisteria.po#90
+EN: "This is the best I've felt in years."
+events_Ch1_MK_Wisteria.po#91
+EN: "But... the doctor said..."
+events_Ch1_MK_Wisteria.po#92
+EN: "I'm sure he was just wrong."
+events_Ch1_MK_Wisteria.po#93
+EN: "You know, medicine isn't always entirely accurate."
+events_Ch1_MK_Wisteria.po#94 [events.Ch1_MK_Wisteria.item_compress_on_holder.dlg.mk]
+EN: "..."
+events_Ch1_MK_Wisteria.po#95
+EN: "No more than two days later, some adults knocked at the door."
+events_Ch1_MK_Wisteria.po#96
+EN: "They took my mother. They called her a witch."
+events_Ch1_MK_Wisteria.po#97
+EN: "They claimed she used her powers to get cured of a deadly illness."
+events_Ch1_MK_Wisteria.po#98
+EN: "They said the village needs to be cleansed, and that witch hunts were important for this."
+events_Ch1_MK_Wisteria.po#99
+EN: "The next day, my mother was burned at the stake."
+events_Ch1_MK_Wisteria.po#100
+EN: "Everyone watched, and everyone cheered, as she died slowly, for a sin she did not commit."
+events_Ch1_MK_Wisteria.po#101
+EN: "This was the first time I wished that I couldn't see anymore."
+events_Ch1_MK_Wisteria.po#102
+EN: "Have you somehow missed the large painting that's lacking eyes?"
+events_Ch1_MK_Wisteria.po#103
+EN: "The [color=#90EE90]fourth blessing[/color] was something I would never wish for."
+events_Ch1_MK_Wisteria.po#104
+EN: "Give it back!"
+events_Ch1_MK_Wisteria.po#105
+EN: "How'd you get your hands on such an expensive-looking sketchbook, huh?"
+events_Ch1_MK_Wisteria.po#106
+EN: "Let's see..."
+events_Ch1_MK_Wisteria.po#107
+EN: "Stop! Just give it to me!"
+events_Ch1_MK_Wisteria.po#108
+EN: "What the heck is this?"
+events_Ch1_MK_Wisteria.po#109
+EN: "They flipped through the pages of my sketchbook, and their faces got an awful ghostly white."
+events_Ch1_MK_Wisteria.po#110
+EN: "Is she a witch?"
+events_Ch1_MK_Wisteria.po#111
+EN: "What are those?"
+events_Ch1_MK_Wisteria.po#112
+EN: "I didn't draw that!"
+events_Ch1_MK_Wisteria.po#113
+EN: "Hey, I didn't know you were a witch."
+events_Ch1_MK_Wisteria.po#114
+EN: "I'm not!!!"
+events_Ch1_MK_Wisteria.po#115
+EN: "Pages and pages of creepy drawings."
+events_Ch1_MK_Wisteria.po#116
+EN: "What is this? Some kind of curse casting shit?"
+events_Ch1_MK_Wisteria.po#117
+EN: "I didn't make them! I don't know where they came from!"
+events_Ch1_MK_Wisteria.po#118
+EN: "It's the truth. Why didn't they believe me?"
+events_Ch1_MK_Wisteria.po#119
+EN: "STOP! WHAT ARE YOU DOING?!?"
+events_Ch1_MK_Wisteria.po#120
+EN: "You're just a filthy witch!"
+events_Ch1_MK_Wisteria.po#121
+EN: "I'm reporting you, you won't be needing this!"
+events_Ch1_MK_Wisteria.po#122
+EN: "PLEASE DON'T BREAK IT!"
+events_Ch1_MK_Wisteria.po#123
+EN: "You don't even need all of these colors."
+events_Ch1_MK_Wisteria.po#124
+EN: "Nothing but black."
+events_Ch1_MK_Wisteria.po#125
+EN: "You were never supposed to see anything but darkness anyway."
+events_Ch1_MK_Wisteria.po#126
+EN: "Blind freak."
+events_Ch1_MK_Wisteria.po#127
+EN: "Please stop... Give them back..."
+events_Ch1_MK_Wisteria.po#128
+EN: "Aww.. poor little crybaby."
+events_Ch1_MK_Wisteria.po#129
+EN: "I'm gonna report you."
+events_Ch1_MK_Wisteria.po#130
+EN: "Father will be so proud, I caught my own witch."
+events_Ch1_MK_Wisteria.po#131
+EN: "I'm not a witch..."
+events_Ch1_MK_Wisteria.po#132
+EN: "I swear I'm not..."
+events_Ch1_MK_Wisteria.po#133
+EN: "No! Don't!!!! Please!!!"
+events_Ch1_MK_Wisteria.po#134
+EN: "(Stop, please stop...)"
+events_Ch1_MK_Wisteria.po#135
+EN: "(Please stop...)"
+events_Ch1_MK_Wisteria.po#136
+EN: "(What did I do to you...?)"
+events_Ch1_MK_Wisteria.po#137
+EN: "(Please stop.......)"
+events_Ch1_MK_Wisteria.po#138
+EN: "I hate them. I hate my life. Why is this happening to me?"
+events_Ch1_MK_Wisteria.po#139
+EN: "Soon enough, the boy dropped the sketchbook."
+events_Ch1_MK_Wisteria.po#140
+EN: "My eyes were focused on the crumpled pages of my sketchbook hitting the ground, so I didn't see it until someone screamed."
+events_Ch1_MK_Wisteria.po#141
+EN: "...!?"
+events_Ch1_MK_Wisteria.po#142
+EN: "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHH!!!!"
+events_Ch1_MK_Wisteria.po#143
+EN: "The boy's right leg twisted almost 360 degrees, as if it was some form of nightmarish witchcraft."
+events_Ch1_MK_Wisteria.po#144
+EN: "Then it twisted again."
+events_Ch1_MK_Wisteria.po#145
+EN: "Something broke in his leg, and he fell down, writhing in pain."
+events_Ch1_MK_Wisteria.po#146
+EN: "I couldn't understand what I was seeing."
+events_Ch1_MK_Wisteria.po#147
+EN: "Y-you... what did you do to his leg?!?"
+events_Ch1_MK_Wisteria.po#148
+EN: "N-Nothing I didn't even touch him..."
+events_Ch1_MK_Wisteria.po#149
+EN: "AAAAAAAAGGGHHHH! IT HURTS!!!!"
+events_Ch1_MK_Wisteria.po#150
+EN: "Call someone! We need help! HELP!!!"
+events_Ch1_MK_Wisteria.po#151
+EN: "YOU'RE A WITCH!! YOU'RE A WITCH!!!"
+events_Ch1_MK_Wisteria.po#152
+EN: "I WILL DESTROY YOU!!!! YOU'LL BE BURNED!!!!"
+events_Ch1_MK_Wisteria.po#153
+EN: "................."
+events_Ch1_MK_Wisteria.po#154
+EN: "BURN IN HELL!!!"
+events_Ch1_MK_Wisteria.po#155
+EN: "The adults came and took him away."
+events_Ch1_MK_Wisteria.po#156
+EN: "When I finally lifted my gaze from the dirt below my fingers, Iris was standing in front of me."
+events_Ch1_MK_Wisteria.po#157
+EN: "My heart sank... Did she see what happened?"
+events_Ch1_MK_Wisteria.po#158
+EN: "...A-Are you alright...?"
+events_Ch1_MK_Wisteria.po#159 [events.Ch1_MK_Wisteria.item_foot_on_holder.dlg.mk]
+EN: "............"
+events_Ch1_MK_Wisteria.po#160
+EN: "I-I... You didn't do that to his leg, right?"
+events_Ch1_MK_Wisteria.po#161
+EN: "No! Of course I didn't!"
+events_Ch1_MK_Wisteria.po#162 [events.Ch1_MK_Wisteria.item_foot_on_holder.dlg.chara1]
+EN: "..."
+events_Ch1_MK_Wisteria.po#163
+EN: "O-Okay."
+events_Ch1_MK_Wisteria.po#164
+EN: "...I... Why are you here?"
+events_Ch1_MK_Wisteria.po#165
+EN: "Um... I came because... my parents said..."
+events_Ch1_MK_Wisteria.po#166
+EN: "...That I'm not allowed to see you anymore."
+events_Ch1_MK_Wisteria.po#167
+EN: "Take ${item:ch1.mk_jar} x3?"
+events_Ch1_MK_Wisteria.po#168 [events.Ch1_MK_Wisteria.item_jars_get.choice.Take ${item:ch1.mk_jar} x3?]
+EN: "Yes"
+events_Ch1_MK_Wisteria.po#169 [events.Ch1_MK_Wisteria.item_jars_get.choice.Take ${item:ch1.mk_jar} x3?]
+EN: "No"
+events_Ch1_MK_Wisteria.po#170
+EN: "You may use that on the canvas over there."
+events_Ch1_MK_Wisteria.po#171
+EN: "That's the right idea, I think."
+events_Ch1_MK_Wisteria.po#172
+EN: "What should I be doing with these?"
+events_Ch1_MK_Wisteria.po#173
+EN: "They're probably related to that canvas over there."
+events_Ch1_MK_Wisteria.po#174
+EN: "Maybe you use them to make paint."
+events_Ch1_MK_Wisteria.po#175
+EN: "That's the key to the bedroom."
+events_Ch1_MK_Wisteria.po#176
+EN: "Oh... I don't need this anymore."
+events_Ch1_MK_Wisteria.po#177
+EN: "That's a key to the cages."
+events_Ch1_MK_Wisteria.po#178
+EN: "I see you don't need it anymore."
+events_Ch1_MK_Wisteria.po#179
+EN: "I can take that off your hands."
+events_Ch1_MK_Wisteria.po#180
+EN: "Oh... I see."
+events_Ch1_MK_Wisteria.po#181
+EN: "That's the key to this room."
+events_Ch1_MK_Wisteria.po#182
+EN: "I shall get rid of it, given that you already made it in."
+events_Ch1_MK_Wisteria.po#183
+EN: "After the incident with that boy's leg, the authorities knocked at our door again."
+events_Ch1_MK_Wisteria.po#184
+EN: "\"Your daughter is a witch\" they said to my father."
+events_Ch1_MK_Wisteria.po#185
+EN: "They talked about how I hurt that boy, how my mother healed from a fatal illness, how my eyesight came back."
+events_Ch1_MK_Wisteria.po#186
+EN: "They told us both me and my father are accused of witchcraft."
+events_Ch1_MK_Wisteria.po#187
+EN: "T-That's nonsense! What are you talking about??"
+events_Ch1_MK_Wisteria.po#188
+EN: "The whole family needs to be cleansed."
+events_Ch1_MK_Wisteria.po#189
+EN: "Your daughter will be tried for witchcraft, and due to your ties to her, you will be as well."
+events_Ch1_MK_Wisteria.po#190
+EN: "H-Hold on... Wait... You've got it all wrong. She's not my daughter."
+events_Ch1_MK_Wisteria.po#191 [events.Ch1_MK_Wisteria.item_knife_on_holder.dlg.mk]
+EN: "..."
+events_Ch1_MK_Wisteria.po#192
+EN: "I merely found her on the streets, she does not share my blood."
+events_Ch1_MK_Wisteria.po#193
+EN: "(...Father...)"
+events_Ch1_MK_Wisteria.po#194
+EN: "Take him."
+events_Ch1_MK_Wisteria.po#195
+EN: "N-NO NO! PLEASE! I HAVE NOTHING TO DO WITH THIS!"
+events_Ch1_MK_Wisteria.po#196
+EN: "When the men walked in the house, my father ran towards the back door."
+events_Ch1_MK_Wisteria.po#197
+EN: "He was frantically bumping into the furniture to reach it."
+events_Ch1_MK_Wisteria.po#198
+EN: "Find the girl."
+events_Ch1_MK_Wisteria.po#199
+EN: "And burn his body."
+events_Ch1_MK_Wisteria.po#200
+EN: "Burn the whole house, it's cursed."
+events_Ch1_MK_Wisteria.po#201
+EN: "My father's blood ran down the hallway like a small river stream."
+events_Ch1_MK_Wisteria.po#202
+EN: "It seeped into the cracks of the broken floorboards."
+events_Ch1_MK_Wisteria.po#203
+EN: "This is all that boy's fault."
+events_Ch1_MK_Wisteria.po#204
+EN: "The prison cell was cold, and dark."
+events_Ch1_MK_Wisteria.po#205
+EN: "There was nobody else there with me, except for the occasional rat."
+events_Ch1_MK_Wisteria.po#206
+EN: "People always said rats are dirty and dangerous."
+events_Ch1_MK_Wisteria.po#207
+EN: "But at that moment, I appreciated the company."
+events_Ch1_MK_Wisteria.po#208
+EN: "The adults told me my execution will be the following morning."
+events_Ch1_MK_Wisteria.po#209
+EN: "They said I will be burned in order to purify the village."
+events_Ch1_MK_Wisteria.po#210
+EN: "What does that even mean? Purify the village..."
+events_Ch1_MK_Wisteria.po#211
+EN: "I was alone with my thoughts for what felt like hours before someone came by."
+events_Ch1_MK_Wisteria.po#212
+EN: "Hey..."
+events_Ch1_MK_Wisteria.po#213
+EN: "Iris...?"
+events_Ch1_MK_Wisteria.po#214
+EN: "(Will I get out of here...??)"
+events_Ch1_MK_Wisteria.po#215
+EN: "Um... listen... I'm so sorry...!"
+events_Ch1_MK_Wisteria.po#216 [events.Ch1_MK_Wisteria.item_knife_on_holder.dlg.mk]
+EN: "...?"
+events_Ch1_MK_Wisteria.po#217
+EN: "I-... I told my dad about everything..."
+events_Ch1_MK_Wisteria.po#218
+EN: "What...?"
+events_Ch1_MK_Wisteria.po#219
+EN: "(...No way...)"
+events_Ch1_MK_Wisteria.po#220
+EN: "I... I thought if you might really be a witch, he could protect you...."
+events_Ch1_MK_Wisteria.po#221
+EN: "B-Because he knew we were friends!"
+events_Ch1_MK_Wisteria.po#222
+EN: "I'm sorry... I did this...!"
+events_Ch1_MK_Wisteria.po#223
+EN: "I didn't know he would kill your dad... and... and you..."
+events_Ch1_MK_Wisteria.po#224
+EN: "Please..."
+events_Ch1_MK_Wisteria.po#225
+EN: "Please take this knife..."
+events_Ch1_MK_Wisteria.po#226
+EN: "P-please... please use it... before they kill you."
+events_Ch1_MK_Wisteria.po#227
+EN: "You'll be better off if you end it this way...!"
+events_Ch1_MK_Wisteria.po#228 [events.Ch1_MK_Wisteria.item_knife_on_holder.dlg.mk]
+EN: "............"
+events_Ch1_MK_Wisteria.po#229
+EN: "What's happening?"
+events_Ch1_MK_Wisteria.po#230
+EN: "Why would she tell me something like this?"
+events_Ch1_MK_Wisteria.po#231
+EN: "What's going on?"
+events_Ch1_MK_Wisteria.po#232
+EN: "I-I love you and... father said burning is slow and painful...!!"
+events_Ch1_MK_Wisteria.po#233
+EN: "You're better off doing it this way..!"
+events_Ch1_MK_Wisteria.po#234 [events.Ch1_MK_Wisteria.item_knife_on_holder.dlg.mk]
+EN: "....."
+events_Ch1_MK_Wisteria.po#235
+EN: "You're asking me to kill myself..?"
+events_Ch1_MK_Wisteria.po#236
+EN: "Y-Yes... because... I still care about you...!"
+events_Ch1_MK_Wisteria.po#237
+EN: "Is this what you call... care?"
+events_Ch1_MK_Wisteria.po#238
+EN: "I didn't know that my vision would get blurry if I cry."
+events_Ch1_MK_Wisteria.po#239 [events.Ch1_MK_Wisteria.item_knife_on_spider.dlg.lacie]
+EN: "I need help with this."
+events_Ch1_MK_Wisteria.po#240
+EN: "Ah, this is a knife."
+events_Ch1_MK_Wisteria.po#241
+EN: "You might have to draw some blood to unseal it."
+events_Ch1_MK_Wisteria.po#242
+EN: "Are you brave enough to cut yourself?"
+events_Ch1_MK_Wisteria.po#243
+EN: "Why should I cut myself?"
+events_Ch1_MK_Wisteria.po#244
+EN: "I don't see who else you could cut."
+events_Ch1_MK_Wisteria.po#245
+EN: "I could cut you instead."
+events_Ch1_MK_Wisteria.po#246
+EN: "You'll never aim properly."
+events_Ch1_MK_Wisteria.po#247
+EN: "Your aim is terrible."
+events_Ch1_MK_Wisteria.po#248
+EN: "Perhaps there are advantages to being small after all."
+events_Ch1_MK_Wisteria.po#249 [events.Ch1_MK_Wisteria.item_knife_on_spider.dlg.lacie]
+EN: "..."
+events_Ch1_MK_Wisteria.po#250
+EN: "You're not skilled enough for that."
+events_Ch1_MK_Wisteria.po#251
+EN: "(The hands reject the item... they're scared of it.)"
+events_Ch1_MK_Wisteria.po#252
+EN: "That should serve you well in lighting the fireplace."
+events_Ch1_MK_Wisteria.po#253
+EN: "My life is below average."
+events_Ch1_MK_Wisteria.po#254
+EN: "I've been blind since I was a baby, so my parents thought of abandoning me."
+events_Ch1_MK_Wisteria.po#255
+EN: "\"A blind child cannot help the family\" they said. \"Especially not a girl.\""
+events_Ch1_MK_Wisteria.po#256
+EN: "But my mother says they loved me so much that they wanted to give me a chance."
+events_Ch1_MK_Wisteria.po#257
+EN: "Right now, I manage just fine."
+events_Ch1_MK_Wisteria.po#258
+EN: "I do my chores, I go to the market, I help with the vegetable garden."
+events_Ch1_MK_Wisteria.po#259
+EN: "Mother is sick, so she's always in bed."
+events_Ch1_MK_Wisteria.po#260
+EN: "The doctor says she might be like this for the rest of her life."
+events_Ch1_MK_Wisteria.po#261
+EN: "Every day, I go meet my friend at the riverbank."
+events_Ch1_MK_Wisteria.po#262
+EN: "Iris is always talking excitedly about everything you could find outside of the village."
+events_Ch1_MK_Wisteria.po#263
+EN: "She makes the world sound so bright."
+events_Ch1_MK_Wisteria.po#264
+EN: "We made a deal, that when we turn 14, we'll run away together, and travel to mountains and seas."
+events_Ch1_MK_Wisteria.po#265
+EN: "But I was actually fine with a simple life. The bare minimum was enough, as long as I had Iris."
+events_Ch1_MK_Wisteria.po#266
+EN: "If there's one thing I wanted..."
+events_Ch1_MK_Wisteria.po#267
+EN: "It was just to be able to see her."
+events_Ch1_MK_Wisteria.po#268
+EN: "The [color=#90EE90]first blessing[/color] changed the course of my life."
+events_Ch1_MK_Wisteria.po#269 [events.Ch1_MK_Wisteria.item_mirror_on_holder.dlg.mk]
+EN: "..."
+events_Ch1_MK_Wisteria.po#270
+EN: "........."
+events_Ch1_MK_Wisteria.po#271
+EN: "I couldn't calm my breathing."
+events_Ch1_MK_Wisteria.po#272
+EN: "I woke up one morning and I could see."
+events_Ch1_MK_Wisteria.po#273
+EN: "I saw shapes, and colors, and my parents."
+events_Ch1_MK_Wisteria.po#274
+EN: "I saw the broken dining table."
+events_Ch1_MK_Wisteria.po#275
+EN: "I saw the weeds in the vegetable garden."
+events_Ch1_MK_Wisteria.po#276
+EN: "I saw the chipped cup that I drank from."
+events_Ch1_MK_Wisteria.po#277
+EN: "I saw my wrinkled clothes."
+events_Ch1_MK_Wisteria.po#278
+EN: "Despite not having much, they were the most beautiful things I laid my eyes on."
+events_Ch1_MK_Wisteria.po#279
+EN: "I couldn't say the same about my reflection."
+events_Ch1_MK_Wisteria.po#280
+EN: "(Have I always looked like this?)"
+events_Ch1_MK_Wisteria.po#281
+EN: "(Were my eyes always so... bland?)"
+events_Ch1_MK_Wisteria.po#282
+EN: "(Was my hair always so... dull?)"
+events_Ch1_MK_Wisteria.po#283
+EN: "My parents gradually grew distant."
+events_Ch1_MK_Wisteria.po#284
+EN: "People in the village stared at me, and whispered behind my back."
+events_Ch1_MK_Wisteria.po#285
+EN: "Why did they seem scared of me?"
+events_Ch1_MK_Wisteria.po#286
+EN: "Iris said she's a little nervous around me, but she was really happy that I got my eyesight."
+events_Ch1_MK_Wisteria.po#287
+EN: "She called it a miracle."
+events_Ch1_MK_Wisteria.po#288
+EN: "My parents started avoiding me."
+events_Ch1_MK_Wisteria.po#289
+EN: "When I spoke to them, they always tried to brush me away."
+events_Ch1_MK_Wisteria.po#290
+EN: "The only times their tired eyes met mine, I only saw hatred in them."
+events_Ch1_MK_Wisteria.po#291
+EN: "Did they always look at me this way?"
+events_Ch1_MK_Wisteria.po#292 [events.Ch1_MK_Wisteria.item_mirror_on_spider.dlg.lacie]
+EN: "I need help with this."
+events_Ch1_MK_Wisteria.po#293
+EN: "Hmmm..."
+events_Ch1_MK_Wisteria.po#294
+EN: "Have you tried simply looking at it?"
+events_Ch1_MK_Wisteria.po#295
+EN: "(The hands reject the item... it is irrelevant to them.)"
+events_Ch1_MK_Wisteria.po#296
+EN: "With your masterpiece complete, the canvas turns into a sketchbook."
+events_Ch1_MK_Wisteria.po#297
+EN: "The pigment doesn't stick on its own..."
+events_Ch1_MK_Wisteria.po#298
+EN: "You soak the rag in the pool..."
+events_Ch1_MK_Wisteria.po#299
+EN: "It's already wet enough."
+events_Ch1_MK_Wisteria.po#300 [events.Ch1_MK_Wisteria.item_rag_on_spider.dlg.lacie]
+EN: "I need help with this."
+events_Ch1_MK_Wisteria.po#301
+EN: "A dry piece of cloth?"
+events_Ch1_MK_Wisteria.po#302
+EN: "Try moisturizing it."
+events_Ch1_MK_Wisteria.po#303
+EN: "The [color=#90EE90]second blessing[/color] came as a gift."
+events_Ch1_MK_Wisteria.po#304
+EN: "I always met Iris out by the river, and we sat and talked for hours."
+events_Ch1_MK_Wisteria.po#305
+EN: "She told me all about the things I couldn't see."
+events_Ch1_MK_Wisteria.po#306
+EN: "But it was different now."
+events_Ch1_MK_Wisteria.po#307
+EN: "She spoke with such happiness and excitement."
+events_Ch1_MK_Wisteria.po#308
+EN: "I couldn't take my eyes off of her."
+events_Ch1_MK_Wisteria.po#309
+EN: "So to celebrate this miracle..."
+events_Ch1_MK_Wisteria.po#310
+EN: "I got you something!"
+events_Ch1_MK_Wisteria.po#311 [events.Ch1_MK_Wisteria.item_sketchbook_on_holder.dlg.mk]
+EN: "What?"
+events_Ch1_MK_Wisteria.po#312
+EN: "For me?"
+events_Ch1_MK_Wisteria.po#313
+EN: "Of course! Your eyes work now! It's amazing! We have to celebrate!"
+events_Ch1_MK_Wisteria.po#314
+EN: "So... I stole this from my family..."
+events_Ch1_MK_Wisteria.po#315
+EN: "But shh!"
+events_Ch1_MK_Wisteria.po#316
+EN: "Don't tell!"
+events_Ch1_MK_Wisteria.po#317
+EN: "Wha-.."
+events_Ch1_MK_Wisteria.po#318
+EN: "Iris! A sketchbook and paints are... so expensive...!"
+events_Ch1_MK_Wisteria.po#319
+EN: "H-How...? Why...?"
+events_Ch1_MK_Wisteria.po#320
+EN: "You always said you wanted to paint! I believe in you!"
+events_Ch1_MK_Wisteria.po#321
+EN: "I'm so excited to see what you'll come up with!"
+events_Ch1_MK_Wisteria.po#322
+EN: "I couldn't believe it! My very own sketchbook and watercolors!"
+events_Ch1_MK_Wisteria.po#323
+EN: "There were so many things I could paint!"
+events_Ch1_MK_Wisteria.po#324
+EN: "Mother was always bedridden, so I made a habit of showing her my paintings."
+events_Ch1_MK_Wisteria.po#325
+EN: "I started with trees and objects."
+events_Ch1_MK_Wisteria.po#326
+EN: "But I took a liking to portraits of people."
+events_Ch1_MK_Wisteria.po#327
+EN: "They all have such distinct, beautiful faces."
+events_Ch1_MK_Wisteria.po#328
+EN: "After only 2 days, I had already made 8 portraits!"
+events_Ch1_MK_Wisteria.po#329
+EN: "But when I flipped to the next page... a different kind of portrait filled the brown paper."
+events_Ch1_MK_Wisteria.po#330
+EN: "It was all painted in black, and it was twisted and scary."
+events_Ch1_MK_Wisteria.po#331
+EN: "I hadn't painted this..."
+events_Ch1_MK_Wisteria.po#332
+EN: "I didn't even know who this person- or... creature, was."
+events_Ch1_MK_Wisteria.po#333
+EN: "Every morning after that, I found new distorted portraits in the pages, but I never remembered painting them."
+events_Ch1_MK_Wisteria.po#334
+EN: "A bookshelf full of coloring books, and other children's books."
+events_Ch1_MK_Wisteria.po#335
+EN: "A bookshelf full of books about painting."
+events_Ch1_MK_Wisteria.po#336
+EN: "One of them stands out. Read a passage?"
+events_Ch1_MK_Wisteria.po#337 [events.Ch1_MK_Wisteria.misc_bookshelf_2.choice.One of them stands out. Read a passage?]
+EN: "Yes"
+events_Ch1_MK_Wisteria.po#338 [events.Ch1_MK_Wisteria.misc_bookshelf_2.choice.One of them stands out. Read a passage?]
+EN: "No"
+events_Ch1_MK_Wisteria.po#339
+EN: "\"Should a merchant not be available in your region, it is always possible to create your own paint by mixing pigments with water.\""
+events_Ch1_MK_Wisteria.po#340
+EN: "There's something covered with a drape."
+events_Ch1_MK_Wisteria.po#341
+EN: "Remove the drape?"
+events_Ch1_MK_Wisteria.po#342 [events.Ch1_MK_Wisteria.misc_canvas.choice.Remove the drape?]
+EN: "Yes"
+events_Ch1_MK_Wisteria.po#343 [events.Ch1_MK_Wisteria.misc_canvas.choice.Remove the drape?]
+EN: "No"
+events_Ch1_MK_Wisteria.po#344
+EN: "Looks like a flat, black square."
+events_Ch1_MK_Wisteria.po#345
+EN: "Take it with you?"
+events_Ch1_MK_Wisteria.po#346 [events.Ch1_MK_Wisteria.misc_canvas.choice.Take it with you?]
+EN: "Yes"
+events_Ch1_MK_Wisteria.po#347 [events.Ch1_MK_Wisteria.misc_canvas.choice.Take it with you?]
+EN: "No"
+events_Ch1_MK_Wisteria.po#348
+EN: "...It's too large and heavy to carry around."
+events_Ch1_MK_Wisteria.po#349
+EN: "A crow stands at the edge of the pool."
+events_Ch1_MK_Wisteria.po#350
+EN: "A painting with two protruding hands expecting something."
+events_Ch1_MK_Wisteria.po#351
+EN: "Looks like I can place something on these hands..."
+events_Ch1_MK_Wisteria.po#352
+EN: "A small pool. The water looks clean."

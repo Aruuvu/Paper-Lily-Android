@@ -1,0 +1,52 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "A broken, bloody baseball bat lies next to a skeleton."
+msgstr "Tongkat bisbol patah dan berdarah tergeletak di samping kerangka."
+
+msgid "A \"W\" is carved into it."
+msgstr "Ada huruf \"W\" terukir di tongkat itu."
+
+msgid "The door is unreachable."
+msgstr "Pintunya nggak bisa dijangkau."
+
+msgid "\"Subject D5. Age: 100-150. Status: Dormant. Awaiting further tests.\""
+msgstr "\"Subjek D5. Usia: 100-150. Status: Dorman. Menunggu tes lebih lanjut.\""
+
+msgid "\"Subject D8. Age: Unknown. Status: Highly active. Awaiting further tests.\""
+msgstr "\"Subjek D8. Usia: Tidak diketahui. Status: Sangat aktif. Menunggu tes lebih lanjut.\""
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_2.misc_cell_eyes.dlg.narrator"
+msgid "A confinement door. It's locked."
+msgstr "Pintu kurungan. Terkunci."
+
+msgid "There's something inside..."
+msgstr "Ada sesuatu di dalam..."
+
+msgctxt "events.Ch1_Facility_B2F_Dungeon_2.misc_cell_noeyes.dlg.narrator"
+msgid "A confinement door. It's locked."
+msgstr "Pintu kurungan. Terkunci."
+
+msgid "Nothing of interest on the desk."
+msgstr "Nggak ada yang menarik di meja."
+
+msgid "There's nothing else in the drawer."
+msgstr "Nggak ada apa-apa lagi di laci."
+
+msgid "There's a valve handle in the drawer."
+msgstr "Ada gagang katup di laci."
+
+msgid "Take ${item:ch1.facility_handle_diamond}?"
+msgstr "Ambil ${item:ch1.facility_handle_diamond}?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "A hole on the floor."
+msgstr "Lubang di lantai."
+
+msgid "(Sai joined your party.)"
+msgstr "(Sai bergabung dengan kelompokmu.)"

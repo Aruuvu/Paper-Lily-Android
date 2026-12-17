@@ -1,0 +1,1634 @@
+# Batch 06 files: events_Ch1_FairyRing_B1F_Hallway.po, events_Ch1_FairyRing_B2F_Hall_1.po, events_Ch1_FairyRing_B2F_Hall_3.po, events_Ch1_FairyRing_B2F_Puzzle_1.po, events_Ch1_FairyRing_B2F_Puzzle_2.po, events_Ch1_FairyRing_B3F_Bath.po, events_Ch1_Forest_Artist.po, events_Ch1_Forest_Bus_Stop.po, events_Ch1_Forest_Center.po, events_Ch1_Forest_Center_North.po, events_Ch1_Forest_Entrance.po
+
+
+## FILE events_Ch1_FairyRing_B1F_Hallway.po (119 entries)
+events_Ch1_FairyRing_B1F_Hallway.po#0
+EN: "(Oh... I know where this is)."
+events_Ch1_FairyRing_B1F_Hallway.po#1 [events.Ch1_FairyRing_B1F_Hallway.event_artist.dlg.aoi]
+EN: "This must be under that weird fella's house."
+events_Ch1_FairyRing_B1F_Hallway.po#2 [events.Ch1_FairyRing_B1F_Hallway.event_artist.dlg.aoi]
+EN: "You know, the sculptor?"
+events_Ch1_FairyRing_B1F_Hallway.po#3 [events.Ch1_FairyRing_B1F_Hallway.event_artist.dlg.lacie]
+EN: "Yeah."
+events_Ch1_FairyRing_B1F_Hallway.po#4
+EN: "I think artists are really impressive!"
+events_Ch1_FairyRing_B1F_Hallway.po#5
+EN: "(What's this..?)"
+events_Ch1_FairyRing_B1F_Hallway.po#6 [events.Ch1_FairyRing_B1F_Hallway.event_artist.dlg.lacie]
+EN: "..."
+events_Ch1_FairyRing_B1F_Hallway.po#7
+EN: "Not really."
+events_Ch1_FairyRing_B1F_Hallway.po#8
+EN: "Oh, it's a cranky old artist."
+events_Ch1_FairyRing_B1F_Hallway.po#9
+EN: "I've never spoken to him because he's in a bad mood when he's tired."
+events_Ch1_FairyRing_B1F_Hallway.po#10
+EN: "...And he's almost always tired."
+events_Ch1_FairyRing_B1F_Hallway.po#11
+EN: "But I think artists are really impressive!"
+events_Ch1_FairyRing_B1F_Hallway.po#12
+EN: "Sculpting is really hard..."
+events_Ch1_FairyRing_B1F_Hallway.po#13
+EN: "Especially hands..."
+events_Ch1_FairyRing_B1F_Hallway.po#14
+EN: "I can't seem to get my hands right..."
+events_Ch1_FairyRing_B1F_Hallway.po#15
+EN: "(Oh, that explains...)"
+events_Ch1_FairyRing_B1F_Hallway.po#16
+EN: "(Huh... the path is open now.)"
+events_Ch1_FairyRing_B1F_Hallway.po#17
+EN: "We need to walk slowly... and uh... keep an eye out."
+events_Ch1_FairyRing_B1F_Hallway.po#18
+EN: "Keep an eye out for what?"
+events_Ch1_FairyRing_B1F_Hallway.po#19
+EN: "For... fairies."
+events_Ch1_FairyRing_B1F_Hallway.po#20
+EN: "Don't you know what this place is!?"
+events_Ch1_FairyRing_B1F_Hallway.po#21
+EN: "Lacie, don't you know what this place is!?"
+events_Ch1_FairyRing_B1F_Hallway.po#22
+EN: "...No, not really."
+events_Ch1_FairyRing_B1F_Hallway.po#23
+EN: "...!"
+events_Ch1_FairyRing_B1F_Hallway.po#24
+EN: "This is the inside of a fairy ring!"
+events_Ch1_FairyRing_B1F_Hallway.po#25
+EN: "Lacie, this is the inside of a fairy ring!"
+events_Ch1_FairyRing_B1F_Hallway.po#26
+EN: "Um..."
+events_Ch1_FairyRing_B1F_Hallway.po#27
+EN: "...The mushroom circle from outside?"
+events_Ch1_FairyRing_B1F_Hallway.po#28
+EN: "Yep. That's a fairy ring."
+events_Ch1_FairyRing_B1F_Hallway.po#29
+EN: "So this place is..."
+events_Ch1_FairyRing_B1F_Hallway.po#30
+EN: "Underneath that circle?"
+events_Ch1_FairyRing_B1F_Hallway.po#31 [events.Ch1_FairyRing_B1F_Hallway.event_intro.dlg.aoi]
+EN: "Yeah."
+events_Ch1_FairyRing_B1F_Hallway.po#32 [events.Ch1_FairyRing_B1F_Hallway.event_intro.dlg.lacie]
+EN: "Oh."
+events_Ch1_FairyRing_B1F_Hallway.po#33
+EN: "Can you tell me more?"
+events_Ch1_FairyRing_B1F_Hallway.po#34
+EN: "Let's see... I only know the things everyone talks about."
+events_Ch1_FairyRing_B1F_Hallway.po#35
+EN: "For one, fairies live in fairy rings, and they're really nasty."
+events_Ch1_FairyRing_B1F_Hallway.po#36
+EN: "(Fairies...)"
+events_Ch1_FairyRing_B1F_Hallway.po#37
+EN: "They look nasty too, they have this egg-shaped head that's separated from their body, and they're white, and they have big teeth! And some don't have eyes!"
+events_Ch1_FairyRing_B1F_Hallway.po#38 [events.Ch1_FairyRing_B1F_Hallway.event_intro.dlg.lacie]
+EN: "..."
+events_Ch1_FairyRing_B1F_Hallway.po#39
+EN: "But even without the fairies, winding up inside of a fairy ring is..."
+events_Ch1_FairyRing_B1F_Hallway.po#40
+EN: "Well, they say you get stuck here for 7 years."
+events_Ch1_FairyRing_B1F_Hallway.po#41
+EN: "But nobody has ever escaped because they usually just die before that."
+events_Ch1_FairyRing_B1F_Hallway.po#42
+EN: "Oh god this is horrible, we're not gonna escape!"
+events_Ch1_FairyRing_B1F_Hallway.po#43
+EN: "Even if we somehow make it 7 years, that's only a myth!"
+events_Ch1_FairyRing_B1F_Hallway.po#44
+EN: "Maybe it's meant to instill hope in the poor souls that end up here!"
+events_Ch1_FairyRing_B1F_Hallway.po#45
+EN: "LIKE US! THIS IS A DEAD END!!!"
+events_Ch1_FairyRing_B1F_Hallway.po#46
+EN: "Aoi."
+events_Ch1_FairyRing_B1F_Hallway.po#47
+EN: "...?"
+events_Ch1_FairyRing_B1F_Hallway.po#48
+EN: "Cut it off."
+events_Ch1_FairyRing_B1F_Hallway.po#49 [events.Ch1_FairyRing_B1F_Hallway.event_intro.dlg.aoi]
+EN: "..."
+events_Ch1_FairyRing_B1F_Hallway.po#50
+EN: "Sorry."
+events_Ch1_FairyRing_B1F_Hallway.po#51
+EN: "Are the fairies dangerous?"
+events_Ch1_FairyRing_B1F_Hallway.po#52
+EN: "Yeah..."
+events_Ch1_FairyRing_B1F_Hallway.po#53
+EN: "...But everything is dangerous."
+events_Ch1_FairyRing_B1F_Hallway.po#54
+EN: "The floor here is also slowly digesting us."
+events_Ch1_FairyRing_B1F_Hallway.po#55
+EN: "I guess you don't feel it because you have shoes, hehe..."
+events_Ch1_FairyRing_B1F_Hallway.po#56
+EN: "I only have socks, so it's already eating away at them..."
+events_Ch1_FairyRing_B1F_Hallway.po#57
+EN: "(Should I offer Aoi my shoes?)"
+events_Ch1_FairyRing_B1F_Hallway.po#58 [events.Ch1_FairyRing_B1F_Hallway.event_intro.choice.(Should I offer Aoi my shoes?)]
+EN: "Yes"
+events_Ch1_FairyRing_B1F_Hallway.po#59 [events.Ch1_FairyRing_B1F_Hallway.event_intro.choice.(Should I offer Aoi my shoes?)]
+EN: "No"
+events_Ch1_FairyRing_B1F_Hallway.po#60
+EN: "Would you like my shoes?"
+events_Ch1_FairyRing_B1F_Hallway.po#61
+EN: "Whaaat? You're offering me your own shoes?!?"
+events_Ch1_FairyRing_B1F_Hallway.po#62
+EN: "That's so nice of you!"
+events_Ch1_FairyRing_B1F_Hallway.po#63
+EN: "That's so nice, Lacie!"
+events_Ch1_FairyRing_B1F_Hallway.po#64
+EN: "But no, I'll be alright. I'll just remake my feet if they start being unusable."
+events_Ch1_FairyRing_B1F_Hallway.po#65
+EN: "It just burns but that's okay, I'm used to burns."
+events_Ch1_FairyRing_B1F_Hallway.po#66
+EN: "...I'm used to burns..."
+events_Ch1_FairyRing_B1F_Hallway.po#67
+EN: "Um... okay."
+events_Ch1_FairyRing_B1F_Hallway.po#68
+EN: "(Best not...)"
+events_Ch1_FairyRing_B1F_Hallway.po#69
+EN: "(Who knows what this floor will do to my feet...)"
+events_Ch1_FairyRing_B1F_Hallway.po#70
+EN: "(This person is not human, so they will probably be fine.)"
+events_Ch1_FairyRing_B1F_Hallway.po#71
+EN: "A large skeleton of an unknown creature."
+events_Ch1_FairyRing_B1F_Hallway.po#72
+EN: "Hm...?"
+events_Ch1_FairyRing_B1F_Hallway.po#73
+EN: "What died here...?"
+events_Ch1_FairyRing_B1F_Hallway.po#74
+EN: "Something big!"
+events_Ch1_FairyRing_B1F_Hallway.po#75
+EN: "Oh!"
+events_Ch1_FairyRing_B1F_Hallway.po#76
+EN: "A dragon!"
+events_Ch1_FairyRing_B1F_Hallway.po#77
+EN: "(A dragon...!?)"
+events_Ch1_FairyRing_B1F_Hallway.po#78
+EN: "Was I right?!"
+events_Ch1_FairyRing_B1F_Hallway.po#79
+EN: "Huh? How should I know?"
+events_Ch1_FairyRing_B1F_Hallway.po#80
+EN: "Aw..."
+events_Ch1_FairyRing_B1F_Hallway.po#81
+EN: "A large skeleton of a dragon."
+events_Ch1_FairyRing_B1F_Hallway.po#82
+EN: "(Do dragons really exist in this place...?)"
+events_Ch1_FairyRing_B1F_Hallway.po#83
+EN: "Isn't it so cool that humans have dragons in their world?"
+events_Ch1_FairyRing_B1F_Hallway.po#84
+EN: "I'd like dragons here too."
+events_Ch1_FairyRing_B1F_Hallway.po#85
+EN: "(Never mind.)"
+events_Ch1_FairyRing_B1F_Hallway.po#86
+EN: "A large skeleton of something other than a dragon."
+events_Ch1_FairyRing_B1F_Hallway.po#87
+EN: "We sure are walking a lot."
+events_Ch1_FairyRing_B1F_Hallway.po#88 [events.Ch1_FairyRing_B1F_Hallway.event_walk_1.dlg.lacie]
+EN: "..."
+events_Ch1_FairyRing_B1F_Hallway.po#89
+EN: "My feet don't hurt, or anything. Don't worry!"
+events_Ch1_FairyRing_B1F_Hallway.po#90
+EN: "I bet there's no way out..."
+events_Ch1_FairyRing_B1F_Hallway.po#91
+EN: "Hmm..."
+events_Ch1_FairyRing_B1F_Hallway.po#92
+EN: "There's always a way."
+events_Ch1_FairyRing_B1F_Hallway.po#93
+EN: "(Right...?)"
+events_Ch1_FairyRing_B1F_Hallway.po#94
+EN: "Whoa."
+events_Ch1_FairyRing_B1F_Hallway.po#95
+EN: "I like that!"
+events_Ch1_FairyRing_B1F_Hallway.po#96 [events.Ch1_FairyRing_B1F_Hallway.event_walk_1.dlg.aoi]
+EN: "..."
+events_Ch1_FairyRing_B1F_Hallway.po#97
+EN: "The path ends here."
+events_Ch1_FairyRing_B1F_Hallway.po#98
+EN: "Huh...? Is there really nowhere to go from here...?"
+events_Ch1_FairyRing_B1F_Hallway.po#99
+EN: "A large bone."
+events_Ch1_FairyRing_B1F_Hallway.po#100
+EN: "A broken street lamp."
+events_Ch1_FairyRing_B1F_Hallway.po#101
+EN: "Blue mushrooms are lining the floor."
+events_Ch1_FairyRing_B1F_Hallway.po#102
+EN: "A bunch of rubble."
+events_Ch1_FairyRing_B1F_Hallway.po#103
+EN: "A piece of a sculpture."
+events_Ch1_FairyRing_B1F_Hallway.po#104
+EN: "A strangely-shaped pot."
+events_Ch1_FairyRing_B1F_Hallway.po#105
+EN: "There's a large hole on the floor."
+events_Ch1_FairyRing_B1F_Hallway.po#106
+EN: "(It's deep... and dark.)"
+events_Ch1_FairyRing_B1F_Hallway.po#107
+EN: "It doesn't seem very smart to try going down there."
+events_Ch1_FairyRing_B1F_Hallway.po#108
+EN: "I feel like there has to be a better option than going down this hole..."
+events_Ch1_FairyRing_B1F_Hallway.po#109
+EN: "(We checked everywhere else but...)"
+events_Ch1_FairyRing_B1F_Hallway.po#110
+EN: "(If I go down there... it will be impossible to come back up...)"
+events_Ch1_FairyRing_B1F_Hallway.po#111
+EN: "Go down the hole?"
+events_Ch1_FairyRing_B1F_Hallway.po#112 [events.Ch1_FairyRing_B1F_Hallway.move_hole.choice.Go down the hole?]
+EN: "Yes"
+events_Ch1_FairyRing_B1F_Hallway.po#113 [events.Ch1_FairyRing_B1F_Hallway.move_hole.choice.Go down the hole?]
+EN: "No"
+events_Ch1_FairyRing_B1F_Hallway.po#114
+EN: "...Sigh, here we go."
+events_Ch1_FairyRing_B1F_Hallway.po#115
+EN: "Wanna turn back?"
+events_Ch1_FairyRing_B1F_Hallway.po#116
+EN: "There's nowhere else to go, so we might as well explore whatever's down there."
+events_Ch1_FairyRing_B1F_Hallway.po#117
+EN: "Okay."
+events_Ch1_FairyRing_B1F_Hallway.po#118
+EN: "Going deeper down to find an exit... this isn't very smart, is it?"
+
+## FILE events_Ch1_FairyRing_B2F_Hall_1.po (34 entries)
+events_Ch1_FairyRing_B2F_Hall_1.po#0
+EN: "Hm? What's that?"
+events_Ch1_FairyRing_B2F_Hall_1.po#1
+EN: "Oh that? It's a fairy head."
+events_Ch1_FairyRing_B2F_Hall_1.po#2
+EN: "A... head? Is the rest of the fairy just buried?"
+events_Ch1_FairyRing_B2F_Hall_1.po#3
+EN: "No, it's probably roaming around somewhere."
+events_Ch1_FairyRing_B2F_Hall_1.po#4
+EN: "But the heads are dangerous too, be careful."
+events_Ch1_FairyRing_B2F_Hall_1.po#5
+EN: "There's another one..."
+events_Ch1_FairyRing_B2F_Hall_1.po#6
+EN: "But... this one definitely has eyes, doesn't it?"
+events_Ch1_FairyRing_B2F_Hall_1.po#7
+EN: "Maybe they're nostrils."
+events_Ch1_FairyRing_B2F_Hall_1.po#8
+EN: "Wha- nostrils?"
+events_Ch1_FairyRing_B2F_Hall_1.po#9
+EN: "Could that be?"
+events_Ch1_FairyRing_B2F_Hall_1.po#10
+EN: "They're eyes"
+events_Ch1_FairyRing_B2F_Hall_1.po#11
+EN: "They're nostrils"
+events_Ch1_FairyRing_B2F_Hall_1.po#12
+EN: "(That's ridiculous.)"
+events_Ch1_FairyRing_B2F_Hall_1.po#13
+EN: "I suppose I hadn't thought of it that way..."
+events_Ch1_FairyRing_B2F_Hall_1.po#14
+EN: "(Anyways... how will we pass without it seeing us?)"
+events_Ch1_FairyRing_B2F_Hall_1.po#15
+EN: "Now there's a bunch of them..."
+events_Ch1_FairyRing_B2F_Hall_1.po#16
+EN: "This is going to be a thing, isn't it."
+events_Ch1_FairyRing_B2F_Hall_1.po#17
+EN: "Wanna turn back?"
+events_Ch1_FairyRing_B2F_Hall_1.po#18
+EN: "Wait, I can try to visualize a solution..."
+events_Ch1_FairyRing_B2F_Hall_1.po#19
+EN: "Visualize solution?"
+events_Ch1_FairyRing_B2F_Hall_1.po#20
+EN: "Yes, please"
+events_Ch1_FairyRing_B2F_Hall_1.po#21
+EN: "I don't need it"
+events_Ch1_FairyRing_B2F_Hall_1.po#22
+EN: "It's probably something like that."
+events_Ch1_FairyRing_B2F_Hall_1.po#23
+EN: "Wow! Amazing!"
+events_Ch1_FairyRing_B2F_Hall_1.po#24
+EN: "Okay..."
+events_Ch1_FairyRing_B2F_Hall_1.po#25
+EN: "A fairy head. It only has a mouth."
+events_Ch1_FairyRing_B2F_Hall_1.po#26
+EN: "It only has a mouth... is that why it can't see me even though I'm this close?"
+events_Ch1_FairyRing_B2F_Hall_1.po#27
+EN: "A fairy head. It only has nostrils."
+events_Ch1_FairyRing_B2F_Hall_1.po#28
+EN: "A fairy head. It only has eyes."
+events_Ch1_FairyRing_B2F_Hall_1.po#29
+EN: "It seems like this one can only see to the sides..."
+events_Ch1_FairyRing_B2F_Hall_1.po#30 [events.Ch1_FairyRing_B2F_Hall_1.misc_plant_1.dlg.narrator]
+EN: "A small plant. It seems to block the fairy's view."
+events_Ch1_FairyRing_B2F_Hall_1.po#31
+EN: "This thing... does it block the head's view?"
+events_Ch1_FairyRing_B2F_Hall_1.po#32 [events.Ch1_FairyRing_B2F_Hall_1.misc_plant_2.dlg.narrator]
+EN: "A small plant. It seems to block the fairy's view."
+events_Ch1_FairyRing_B2F_Hall_1.po#33
+EN: "As long as these black plant things are there, it should be possible to go around."
+
+## FILE events_Ch1_FairyRing_B2F_Hall_3.po (10 entries)
+events_Ch1_FairyRing_B2F_Hall_3.po#0
+EN: "There's another large hole on the floor."
+events_Ch1_FairyRing_B2F_Hall_3.po#1
+EN: "Jump down?"
+events_Ch1_FairyRing_B2F_Hall_3.po#2
+EN: "Yes"
+events_Ch1_FairyRing_B2F_Hall_3.po#3
+EN: "No"
+events_Ch1_FairyRing_B2F_Hall_3.po#4
+EN: "..."
+events_Ch1_FairyRing_B2F_Hall_3.po#5
+EN: "It's not like there's anywhere else to go."
+events_Ch1_FairyRing_B2F_Hall_3.po#6
+EN: "Wanna turn back?"
+events_Ch1_FairyRing_B2F_Hall_3.po#7
+EN: "No, the further away from those heads we go, the better."
+events_Ch1_FairyRing_B2F_Hall_3.po#8
+EN: "Okay."
+events_Ch1_FairyRing_B2F_Hall_3.po#9
+EN: "I'm starting to doubt there's an exit, with how deep we've gone..."
+
+## FILE events_Ch1_FairyRing_B2F_Puzzle_1.po (24 entries)
+events_Ch1_FairyRing_B2F_Puzzle_1.po#0 [events.Ch1_FairyRing_B2F_Puzzle_1.event_enter.dlg.lacie]
+EN: "..."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#1
+EN: "Aoi, stay close."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#2
+EN: "Okay..."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#3
+EN: "There's no point in seasoning them."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#4
+EN: "Whacha doing?"
+events_Ch1_FairyRing_B2F_Puzzle_1.po#5
+EN: "Uh... Nothing."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#6
+EN: "(Does salt not work on all demons...?)"
+events_Ch1_FairyRing_B2F_Puzzle_1.po#7 [events.Ch1_FairyRing_B2F_Puzzle_1.item_scissors_on_head.dlg.narrator]
+EN: "Better not to."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#8
+EN: "Don't do that!"
+events_Ch1_FairyRing_B2F_Puzzle_1.po#9 [events.Ch1_FairyRing_B2F_Puzzle_1.item_scissors_on_head.dlg.lacie]
+EN: "..."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#10
+EN: "Sorry... Uh..."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#11
+EN: "What if its body comes here... if you stab it?"
+events_Ch1_FairyRing_B2F_Puzzle_1.po#12
+EN: "Why would that happen?"
+events_Ch1_FairyRing_B2F_Puzzle_1.po#13
+EN: "I don't know... I don't want to risk it."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#14
+EN: "...Fair enough."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#15 [events.Ch1_FairyRing_B2F_Puzzle_1.item_scissors_salt_on_plants.dlg.narrator]
+EN: "Better not to."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#16
+EN: "(Better not do that.)"
+events_Ch1_FairyRing_B2F_Puzzle_1.po#17
+EN: "(This little plant is the only thing standing between us and those fairy heads...)"
+events_Ch1_FairyRing_B2F_Puzzle_1.po#18 [events.Ch1_FairyRing_B2F_Puzzle_1.misc_head_a.dlg.narrator]
+EN: "A fairy head, or something."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#19
+EN: "Its mouth is wide open..."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#20 [events.Ch1_FairyRing_B2F_Puzzle_1.misc_head_b.dlg.narrator]
+EN: "A fairy head, or something."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#21
+EN: "Its nostrils are weird."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#22
+EN: "Its eyes look creepy..."
+events_Ch1_FairyRing_B2F_Puzzle_1.po#23
+EN: "Another one of those plants."
+
+## FILE events_Ch1_FairyRing_B2F_Puzzle_2.po (9 entries)
+events_Ch1_FairyRing_B2F_Puzzle_2.po#0
+EN: "Can we do this?"
+events_Ch1_FairyRing_B2F_Puzzle_2.po#1
+EN: "Yes, I think so."
+events_Ch1_FairyRing_B2F_Puzzle_2.po#2
+EN: "At least we haven't seen the bodies of the fairies around..."
+events_Ch1_FairyRing_B2F_Puzzle_2.po#3
+EN: "A fairy head, or something."
+events_Ch1_FairyRing_B2F_Puzzle_2.po#4
+EN: "It has both nostrils and a mouth..."
+events_Ch1_FairyRing_B2F_Puzzle_2.po#5
+EN: "It has both eyes and a mouth..."
+events_Ch1_FairyRing_B2F_Puzzle_2.po#6
+EN: "This one has nostrils AND a mouth."
+events_Ch1_FairyRing_B2F_Puzzle_2.po#7
+EN: "This one has both eyes AND a mouth."
+events_Ch1_FairyRing_B2F_Puzzle_2.po#8
+EN: "Does it mean it can see both in front and to the sides?"
+
+## FILE events_Ch1_FairyRing_B3F_Bath.po (84 entries)
+events_Ch1_FairyRing_B3F_Bath.po#0
+EN: "It's... a dead end?"
+events_Ch1_FairyRing_B3F_Bath.po#1 [events.Ch1_FairyRing_B3F_Bath.event_end.dlg.lacie]
+EN: "..."
+events_Ch1_FairyRing_B3F_Bath.po#2
+EN: "What now?"
+events_Ch1_FairyRing_B3F_Bath.po#3
+EN: "We're gonna die here, aren't we?"
+events_Ch1_FairyRing_B3F_Bath.po#4
+EN: "I don't know."
+events_Ch1_FairyRing_B3F_Bath.po#5
+EN: "Oh god... I really hoped I wouldn't be right."
+events_Ch1_FairyRing_B3F_Bath.po#6
+EN: "I should have known. Of course it's a dead end."
+events_Ch1_FairyRing_B3F_Bath.po#7
+EN: "But I felt more confident walking around with you... so I thought..."
+events_Ch1_FairyRing_B3F_Bath.po#8
+EN: "Please, let me think."
+events_Ch1_FairyRing_B3F_Bath.po#9
+EN: "(Think Lacie...)"
+events_Ch1_FairyRing_B3F_Bath.po#10
+EN: "(Is there really no way out..?)"
+events_Ch1_FairyRing_B3F_Bath.po#11
+EN: "Can't we break the ground above us and just climb out?"
+events_Ch1_FairyRing_B3F_Bath.po#12
+EN: "How?"
+events_Ch1_FairyRing_B3F_Bath.po#13
+EN: "Well...."
+events_Ch1_FairyRing_B3F_Bath.po#14
+EN: "...I don't know."
+events_Ch1_FairyRing_B3F_Bath.po#15
+EN: "Sorry, that was stupid."
+events_Ch1_FairyRing_B3F_Bath.po#16
+EN: "(Can I call someone?)"
+events_Ch1_FairyRing_B3F_Bath.po#17
+EN: "(There's no signal though...)"
+events_Ch1_FairyRing_B3F_Bath.po#18
+EN: "(But... it worked before...)"
+events_Ch1_FairyRing_B3F_Bath.po#19
+EN: "(It doesn't work...)"
+events_Ch1_FairyRing_B3F_Bath.po#20
+EN: "Say..."
+events_Ch1_FairyRing_B3F_Bath.po#21
+EN: "...?"
+events_Ch1_FairyRing_B3F_Bath.po#22
+EN: "Will you tell me your name? Since we might be dying anyway..."
+events_Ch1_FairyRing_B3F_Bath.po#23
+EN: "It's Lacie."
+events_Ch1_FairyRing_B3F_Bath.po#24
+EN: "Oh... that's such a nice name."
+events_Ch1_FairyRing_B3F_Bath.po#25
+EN: "...Thanks."
+events_Ch1_FairyRing_B3F_Bath.po#26 [events.Ch1_FairyRing_B3F_Bath.event_end.dlg.aoi]
+EN: "..."
+events_Ch1_FairyRing_B3F_Bath.po#27
+EN: "After that, we stayed in silence for a few minutes."
+events_Ch1_FairyRing_B3F_Bath.po#28
+EN: "I tried thinking of options at first, but quickly ran out of alternatives."
+events_Ch1_FairyRing_B3F_Bath.po#29
+EN: "Maybe there really was no way out this time."
+events_Ch1_FairyRing_B3F_Bath.po#30
+EN: "Through all of this, Aoi was awfully quiet."
+events_Ch1_FairyRing_B3F_Bath.po#31
+EN: "Um... hey."
+events_Ch1_FairyRing_B3F_Bath.po#32
+EN: "Mhm..?"
+events_Ch1_FairyRing_B3F_Bath.po#33
+EN: "Don't panic. It won't solve anything."
+events_Ch1_FairyRing_B3F_Bath.po#34
+EN: "What makes you think I'm panicking?"
+events_Ch1_FairyRing_B3F_Bath.po#35
+EN: "You're melting."
+events_Ch1_FairyRing_B3F_Bath.po#36
+EN: "O-Oh right..."
+events_Ch1_FairyRing_B3F_Bath.po#37
+EN: "No panic... no panic..."
+events_Ch1_FairyRing_B3F_Bath.po#38
+EN: "Wait... you're melting."
+events_Ch1_FairyRing_B3F_Bath.po#39
+EN: "YES, I KNOW!"
+events_Ch1_FairyRing_B3F_Bath.po#40
+EN: "I can't stop!!!"
+events_Ch1_FairyRing_B3F_Bath.po#41
+EN: "No, Aoi!"
+events_Ch1_FairyRing_B3F_Bath.po#42
+EN: "I have an idea."
+events_Ch1_FairyRing_B3F_Bath.po#43
+EN: "Huh!?"
+events_Ch1_FairyRing_B3F_Bath.po#44
+EN: "There's a drain."
+events_Ch1_FairyRing_B3F_Bath.po#45
+EN: "...AND!?"
+events_Ch1_FairyRing_B3F_Bath.po#46
+EN: "Where do you think it leads?"
+events_Ch1_FairyRing_B3F_Bath.po#47
+EN: "You want me..."
+events_Ch1_FairyRing_B3F_Bath.po#48
+EN: "You want me to go through the drain!?"
+events_Ch1_FairyRing_B3F_Bath.po#49
+EN: "Even if I do... you can't come with me."
+events_Ch1_FairyRing_B3F_Bath.po#50
+EN: "...Yeah."
+events_Ch1_FairyRing_B3F_Bath.po#51
+EN: "I-I got it, don't worry! If this leads anywhere, I'll find a way to get you out!"
+events_Ch1_FairyRing_B3F_Bath.po#52
+EN: "Just stay put!"
+events_Ch1_FairyRing_B3F_Bath.po#53
+EN: "Really?"
+events_Ch1_FairyRing_B3F_Bath.po#54
+EN: "YEAH!"
+events_Ch1_FairyRing_B3F_Bath.po#55
+EN: "Well, let's hope there's a way."
+events_Ch1_FairyRing_B3F_Bath.po#56
+EN: "There's gotta be a way!"
+events_Ch1_FairyRing_B3F_Bath.po#57
+EN: "Okay... well... Here goes."
+events_Ch1_FairyRing_B3F_Bath.po#58
+EN: "(Was that a good idea...?)"
+events_Ch1_FairyRing_B3F_Bath.po#59
+EN: "How long has it been..."
+events_Ch1_FairyRing_B3F_Bath.po#60
+EN: "Did I seriously just trust a demon with my life?"
+events_Ch1_FairyRing_B3F_Bath.po#61
+EN: "Did I seriously just trust a spirit with my life?"
+events_Ch1_FairyRing_B3F_Bath.po#62
+EN: "Aoi might not even come back."
+events_Ch1_FairyRing_B3F_Bath.po#63
+EN: "Wait, Aoi could have died for all I know..."
+events_Ch1_FairyRing_B3F_Bath.po#64
+EN: "What did I do..."
+events_Ch1_FairyRing_B3F_Bath.po#65
+EN: "Did I seriously just send Aoi down the drain to die..."
+events_Ch1_FairyRing_B3F_Bath.po#66
+EN: "I should have said goodbye to Hiro when I had the chance..."
+events_Ch1_FairyRing_B3F_Bath.po#67
+EN: "It felt like days have gone by."
+events_Ch1_FairyRing_B3F_Bath.po#68
+EN: "I don't know exactly how long it's been."
+events_Ch1_FairyRing_B3F_Bath.po#69
+EN: "But my phone battery died a long time ago..."
+events_Ch1_FairyRing_B3F_Bath.po#70
+EN: "...And I fell asleep for a while too."
+events_Ch1_FairyRing_B3F_Bath.po#71
+EN: "Despite this... I don't feel hungry or thirsty..."
+events_Ch1_FairyRing_B3F_Bath.po#72
+EN: "I don't have hope that Aoi will come back anymore."
+events_Ch1_FairyRing_B3F_Bath.po#73
+EN: "I don't think anyone will come."
+events_Ch1_FairyRing_B3F_Bath.po#74
+EN: "I can't believe it... I threw in everything I had..."
+events_Ch1_FairyRing_B3F_Bath.po#75
+EN: "I even threw in the fish that was here, I have nothing else I can use..."
+events_Ch1_FairyRing_B3F_Bath.po#76
+EN: "Is there really nothing I can feed this thing...? Is there nothing I can do to save Lacie?"
+events_Ch1_FairyRing_B3F_Bath.po#77 [events.Ch1_FairyRing_B3F_Bath.event_end.dlg.aoi]
+EN: "There's always a way..."
+events_Ch1_FairyRing_B3F_Bath.po#78
+EN: "Think... think..."
+events_Ch1_FairyRing_B3F_Bath.po#79
+EN: "Oh... oh god..."
+events_Ch1_FairyRing_B3F_Bath.po#80
+EN: "A bath tub."
+events_Ch1_FairyRing_B3F_Bath.po#81
+EN: "Why is there a bathtub in a place like this?"
+events_Ch1_FairyRing_B3F_Bath.po#82
+EN: "Maybe the faeries take baths here?"
+events_Ch1_FairyRing_B3F_Bath.po#83
+EN: "At least it's not full of blood or something."
+
+## FILE events_Ch1_Forest_Artist.po (25 entries)
+events_Ch1_Forest_Artist.po#0
+EN: "These flowers seem to belong here... but..."
+events_Ch1_Forest_Artist.po#1
+EN: "It would serve no purpose to plant them."
+events_Ch1_Forest_Artist.po#2
+EN: "That would be terrible."
+events_Ch1_Forest_Artist.po#3
+EN: "A large pile of rubble."
+events_Ch1_Forest_Artist.po#4
+EN: "What is this material? Clay?"
+events_Ch1_Forest_Artist.po#5
+EN: "There's nothing else of interest."
+events_Ch1_Forest_Artist.po#6
+EN: "Seems like someone has dug here recently."
+events_Ch1_Forest_Artist.po#7
+EN: "Check it out?"
+events_Ch1_Forest_Artist.po#8 [events.Ch1_Forest_Artist.misc_flowerbed.choice.Check it out?]
+EN: "Yes"
+events_Ch1_Forest_Artist.po#9 [events.Ch1_Forest_Artist.misc_flowerbed.choice.Check it out?]
+EN: "No"
+events_Ch1_Forest_Artist.po#10
+EN: "A set of colorful flowers."
+events_Ch1_Forest_Artist.po#11
+EN: "A cactus among a set of colorful flowers."
+events_Ch1_Forest_Artist.po#12
+EN: "There seems to be something hidden inside the pot."
+events_Ch1_Forest_Artist.po#13
+EN: "Take ${item:ch1.forest_lockedsite_key}?"
+events_Ch1_Forest_Artist.po#14 [events.Ch1_Forest_Artist.misc_flowers_cactus.choice.Take ${item:ch1.forest_lockedsite_key}?]
+EN: "Yes"
+events_Ch1_Forest_Artist.po#15 [events.Ch1_Forest_Artist.misc_flowers_cactus.choice.Take ${item:ch1.forest_lockedsite_key}?]
+EN: "No"
+events_Ch1_Forest_Artist.po#16
+EN: "(You don't need that key, so it was discarded.)"
+events_Ch1_Forest_Artist.po#17
+EN: "There's also a note under the pot."
+events_Ch1_Forest_Artist.po#18
+EN: "An artistic pot."
+events_Ch1_Forest_Artist.po#19
+EN: "This could work for Kozmo."
+events_Ch1_Forest_Artist.po#20
+EN: "Take ${item:ch1.forest_pot}?"
+events_Ch1_Forest_Artist.po#21 [events.Ch1_Forest_Artist.misc_pot.choice.Take ${item:ch1.forest_pot}?]
+EN: "Yes"
+events_Ch1_Forest_Artist.po#22 [events.Ch1_Forest_Artist.misc_pot.choice.Take ${item:ch1.forest_pot}?]
+EN: "No"
+events_Ch1_Forest_Artist.po#23
+EN: "A strange looking... vase? In the shape of a... hand?"
+events_Ch1_Forest_Artist.po#24
+EN: "A pile of rubble."
+
+## FILE events_Ch1_Forest_Bus_Stop.po (7 entries)
+events_Ch1_Forest_Bus_Stop.po#0
+EN: "(The street is clearly looping. There's little point in running around like this.)"
+events_Ch1_Forest_Bus_Stop.po#1
+EN: "A bus stop sign."
+events_Ch1_Forest_Bus_Stop.po#2
+EN: "The schedule is empty. It's likely that there's no next bus coming."
+events_Ch1_Forest_Bus_Stop.po#3
+EN: "A lamppost that makes this feel like a safe spot."
+events_Ch1_Forest_Bus_Stop.po#4
+EN: "A crow standing on a rock."
+events_Ch1_Forest_Bus_Stop.po#5
+EN: "It doesn't seem bothered by my presence."
+events_Ch1_Forest_Bus_Stop.po#6
+EN: "A trash can. It's overflowing with emptiness."
+
+## FILE events_Ch1_Forest_Center.po (470 entries)
+events_Ch1_Forest_Center.po#0
+EN: "Welcome."
+events_Ch1_Forest_Center.po#1
+EN: "5 coins each."
+events_Ch1_Forest_Center.po#2
+EN: "Buy a fish?"
+events_Ch1_Forest_Center.po#3
+EN: "Buy"
+events_Ch1_Forest_Center.po#4
+EN: "Buy all"
+events_Ch1_Forest_Center.po#5
+EN: "Talk"
+events_Ch1_Forest_Center.po#6 [events.Ch1_Forest_Center.chr_alba.choice.Buy a fish?]
+EN: "Never mind"
+events_Ch1_Forest_Center.po#7 [events.Ch1_Forest_Center.chr_alba.dlg.narrator]
+EN: "You don't have enough coins."
+events_Ch1_Forest_Center.po#8
+EN: "(She looks intimidating...)"
+events_Ch1_Forest_Center.po#9
+EN: "What're you staring at?"
+events_Ch1_Forest_Center.po#10
+EN: "You heard me. 5 coins each, no haggling."
+events_Ch1_Forest_Center.po#11
+EN: "Or, you could buy all my fish for 10 coins. It's a pretty good deal and I get to take the rest of the day off."
+events_Ch1_Forest_Center.po#12
+EN: "(What kind of deal is that...?)"
+events_Ch1_Forest_Center.po#13
+EN: "I'll take one."
+events_Ch1_Forest_Center.po#14
+EN: "I'll take all of them."
+events_Ch1_Forest_Center.po#15
+EN: "I don't even have 5 coins."
+events_Ch1_Forest_Center.po#16
+EN: "No thanks"
+events_Ch1_Forest_Center.po#17
+EN: "Does that sound like my problem? 5 coins each, no exceptions."
+events_Ch1_Forest_Center.po#18
+EN: "Ready to buy?"
+events_Ch1_Forest_Center.po#19
+EN: "What will I use the fish for?"
+events_Ch1_Forest_Center.po#20
+EN: "What do I care?"
+events_Ch1_Forest_Center.po#21
+EN: "Will you at least grill it?"
+events_Ch1_Forest_Center.po#22
+EN: "Do I look like a buffet?! Scram."
+events_Ch1_Forest_Center.po#23
+EN: "Where can I find more coins?"
+events_Ch1_Forest_Center.po#24
+EN: "Sorry...! Please forget about it."
+events_Ch1_Forest_Center.po#25
+EN: "She doesn't seem like she wants to talk."
+events_Ch1_Forest_Center.po#26
+EN: "Welcome~"
+events_Ch1_Forest_Center.po#27
+EN: "We're out of stock for today, so come back again soon."
+events_Ch1_Forest_Center.po#28
+EN: "Business is booming. Today was a good day."
+events_Ch1_Forest_Center.po#29
+EN: "You should have rotted down there."
+events_Ch1_Forest_Center.po#30
+EN: "Just like my fish."
+events_Ch1_Forest_Center.po#31
+EN: "Alba is counting the money she earned today."
+events_Ch1_Forest_Center.po#32
+EN: "Aoi."
+events_Ch1_Forest_Center.po#33
+EN: "Lacie!! Thank you!"
+events_Ch1_Forest_Center.po#34 [events.Ch1_Forest_Center.chr_aoi.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#35
+EN: "(I was going to say that...)"
+events_Ch1_Forest_Center.po#36
+EN: "Thanks to your idea, we managed to get out!!"
+events_Ch1_Forest_Center.po#37
+EN: "Ah, No... thank you."
+events_Ch1_Forest_Center.po#38
+EN: "Um... also... with the fish lady..."
+events_Ch1_Forest_Center.po#39
+EN: "I mean... um..."
+events_Ch1_Forest_Center.po#40 [events.Ch1_Forest_Center.chr_aoi.dlg.aoi]
+EN: "..."
+events_Ch1_Forest_Center.po#41
+EN: "You're nice."
+events_Ch1_Forest_Center.po#42 [events.Ch1_Forest_Center.chr_aoi.dlg.aoi]
+EN: "...!"
+events_Ch1_Forest_Center.po#43
+EN: "Heheh I'm glad I met you Lacie!"
+events_Ch1_Forest_Center.po#44
+EN: "And I'm glad you had those amazing scissors!"
+events_Ch1_Forest_Center.po#45
+EN: "They really saved us both."
+events_Ch1_Forest_Center.po#46
+EN: "I hope I'll be able to have such cool scissors some day too!"
+events_Ch1_Forest_Center.po#47
+EN: "Oh... yeah."
+events_Ch1_Forest_Center.po#48
+EN: "You can keep them."
+events_Ch1_Forest_Center.po#49
+EN: "WHAAAT?!"
+events_Ch1_Forest_Center.po#50
+EN: "But Lacie, what if you need them!"
+events_Ch1_Forest_Center.po#51
+EN: "I'll be fine."
+events_Ch1_Forest_Center.po#52
+EN: "Wow!!"
+events_Ch1_Forest_Center.po#53
+EN: "Thank you so much!"
+events_Ch1_Forest_Center.po#54
+EN: "This is the best gift anyone's ever given me!"
+events_Ch1_Forest_Center.po#55
+EN: "What will you do now?"
+events_Ch1_Forest_Center.po#56
+EN: "Well... I'm... looking for something. Some answers, I guess."
+events_Ch1_Forest_Center.po#57
+EN: "For now, I need to go through the locked site."
+events_Ch1_Forest_Center.po#58
+EN: "Ohh!"
+events_Ch1_Forest_Center.po#59
+EN: "Be careful in there."
+events_Ch1_Forest_Center.po#60
+EN: "I have a tip! Always hide in the bushes!"
+events_Ch1_Forest_Center.po#61
+EN: "Thank you."
+events_Ch1_Forest_Center.po#62
+EN: "Are you leaving?"
+events_Ch1_Forest_Center.po#63
+EN: "Oh, yeah, back to work for me heheh."
+events_Ch1_Forest_Center.po#64
+EN: "I've had enough adventures..."
+events_Ch1_Forest_Center.po#65
+EN: "Is that good?"
+events_Ch1_Forest_Center.po#66
+EN: "I'm not looking forward to it..."
+events_Ch1_Forest_Center.po#67
+EN: "But.. it's where I live, so..."
+events_Ch1_Forest_Center.po#68
+EN: "Maybe we'll meet again?"
+events_Ch1_Forest_Center.po#69
+EN: "Yeah."
+events_Ch1_Forest_Center.po#70
+EN: "(That would be nice.)"
+events_Ch1_Forest_Center.po#71
+EN: "This isn't goodbye, okay!?"
+events_Ch1_Forest_Center.po#72
+EN: "Oh, okay."
+events_Ch1_Forest_Center.po#73
+EN: "Then..."
+events_Ch1_Forest_Center.po#74
+EN: "See you later!"
+events_Ch1_Forest_Center.po#75
+EN: "See you."
+events_Ch1_Forest_Center.po#76
+EN: "(I feel like I should have said more... Why am I so bad with words?)"
+events_Ch1_Forest_Center.po#77
+EN: "(Sigh... I just have to make sure to say it next time we meet.)"
+events_Ch1_Forest_Center.po#78
+EN: "Mee-mee-mee-"
+events_Ch1_Forest_Center.po#79 [events.Ch1_Forest_Center.chr_kozmo.dlg.lacie]
+EN: "...?"
+events_Ch1_Forest_Center.po#80
+EN: "Mee-meet!"
+events_Ch1_Forest_Center.po#81 [events.Ch1_Forest_Center.chr_kozmo.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#82
+EN: "Uh...N-N-Nice to... meet..."
+events_Ch1_Forest_Center.po#83 [events.Ch1_Forest_Center.chr_kozmo.dlg.kozmo]
+EN: "..."
+events_Ch1_Forest_Center.po#84
+EN: "A-a-apologies. I-I-I'm not very good at speaking under pressure."
+events_Ch1_Forest_Center.po#85
+EN: "(He's worse than me...)"
+events_Ch1_Forest_Center.po#86
+EN: "Kozmo."
+events_Ch1_Forest_Center.po#87
+EN: "...What?"
+events_Ch1_Forest_Center.po#88
+EN: "Oh... Y-y-you didn't ask for my name."
+events_Ch1_Forest_Center.po#89
+EN: "Yeah... I didn't."
+events_Ch1_Forest_Center.po#90
+EN: "Th-This interaction is not enjoyable."
+events_Ch1_Forest_Center.po#91
+EN: "It's nice to meet you, Kozmo."
+events_Ch1_Forest_Center.po#92 [events.Ch1_Forest_Center.chr_kozmo.dlg.kozmo]
+EN: "...!"
+events_Ch1_Forest_Center.po#93
+EN: "L-l-likewise, ...erm...?"
+events_Ch1_Forest_Center.po#94
+EN: "Your-your..your-"
+events_Ch1_Forest_Center.po#95
+EN: "Your name is...?"
+events_Ch1_Forest_Center.po#96 [events.Ch1_Forest_Center.chr_kozmo.dlg.lacie]
+EN: "Oh."
+events_Ch1_Forest_Center.po#97
+EN: "It's um... It's not important."
+events_Ch1_Forest_Center.po#98
+EN: "O-oh... okay..."
+events_Ch1_Forest_Center.po#99
+EN: "So..."
+events_Ch1_Forest_Center.po#100
+EN: "Why are you so bad at speaking?"
+events_Ch1_Forest_Center.po#101
+EN: "What are you doing here?"
+events_Ch1_Forest_Center.po#102
+EN: "(Knock on his head)"
+events_Ch1_Forest_Center.po#103 [events.Ch1_Forest_Center.chr_kozmo.choice.So...]
+EN: "Never mind"
+events_Ch1_Forest_Center.po#104
+EN: "Y-y-y-you think I'm bad at speaking...?"
+events_Ch1_Forest_Center.po#105
+EN: "Well... you said it yourself, did you not?"
+events_Ch1_Forest_Center.po#106
+EN: "Oh... w-well..."
+events_Ch1_Forest_Center.po#107
+EN: "Th-Th-The truth is..."
+events_Ch1_Forest_Center.po#108
+EN: "I-I-I've been told I sometimes....."
+events_Ch1_Forest_Center.po#109
+EN: "S-s-stutter...!"
+events_Ch1_Forest_Center.po#110
+EN: "Oh. I'm sorry to hear that."
+events_Ch1_Forest_Center.po#111
+EN: "D-d-d-do you think I stutter?!?"
+events_Ch1_Forest_Center.po#112
+EN: "(Do I think Kozmo stutters...?)"
+events_Ch1_Forest_Center.po#113
+EN: "It's not my place to say."
+events_Ch1_Forest_Center.po#114
+EN: "Yes, it's very obvious."
+events_Ch1_Forest_Center.po#115
+EN: "O-oh... That's okay."
+events_Ch1_Forest_Center.po#116
+EN: "M-m-maybe I've improved, and it's not so noticeable!"
+events_Ch1_Forest_Center.po#117
+EN: "Maybe."
+events_Ch1_Forest_Center.po#118
+EN: "O-oh dear......"
+events_Ch1_Forest_Center.po#119
+EN: "Do you live here?"
+events_Ch1_Forest_Center.po#120
+EN: "N-no.. Not many of us live in the forest."
+events_Ch1_Forest_Center.po#121
+EN: "I-it's too distant, you see..."
+events_Ch1_Forest_Center.po#122
+EN: "Too distant to... what, exactly?"
+events_Ch1_Forest_Center.po#123
+EN: "T-t-the city, mainly."
+events_Ch1_Forest_Center.po#124
+EN: "How do you get to the city from here?"
+events_Ch1_Forest_Center.po#125
+EN: "Is-is-is-is this a quiz?"
+events_Ch1_Forest_Center.po#126
+EN: "No, I..."
+events_Ch1_Forest_Center.po#127
+EN: "We-well... It's... um... y-y-you can... you can take the bus... o-o-or the train..."
+events_Ch1_Forest_Center.po#128
+EN: "Don't you know this though?"
+events_Ch1_Forest_Center.po#129
+EN: "Come to think of it, where are you from?"
+events_Ch1_Forest_Center.po#130
+EN: "I should be going."
+events_Ch1_Forest_Center.po#131
+EN: "A-a-a-a don't do that! It's fragile!"
+events_Ch1_Forest_Center.po#132
+EN: "S-s-s-s-stop...!!"
+events_Ch1_Forest_Center.po#133
+EN: "Um... this isn't what I expected..."
+events_Ch1_Forest_Center.po#134
+EN: "Wh-wh-what have you done..!? Oh no, oh no, oh no."
+events_Ch1_Forest_Center.po#135
+EN: "Please help me!"
+events_Ch1_Forest_Center.po#136
+EN: "P-p-please find me a new head!"
+events_Ch1_Forest_Center.po#137
+EN: "A new head..?"
+events_Ch1_Forest_Center.po#138
+EN: "A-a-anything hollow can serve as one, please!"
+events_Ch1_Forest_Center.po#139
+EN: "H-h-h-hurry!"
+events_Ch1_Forest_Center.po#140
+EN: "If it all escapes I'll...I'll-"
+events_Ch1_Forest_Center.po#141
+EN: "Knock again?"
+events_Ch1_Forest_Center.po#142 [events.Ch1_Forest_Center.chr_kozmo.choice.Knock again?]
+EN: "Yes"
+events_Ch1_Forest_Center.po#143 [events.Ch1_Forest_Center.chr_kozmo.choice.Knock again?]
+EN: "No"
+events_Ch1_Forest_Center.po#144
+EN: "A large amount of something leaks from Kozmo."
+events_Ch1_Forest_Center.po#145
+EN: "I should hurry."
+events_Ch1_Forest_Center.po#146
+EN: "Kozmo sways left and right."
+events_Ch1_Forest_Center.po#147
+EN: "Kozmo is sporting a new head."
+events_Ch1_Forest_Center.po#148
+EN: "P-p-p-p-p-please... give me a moment..."
+events_Ch1_Forest_Center.po#149
+EN: "Apologize?"
+events_Ch1_Forest_Center.po#150 [events.Ch1_Forest_Center.chr_kozmo_2.choice.Apologize?]
+EN: "Yes"
+events_Ch1_Forest_Center.po#151 [events.Ch1_Forest_Center.chr_kozmo_2.choice.Apologize?]
+EN: "No"
+events_Ch1_Forest_Center.po#152
+EN: "I'm sorry if I was rude."
+events_Ch1_Forest_Center.po#153
+EN: "I'm not very good at... interacting with people either."
+events_Ch1_Forest_Center.po#154
+EN: "I don't get much practice."
+events_Ch1_Forest_Center.po#155
+EN: "R-r-really?"
+events_Ch1_Forest_Center.po#156
+EN: "Mhm..."
+events_Ch1_Forest_Center.po#157
+EN: "I think it's okay that you stutter."
+events_Ch1_Forest_Center.po#158
+EN: "At least you're still able to convey your feelings."
+events_Ch1_Forest_Center.po#159
+EN: "Thank you for reassuring me!"
+events_Ch1_Forest_Center.po#160
+EN: "(Phew...)"
+events_Ch1_Forest_Center.po#161
+EN: "Kozmo's clothes remain here."
+events_Ch1_Forest_Center.po#162
+EN: "Kozmo isn't here anymore."
+events_Ch1_Forest_Center.po#163
+EN: "A pleasure."
+events_Ch1_Forest_Center.po#164
+EN: "Huh?"
+events_Ch1_Forest_Center.po#165
+EN: "You're not from around here."
+events_Ch1_Forest_Center.po#166
+EN: "How do you know?"
+events_Ch1_Forest_Center.po#167
+EN: "You wander around anxiously."
+events_Ch1_Forest_Center.po#168
+EN: "Oh..."
+events_Ch1_Forest_Center.po#169
+EN: "Sit if you wish... The fire is captivating."
+events_Ch1_Forest_Center.po#170
+EN: "No... thank you."
+events_Ch1_Forest_Center.po#171
+EN: "What should I say?"
+events_Ch1_Forest_Center.po#172
+EN: "\"Are you a bug?\""
+events_Ch1_Forest_Center.po#173
+EN: "\"Can you help me?\""
+events_Ch1_Forest_Center.po#174
+EN: "About the reward"
+events_Ch1_Forest_Center.po#175
+EN: "You have wings."
+events_Ch1_Forest_Center.po#176
+EN: "What of it?"
+events_Ch1_Forest_Center.po#177
+EN: "Are you a butterfly?"
+events_Ch1_Forest_Center.po#178
+EN: "...Disgusting."
+events_Ch1_Forest_Center.po#179 [events.Ch1_Forest_Center.chr_milion.dlg.lacie]
+EN: "Oh."
+events_Ch1_Forest_Center.po#180
+EN: "A-a-a moth is the correct term. It-it-it must be your first encounter with one."
+events_Ch1_Forest_Center.po#181
+EN: "Th-Th-Th-They say if you meet all 9 moths you'll get a reward."
+events_Ch1_Forest_Center.po#182
+EN: "Folklore is all it is. Why would anyone give you a reward?"
+events_Ch1_Forest_Center.po#183
+EN: "So-so-sometimes, you get rewarded for hard work. I-I-I've already met f-f-four."
+events_Ch1_Forest_Center.po#184
+EN: "What a fool. Nobody will reward you for a scavenger hunt. The world is not a playground."
+events_Ch1_Forest_Center.po#185
+EN: "... Y-y-you're too grim, Milion."
+events_Ch1_Forest_Center.po#186
+EN: "Wh-what do you think, lady?"
+events_Ch1_Forest_Center.po#187
+EN: "(What do I think...?)"
+events_Ch1_Forest_Center.po#188
+EN: "The world is really unfair"
+events_Ch1_Forest_Center.po#189
+EN: "Hard work pays off"
+events_Ch1_Forest_Center.po#190
+EN: "S-s-s-such pessimistic views..."
+events_Ch1_Forest_Center.po#191
+EN: "It's wise to be realistic."
+events_Ch1_Forest_Center.po#192
+EN: "W-w-w-well said!"
+events_Ch1_Forest_Center.po#193
+EN: "I envy your naivety."
+events_Ch1_Forest_Center.po#194
+EN: "Just like this warm flame, your innocence too will soon be extinguished."
+events_Ch1_Forest_Center.po#195
+EN: "A moth, if you really care for such simplifications."
+events_Ch1_Forest_Center.po#196
+EN: "I see..."
+events_Ch1_Forest_Center.po#197
+EN: "I have a question."
+events_Ch1_Forest_Center.po#198
+EN: "Do you happen to know where I could lift a curse?"
+events_Ch1_Forest_Center.po#199
+EN: "You must seek Red."
+events_Ch1_Forest_Center.po#200
+EN: "Yeah... This isn't the first time I've heard that name."
+events_Ch1_Forest_Center.po#201
+EN: "Everyone has heard that name."
+events_Ch1_Forest_Center.po#202
+EN: "Red cures all sorts of ailments... For a hefty price."
+events_Ch1_Forest_Center.po#203
+EN: "..?"
+events_Ch1_Forest_Center.po#204
+EN: "That one doesn't do anything for free."
+events_Ch1_Forest_Center.po#205
+EN: "The moth is entranced by the fire pit."
+events_Ch1_Forest_Center.po#206
+EN: "So after I find 8 more moths I'll get rewarded?"
+events_Ch1_Forest_Center.po#207
+EN: "As I stated, it's nothing but a myth."
+events_Ch1_Forest_Center.po#208
+EN: "So... What kind of reward would it be?"
+events_Ch1_Forest_Center.po#209
+EN: "I'll discuss no further with you."
+events_Ch1_Forest_Center.po#210
+EN: "Milion is ignoring you."
+events_Ch1_Forest_Center.po#211
+EN: "This is quite amusing."
+events_Ch1_Forest_Center.po#212 [events.Ch1_Forest_Center.chr_milion_post_tree.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#213
+EN: "It's been a while since anything interesting happened around here."
+events_Ch1_Forest_Center.po#214
+EN: "Milion is smiling."
+events_Ch1_Forest_Center.po#215
+EN: "(I've only been here for a little while and I already have a lead.)"
+events_Ch1_Forest_Center.po#216
+EN: "(I really didn't think this would be where I might find my answers...)"
+events_Ch1_Forest_Center.po#217
+EN: "Finally..."
+events_Ch1_Forest_Center.po#218
+EN: "A curse, huh?"
+events_Ch1_Forest_Center.po#219
+EN: "It sounds probable, but how did it happen?"
+events_Ch1_Forest_Center.po#220
+EN: "And who... or what, cursed me?"
+events_Ch1_Forest_Center.po#221
+EN: "And why?"
+events_Ch1_Forest_Center.po#222
+EN: "There's too many questions."
+events_Ch1_Forest_Center.po#223
+EN: "(I wonder if I can call Hiro from here.)"
+events_Ch1_Forest_Center.po#224
+EN: "(Looks like I have no reception... Should I try anyways?)"
+events_Ch1_Forest_Center.po#225
+EN: "(It works?!)"
+events_Ch1_Forest_Center.po#226
+EN: "LACIE?!"
+events_Ch1_Forest_Center.po#227 [events.Ch1_Forest_Center.event_hiro_call.dlg.lacie]
+EN: "Hiro!"
+events_Ch1_Forest_Center.po#228
+EN: "Are you okay? How are you calling me? Are you back? Did you find out-"
+events_Ch1_Forest_Center.po#229
+EN: "Wait-"
+events_Ch1_Forest_Center.po#230
+EN: "ARE YOU HURT?! DO YOU NEED ME TO COME THERE? ARE YOU IN DANGER?"
+events_Ch1_Forest_Center.po#231
+EN: "I swear I'll get one of those letters and meet you in a jiffy! A jiffy!!-"
+events_Ch1_Forest_Center.po#232
+EN: "I'm fine."
+events_Ch1_Forest_Center.po#233
+EN: "Oh, thank goodness."
+events_Ch1_Forest_Center.po#234
+EN: "It seems to be safe where I am right now, so I just.. tried calling you."
+events_Ch1_Forest_Center.po#235
+EN: "...and it worked."
+events_Ch1_Forest_Center.po#236
+EN: "Huh... that doesn't make much sense."
+events_Ch1_Forest_Center.po#237
+EN: "It doesn't, does it..."
+events_Ch1_Forest_Center.po#238
+EN: "Tell me everything, where are you?!"
+events_Ch1_Forest_Center.po#239
+EN: "I'm... in a forest."
+events_Ch1_Forest_Center.po#240
+EN: "A forest?! You didn't pack bug spray!"
+events_Ch1_Forest_Center.po#241
+EN: "There's more dangerous things here than bugs."
+events_Ch1_Forest_Center.po#242
+EN: "But don't worry, I've got it handled."
+events_Ch1_Forest_Center.po#243
+EN: "I just need to find a light..."
+events_Ch1_Forest_Center.po#244
+EN: "I just needed to find a light and..."
+events_Ch1_Forest_Center.po#245
+EN: "Lacie no! Lights ATTRACT bugs!"
+events_Ch1_Forest_Center.po#246
+EN: "Hiro, I don't care about tiny bugs."
+events_Ch1_Forest_Center.po#247
+EN: "Just trying to lighten the mood~"
+events_Ch1_Forest_Center.po#248
+EN: "That's my job."
+events_Ch1_Forest_Center.po#249
+EN: "Mhm."
+events_Ch1_Forest_Center.po#250
+EN: "Don't use up all your battery now."
+events_Ch1_Forest_Center.po#251
+EN: "Remember you can use the flashlight from your phone if you need a light."
+events_Ch1_Forest_Center.po#252
+EN: "That's true. How could I forget?"
+events_Ch1_Forest_Center.po#253
+EN: "But it will use up my battery... I might not be able to call you again if that's the case."
+events_Ch1_Forest_Center.po#254
+EN: "It's up to you to decide if you need it."
+events_Ch1_Forest_Center.po#255
+EN: "Alright, I'll go now."
+events_Ch1_Forest_Center.po#256
+EN: "You've got this!"
+events_Ch1_Forest_Center.po#257
+EN: "Cellphone"
+events_Ch1_Forest_Center.po#258
+EN: "My personal phone. Hiro bought it for me. It may be used as a flashlight."
+events_Ch1_Forest_Center.po#259
+EN: "I-I-I wouldn't do that if I were you. Fairy demons are vile, the worst."
+events_Ch1_Forest_Center.po#260 [events.Ch1_Forest_Center.event_milion_react_kozmo_dead.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#261
+EN: "(I was too late.)"
+events_Ch1_Forest_Center.po#262
+EN: "Um..."
+events_Ch1_Forest_Center.po#263
+EN: "Is he..."
+events_Ch1_Forest_Center.po#264 [events.Ch1_Forest_Center.event_milion_react_kozmo_dead.dlg.milion]
+EN: "Hm?"
+events_Ch1_Forest_Center.po#265
+EN: "Shouldn't you know? You're the sole cause of that."
+events_Ch1_Forest_Center.po#266
+EN: "....."
+events_Ch1_Forest_Center.po#267
+EN: "That tree... is massive..."
+events_Ch1_Forest_Center.po#268
+EN: "This probably marks the center of this place. Which means..."
+events_Ch1_Forest_Center.po#269
+EN: "This is where the search really begins."
+events_Ch1_Forest_Center.po#270
+EN: "(She's not a bug...)"
+events_Ch1_Forest_Center.po#271 [events.Ch1_Forest_Center.item_bugnet_on_milion.dlg.milion]
+EN: "...?"
+events_Ch1_Forest_Center.po#272
+EN: "U-um... It's nothing..."
+events_Ch1_Forest_Center.po#273
+EN: "(The bug net is not large enough.)"
+events_Ch1_Forest_Center.po#274
+EN: "This is..."
+events_Ch1_Forest_Center.po#275
+EN: "I know this craftsmanship."
+events_Ch1_Forest_Center.po#276
+EN: "I could recognize it anywhere."
+events_Ch1_Forest_Center.po#277 [events.Ch1_Forest_Center.item_candle_blue_on_milion.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#278
+EN: "What do you mean?"
+events_Ch1_Forest_Center.po#279
+EN: "It's nothing."
+events_Ch1_Forest_Center.po#280
+EN: "That didn't sound like nothing."
+events_Ch1_Forest_Center.po#281 [events.Ch1_Forest_Center.item_candle_blue_on_milion.dlg.milion]
+EN: "..."
+events_Ch1_Forest_Center.po#282
+EN: "The candle is already lit."
+events_Ch1_Forest_Center.po#283
+EN: "A candle is not enough to light this campfire."
+events_Ch1_Forest_Center.po#284
+EN: "There's no fire here."
+events_Ch1_Forest_Center.po#285
+EN: "Is this a gift?"
+events_Ch1_Forest_Center.po#286 [events.Ch1_Forest_Center.item_candle_on_milion.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#287
+EN: "No."
+events_Ch1_Forest_Center.po#288
+EN: "Pity."
+events_Ch1_Forest_Center.po#289
+EN: "What do you want?"
+events_Ch1_Forest_Center.po#290
+EN: "Can I get a refund?"
+events_Ch1_Forest_Center.po#291
+EN: "Absolutely not."
+events_Ch1_Forest_Center.po#292
+EN: "That is one stinky fish."
+events_Ch1_Forest_Center.po#293 [events.Ch1_Forest_Center.item_fish_on_kozmo.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#294 [events.Ch1_Forest_Center.item_fish_on_kozmo.dlg.kozmo]
+EN: "Hm?"
+events_Ch1_Forest_Center.po#295
+EN: "You didn't stutter?"
+events_Ch1_Forest_Center.po#296 [events.Ch1_Forest_Center.item_fish_on_kozmo.dlg.kozmo]
+EN: "...!"
+events_Ch1_Forest_Center.po#297
+EN: "Is it a magic fish?!"
+events_Ch1_Forest_Center.po#298
+EN: "Ah, you bought that from Alba's shop?"
+events_Ch1_Forest_Center.po#299
+EN: "Yes."
+events_Ch1_Forest_Center.po#300
+EN: "Alba's merchandise is always top tier."
+events_Ch1_Forest_Center.po#301
+EN: "Lovely gal."
+events_Ch1_Forest_Center.po#302
+EN: "Flattery isn't going to get you anything, Milion."
+events_Ch1_Forest_Center.po#303
+EN: "What a shame."
+events_Ch1_Forest_Center.po#304
+EN: "(I seem to be interrupting something...)"
+events_Ch1_Forest_Center.po#305
+EN: "This tree has had enough fish for today."
+events_Ch1_Forest_Center.po#306
+EN: "You're not doing that again."
+events_Ch1_Forest_Center.po#307
+EN: "You hold out the fish in front of the mirror, like you just caught it."
+events_Ch1_Forest_Center.po#308
+EN: "You feel silly, so you stop."
+events_Ch1_Forest_Center.po#309
+EN: "Throw it down the hole?"
+events_Ch1_Forest_Center.po#310 [events.Ch1_Forest_Center.item_fish_on_mirror.choice.Throw it down the hole?]
+EN: "Yes"
+events_Ch1_Forest_Center.po#311 [events.Ch1_Forest_Center.item_fish_on_mirror.choice.Throw it down the hole?]
+EN: "No"
+events_Ch1_Forest_Center.po#312
+EN: "You listen for a while, but no impact sound can be heard this time."
+events_Ch1_Forest_Center.po#313
+EN: "After six or so seconds, you hear the faint impact of the fish against something."
+events_Ch1_Forest_Center.po#314
+EN: "Throw all your fish into the hole?"
+events_Ch1_Forest_Center.po#315
+EN: "Throw all of them"
+events_Ch1_Forest_Center.po#316
+EN: "Just throw one"
+events_Ch1_Forest_Center.po#317
+EN: "Don't"
+events_Ch1_Forest_Center.po#318
+EN: "You throw each and every fish into the hole."
+events_Ch1_Forest_Center.po#319
+EN: "Some of them make sounds when they hit the bottom, but many don't."
+events_Ch1_Forest_Center.po#320
+EN: "After a while, you run out of fish."
+events_Ch1_Forest_Center.po#321
+EN: "Your hands smell terrible, and you feel like you accomplished nothing."
+events_Ch1_Forest_Center.po#322
+EN: "No. You're not my type."
+events_Ch1_Forest_Center.po#323
+EN: "(You're not her type.)"
+events_Ch1_Forest_Center.po#324
+EN: "T-thanks! Y-you're a good person!"
+events_Ch1_Forest_Center.po#325
+EN: "Is this head OK?"
+events_Ch1_Forest_Center.po#326
+EN: "T-t-this is... pretty good..."
+events_Ch1_Forest_Center.po#327
+EN: "Glad that's solved."
+events_Ch1_Forest_Center.po#328
+EN: "Ju-just wondering though... where exactly did you get this?"
+events_Ch1_Forest_Center.po#329 [events.Ch1_Forest_Center.item_head_on_kozmo.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#330
+EN: "I... I don't think the previous owner needs it anymore..."
+events_Ch1_Forest_Center.po#331
+EN: "O-oh......."
+events_Ch1_Forest_Center.po#332
+EN: ".........."
+events_Ch1_Forest_Center.po#333
+EN: "An empty lamp that fell from that post."
+events_Ch1_Forest_Center.po#334
+EN: "Whatever was inside is gone."
+events_Ch1_Forest_Center.po#335
+EN: "Can I find a use for this?"
+events_Ch1_Forest_Center.po#336
+EN: "Take ${item:ch1.forest_lamp_empty}?"
+events_Ch1_Forest_Center.po#337 [events.Ch1_Forest_Center.item_lamp_get.choice.Take ${item:ch1.forest_lamp_empty}?]
+EN: "Yes"
+events_Ch1_Forest_Center.po#338 [events.Ch1_Forest_Center.item_lamp_get.choice.Take ${item:ch1.forest_lamp_empty}?]
+EN: "No"
+events_Ch1_Forest_Center.po#339
+EN: "I can't reach up there."
+events_Ch1_Forest_Center.po#340
+EN: "And even if I could, I can't see the point in fixing the lamp."
+events_Ch1_Forest_Center.po#341
+EN: "I still can't reach..."
+events_Ch1_Forest_Center.po#342
+EN: "Besides, it's not like a secret door will open just because I fixed this particular lamp."
+events_Ch1_Forest_Center.po#343
+EN: "There's seriously no point in that."
+events_Ch1_Forest_Center.po#344
+EN: "Fascinating creatures."
+events_Ch1_Forest_Center.po#345
+EN: "Naturally emitting light can be a great asset to one's value."
+events_Ch1_Forest_Center.po#346 [events.Ch1_Forest_Center.item_light_full_on_milion.dlg.lacie]
+EN: "...?"
+events_Ch1_Forest_Center.po#347
+EN: "Is this OK?"
+events_Ch1_Forest_Center.po#348
+EN: "I-I-I guess it could be worse..."
+events_Ch1_Forest_Center.po#349
+EN: "Thank you! I didn't think you would come back!"
+events_Ch1_Forest_Center.po#350
+EN: "...It was my fault after all..."
+events_Ch1_Forest_Center.po#351
+EN: "You're welcome, I suppose."
+events_Ch1_Forest_Center.po#352
+EN: "(Alba's eyes dart to your rune, so you quickly put it away.)"
+events_Ch1_Forest_Center.po#353
+EN: "Ooh! I-I-I also have a rock just like that. I b-b-buried it to keep it safe."
+events_Ch1_Forest_Center.po#354
+EN: "Do you have nothing better to do than collecting rocks?"
+events_Ch1_Forest_Center.po#355 [events.Ch1_Forest_Center.item_runes_on_milion.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#356
+EN: "Do you have nothing better to do than staring at a fire?"
+events_Ch1_Forest_Center.po#357 [events.Ch1_Forest_Center.item_runes_on_milion.dlg.milion]
+EN: "..."
+events_Ch1_Forest_Center.po#358
+EN: "You don't need that. My fish already taste great without it."
+events_Ch1_Forest_Center.po#359
+EN: "I-i-is that for me...?!"
+events_Ch1_Forest_Center.po#360 [events.Ch1_Forest_Center.item_salt_on_kozmo.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#361
+EN: "...No."
+events_Ch1_Forest_Center.po#362
+EN: "O-oh."
+events_Ch1_Forest_Center.po#363
+EN: "Let's not provoke her."
+events_Ch1_Forest_Center.po#364
+EN: "Don't threaten me, kid."
+events_Ch1_Forest_Center.po#365
+EN: "I will shred you."
+events_Ch1_Forest_Center.po#366 [events.Ch1_Forest_Center.item_scissors_on_alba.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#367
+EN: "I'd rather not go around cutting random cables."
+events_Ch1_Forest_Center.po#368
+EN: "P-p-please don't...! I'm fragile..."
+events_Ch1_Forest_Center.po#369
+EN: "I would advise you not to challenge me."
+events_Ch1_Forest_Center.po#370
+EN: "There's no need to break it."
+events_Ch1_Forest_Center.po#371
+EN: "You could probably smash the mirror with this."
+events_Ch1_Forest_Center.po#372
+EN: "Break the mirror?"
+events_Ch1_Forest_Center.po#373 [events.Ch1_Forest_Center.item_smash_mirror.choice.Break the mirror?]
+EN: "Yes"
+events_Ch1_Forest_Center.po#374 [events.Ch1_Forest_Center.item_smash_mirror.choice.Break the mirror?]
+EN: "No"
+events_Ch1_Forest_Center.po#375
+EN: "You prepare to break the mirror..."
+events_Ch1_Forest_Center.po#376
+EN: "But you notice there's a door handle on it."
+events_Ch1_Forest_Center.po#377 [events.Ch1_Forest_Center.item_smash_mirror.dlg.narrator]
+EN: "It doesn't seem to be locked."
+events_Ch1_Forest_Center.po#378
+EN: "I don't do barter."
+events_Ch1_Forest_Center.po#379
+EN: "N-n-no thank you."
+events_Ch1_Forest_Center.po#380
+EN: "I don't need it."
+events_Ch1_Forest_Center.po#381
+EN: "You may give it to someone who does."
+events_Ch1_Forest_Center.po#382
+EN: "Is this OK? I'm sorry, it's the only thing I could find..."
+events_Ch1_Forest_Center.po#383
+EN: "W-Wow!! T-t-this is amazing...!!!"
+events_Ch1_Forest_Center.po#384
+EN: "Thank you s-s-s-so much!"
+events_Ch1_Forest_Center.po#385
+EN: "...You're... welcome...?"
+events_Ch1_Forest_Center.po#386
+EN: "(To each their own, I suppose)"
+events_Ch1_Forest_Center.po#387
+EN: "A bucket full of bones and other terrible-smelling organic garbage."
+events_Ch1_Forest_Center.po#388
+EN: "A cable runs through here."
+events_Ch1_Forest_Center.po#389
+EN: "The cable runs into the woods, against the cliff."
+events_Ch1_Forest_Center.po#390
+EN: "The cable runs into the woods."
+events_Ch1_Forest_Center.po#391
+EN: "A campfire."
+events_Ch1_Forest_Center.po#392
+EN: "There's no fire, so right now it's just a camp."
+events_Ch1_Forest_Center.po#393
+EN: "A camp."
+events_Ch1_Forest_Center.po#394
+EN: "The fire is on. It seems to produce heat too."
+events_Ch1_Forest_Center.po#395
+EN: "A crow standing on a stump."
+events_Ch1_Forest_Center.po#396
+EN: "They're everywhere, huh?"
+events_Ch1_Forest_Center.po#397
+EN: "Now is not the time for that."
+events_Ch1_Forest_Center.po#398
+EN: "Small mushrooms surround a patch of dead grass."
+events_Ch1_Forest_Center.po#399
+EN: "W-what..."
+events_Ch1_Forest_Center.po#400
+EN: "What happened? It was so sudden..."
+events_Ch1_Forest_Center.po#401
+EN: "Am I trapped inside of something?"
+events_Ch1_Forest_Center.po#402
+EN: "I can barely move..."
+events_Ch1_Forest_Center.po#403
+EN: "Ugh... it's all soggy and... squishy..."
+events_Ch1_Forest_Center.po#404 [events.Ch1_Forest_Center.misc_fairyring_death.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#405
+EN: "This is suffocating... I don't like closed spaces..."
+events_Ch1_Forest_Center.po#406
+EN: "Aahh... I hate this... I'm going to be sick...!"
+events_Ch1_Forest_Center.po#407
+EN: "Wait... calm down."
+events_Ch1_Forest_Center.po#408
+EN: "I can move my arms, somewhat."
+events_Ch1_Forest_Center.po#409
+EN: "Think."
+events_Ch1_Forest_Center.po#410
+EN: "Let's see... do I have anything that could help me?"
+events_Ch1_Forest_Center.po#411
+EN: "Maybe something sharp..."
+events_Ch1_Forest_Center.po#412
+EN: "Oh, scissors...!"
+events_Ch1_Forest_Center.po#413
+EN: "Sorry, but I don't feel like being eaten today."
+events_Ch1_Forest_Center.po#414
+EN: "I can cross off \"being digested alive\" from my to-do list."
+events_Ch1_Forest_Center.po#415
+EN: "Good thing I had those scissors... ugh..."
+events_Ch1_Forest_Center.po#416
+EN: "Now... where am I?"
+events_Ch1_Forest_Center.po#417
+EN: "It's no good... I can't do anything..."
+events_Ch1_Forest_Center.po#418
+EN: "Am I going to die... inside this thing?"
+events_Ch1_Forest_Center.po#419
+EN: "Nobody will even find my body..."
+events_Ch1_Forest_Center.po#420
+EN: "Sigh... what a pointless way to go."
+events_Ch1_Forest_Center.po#421
+EN: "What is this smell... it's making me want to puke..."
+events_Ch1_Forest_Center.po#422
+EN: "My legs... are also itching..."
+events_Ch1_Forest_Center.po#423
+EN: "Wait, could it be...?"
+events_Ch1_Forest_Center.po#424
+EN: "Oh god... is this thing digesting me!?"
+events_Ch1_Forest_Center.po#425
+EN: "Nononono.... I don't want to die like that!!!"
+events_Ch1_Forest_Center.po#426
+EN: "I tried kicking around and fighting it as much as I could."
+events_Ch1_Forest_Center.po#427
+EN: "But soon enough, my skin started burning, confirming my fears."
+events_Ch1_Forest_Center.po#428
+EN: "The more I squirmed, the more the digestive juices got all over me."
+events_Ch1_Forest_Center.po#429
+EN: "The more I screamed, the more the gas burned my nose and throat from inside."
+events_Ch1_Forest_Center.po#430
+EN: "It seems that the moment I stepped into that circle, my fate had been sealed."
+events_Ch1_Forest_Center.po#431
+EN: "A lamppost that's missing its lamp."
+events_Ch1_Forest_Center.po#432
+EN: "Now it's just a post."
+events_Ch1_Forest_Center.po#433
+EN: "A post."
+events_Ch1_Forest_Center.po#434
+EN: "A wooden log."
+events_Ch1_Forest_Center.po#435
+EN: "This is not the time to sit around."
+events_Ch1_Forest_Center.po#436
+EN: "A big mirror is embedded in the tree trunk."
+events_Ch1_Forest_Center.po#437
+EN: "A door handle can be seen."
+events_Ch1_Forest_Center.po#438
+EN: "Your reflection stares anxiously back at you."
+events_Ch1_Forest_Center.po#439
+EN: "On a closer inspection, there's a door handle on the mirror."
+events_Ch1_Forest_Center.po#440 [events.Ch1_Forest_Center.misc_mirror.dlg.narrator]
+EN: "It doesn't seem to be locked."
+events_Ch1_Forest_Center.po#441
+EN: "Check behind the mirror?"
+events_Ch1_Forest_Center.po#442 [events.Ch1_Forest_Center.misc_mirror.choice.Check behind the mirror?]
+EN: "Yes"
+events_Ch1_Forest_Center.po#443 [events.Ch1_Forest_Center.misc_mirror.choice.Check behind the mirror?]
+EN: "No"
+events_Ch1_Forest_Center.po#444 [events.Ch1_Forest_Center.misc_mirror.dlg.lacie]
+EN: "..."
+events_Ch1_Forest_Center.po#445
+EN: "The tree... is hollow...?"
+events_Ch1_Forest_Center.po#446
+EN: "Has anything changed now that I threw all those fish in?"
+events_Ch1_Forest_Center.po#447
+EN: "I can't see the bottom, but it's really deep."
+events_Ch1_Forest_Center.po#448
+EN: "Why is the inside of the tree like this?"
+events_Ch1_Forest_Center.po#449
+EN: "Doesn't seem like it."
+events_Ch1_Forest_Center.po#450
+EN: "The roots of a massive tree. There's blue mushrooms everywhere."
+events_Ch1_Forest_Center.po#451
+EN: "It reads: \"STOP! Do not walk inside the fairy ring.\""
+events_Ch1_Forest_Center.po#452
+EN: "\"But if you do, please ask them to take their business elsewhere.\""
+events_Ch1_Forest_Center.po#453
+EN: "South-West: Sculptor's House.\nWest: Red's Treehouse."
+events_Ch1_Forest_Center.po#454
+EN: "South: Train Station.\nEast: Locked Site."
+events_Ch1_Forest_Center.po#455
+EN: "The sign says \"Alba's Shop\""
+events_Ch1_Forest_Center.po#456
+EN: "A curtain covers the stand."
+events_Ch1_Forest_Center.po#457
+EN: "Peek behind curtain?"
+events_Ch1_Forest_Center.po#458 [events.Ch1_Forest_Center.misc_stand.choice.Peek behind curtain?]
+EN: "Yes"
+events_Ch1_Forest_Center.po#459 [events.Ch1_Forest_Center.misc_stand.choice.Peek behind curtain?]
+EN: "No"
+events_Ch1_Forest_Center.po#460
+EN: "There's some trays aligned for display, but there's nothing on them."
+events_Ch1_Forest_Center.po#461
+EN: "You decided to save your curiosity for later."
+events_Ch1_Forest_Center.po#462
+EN: "A stand lined up with fish of various sizes."
+events_Ch1_Forest_Center.po#463
+EN: "The shop is closed for today."
+events_Ch1_Forest_Center.po#464
+EN: "A massive crater that you caused."
+events_Ch1_Forest_Center.po#465
+EN: "I don't think there's anything this way that will help Kozmo..."
+events_Ch1_Forest_Center.po#466
+EN: "I need to get this to Kozmo as soon as possible..."
+events_Ch1_Forest_Center.po#467
+EN: "Continue down this path?"
+events_Ch1_Forest_Center.po#468 [events.Ch1_Forest_Center.move_back.choice.Continue down this path?]
+EN: "Yes"
+events_Ch1_Forest_Center.po#469 [events.Ch1_Forest_Center.move_back.choice.Continue down this path?]
+EN: "No"
+
+## FILE events_Ch1_Forest_Center_North.po (4 entries)
+events_Ch1_Forest_Center_North.po#0
+EN: "Wow..."
+events_Ch1_Forest_Center_North.po#1
+EN: "It almost feels peaceful being here."
+events_Ch1_Forest_Center_North.po#2
+EN: "..."
+events_Ch1_Forest_Center_North.po#3
+EN: "I wonder what that place in the distance is..."
+
+## FILE events_Ch1_Forest_Entrance.po (19 entries)
+events_Ch1_Forest_Entrance.po#0
+EN: "There's no need to mess with it anymore."
+events_Ch1_Forest_Entrance.po#1
+EN: "Ah... I see how it is."
+events_Ch1_Forest_Entrance.po#2
+EN: "I really dislike this kind of puzzle though..."
+events_Ch1_Forest_Entrance.po#3
+EN: "Hm..."
+events_Ch1_Forest_Entrance.po#4
+EN: "Is that a button behind the lamppost?"
+events_Ch1_Forest_Entrance.po#5
+EN: "Ah... I kind of expected them to reset..."
+events_Ch1_Forest_Entrance.po#6
+EN: "Geez... what was I thinking?"
+events_Ch1_Forest_Entrance.po#7
+EN: "The cable has already been severed."
+events_Ch1_Forest_Entrance.po#8
+EN: "The cable has been cut."
+events_Ch1_Forest_Entrance.po#9
+EN: "A cable runs from the lamp to the bushes."
+events_Ch1_Forest_Entrance.po#10
+EN: "A heavy-looking metal gate."
+events_Ch1_Forest_Entrance.po#11
+EN: "Is this the Daylight Gate?"
+events_Ch1_Forest_Entrance.po#12
+EN: "What does it have to do with daylight?"
+events_Ch1_Forest_Entrance.po#13
+EN: "There's a plaque next to it that reads:"
+events_Ch1_Forest_Entrance.po#14
+EN: "A gate blocks your path."
+events_Ch1_Forest_Entrance.po#15
+EN: "\"Daylight Gate\"\n\"(At daytime, the gate opens and the lamps turn off.)\""
+events_Ch1_Forest_Entrance.po#16
+EN: "Day...? I don't even know what time it is..."
+events_Ch1_Forest_Entrance.po#17
+EN: "Is there any way I can get this open without waiting?"
+events_Ch1_Forest_Entrance.po#18
+EN: "A street lamp."

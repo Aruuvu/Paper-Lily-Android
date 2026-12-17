@@ -1,0 +1,222 @@
+[
+  {
+    "batch": 1,
+    "files": [
+      "core.po",
+      "characters.po",
+      "ch1.po",
+      "items_ch1.po",
+      "objectives_ch1.po",
+      "events_Prologue_Classroom_1.po",
+      "events_Prologue_Classroom_2.po",
+      "events_Prologue_Classroom_3.po",
+      "events_Prologue_Closet.po"
+    ],
+    "entries": 831,
+    "words": 4129
+  },
+  {
+    "batch": 2,
+    "files": [
+      "events_Prologue_Club_Occult.po",
+      "events_Prologue_Club_Theater.po",
+      "events_Prologue_Ending_K3.po",
+      "events_Prologue_Ending_K5.po",
+      "events_Prologue_Ending_K7_1.po",
+      "events_Prologue_Ending_K7_2.po",
+      "events_Prologue_Ending_K7_3.po"
+    ],
+    "entries": 662,
+    "words": 4037
+  },
+  {
+    "batch": 3,
+    "files": [
+      "events_Prologue_Garden.po",
+      "events_Prologue_Global.po",
+      "events_Prologue_HOD.po",
+      "events_Prologue_HOD_Death.po",
+      "events_Prologue_Hallway.po",
+      "events_Prologue_Hallway_2.po",
+      "events_Prologue_Nightmare_1.po",
+      "events_Prologue_Nightmare_2.po",
+      "events_Prologue_Nightmare_3.po",
+      "events_Prologue_Nightmare_4.po",
+      "events_Prologue_Nightmare_5.po",
+      "events_Prologue_Nightmare_6.po",
+      "events_Prologue_Nightmare_7.po",
+      "events_Prologue_Nightmare_8.po",
+      "events_Prologue_Nightmare_Office.po"
+    ],
+    "entries": 724,
+    "words": 4343
+  },
+  {
+    "batch": 4,
+    "files": [
+      "events_Ch1_Artist_1F.po",
+      "events_Ch1_Artist_2F.po",
+      "events_Ch1_Artist_3F.po",
+      "events_Ch1_BlackPass_Classroom.po",
+      "events_Ch1_BlackPass_Garage.po",
+      "events_Ch1_BlackPass_Garage_2.po",
+      "events_Ch1_BlackPass_Hallway.po",
+      "events_Ch1_BlackPass_Hub.po",
+      "events_Ch1_BlackPass_Kitchen.po",
+      "events_Ch1_BlackPass_Stairs.po",
+      "events_Ch1_Bus_B.po",
+      "events_Ch1_Bus_C.po",
+      "events_Ch1_Ending_12.po",
+      "events_Ch1_Ending_4_Freezer.po",
+      "events_Ch1_Ending_4_ParkingLot.po",
+      "events_Ch1_Ending_8_Lakeside.po",
+      "events_Ch1_Ending_8_Lakeside_2.po",
+      "events_Ch1_Ending_8_Lakeside_Temple.po",
+      "events_Ch1_Facility_B1F_ControlRoom.po",
+      "events_Ch1_Facility_B1F_Elevator.po",
+      "events_Ch1_Facility_B1F_Hallway.po",
+      "events_Ch1_Facility_B1F_PrivateRoom_A.po",
+      "events_Ch1_Facility_B1F_PrivateRoom_C.po",
+      "events_Ch1_Facility_B2F_Archives.po",
+      "events_Ch1_Facility_B2F_Bathroom.po",
+      "events_Ch1_Facility_B2F_ChartRoom.po",
+      "events_Ch1_Facility_B2F_CouncilRoom.po"
+    ],
+    "entries": 900,
+    "words": 4401
+  },
+  {
+    "batch": 5,
+    "files": [
+      "events_Ch1_Facility_B2F_Dungeon_1.po",
+      "events_Ch1_Facility_B2F_Dungeon_2.po",
+      "events_Ch1_Facility_B2F_Hallway_East.po",
+      "events_Ch1_Facility_B2F_Hallway_West.po",
+      "events_Ch1_Facility_B2F_Lab.po",
+      "events_Ch1_Facility_B3F_East.po",
+      "events_Ch1_Facility_B3F_Exit.po",
+      "events_Ch1_Facility_B3F_Hallway.po",
+      "events_Ch1_Facility_B3F_MK.po",
+      "events_Ch1_Facility_Elevator.po",
+      "events_Ch1_Facility_Main_Hall.po",
+      "events_Ch1_FairyRing_B1F_Bus.po",
+      "events_Ch1_FairyRing_B1F_Entrance.po"
+    ],
+    "entries": 729,
+    "words": 4038
+  },
+  {
+    "batch": 6,
+    "files": [
+      "events_Ch1_FairyRing_B1F_Hallway.po",
+      "events_Ch1_FairyRing_B2F_Hall_1.po",
+      "events_Ch1_FairyRing_B2F_Hall_3.po",
+      "events_Ch1_FairyRing_B2F_Puzzle_1.po",
+      "events_Ch1_FairyRing_B2F_Puzzle_2.po",
+      "events_Ch1_FairyRing_B3F_Bath.po",
+      "events_Ch1_Forest_Artist.po",
+      "events_Ch1_Forest_Bus_Stop.po",
+      "events_Ch1_Forest_Center.po",
+      "events_Ch1_Forest_Center_North.po",
+      "events_Ch1_Forest_Entrance.po"
+    ],
+    "entries": 805,
+    "words": 4406
+  },
+  {
+    "batch": 7,
+    "files": [
+      "events_Ch1_Forest_Grave.po",
+      "events_Ch1_Forest_Lakeside.po",
+      "events_Ch1_Forest_Lakeside_2.po",
+      "events_Ch1_Forest_Lakeside_3.po",
+      "events_Ch1_Forest_Lakeside_North.po",
+      "events_Ch1_Forest_Lakeside_Temple.po",
+      "events_Ch1_Forest_Lakeside_Tent_Exterior.po",
+      "events_Ch1_Forest_Lakeside_Tent_Interior.po",
+      "events_Ch1_Forest_Lakeside_Vista.po",
+      "events_Ch1_Forest_LockedSite.po",
+      "events_Ch1_Forest_LockedSite_Entrance.po",
+      "events_Ch1_Forest_Path_1.po",
+      "events_Ch1_Forest_Path_2.po",
+      "events_Ch1_Forest_Path_3.po",
+      "events_Ch1_Forest_Path_4.po",
+      "events_Ch1_Forest_Red.po",
+      "events_Ch1_Forest_Secret_1.po",
+      "events_Ch1_Forest_Secret_2.po",
+      "events_Ch1_Forest_Station_Interior_Hallway.po",
+      "events_Ch1_Forest_Station_Interior_Main.po",
+      "events_Ch1_Forest_Station_Path.po",
+      "events_Ch1_Forest_Station_Platform.po",
+      "events_Ch1_Forest_Station_Platform_On_Tracks.po",
+      "events_Ch1_Forest_Station_Tracks.po",
+      "events_Ch1_Forest_Station_Tracks_2.po"
+    ],
+    "entries": 872,
+    "words": 4386
+  },
+  {
+    "batch": 8,
+    "files": [
+      "events_Ch1_Garden_ExitRitual.po",
+      "events_Ch1_Global.po"
+    ],
+    "entries": 1369,
+    "words": 8609
+  },
+  {
+    "batch": 9,
+    "files": [
+      "events_Ch1_Home_1F_Bathroom.po",
+      "events_Ch1_Home_1F_Garage.po",
+      "events_Ch1_Home_1F_Kitchen.po",
+      "events_Ch1_Home_1F_Livingroom.po",
+      "events_Ch1_Home_2F_Bathroom.po",
+      "events_Ch1_Home_2F_Bedroom_A.po",
+      "events_Ch1_Home_2F_Bedroom_C.po",
+      "events_Ch1_Home_2F_Hallway.po",
+      "events_Ch1_Home_Exterior_Back.po",
+      "events_Ch1_Home_Exterior_Front.po",
+      "events_Ch1_Library_Doorknob.po",
+      "events_Ch1_MK_B1F_Cages.po",
+      "events_Ch1_MK_B1F_Hallway.po",
+      "events_Ch1_MK_B1F_Paintings.po",
+      "events_Ch1_MK_B2F_Cages.po"
+    ],
+    "entries": 778,
+    "words": 4453
+  },
+  {
+    "batch": 10,
+    "files": [
+      "events_Ch1_MK_B2F_Hallway.po",
+      "events_Ch1_MK_Bathroom.po",
+      "events_Ch1_MK_Bedroom.po",
+      "events_Ch1_MK_Chase_Painting.po",
+      "events_Ch1_MK_Kitchen.po",
+      "events_Ch1_MK_Library.po",
+      "events_Ch1_MK_Livingroom.po",
+      "events_Ch1_MK_Stairway.po",
+      "events_Ch1_MK_StressRoom.po",
+      "events_Ch1_MK_Wisteria.po"
+    ],
+    "entries": 705,
+    "words": 4255
+  },
+  {
+    "batch": 11,
+    "files": [
+      "events_Ch1_Red_1F.po",
+      "events_Ch1_Red_B1F.po",
+      "events_Ch1_Red_Path.po",
+      "events_Ch1_Shop_Back.po",
+      "items_prologue.po",
+      "objectives_prologue.po",
+      "prologue.po",
+      "save.po",
+      "tutorials.po"
+    ],
+    "entries": 497,
+    "words": 3062
+  }
+]

@@ -1,0 +1,146 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Wait... you made me climb over all those boxes for nothing?"
+msgstr "Tunggu... kamu menyuruhku memanjat semua kotak itu cuma untuk nggak ada hasil?"
+
+msgid "It wasn't for nothing. Exercise is good for you."
+msgstr "Bukan nggak ada hasil. Olahraga bagus untukmu."
+
+msgid "Huuuh?! I can't believe this..."
+msgstr "Haaah?! Nggak percaya ini..."
+
+msgid "Man... it's really stuffy in there. I don't wanna do that again."
+msgstr "Astaga... di dalam sana pengap banget. Aku nggak mau melakukannya lagi."
+
+msgid "It doesn't look like we can reach it to go back anyway."
+msgstr "Kelihatannya kita juga nggak bisa menjangkaunya untuk kembali."
+
+msgid "What?!"
+msgstr "Apa?!"
+
+msgid "We're stuck?!"
+msgstr "Kita terjebak?!"
+
+msgid "There's a door right there."
+msgstr "Ada pintu tepat di sana."
+
+msgid "Sheesh... why are all the vents exits so high up..."
+msgstr "Duh... kenapa semua jalan keluar ventilasi setinggi itu..."
+
+msgid "If you're going to make them traversable, at least put them at a reasonable height."
+msgstr "Kalau mau membuatnya bisa dilewati, setidaknya taruh di ketinggian yang masuk akal."
+
+msgid "A bookshelf with very few remaining books."
+msgstr "Rak buku dengan sangat sedikit buku yang tersisa."
+
+msgctxt "events.Ch1_Facility_B2F_Archives.misc_bookcase.choice"
+msgid "Read a passage?"
+msgstr "Baca satu bagian?"
+
+msgctxt "events.Ch1_Facility_B2F_Archives.misc_bookcase.choice.Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Archives.misc_bookcase.choice.Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "All of the pages are blank."
+msgstr "Semua halamannya kosong."
+
+msgid "A bookshelf with very few remaining books. All of their pages are blank."
+msgstr "Rak buku dengan sangat sedikit buku yang tersisa. Semua halamannya kosong."
+
+msgctxt "events.Ch1_Facility_B2F_Archives.misc_bookcase_6.dlg.narrator"
+msgid "An empty bookshelf."
+msgstr "Rak buku kosong."
+
+msgid "...Actually, there's a key at the very back."
+msgstr "...Sebenarnya, ada kunci di bagian paling belakang."
+
+msgid "A purple book."
+msgstr "Buku ungu."
+
+msgctxt "events.Ch1_Facility_B2F_Archives.misc_bookcase_7.choice"
+msgid "Read a passage?"
+msgstr "Baca satu bagian?"
+
+msgctxt "events.Ch1_Facility_B2F_Archives.misc_bookcase_7.choice.Read a passage?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Archives.misc_bookcase_7.choice.Read a passage?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "All of its pages are blank, but you can see a faint outline of some letters."
+msgstr "Semua halamannya kosong, tapi kamu bisa melihat garis samar beberapa huruf."
+
+msgid "(Have all of these books been erased... somehow?)"
+msgstr "(Apa semua buku ini sudah dihapus... dengan cara tertentu?)"
+
+msgid "Someone didn't want to leave any traces here."
+msgstr "Seseorang nggak mau meninggalkan jejak apa pun di sini."
+
+msgid "I agree."
+msgstr "Aku setuju."
+
+msgctxt "events.Ch1_Facility_B2F_Archives.misc_bookcase_empty.dlg.narrator"
+msgid "An empty bookshelf."
+msgstr "Rak buku kosong."
+
+msgid "There's a hole on the floor."
+msgstr "Ada lubang di lantai."
+
+msgid "Going down there is out of the question."
+msgstr "Turun ke sana tidak mungkin."
+
+msgid "Crawl inside?"
+msgstr "Merangkak masuk?"
+
+msgctxt "events.Ch1_Facility_B2F_Archives.move_vent.choice.Crawl inside?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Archives.move_vent.choice.Crawl inside?"
+msgid "No"
+msgstr "Tidak"
+
+msgid "It's not a good idea to go in there without a way out."
+msgstr "Bukan ide bagus masuk ke sana tanpa jalan keluar."
+
+msgid "A ventilation shaft."
+msgstr "Saluran ventilasi."
+
+msgid "The cover is screwed in."
+msgstr "Penutupnya disekrup."
+
+msgid "Hmm..."
+msgstr "Hmm..."
+
+msgid "Ah. I spot a shiny over there."
+msgstr "Ah. Aku melihat sesuatu yang berkilau di sana."
+
+msgid "A... \"shiny\"?"
+msgstr "Sesuatu yang... \"berkilau\"?"
+
+msgid "You know... a useful item."
+msgstr "Kamu tahu... barang yang berguna."
+
+msgid "How do you know it will be useful..."
+msgstr "Bagaimana kamu tahu itu akan berguna..."
+
+msgid "Might need to push some boxes around to get it though."
+msgstr "Mungkin perlu mendorong beberapa kotak untuk mengambilnya."
+
+msgid "Arrange the boxes?"
+msgstr "Atur kotaknya?"
+
+msgctxt "events.Ch1_Facility_B2F_Archives.on_enter_puzzle.choice.Arrange the boxes?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Facility_B2F_Archives.on_enter_puzzle.choice.Arrange the boxes?"
+msgid "No"
+msgstr "Tidak"

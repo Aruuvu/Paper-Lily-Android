@@ -1,0 +1,47 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Prologue: School"
+msgstr "Prolog: Sekolah"
+
+msgid "Prologue: Occult Club"
+msgstr "Prolog: Klub Okultisme"
+
+msgid "Prologue: Hallway of Doors"
+msgstr "Prolog: Lorong Pintu-Pintu"
+
+msgid "Prologue: Into the Door"
+msgstr "Prolog: Masuk ke Pintu"
+
+msgid "Paper Lily: Chapter 1"
+msgstr "Paper Lily: Bab 1"
+
+msgid "Chapter 1: Home"
+msgstr "Bab 1: Rumah"
+
+msgid "Chapter 1: Home (Night)"
+msgstr "Bab 1: Rumah (Malam)"
+
+msgid "Chapter 1: Bus Stop"
+msgstr "Bab 1: Halte Bus"
+
+msgid "Chapter 1: Forest"
+msgstr "Bab 1: Hutan"
+
+msgid "Chapter 1: Red's Treehouse"
+msgstr "Bab 1: Rumah Pohon Red"
+
+msgid "Chapter 1: Lakeside"
+msgstr "Bab 1: Tepi Danau"
+
+msgid "Chapter 1: Lavender Area"
+msgstr "Bab 1: Area Lavender"
+
+msgid "Chapter 1: Facility"
+msgstr "Bab 1: Fasilitas"
+
+msgid "Chapter 1: Miss Knives' Home"
+msgstr "Bab 1: Rumah Miss Knives"
+
+msgid "Paper Lily: Chapter 2"
+msgstr "Paper Lily: Bab 2"

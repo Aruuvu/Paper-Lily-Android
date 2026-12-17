@@ -1,0 +1,59 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "There's no need to mess with it anymore."
+msgstr "Nggak perlu mengutak-atiknya lagi."
+
+msgid "Ah... I see how it is."
+msgstr "Ah... aku paham sekarang."
+
+msgid "I really dislike this kind of puzzle though..."
+msgstr "Tapi aku benar-benar nggak suka teka-teki seperti ini..."
+
+msgid "Hm..."
+msgstr "Hm..."
+
+msgid "Is that a button behind the lamppost?"
+msgstr "Apa itu tombol di belakang tiang lampu?"
+
+msgid "Ah... I kind of expected them to reset..."
+msgstr "Ah... aku agak mengira mereka akan kembali seperti semula..."
+
+msgid "Geez... what was I thinking?"
+msgstr "Aduh... apa yang kupikirkan?"
+
+msgid "The cable has already been severed."
+msgstr "Kabelnya sudah terputus."
+
+msgid "The cable has been cut."
+msgstr "Kabelnya sudah dipotong."
+
+msgid "A cable runs from the lamp to the bushes."
+msgstr "Kabel membentang dari lampu ke semak-semak."
+
+msgid "A heavy-looking metal gate."
+msgstr "Gerbang logam yang terlihat berat."
+
+msgid "Is this the Daylight Gate?"
+msgstr "Apa ini Gerbang Siang Hari?"
+
+msgid "What does it have to do with daylight?"
+msgstr "Apa hubungannya dengan siang hari?"
+
+msgid "There's a plaque next to it that reads:"
+msgstr "Ada plakat di sebelahnya yang bertuliskan:"
+
+msgid "A gate blocks your path."
+msgstr "Gerbang menghalangi jalanmu."
+
+msgid "\"Daylight Gate\"\n\"(At daytime, the gate opens and the lamps turn off.)\""
+msgstr "\"Gerbang Siang Hari\"\n\"(Pada siang hari, gerbang terbuka dan lampu-lampu mati.)\""
+
+msgid "Day...? I don't even know what time it is..."
+msgstr "Siang...? Aku bahkan nggak tahu sekarang jam berapa..."
+
+msgid "Is there any way I can get this open without waiting?"
+msgstr "Apa ada cara aku bisa membuka ini tanpa menunggu?"
+
+msgid "A street lamp."
+msgstr "Lampu jalan."

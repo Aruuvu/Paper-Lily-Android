@@ -1,0 +1,14 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Nothing happens."
+msgstr "Tidak terjadi apa-apa."
+
+msgid "The elevator is already here."
+msgstr "Liftnya sudah ada di sini."
+
+msgid "It's not smart to call it when there's creatures so close..."
+msgstr "Nggak bijak memanggilnya saat ada makhluk sedekat ini..."
+
+msgid "An elevator door."
+msgstr "Pintu lift."

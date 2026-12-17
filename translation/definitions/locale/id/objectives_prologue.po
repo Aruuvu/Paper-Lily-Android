@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Explore your surroundings"
+msgstr "Jelajahi sekelilingmu"
+
+msgid "I woke up in a strange garden. Where am I?"
+msgstr "Aku terbangun di taman yang aneh. Di mana aku?"
+
+msgid "Check your notes to refresh your memory"
+msgstr "Periksa catatanmu untuk mengingat kembali"
+
+msgid "I should go over my ritual notes to make sure I don't forget anything."
+msgstr "Aku sebaiknya membaca lagi catatan ritualku untuk memastikan nggak ada yang kulupakan."
+
+msgid "Gather items for the ritual"
+msgstr "Kumpulkan benda-benda untuk ritual"
+
+msgid "I should gather everything I'll need for the ritual first."
+msgstr "Aku sebaiknya mengumpulkan semua yang kubutuhkan untuk ritual terlebih dahulu."
+
+msgid "Chalk"
+msgstr "Kapur"
+
+msgid "This is a school - surely I can find chalk here."
+msgstr "Ini sekolah - pasti aku bisa menemukan kapur di sini."
+
+msgid "Candles"
+msgstr "Lilin"
+
+msgid "I brought some from home."
+msgstr "Aku membawa beberapa dari rumah."
+
+msgid "A tuft of hair"
+msgstr "Sejumput rambut"
+
+msgid "It has to be human hair."
+msgstr "Harus rambut manusia."
+
+msgid "A rune"
+msgstr "Sebuah rune"
+
+msgid "My friend said that the occult club keeps some runes somewhere in their room. I need one for my ritual, so I should look for it there."
+msgstr "Temanku bilang klub okultisme menyimpan beberapa rune di suatu tempat di ruangan mereka. Aku butuh satu untuk ritualku, jadi aku sebaiknya mencarinya di sana."
+
+msgid "Find a way to open the box with the runes"
+msgstr "Cari cara membuka kotak berisi rune"
+
+msgid "I found the box with the runes in the occult club, but it's sealed with tape - anything pointy should do the trick."
+msgstr "Aku menemukan kotak berisi rune di klub okultisme, tapi kotak itu tersegel lakban - benda tajam apa pun seharusnya bisa membukanya."
+
+msgid "Sort the desks in all three classrooms"
+msgstr "Rapikan meja di ketiga ruang kelas"
+
+msgid "According to the ritual instructions, I need to get the desks out of the way in all three of the classrooms."
+msgstr "Menurut petunjuk ritual, aku perlu menyingkirkan meja-meja di ketiga ruang kelas."
+
+msgid "Shut the curtains in all three classrooms"
+msgstr "Tutup gorden di ketiga ruang kelas"
+
+msgid "According to the ritual instructions, I need to make it as dark as possible in all three classrooms, so curtains should be shut."
+msgstr "Menurut petunjuk ritual, aku perlu membuat ketiga ruang kelas segelap mungkin, jadi gorden harus ditutup."
+
+msgid "Find a curtain to replace the missing one in Classroom 3-B"
+msgstr "Cari gorden untuk mengganti yang hilang di Ruang Kelas 3-B"
+
+msgid "I can't shut all the curtains if one of them is missing. I need to find something to cover that window."
+msgstr "Aku nggak bisa menutup semua gorden kalau salah satunya hilang. Aku perlu menemukan sesuatu untuk menutupi jendela itu."
+
+msgid "Find a way into the Theater Club room"
+msgstr "Cari cara masuk ke ruang Klub Teater"
+
+msgid "I'm fairly sure I can find some curtains in the Theater Club room, but it's locked. I need to find a way in."
+msgstr "Aku cukup yakin bisa menemukan gorden di ruang Klub Teater, tapi ruangan itu terkunci. Aku perlu mencari cara masuk."
+
+msgid "Retrieve the girl's notebook"
+msgstr "Ambil buku catatan gadis itu"
+
+msgid "One of the girls forgot her notebook in classroom 3-C. If I get it, she might lend me her Theater Club room key. She said not to look through it."
+msgstr "Salah satu gadis melupakan buku catatannya di ruang kelas 3-C. Kalau kuambil, dia mungkin mau meminjamkan kunci ruang Klub Teaternya. Dia bilang jangan mengintip isinya."
+
+msgid "Finalize ritual preparations"
+msgstr "Selesaikan persiapan ritual"
+
+msgid "Finally, I need to set candles, and draw a path with chalk in all 3 classrooms."
+msgstr "Terakhir, aku perlu memasang lilin dan menggambar jalur dengan kapur di ketiga ruang kelas."
+
+msgid "Draw a path with chalk in all 3 classrooms"
+msgstr "Gambar jalur dengan kapur di ketiga ruang kelas"
+
+msgid "I need to draw a path with chalk on the floor connecting all 3 classrooms. My drawing may help me visualize it."
+msgstr "Aku perlu menggambar jalur dengan kapur di lantai yang menghubungkan ketiga ruang kelas. Gambarku mungkin bisa membantuku membayangkannya."
+
+msgid "Set and light candles in the middle room"
+msgstr "Pasang dan nyalakan lilin di ruang tengah"
+
+msgid "I need to set and light the candles on top of all the desks in classroom 3-B."
+msgstr "Aku perlu memasang dan menyalakan lilin di atas semua meja di ruang kelas 3-B."
+
+msgid "Burn the hair tuft on a candle"
+msgstr "Bakar sejumput rambut di lilin"
+
+msgid "Preparations are complete. Let's burn the hair tuft on a candle to start the ritual."
+msgstr "Persiapan selesai. Ayo bakar sejumput rambut itu di lilin untuk memulai ritual."
+
+msgid "Explore the strange place"
+msgstr "Jelajahi tempat aneh itu"
+
+msgid "I arrived at a mysterious location, let's take a look around!"
+msgstr "Aku tiba di tempat misterius, ayo lihat-lihat!"
+
+msgid "Escape this cursed place"
+msgstr "Keluar dari tempat terkutuk ini"
+
+msgid "This isn't fun anymore. I need to find a way back!"
+msgstr "Ini nggak menyenangkan lagi. Aku perlu mencari jalan pulang!"
+
+msgid "Go home"
+msgstr "Pulang"
+
+msgid "I'm going home. Maybe I'll finish the ritual some other time."
+msgstr "Aku pulang saja. Mungkin ritualnya kuselesaikan lain kali."
+
+msgid "Test your theory"
+msgstr "Uji teorimu"
+
+msgid "If I'm really trapped in a loop, then the X will still be there when I go up or down. But that couldn't be the case... right?"
+msgstr "Kalau aku benar-benar terjebak dalam perulangan, tanda X itu akan tetap ada saat aku naik atau turun. Tapi itu nggak mungkin... kan?"

@@ -1,0 +1,71 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "(You left a flower.)"
+msgstr "(Kamu meninggalkan setangkai bunga.)"
+
+msgid "Some building blocks."
+msgstr "Beberapa balok mainan."
+
+msgid "A sand bucket."
+msgstr "Ember pasir."
+
+msgid "A stack of playing cards. They look handmade."
+msgstr "Setumpuk kartu remi. Kelihatannya buatan tangan."
+
+msgid "A gravestone lies here. You can't make out the name on it."
+msgstr "Sebuah batu nisan tergeletak di sini. Kamu tidak bisa membaca nama di atasnya."
+
+msgid "There's a neatly written note taped to the back of the gravestone."
+msgstr "Ada catatan yang ditulis rapi, ditempel di belakang batu nisan."
+
+msgid "Read it?"
+msgstr "Baca?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "It's been 5 years since your passing."
+msgstr "Sudah 5 tahun sejak kepergianmu."
+
+msgid "I often wonder if things would have been different, had I been with you."
+msgstr "Aku sering bertanya-tanya apakah semuanya akan berbeda, seandainya aku bersamamu waktu itu."
+
+msgid "Would I have been able to protect you?"
+msgstr "Apa dulu aku bisa melindungimu?"
+
+msgid "Would I have died in your place?"
+msgstr "Akankah aku mati menggantikanmu?"
+
+msgid "I would have gladly accepted that resolution."
+msgstr "Aku akan dengan senang hati menerima akhir seperti itu."
+
+msgid "I wish I was strong and brave enough to fight for you."
+msgstr "Seandainya aku cukup kuat dan berani untuk berjuang demi kamu."
+
+msgid "But vengeance won't bring you back."
+msgstr "Tapi balas dendam tidak akan membawamu kembali."
+
+msgid "I can only continue to warn everyone, and hope the locked site doesn't take another victim."
+msgstr "Aku hanya bisa terus memperingatkan semua orang, dan berharap situs terkunci itu tidak memakan korban lagi."
+
+msgid "It's been quiet in the forest for the past few years."
+msgstr "Hutan ini sudah tenang selama beberapa tahun terakhir."
+
+msgid "But I know you always hated quiet."
+msgstr "Tapi aku tahu kamu selalu membenci kesunyian."
+
+msgid "Please rest well."
+msgstr "Beristirahatlah dengan tenang, ya."
+
+msgid "I'll visit you again soon."
+msgstr "Aku akan mengunjungimu lagi sebentar lagi."
+
+msgid "- Marzie"
+msgstr "- Marzie"
+
+msgid "A vase with fresh cut flowers."
+msgstr "Sebuah vas berisi bunga potong segar."

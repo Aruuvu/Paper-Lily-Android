@@ -1,0 +1,73 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "Nothing happened."
+msgstr "Tidak terjadi apa-apa."
+
+msgid "A crack in the wall."
+msgstr "Celah di dinding."
+
+msgid "There's nothing else in there."
+msgstr "Tidak ada apa-apa lagi di dalamnya."
+
+msgid "There seems to be something inside..."
+msgstr "Sepertinya ada sesuatu di dalam..."
+
+msgid "Take ${item:ch1.doorknob_library_fragment}?"
+msgstr "Ambil ${item:ch1.doorknob_library_fragment}?"
+
+msgctxt "events.Ch1_Red_Path.misc_crack.choice.Take ${item:ch1.doorknob_library_fragment}?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Red_Path.misc_crack.choice.Take ${item:ch1.doorknob_library_fragment}?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Red_Path.misc_gate_1.dlg.narrator"
+msgid "The gate is locked. A keypad is attached to it."
+msgstr "Gerbangnya terkunci. Ada papan tombol terpasang di sana."
+
+msgctxt "events.Ch1_Red_Path.misc_gate_1.choice"
+msgid "Input a code?"
+msgstr "Masukkan kode?"
+
+msgctxt "events.Ch1_Red_Path.misc_gate_1.choice.Input a code?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Red_Path.misc_gate_1.choice.Input a code?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Red_Path.misc_gate_2.dlg.narrator"
+msgid "The gate is locked. A keypad is attached to it."
+msgstr "Gerbangnya terkunci. Ada papan tombol terpasang di sana."
+
+msgctxt "events.Ch1_Red_Path.misc_gate_2.choice"
+msgid "Input a code?"
+msgstr "Masukkan kode?"
+
+msgctxt "events.Ch1_Red_Path.misc_gate_2.choice.Input a code?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Red_Path.misc_gate_2.choice.Input a code?"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "events.Ch1_Red_Path.misc_gate_3.dlg.narrator"
+msgid "The gate is locked. A keypad is attached to it."
+msgstr "Gerbangnya terkunci. Ada papan tombol terpasang di sana."
+
+msgctxt "events.Ch1_Red_Path.misc_gate_3.choice"
+msgid "Input a code?"
+msgstr "Masukkan kode?"
+
+msgctxt "events.Ch1_Red_Path.misc_gate_3.choice.Input a code?"
+msgid "Yes"
+msgstr "Ya"
+
+msgctxt "events.Ch1_Red_Path.misc_gate_3.choice.Input a code?"
+msgid "No"
+msgstr "Tidak"

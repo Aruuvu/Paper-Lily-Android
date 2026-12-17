@@ -1,0 +1,74 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "In the meantime,"
+msgstr "Sementara itu,"
+
+msgid "I'll just watch you rot away."
+msgstr "aku akan menontonmu membusuk."
+
+msgid "SHUT UP! THAT'S ENOUGH!"
+msgstr "DIAM! CUKUP!"
+
+msgid "Whoever you are, GET OUT OF MY HEAD!"
+msgstr "Siapa pun kamu, KELUAR DARI KEPALAKU!"
+
+msgctxt "events.Prologue_Nightmare_8.event_break.dlg.kat"
+msgid "..."
+msgstr "..."
+
+msgid "My life... is my business... my decisions, are mine alone."
+msgstr "Hidupku... adalah urusanku... keputusanku, milikku sendiri."
+
+msgctxt "events.Prologue_Nightmare_8.event_break.choice"
+msgid "..."
+msgstr "..."
+
+msgid "Please, let me out"
+msgstr "Tolong, biarkan aku keluar"
+
+msgid "Be strong"
+msgstr "Tetap kuat"
+
+msgid "Let me out of this place. I know there's a way out, there has to be."
+msgstr "Biarkan aku keluar dari tempat ini. Aku tahu ada jalan keluar, pasti ada."
+
+msgid "Please..."
+msgstr "Tolong..."
+
+msgid "...I want to go home..."
+msgstr "...Aku ingin pulang..."
+
+msgid "That's more like it."
+msgstr "Nah, begitu dong."
+
+msgid "I... am not going to give you the reaction you want."
+msgstr "Aku... tidak akan memberimu reaksi yang kamu inginkan."
+
+msgid "...I'm better than that."
+msgstr "...Aku lebih baik dari itu."
+
+msgid "You think you can come here and torture me?"
+msgstr "Kamu pikir kamu bisa datang ke sini dan menyiksaku?"
+
+msgid "If entertainment is what you want, then I'll just bore you to death."
+msgstr "Kalau hiburan yang kamu inginkan, aku akan membuatmu bosan setengah mati."
+
+msgid "I hope you have a good book nearby."
+msgstr "Semoga ada buku bagus di dekatmu."
+
+msgctxt "events.Prologue_Nightmare_8.event_break.dlg.narrator"
+msgid "..."
+msgstr "..."
+
+msgid "Have it your way."
+msgstr "Terserah kamu."
+
+msgid "Do you like it? I think it's just what you need."
+msgstr "Kamu suka? Kurasa ini tepat yang kamu butuhkan."
+
+msgid "Maybe now you will reflect on the stupidity of your actions."
+msgstr "Mungkin sekarang kamu akan merenungkan kebodohan tindakanmu."
+
+msgid "\"How would you like to stay trapped in here until you die?\""
+msgstr "\"Bagaimana rasanya terjebak di sini sampai kamu mati?\""

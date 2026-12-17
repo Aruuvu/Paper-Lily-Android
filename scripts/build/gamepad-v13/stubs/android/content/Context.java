@@ -1,0 +1,1 @@
+package android.content; import android.content.res.*; public abstract class Context{public AssetManager getAssets(){return null;} public Resources getResources(){return null;}}

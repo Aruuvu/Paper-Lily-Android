@@ -1,0 +1,1876 @@
+# Batch 01 files: core.po, characters.po, ch1.po, items_ch1.po, objectives_ch1.po, events_Prologue_Classroom_1.po, events_Prologue_Classroom_2.po, events_Prologue_Classroom_3.po, events_Prologue_Closet.po
+
+
+## FILE core.po (153 entries)
+core.po#0
+EN: "OK"
+core.po#1
+EN: "Yes"
+EXISTING_ID: "Ya"
+core.po#2
+EN: "No"
+EXISTING_ID: "Tidak"
+core.po#3
+EN: "On"
+EXISTING_ID: "Aktif"
+core.po#4
+EN: "Off"
+EXISTING_ID: "Nonaktif"
+core.po#5
+EN: "Auto"
+EXISTING_ID: "Otomatis"
+core.po#6
+EN: "Next"
+EXISTING_ID: "Lanjut"
+core.po#7
+EN: "Back"
+EXISTING_ID: "Kembali"
+core.po#8
+EN: "Apply"
+EXISTING_ID: "Terapkan"
+core.po#9 [system.common.cancel]
+EN: "Cancel"
+EXISTING_ID: "Batal"
+core.po#10
+EN: "Done"
+EXISTING_ID: "Selesai"
+core.po#11
+EN: "Loading..."
+EXISTING_ID: "Memuat..."
+core.po#12
+EN: "Key"
+EXISTING_ID: "Tombol"
+core.po#13
+EN: "Button"
+EXISTING_ID: "Tombol"
+core.po#14
+EN: "Axis"
+EXISTING_ID: "Sumbu"
+core.po#15
+EN: "Keyboard"
+core.po#16
+EN: "Controller"
+EXISTING_ID: "Kontroler"
+core.po#17
+EN: "New Game"
+EXISTING_ID: "Permainan Baru"
+core.po#18
+EN: "Continue"
+EXISTING_ID: "Lanjutkan"
+core.po#19
+EN: "Website"
+core.po#20
+EN: "Itch.io Page"
+EXISTING_ID: "Halaman Itch.io"
+core.po#21
+EN: "Translator Page"
+EXISTING_ID: "Halaman Penerjemah"
+core.po#22
+EN: "Kickstarter"
+core.po#23
+EN: "Save"
+EXISTING_ID: "Simpan"
+core.po#24
+EN: "Save Game"
+EXISTING_ID: "Simpan Permainan"
+core.po#25
+EN: "SLOT {0}"
+core.po#26
+EN: "<EMPTY>"
+EXISTING_ID: "<KOSONG>"
+core.po#27
+EN: "CORRUPTED"
+EXISTING_ID: "RUSAK"
+core.po#28
+EN: "OBSOLETE"
+EXISTING_ID: "KADALUWARSA"
+core.po#29
+EN: "Unknown Location"
+EXISTING_ID: "Lokasi Tidak Dikenal"
+core.po#30
+EN: "Are you sure you want to overwrite this save file?"
+EXISTING_ID: "Yakin ingin menimpa file simpanan ini?"
+core.po#31
+EN: "Load"
+EXISTING_ID: "Muat"
+core.po#32
+EN: "Load Game"
+EXISTING_ID: "Muat Permainan"
+core.po#33
+EN: "Quit"
+EXISTING_ID: "Keluar"
+core.po#34
+EN: "Debug Room"
+EXISTING_ID: "Ruang Debug"
+core.po#35
+EN: "Settings"
+EXISTING_ID: "Pengaturan"
+core.po#36
+EN: "Inventory"
+EXISTING_ID: "Inventaris"
+core.po#37
+EN: "Status"
+core.po#38
+EN: "Objectives"
+EXISTING_ID: "Tujuan"
+core.po#39
+EN: "(There are no objectives)"
+EXISTING_ID: "(Tidak ada tujuan)"
+core.po#40
+EN: "Main Menu"
+EXISTING_ID: "Menu Utama"
+core.po#41
+EN: "Log"
+core.po#42
+EN: "Extras"
+EXISTING_ID: "Ekstra"
+core.po#43
+EN: "Gallery"
+EXISTING_ID: "Galeri"
+core.po#44
+EN: "Credits"
+EXISTING_ID: "Kredit"
+core.po#45
+EN: "{0} Select {1} Back"
+EXISTING_ID: "{0} Pilih {1} Kembali"
+core.po#46
+EN: "Go to Debug Room"
+EXISTING_ID: "Ke Ruang Debug"
+core.po#47
+EN: "Quit to Title Screen"
+EXISTING_ID: "Keluar ke Layar Judul"
+core.po#48
+EN: "Quit to Desktop"
+EXISTING_ID: "Keluar ke Desktop"
+core.po#49
+EN: "Are you sure you want to quit? Unsaved progress will be lost."
+EXISTING_ID: "Yakin mau keluar? Progres yang belum disimpan akan hilang."
+core.po#50
+EN: "Game Paused!"
+EXISTING_ID: "Permainan Dijeda!"
+core.po#51
+EN: "{0}{1} Select {2} Confirm"
+EXISTING_ID: "{0}{1} Pilih {2} Konfirmasi"
+core.po#52
+EN: "Coins: {0}"
+EXISTING_ID: "Koin: {0}"
+core.po#53
+EN: "Up"
+EXISTING_ID: "Atas"
+core.po#54
+EN: "Down"
+EXISTING_ID: "Bawah"
+core.po#55
+EN: "Left"
+EXISTING_ID: "Kiri"
+core.po#56
+EN: "Right"
+EXISTING_ID: "Kanan"
+core.po#57
+EN: "Action/OK"
+EXISTING_ID: "Aksi/OK"
+core.po#58 [system.actions.cancel]
+EN: "Cancel"
+EXISTING_ID: "Batal"
+core.po#59
+EN: "Run"
+EXISTING_ID: "Lari"
+core.po#60
+EN: "Special"
+EXISTING_ID: "Spesial"
+core.po#61
+EN: "Menu"
+core.po#62
+EN: "Battery Saver Mode"
+EXISTING_ID: "Mode Hemat Baterai"
+core.po#63
+EN: "Brightness"
+EXISTING_ID: "Kecerahan"
+core.po#64
+EN: "Contrast"
+EXISTING_ID: "Kontras"
+core.po#65
+EN: "FPS Limit"
+EXISTING_ID: "Batas FPS"
+core.po#66
+EN: "Unlocked"
+EXISTING_ID: "Tidak Terbatas"
+core.po#67
+EN: "V-Sync"
+core.po#68
+EN: "G-Sync"
+core.po#69
+EN: "Comp.V-Sync"
+EXISTING_ID: "V-Sync Komposit"
+core.po#70
+EN: "Full Screen"
+EXISTING_ID: "Layar Penuh"
+core.po#71
+EN: "Internal Resolution"
+EXISTING_ID: "Resolusi Internal"
+core.po#72
+EN: "Gamma"
+core.po#73
+EN: "Renderer"
+core.po#74
+EN: "OpenGL ES 2.x"
+core.po#75
+EN: "OpenGL ES 3.x"
+core.po#76
+EN: "Resolution"
+EXISTING_ID: "Resolusi"
+core.po#77
+EN: "Window Size"
+EXISTING_ID: "Ukuran Jendela"
+core.po#78
+EN: "Saturation"
+EXISTING_ID: "Saturasi"
+core.po#79
+EN: "General Volume"
+EXISTING_ID: "Volume Umum"
+core.po#80
+EN: "BGM Volume"
+EXISTING_ID: "Volume BGM"
+core.po#81
+EN: "SFX Volume"
+EXISTING_ID: "Volume SFX"
+core.po#82
+EN: "Interface Volume"
+EXISTING_ID: "Volume Antarmuka"
+core.po#83
+EN: "Text Scrolling Volume"
+EXISTING_ID: "Volume Gulir Teks"
+core.po#84
+EN: "Mute All Audio"
+EXISTING_ID: "Bisukan Semua Suara"
+core.po#85
+EN: "Hide Mouse Cursor"
+EXISTING_ID: "Sembunyikan Kursor Mouse"
+core.po#86
+EN: "Objective Notifications"
+EXISTING_ID: "Notifikasi Tujuan"
+core.po#87
+EN: "Sound Settings"
+EXISTING_ID: "Pengaturan Suara"
+core.po#88
+EN: "Screen Settings"
+EXISTING_ID: "Pengaturan Layar"
+core.po#89
+EN: "Control Settings"
+EXISTING_ID: "Pengaturan Kontrol"
+core.po#90
+EN: "Invalid custom controls: All actions need to be assigned!"
+EXISTING_ID: "Kontrol kustom tidak valid: Semua aksi harus dipasangi tombol!"
+core.po#91
+EN: "Game Settings"
+EXISTING_ID: "Pengaturan Permainan"
+core.po#92
+EN: "Profile"
+EXISTING_ID: "Profil"
+core.po#93
+EN: "{0}: {1}"
+core.po#94
+EN: "Classic"
+EXISTING_ID: "Klasik"
+core.po#95
+EN: "WASD"
+core.po#96
+EN: "Azerty Classic"
+core.po#97
+EN: "Azerty WASD"
+core.po#98
+EN: "Dvorak Classic"
+core.po#99
+EN: "Dvorak WASD"
+core.po#100
+EN: "Xbox"
+core.po#101
+EN: "DualShock 4"
+core.po#102
+EN: "DualShock 4 (JP)"
+core.po#103
+EN: "Switch Pro"
+core.po#104
+EN: "Generic"
+EXISTING_ID: "Generik"
+core.po#105
+EN: "Custom"
+EXISTING_ID: "Kustom"
+core.po#106
+EN: "Press a key to assign to {0}..."
+EXISTING_ID: "Tekan tombol keyboard untuk {0}..."
+core.po#107
+EN: "Press a button to assign to {0}..."
+EXISTING_ID: "Tekan tombol kontroler untuk {0}..."
+core.po#108
+EN: "Auto Switch"
+EXISTING_ID: "Ganti Otomatis"
+core.po#109
+EN: "Controller Deadzone"
+EXISTING_ID: "Deadzone Kontroler"
+core.po#110
+EN: "Advanced Settings"
+EXISTING_ID: "Pengaturan Lanjutan"
+core.po#111
+EN: "Revert Settings to Default"
+EXISTING_ID: "Kembalikan Pengaturan ke Default"
+core.po#112
+EN: "Not recommended"
+EXISTING_ID: "Tidak disarankan"
+core.po#113
+EN: "Restart required"
+EXISTING_ID: "Perlu di-restart"
+core.po#114
+EN: "Current: {0}"
+EXISTING_ID: "Saat ini: {0}"
+core.po#115
+EN: "Hold to Fast Forward"
+EXISTING_ID: "Tahan untuk Mempercepat"
+core.po#116
+EN: "Show Skip Option"
+EXISTING_ID: "Tampilkan Opsi Lewati"
+core.po#117
+EN: "Language Settings"
+EXISTING_ID: "Pengaturan Bahasa"
+core.po#118
+EN: "Select Language"
+EXISTING_ID: "Pilih Bahasa"
+core.po#119
+EN: "Unofficial Translations"
+EXISTING_ID: "Terjemahan Tidak Resmi"
+core.po#120
+EN: "More..."
+EXISTING_ID: "Lainnya..."
+core.po#121
+EN: "Attention!\n\nYou're about to view unofficial translations. These translations are\nnot developed by Leef 6010 and we take no responsibility for their accuracy.\n\nProceed?"
+EXISTING_ID: "Perhatian!\n\nKamu akan melihat terjemahan tidak resmi. Terjemahan ini tidak dibuat oleh Leef 6010 dan kami tidak bertanggung jawab atas keakuratannya.\n\nLanjutkan?"
+core.po#122
+EN: "Objectives Updated!"
+EXISTING_ID: "Tujuan Diperbarui!"
+core.po#123
+EN: "(Done)"
+EXISTING_ID: "(Selesai)"
+core.po#124
+EN: "{0} Give Up {1} Reset"
+EXISTING_ID: "{0} Menyerah {1} Reset"
+core.po#125
+EN: "{0} Slow"
+EXISTING_ID: "{0} Pelan"
+core.po#126
+EN: "{0} Next"
+EXISTING_ID: "{0} Lanjut"
+core.po#127
+EN: "{0} Okay"
+EXISTING_ID: "{0} Oke"
+core.po#128
+EN: "Obtained {0} {1}"
+EXISTING_ID: "Mendapatkan {0} {1}"
+core.po#129
+EN: "Designed By"
+EXISTING_ID: "Dirancang Oleh"
+core.po#130
+EN: "Art"
+EXISTING_ID: "Seni"
+core.po#131
+EN: "Programming"
+EXISTING_ID: "Pemrograman"
+core.po#132
+EN: "Playtesting"
+EXISTING_ID: "Uji Main"
+core.po#133
+EN: "Fonts"
+EXISTING_ID: "Font"
+core.po#134
+EN: "UI Design"
+EXISTING_ID: "Desain UI"
+core.po#135
+EN: "Additional UI Design"
+EXISTING_ID: "Desain UI Tambahan"
+core.po#136
+EN: "Paper Lily Logo"
+core.po#137
+EN: "Paper Lily OST"
+core.po#138
+EN: "Music"
+EXISTING_ID: "Musik"
+core.po#139
+EN: "Additional Music"
+EXISTING_ID: "Musik Tambahan"
+core.po#140
+EN: "SFX"
+core.po#141
+EN: "Additional Shaders & Special Effects"
+EXISTING_ID: "Shader & Efek Spesial Tambahan"
+core.po#142
+EN: "Japanese Communications"
+EXISTING_ID: "Komunikasi Bahasa Jepang"
+core.po#143
+EN: "Korean Communications"
+EXISTING_ID: "Komunikasi Bahasa Korea"
+core.po#144
+EN: "Additional Assets"
+EXISTING_ID: "Aset Tambahan"
+core.po#145
+EN: "Special Thanks"
+EXISTING_ID: "Terima Kasih Khusus"
+core.po#146
+EN: "Created By"
+EXISTING_ID: "Dibuat Oleh"
+core.po#147
+EN: "Made Using"
+EXISTING_ID: "Dibuat Dengan"
+core.po#148
+EN: "Godot Engine"
+core.po#149
+EN: "Thank You for Playing!"
+EXISTING_ID: "Terima Kasih Sudah Bermain!"
+core.po#150
+EN: "You Died"
+EXISTING_ID: "Kamu Mati"
+core.po#151
+EN: "Retry"
+EXISTING_ID: "Coba Lagi"
+core.po#152
+EN: "Give Up"
+EXISTING_ID: "Menyerah"
+
+## FILE characters.po (27 entries)
+characters.po#0
+EN: "Alba"
+characters.po#1
+EN: "Annie"
+characters.po#2
+EN: "Aoi"
+characters.po#3
+EN: "Mother?"
+EXISTING_ID: "Mama?"
+characters.po#4
+EN: "Bunny"
+EXISTING_ID: "Kelinci"
+characters.po#5
+EN: "Cashier"
+EXISTING_ID: "Kasir"
+characters.po#6
+EN: "Yellow Moth"
+EXISTING_ID: "Ngengat Kuning"
+characters.po#7
+EN: "White Moth"
+EXISTING_ID: "Ngengat Putih"
+characters.po#8
+EN: "Girl A"
+EXISTING_ID: "Gadis A"
+characters.po#9
+EN: "Girl B"
+EXISTING_ID: "Gadis B"
+characters.po#10
+EN: "Spider"
+EXISTING_ID: "Laba-laba"
+characters.po#11
+EN: "Caterpillar"
+EXISTING_ID: "Ulat"
+characters.po#12
+EN: "Hiro"
+characters.po#13 [characters.name.hoodie]
+EN: "???"
+characters.po#14
+EN: "Kat"
+characters.po#15
+EN: "Kett"
+characters.po#16
+EN: "Kozmo"
+characters.po#17
+EN: "Lacie"
+characters.po#18
+EN: "Milion"
+characters.po#19
+EN: "Miss Knives"
+characters.po#20
+EN: "Saki"
+characters.po#21
+EN: "Juli"
+characters.po#22
+EN: "Kaya"
+characters.po#23
+EN: "Rune"
+characters.po#24
+EN: "Sai"
+characters.po#25
+EN: "Shadow Girl"
+EXISTING_ID: "Gadis Bayangan"
+characters.po#26 [characters.name.unknown]
+EN: "???"
+
+## FILE ch1.po (61 entries)
+ch1.po#0
+EN: "This is a demo.\nIt might not properly represent the quality of the final product."
+EXISTING_ID: "Ini adalah demo.\nVersi ini mungkin tidak sepenuhnya mewakili kualitas produk akhirnya."
+ch1.po#1
+EN: "This game may contain flashing lights and effects,\nas well as depictions of violence and strong language."
+EXISTING_ID: "Game ini mungkin mengandung cahaya dan efek yang berkedip,\nserta penggambaran kekerasan dan bahasa yang kasar."
+ch1.po#2
+EN: "Video Creators and Streamers"
+EXISTING_ID: "Kreator Video dan Streamer"
+ch1.po#3
+EN: "Commenters and Reviewers"
+EXISTING_ID: "Pemberi Komentar dan Pengulas"
+ch1.po#4
+EN: "Our Families and Friends"
+EXISTING_ID: "Keluarga dan Teman-Teman Kami"
+ch1.po#5
+EN: "Additional Thanks"
+EXISTING_ID: "Terima Kasih Tambahan"
+ch1.po#6
+EN: "To our fans for waiting patiently"
+EXISTING_ID: "Untuk para penggemar kami yang menunggu dengan sabar"
+ch1.po#7
+EN: "To Kaiyo's mom and dad for their unwavering support"
+EXISTING_ID: "Untuk ayah dan ibu Kaiyo atas dukungan mereka yang tak tergoyahkan"
+ch1.po#8
+EN: "To those who sent an encouraging email"
+EXISTING_ID: "Untuk mereka yang mengirim email penyemangat"
+ch1.po#9
+EN: "And to You!"
+EXISTING_ID: "Dan untuk Kamu!"
+ch1.po#10
+EN: "Thank you for playing..."
+EXISTING_ID: "Terima kasih sudah bermain..."
+ch1.po#11
+EN: "See you in Chapter 2!"
+EXISTING_ID: "Sampai jumpa di Chapter 2!"
+ch1.po#12
+EN: "Miss Knives Original Design"
+EXISTING_ID: "Desain Asli Miss Knives"
+ch1.po#13
+EN: "Miss Knives Contest Winners"
+EXISTING_ID: "Pemenang Kontes Miss Knives"
+ch1.po#14
+EN: "Cabbage Masters"
+EXISTING_ID: "Para Master Kubis"
+ch1.po#15
+EN: "Note from the devs:\nCongratulations for getting this far in the Paper Lily story!\nThank you so much for your support and enthusiasm for this little world we created. Please don't hesitate to leave a review if you have the time, it helps immensely.\n\nWe're still only two idiots making this game, so if you want to support future development please consider purchasing the supporter pack!"
+EXISTING_ID: "Catatan dari para dev:\nSelamat sudah sejauh ini di cerita Paper Lily!\nTerima kasih banyak atas dukungan dan antusiasme kalian untuk dunia kecil yang kami buat ini. Kalau ada waktu, jangan ragu untuk meninggalkan ulasan, itu sangat membantu.\n\nKami cuma dua orang bodoh yang membuat game ini, jadi kalau kalian ingin mendukung pengembangan selanjutnya, pertimbangkan untuk membeli supporter pack!"
+ch1.po#16
+EN: "True End 1-1 - Against All Odds"
+EXISTING_ID: "True End 1-1 - Melawan Segala Rintangan"
+ch1.po#17
+EN: "Change into uniform"
+EXISTING_ID: "Ganti ke seragam"
+ch1.po#18
+EN: "Change into indoor clothes"
+EXISTING_ID: "Ganti ke pakaian rumah"
+ch1.po#19
+EN: "Don't change"
+EXISTING_ID: "Jangan ganti"
+ch1.po#20
+EN: "Things to do"
+EXISTING_ID: "Yang harus dilakukan"
+ch1.po#21
+EN: "(before I die)"
+EXISTING_ID: "(sebelum aku mati)"
+ch1.po#22
+EN: "- Go out"
+EXISTING_ID: "- Keluar rumah"
+ch1.po#23
+EN: "- Eat the meal mom left me"
+EXISTING_ID: "- Makan masakan yang Mama tinggalkan"
+ch1.po#24
+EN: "- Fill up the bird feeder"
+EXISTING_ID: "- Mengisi tempat makan burung"
+ch1.po#25
+EN: "- Feed my Tamaghost"
+EXISTING_ID: "- Memberi makan Tamaghostku"
+ch1.po#26
+EN: "- Say goodbye to Hiro"
+EXISTING_ID: "- Berpamitan dengan Hiro"
+ch1.po#27
+EN: "A coffee and a flan"
+EXISTING_ID: "Kopi dan flan"
+ch1.po#28
+EN: "A coffee and macarons"
+EXISTING_ID: "Kopi dan macaron"
+ch1.po#29
+EN: "A coffee and an eclair"
+EXISTING_ID: "Kopi dan eclair"
+ch1.po#30
+EN: "A tea and a flan"
+EXISTING_ID: "Teh dan flan"
+ch1.po#31
+EN: "A tea and macarons"
+EXISTING_ID: "Teh dan macaron"
+ch1.po#32
+EN: "A tea and an eclair"
+EXISTING_ID: "Teh dan eclair"
+ch1.po#33
+EN: "A milkshake and a flan"
+EXISTING_ID: "Milkshake dan flan"
+ch1.po#34
+EN: "A milkshake and macarons"
+EXISTING_ID: "Milkshake dan macaron"
+ch1.po#35
+EN: "A milkshake and an eclair"
+EXISTING_ID: "Milkshake dan eclair"
+ch1.po#36
+EN: "???"
+ch1.po#37
+EN: "Girl A"
+EXISTING_ID: "Gadis A"
+ch1.po#38
+EN: "Girl B"
+EXISTING_ID: "Gadis B"
+ch1.po#39
+EN: "Man"
+EXISTING_ID: "Pria"
+ch1.po#40
+EN: "Lady"
+EXISTING_ID: "Wanita"
+ch1.po#41
+EN: "Child"
+EXISTING_ID: "Anak"
+ch1.po#42 [misc.characters.npc_f]
+EN: "Mother"
+EXISTING_ID: "Ibu"
+ch1.po#43
+EN: "Student"
+EXISTING_ID: "Murid"
+ch1.po#44
+EN: "Bully"
+EXISTING_ID: "Pembully"
+ch1.po#45
+EN: "Everyone"
+EXISTING_ID: "Semua Orang"
+ch1.po#46 [misc.characters.mother]
+EN: "Mother"
+EXISTING_ID: "Mama"
+ch1.po#47
+EN: "Father"
+EXISTING_ID: "Papa"
+ch1.po#48
+EN: "Neighbor"
+EXISTING_ID: "Tetangga"
+ch1.po#49
+EN: "Long-Faced Monster"
+EXISTING_ID: "Monster Berwajah Panjang"
+ch1.po#50
+EN: "One-Eyed Monster"
+EXISTING_ID: "Monster Bermata Satu"
+ch1.po#51
+EN: "Doctor?"
+EXISTING_ID: "Dokter?"
+ch1.po#52
+EN: "Voice 1"
+EXISTING_ID: "Suara 1"
+ch1.po#53
+EN: "Voice 2"
+EXISTING_ID: "Suara 2"
+ch1.po#54
+EN: "Voice 3"
+EXISTING_ID: "Suara 3"
+ch1.po#55
+EN: "Prisoner"
+EXISTING_ID: "Tahanan"
+ch1.po#56
+EN: "Miss Knives (Young)"
+EXISTING_ID: "Miss Knives (Muda)"
+ch1.po#57
+EN: "Iris"
+ch1.po#58
+EN: "Boy 1"
+EXISTING_ID: "Anak Laki-laki 1"
+ch1.po#59
+EN: "Boy 2"
+EXISTING_ID: "Anak Laki-laki 2"
+ch1.po#60
+EN: "Boy 3"
+EXISTING_ID: "Anak Laki-laki 3"
+
+## FILE items_ch1.po (230 entries)
+items_ch1.po#0
+EN: "Cellphone"
+items_ch1.po#1
+EN: "My personal phone. Hiro bought it for me."
+items_ch1.po#2 [items.name.ch1.todolist]
+EN: "To-Do List"
+items_ch1.po#3 [items.desc.ch1.todolist]
+EN: "A list of things I want to do before I die."
+items_ch1.po#4 [items.name.ch1.todolist_hidden]
+EN: "To-Do List"
+items_ch1.po#5 [items.desc.ch1.todolist_hidden]
+EN: "A list of things I want to do before I die."
+items_ch1.po#6
+EN: "Red Ribbon"
+items_ch1.po#7
+EN: "A soft and silky red ribbon."
+items_ch1.po#8
+EN: "Red Thread"
+items_ch1.po#9
+EN: "Some red thread from mother's sewing kit. The color matches my scarf."
+items_ch1.po#10
+EN: "Red Shoelaces"
+items_ch1.po#11
+EN: "From the shoe rack. Does something like this count?"
+items_ch1.po#12
+EN: "Red Paint"
+items_ch1.po#13
+EN: "A can of red paint. It's dusty."
+items_ch1.po#14
+EN: "Bird Food"
+items_ch1.po#15
+EN: "All-Natural Non-GMO Certified Organic Bird Food. It's as expensive as it sounds."
+items_ch1.po#16
+EN: "Red Marker"
+items_ch1.po#17
+EN: "A non-erasable alcohol-based red marker."
+items_ch1.po#18
+EN: "Lipstick"
+items_ch1.po#19
+EN: "Some red lipstick from mother's makeup set. It says \"Crimson Passion\"."
+items_ch1.po#20 [items.name.ch1.ritual_instructions]
+EN: "Ritual Letter"
+items_ch1.po#21 [items.desc.ch1.ritual_instructions]
+EN: "The ritual instructions I received."
+items_ch1.po#22 [items.name.ch1.ritual_instructions_hidden]
+EN: "Ritual Letter"
+items_ch1.po#23 [items.desc.ch1.ritual_instructions_hidden]
+EN: "The ritual instructions I received."
+items_ch1.po#24
+EN: "Table Salt"
+items_ch1.po#25
+EN: "\"For cooking and baking\". Salt can supposedly ward off spirits and such."
+items_ch1.po#26
+EN: "Notebook"
+items_ch1.po#27
+EN: "I keep my personal notes and papers I find here."
+items_ch1.po#28 [items.name.ch1.rune_jara]
+EN: "Rune"
+items_ch1.po#29
+EN: "A rune stone I bought from a shady online merchant."
+items_ch1.po#30 [items.name.ch1.rune_uruz]
+EN: "Rune"
+items_ch1.po#31 [items.desc.ch1.rune_uruz]
+EN: "A rune stone I found."
+items_ch1.po#32 [items.name.ch1.rune_ansuz]
+EN: "Rune"
+items_ch1.po#33 [items.desc.ch1.rune_ansuz]
+EN: "A rune stone I found."
+items_ch1.po#34 [items.name.ch1.rune_raidho]
+EN: "Rune"
+items_ch1.po#35 [items.desc.ch1.rune_raidho]
+EN: "A rune stone I found."
+items_ch1.po#36 [items.name.ch1.rune_algiz]
+EN: "Rune"
+items_ch1.po#37 [items.desc.ch1.rune_algiz]
+EN: "A rune stone I found."
+items_ch1.po#38
+EN: "Blue Sign"
+items_ch1.po#39
+EN: "It says \"Daylight Gate\"."
+items_ch1.po#40
+EN: "Pack of Chips"
+items_ch1.po#41
+EN: "Looks like regular potato chips. The brand is literally called \"Harmless Snack\"."
+items_ch1.po#42
+EN: "Chocolate Bar"
+items_ch1.po#43
+EN: "Looks like a bar of chocolate. The brand is literally called \"Harmless Snack\"."
+items_ch1.po#44
+EN: "Bug Net"
+items_ch1.po#45
+EN: "A bug net Rune gave me. I don't know what I'll do with it."
+items_ch1.po#46
+EN: "Empty Lamp"
+items_ch1.po#47
+EN: "The case of a street lamp. It has nothing inside."
+items_ch1.po#48
+EN: "Lamp with Fireflies"
+items_ch1.po#49
+EN: "A street lamp full of fireflies."
+items_ch1.po#50
+EN: "Empty Jar"
+items_ch1.po#51
+EN: "A jar with nothing inside."
+items_ch1.po#52
+EN: "Jar of Fireflies"
+items_ch1.po#53
+EN: "A jar full of fireflies."
+items_ch1.po#54
+EN: "Bolt Cutter"
+items_ch1.po#55
+EN: "A bolt cutter Rune gave me. Looks strong."
+items_ch1.po#56
+EN: "Fish"
+items_ch1.po#57
+EN: "A fish thing I purchased from a merchant. I don't think I should eat this."
+items_ch1.po#58
+EN: "Jar of Slugs"
+items_ch1.po#59
+EN: "A jar of slugs. Heavy."
+items_ch1.po#60
+EN: "Stone Curse Notes"
+items_ch1.po#61
+EN: "Notes explaining a ritual to remove a \"Stone Curse\"."
+items_ch1.po#62
+EN: "Artistic Pot"
+items_ch1.po#63
+EN: "A pot I found. Hopefully it works as a new head for Kozmo."
+items_ch1.po#64
+EN: "Stone Curse Cure"
+items_ch1.po#65
+EN: "A sort of potion I made. It should cure a simple stone curse."
+items_ch1.po#66
+EN: "Weird Sculpture"
+items_ch1.po#67
+EN: "A thing I found. I'm almost a bit ashamed of having to give this to Kozmo."
+items_ch1.po#68
+EN: "Teapot-Shaped Head"
+items_ch1.po#69
+EN: "It came off the sculptor. It's empty inside."
+items_ch1.po#70
+EN: "Artist's Flower"
+items_ch1.po#71
+EN: "It came off the sculptor. It smells good."
+items_ch1.po#72
+EN: "Cursed Tree Bark"
+items_ch1.po#73
+EN: "A piece I tore off a tree. Allegedly cursed."
+items_ch1.po#74
+EN: "Ink Mushrooms"
+items_ch1.po#75
+EN: "Black mushrooms."
+items_ch1.po#76
+EN: "Lit Candle"
+items_ch1.po#77 [items.desc.ch1.candleman_candle]
+EN: "A candle I took from a statue at the sculptor's house."
+items_ch1.po#78
+EN: "Unlit Candle"
+items_ch1.po#79 [items.desc.ch1.candleman_candle_unlit]
+EN: "A candle I took from a statue at the sculptor's house."
+items_ch1.po#80
+EN: "Blue Candle"
+items_ch1.po#81
+EN: "A candle that the candle person gave to me."
+items_ch1.po#82
+EN: "AC Adapter"
+items_ch1.po#83
+EN: "A power plug adapter. It converts a 3-prong plug for a 2-prong socket."
+items_ch1.po#84
+EN: "Scissors"
+items_ch1.po#85
+EN: "A pair of scissors. Pointy!"
+items_ch1.po#86
+EN: "Padlock Key"
+items_ch1.po#87
+EN: "A key that should open the gate with the warning sign."
+items_ch1.po#88
+EN: "Caterpillar"
+items_ch1.po#89
+EN: "The moths asked me to get rid of him for a reward."
+items_ch1.po#90
+EN: "Treasure Hunter's Letter"
+items_ch1.po#91
+EN: "A letter I found under a statue."
+items_ch1.po#92
+EN: "Treasure Hunter's Note 1"
+items_ch1.po#93 [items.desc.ch1.hunter_note_1]
+EN: "A note I found. It talks about the Locked Site."
+items_ch1.po#94
+EN: "Treasure Hunter's Note 2"
+items_ch1.po#95 [items.desc.ch1.hunter_note_2]
+EN: "A note I found. It talks about the Locked Site."
+items_ch1.po#96
+EN: "Treasure Hunter's Note 3"
+items_ch1.po#97 [items.desc.ch1.hunter_note_3]
+EN: "A note I found. It talks about the Locked Site."
+items_ch1.po#98
+EN: "Treasure Hunter's Note 4"
+items_ch1.po#99 [items.desc.ch1.hunter_note_4]
+EN: "A note I found. It talks about the Locked Site."
+items_ch1.po#100
+EN: "Secret Passage Code"
+items_ch1.po#101
+EN: "Contains the code to open the secret passage under Red's house."
+items_ch1.po#102
+EN: "Boat Paddle"
+items_ch1.po#103
+EN: "Perfect for rowing a boat."
+items_ch1.po#104
+EN: "Injured Bunny"
+items_ch1.po#105
+EN: "It couldn't run away, so now it's in my inventory. Looks like it has a broken leg."
+items_ch1.po#106
+EN: "Lavender Flower"
+items_ch1.po#107
+EN: "Smells like laundry."
+items_ch1.po#108
+EN: "Goldfish"
+items_ch1.po#109
+EN: "Dead Goldfish"
+items_ch1.po#110
+EN: "Might have been better off where it was."
+items_ch1.po#111
+EN: "Black Algae"
+items_ch1.po#112 [items.desc.ch1.lakeside_algae_black]
+EN: "Some algae I fished from the bottom of the lake."
+items_ch1.po#113
+EN: "Blue Algae"
+items_ch1.po#114 [items.desc.ch1.lakeside_algae_blue]
+EN: "Some algae I fished from the bottom of the lake."
+items_ch1.po#115
+EN: "Green Algae"
+items_ch1.po#116 [items.desc.ch1.lakeside_algae_green]
+EN: "Some algae I fished from the bottom of the lake."
+items_ch1.po#117
+EN: "Pink Petals"
+items_ch1.po#118 [items.desc.ch1.lakeside_petals_pink]
+EN: "Some flower petals I found."
+items_ch1.po#119
+EN: "Purple Petals"
+items_ch1.po#120 [items.desc.ch1.lakeside_petals_purple]
+EN: "Some flower petals I found."
+items_ch1.po#121
+EN: "White Petals"
+items_ch1.po#122 [items.desc.ch1.lakeside_petals_white]
+EN: "Some flower petals I found."
+items_ch1.po#123
+EN: "Handle (Square)"
+items_ch1.po#124
+EN: "A purple handle for a valve mechanism. The protrusion is square-shaped."
+items_ch1.po#125
+EN: "Handle (Pentagon)"
+items_ch1.po#126
+EN: "A red handle for a valve mechanism. The protrusion is pentagon-shaped."
+items_ch1.po#127
+EN: "Handle (Star)"
+items_ch1.po#128
+EN: "A yellow handle for a valve mechanism. The protrusion is shaped like a 5-point star."
+items_ch1.po#129
+EN: "Handle (Diamond)"
+items_ch1.po#130
+EN: "A white handle for a valve mechanism. The protrusion is diamond-shaped."
+items_ch1.po#131
+EN: "Fuse (5)"
+items_ch1.po#132
+EN: "Fuse (10)"
+items_ch1.po#133
+EN: "Fuse (15)"
+items_ch1.po#134
+EN: "Fuse (20)"
+items_ch1.po#135
+EN: "Fuse (25)"
+items_ch1.po#136
+EN: "Fuse (40)"
+items_ch1.po#137
+EN: "_____"
+items_ch1.po#138
+EN: "It's sharp."
+items_ch1.po#139
+EN: "Iron Key"
+items_ch1.po#140
+EN: "A fairly large metallic key."
+items_ch1.po#141
+EN: "Copper Key"
+items_ch1.po#142
+EN: "A regular key. It probably opens a door somewhere."
+items_ch1.po#143
+EN: "Bucket"
+items_ch1.po#144
+EN: "A metallic bucket. It can transport various liquid substances."
+items_ch1.po#145
+EN: "Bucket of Water"
+items_ch1.po#146
+EN: "A bucket full of water. It's heavy."
+items_ch1.po#147
+EN: "Bucket of Special Water"
+items_ch1.po#148
+EN: "A bucket full of water. It comes from a special faucet in the forest."
+items_ch1.po#149
+EN: "Flat Screwdriver"
+items_ch1.po#150
+EN: "A simple screwdriver."
+items_ch1.po#151
+EN: "Coin"
+items_ch1.po#152
+EN: "A coin that's not quite like the ones back home."
+items_ch1.po#153
+EN: "Return Doorknob"
+items_ch1.po#154
+EN: "Apparently, this is my ticket back home. I purchased it online."
+items_ch1.po#155
+EN: "Doorknob With Flower"
+items_ch1.po#156
+EN: "A doorknob. I found this lying around."
+items_ch1.po#157 [items.name.ch1.doorknob_library_fragment]
+EN: "Doorknob Fragment"
+items_ch1.po#158 [items.desc.ch1.doorknob_library_fragment]
+EN: "Pieces of a doorknob. I can't put them back together on my own."
+items_ch1.po#159
+EN: "Gray Doorknob"
+items_ch1.po#160
+EN: "A doorknob. It has the same symbol as my letter."
+items_ch1.po#161
+EN: "White Doorknob"
+items_ch1.po#162
+EN: "A doorknob. It looks like a white lily."
+items_ch1.po#163
+EN: "Doorknob With Eye"
+items_ch1.po#164
+EN: "A doorknob I got from the moths. Can probably be used at that door with the slots."
+items_ch1.po#165 [items.name.ch1.doorknob_lighthouse_fragment]
+EN: "Doorknob Fragment"
+items_ch1.po#166 [items.desc.ch1.doorknob_lighthouse_fragment]
+EN: "Pieces of a doorknob. I can't put them back together on my own."
+items_ch1.po#167
+EN: "Paper Lily Folding Steps"
+items_ch1.po#168
+EN: "Instructions detailing how to fold a piece of paper to look like a lily flower."
+items_ch1.po#169
+EN: "Facility Map"
+items_ch1.po#170
+EN: "A map of the facility, drawn by someone."
+items_ch1.po#171
+EN: "Black Knife"
+items_ch1.po#172
+EN: "A fully black knife. It's still very sharp."
+items_ch1.po#173
+EN: "Knife"
+items_ch1.po#174
+EN: "A knife."
+items_ch1.po#175
+EN: "Human Foot"
+items_ch1.po#176
+EN: "A foot that used to belong to someone."
+items_ch1.po#177
+EN: "Sketchbook"
+items_ch1.po#178
+EN: "A sketchbook full of colors you splattered all over it."
+items_ch1.po#179 [items.name.ch1.mk_hand_mirror]
+EN: "Black Object"
+items_ch1.po#180
+EN: "An unknown circular object that's fully black. Feels like wood and glass."
+items_ch1.po#181
+EN: "Hand Mirror"
+items_ch1.po#182
+EN: "A wooden hand mirror."
+items_ch1.po#183 [items.name.ch1.mk_compress]
+EN: "Black Object"
+items_ch1.po#184
+EN: "An unknown object that's fully black. Feels like a piece of fabric."
+items_ch1.po#185
+EN: "Cold Compress"
+items_ch1.po#186
+EN: "A wet rag."
+items_ch1.po#187
+EN: "Eyeball"
+items_ch1.po#188
+EN: "An eyeball. The owner seems to have had golden eyes."
+items_ch1.po#189
+EN: "Small Key"
+items_ch1.po#190
+EN: "A small key. Looks like it could belong to a padlock or something similar."
+items_ch1.po#191 [items.name.ch1.mk_bedroom_key]
+EN: "Key"
+items_ch1.po#192 [items.desc.ch1.mk_bedroom_key]
+EN: "A key for something."
+items_ch1.po#193 [items.name.ch1.mk_key_wisteria]
+EN: "Key"
+items_ch1.po#194 [items.desc.ch1.mk_key_wisteria]
+EN: "A key for something."
+items_ch1.po#195
+EN: "Glass Jar"
+items_ch1.po#196
+EN: "A small glass jar. I found 3 of them."
+items_ch1.po#197
+EN: "Jar of Water"
+items_ch1.po#198
+EN: "A small glass jar full of water."
+items_ch1.po#199
+EN: "Jar of Red Pigment"
+items_ch1.po#200
+EN: "A small glass jar with red pigment. Needs water."
+items_ch1.po#201
+EN: "Jar of Yellow Pigment"
+items_ch1.po#202
+EN: "A small glass jar with yellow pigment. Needs water."
+items_ch1.po#203
+EN: "Jar of Blue Pigment"
+items_ch1.po#204
+EN: "A small glass jar with blue pigment. Needs water."
+items_ch1.po#205
+EN: "Jar of Red Paint"
+items_ch1.po#206
+EN: "A small glass jar with red paint."
+items_ch1.po#207
+EN: "Jar of Yellow Paint"
+items_ch1.po#208
+EN: "A small glass jar with yellow paint."
+items_ch1.po#209
+EN: "Jar of Blue Paint"
+items_ch1.po#210
+EN: "A small glass jar with blue paint."
+items_ch1.po#211
+EN: "Lighter"
+items_ch1.po#212
+EN: "A lighter."
+items_ch1.po#213
+EN: "Lock Pick"
+items_ch1.po#214
+EN: "A lock pick. I don't know how to use this..."
+items_ch1.po#215
+EN: "Rainbow Potion"
+items_ch1.po#216
+EN: "A strange potion. I wonder what it does..."
+items_ch1.po#217
+EN: "Temp. Rainbow Potion"
+items_ch1.po#218
+EN: "A strange potion that Spider directed me to. It has a shorter duration than the original one."
+items_ch1.po#219
+EN: "Lily"
+items_ch1.po#220
+EN: "A lily. I'm supposed to bring it home with me."
+items_ch1.po#221
+EN: "Flower"
+items_ch1.po#222
+EN: "Sewing Kit"
+items_ch1.po#223
+EN: "Cabbage"
+items_ch1.po#224
+EN: "Red Item I"
+items_ch1.po#225 [items.desc.global.reditem_1]
+EN: "A red item. I can't tell what it is."
+items_ch1.po#226
+EN: "Red Item II"
+items_ch1.po#227 [items.desc.global.reditem_2]
+EN: "A red item. I can't tell what it is."
+items_ch1.po#228
+EN: "Red Item III"
+items_ch1.po#229 [items.desc.global.reditem_3]
+EN: "A red item. I can't tell what it is."
+
+## FILE objectives_ch1.po (125 entries)
+objectives_ch1.po#0
+EN: "Go to your room"
+objectives_ch1.po#1
+EN: "This day needs to end. I want to lie in bed."
+objectives_ch1.po#2
+EN: "Find the ritual items"
+objectives_ch1.po#3
+EN: "I should gather the items that I'll need for the ritual. Shouldn't be too hard."
+objectives_ch1.po#4
+EN: "Something red to draw"
+objectives_ch1.po#5
+EN: "I need to find something red to paint or mark the front of the house with."
+objectives_ch1.po#6
+EN: "Something red to tie"
+objectives_ch1.po#7
+EN: "I need to find something red to tie onto the phone cord."
+objectives_ch1.po#8
+EN: "Prepare the ritual"
+objectives_ch1.po#9
+EN: "I need to prepare the ritual before night time."
+objectives_ch1.po#10
+EN: "Paint symbol"
+objectives_ch1.po#11
+EN: "I need to paint a symbol on the front door of the house. I hope no one will see me..."
+objectives_ch1.po#12
+EN: "Tie string on phone cord"
+objectives_ch1.po#13
+EN: "I need to tie a red ribbon on the cord of my landline phone in the kitchen."
+objectives_ch1.po#14
+EN: "Set alarm clock"
+objectives_ch1.po#15
+EN: "I need to set an alarm for midnight."
+objectives_ch1.po#16
+EN: "Get the ritual reversal instructions"
+objectives_ch1.po#17
+EN: "I messed up the ritual. I need to undo it by following the steps I left at my PC."
+objectives_ch1.po#18
+EN: "Undo the ritual"
+objectives_ch1.po#19
+EN: "I need to undo the ritual for my own safety."
+objectives_ch1.po#20
+EN: "Untie red string"
+objectives_ch1.po#21
+EN: "Add salt to front door"
+objectives_ch1.po#22
+EN: "Add salt to back door"
+objectives_ch1.po#23
+EN: "Add salt to garage door"
+objectives_ch1.po#24
+EN: "Go to sleep"
+objectives_ch1.po#25
+EN: "The ritual reversal is complete. There's nothing left to do other than to get in bed."
+objectives_ch1.po#26
+EN: "Talk to Hiro"
+objectives_ch1.po#27
+EN: "I need to tell Hiro to leave the house..."
+objectives_ch1.po#28
+EN: "Get in bed"
+objectives_ch1.po#29
+EN: "Apparently, I need to lie in bed until the alarm goes off."
+objectives_ch1.po#30
+EN: "Call the Bus"
+objectives_ch1.po#31
+EN: "I need to call the bus. The phone number I should dial is 999281#0."
+objectives_ch1.po#32
+EN: "Take the Bus"
+objectives_ch1.po#33
+EN: "Get on the bus. Hurry!"
+objectives_ch1.po#34
+EN: "Look Around"
+objectives_ch1.po#35
+EN: "I arrived somewhere. What do I do now?"
+objectives_ch1.po#36
+EN: "Explore the Forest"
+objectives_ch1.po#37
+EN: "I arrived at my destination. Can I find someone to help me?"
+objectives_ch1.po#38
+EN: "Rotate the Signs"
+objectives_ch1.po#39
+EN: "I think I can open up a path towards the Daylight Gate if I rotate the blue signs towards the correct direction."
+objectives_ch1.po#40
+EN: "Open the Daylight Gate"
+objectives_ch1.po#41
+EN: "There's a gate impeding my progress. I need to find a way to open it."
+objectives_ch1.po#42 [objectives.name.ch1.forest_station_sign]
+EN: "Restore the Sign"
+objectives_ch1.po#43
+EN: "A sign is missing from the front of the station. If I find it, I should put it back in place."
+objectives_ch1.po#44 [objectives.name.ch1.forest_station_sign_2]
+EN: "Restore the Sign"
+objectives_ch1.po#45
+EN: "I found a blue sign. I should put it back in its spot in front of the station."
+objectives_ch1.po#46
+EN: "Pick the Right Path"
+objectives_ch1.po#47
+EN: "There are three paths in front of me, and a ticket as a hint for which one to pick..."
+objectives_ch1.po#48
+EN: "Enter the Locked Site"
+objectives_ch1.po#49
+EN: "Seems like the only way north might be through the Locked Site."
+objectives_ch1.po#50
+EN: "Find a Light"
+objectives_ch1.po#51
+EN: "Apparently, I'll' need a light to walk into the Locked Site."
+objectives_ch1.po#52
+EN: "Find 3 Keys"
+objectives_ch1.po#53
+EN: "I found clues to the location of the three keys for the padlocks:\n-Behind a tree\n-In a cactus pot\n-Under a fake rug"
+objectives_ch1.po#54
+EN: "Key 1"
+objectives_ch1.po#55
+EN: "Key 2"
+objectives_ch1.po#56
+EN: "Key 3"
+objectives_ch1.po#57
+EN: "Find an Exit"
+objectives_ch1.po#58
+EN: "You're trapped inside the fairy ring. Find a way out!"
+objectives_ch1.po#59
+EN: "Find a Head"
+objectives_ch1.po#60
+EN: "Find a new head for Kozmo. Hurry, he seems in danger!"
+objectives_ch1.po#61
+EN: "Give the new head to Kozmo"
+objectives_ch1.po#62
+EN: "Kozmo needs his new head. Hurry!"
+objectives_ch1.po#63
+EN: "Find the Lighthouse"
+objectives_ch1.po#64
+EN: "By continuing north through the forest, I should be able to find the lighthouse at some point."
+objectives_ch1.po#65
+EN: "Find Paddles"
+objectives_ch1.po#66
+EN: "There's a boat I can take to continue north, but I need paddles."
+objectives_ch1.po#67
+EN: "Get Rid of the Monster"
+objectives_ch1.po#68
+EN: "There's a boat I can take to continue north, but a monster is guarding it."
+objectives_ch1.po#69
+EN: "Take the Boat"
+objectives_ch1.po#70
+EN: "Taking the boat might be the only way to continue north."
+objectives_ch1.po#71
+EN: "Get Rid of the Caterpillar"
+objectives_ch1.po#72
+EN: "The moths will reward me with a doorknob if I get rid of it..."
+objectives_ch1.po#73
+EN: "Get Your Reward"
+objectives_ch1.po#74
+EN: "The moths should reward me with a doorknob now."
+objectives_ch1.po#75
+EN: "Use the Doorknob"
+objectives_ch1.po#76
+EN: "I got a doorknob from the moths. It seems to be the only way forward."
+objectives_ch1.po#77
+EN: "Escape your prison"
+objectives_ch1.po#78
+EN: "I woke up in a strange prison cell. I need to get out of here."
+objectives_ch1.po#79
+EN: "Investigate the facility"
+objectives_ch1.po#80
+EN: "Explore this place."
+objectives_ch1.po#81
+EN: "Find a way to go deeper down"
+objectives_ch1.po#82
+EN: "The only way out of the facility is by going deeper down, according to Rune."
+objectives_ch1.po#83
+EN: "Lower the water level"
+objectives_ch1.po#84
+EN: "In order to go deeper, the water level may need to be lowered somehow."
+objectives_ch1.po#85
+EN: "Fix the elevator"
+objectives_ch1.po#86
+EN: "In order to go deeper, the elevator could perhaps be fixed."
+objectives_ch1.po#87
+EN: "Find the cursed door"
+objectives_ch1.po#88
+EN: "Rune said there should be a cursed door that leads outside, somewhere deep in this facility."
+objectives_ch1.po#89
+EN: "Find an exit"
+objectives_ch1.po#90
+EN: "Find a way to leave this strange house."
+objectives_ch1.po#91
+EN: "Find your items"
+objectives_ch1.po#92
+EN: "Find out what happened to your items and retrieve them."
+objectives_ch1.po#93
+EN: "Help Sai escape"
+objectives_ch1.po#94
+EN: "Find a way to unlock the cage Sai is in."
+objectives_ch1.po#95
+EN: "Find and Unseal 5 Special Items"
+objectives_ch1.po#96
+EN: "Miss Knives keeps 5 important items in her house. I need to find and unseal each of them."
+objectives_ch1.po#97
+EN: "Ask Spider What To Do Next"
+objectives_ch1.po#98
+EN: "I have the 5 items, but I don't know what to do with them."
+objectives_ch1.po#99
+EN: "Find a Lighter"
+objectives_ch1.po#100
+EN: "I need to find something to start a fire with."
+objectives_ch1.po#101
+EN: "Burn the 5 Special Items"
+objectives_ch1.po#102
+EN: "I need to burn the items in the correct order. There's a fireplace I could use."
+objectives_ch1.po#103
+EN: "Bring Alcohol to the Plant"
+objectives_ch1.po#104
+EN: "One of the plants requires alcohol (or water)."
+objectives_ch1.po#105
+EN: "Bring Food to the Plant"
+objectives_ch1.po#106
+EN: "One of the plants requires to be fed. Meat is recommended."
+objectives_ch1.po#107
+EN: "Play Music for the Plant"
+objectives_ch1.po#108
+EN: "One of the plants requires music."
+objectives_ch1.po#109
+EN: "Bring Flowers to the Plant"
+objectives_ch1.po#110
+EN: "One of the plants requires a flower crown."
+objectives_ch1.po#111
+EN: "Perform the Paper Lily ritual"
+objectives_ch1.po#112
+EN: "In order to open the door, the letter needs to be folded into a paper lily and placed in the jar."
+objectives_ch1.po#113
+EN: "Go through the door"
+objectives_ch1.po#114
+EN: "The door is open. I can go home."
+objectives_ch1.po#115 [objectives.name.ch1.blackpass_1_leave]
+EN: "Get to the Wardrobe"
+objectives_ch1.po#116 [objectives.desc.ch1.blackpass_1_leave]
+EN: "I can only wake up from these dreams when I reach the large wardrobe at the end."
+objectives_ch1.po#117 [objectives.name.ch1.blackpass_2_leave]
+EN: "Get to the Wardrobe"
+objectives_ch1.po#118 [objectives.desc.ch1.blackpass_2_leave]
+EN: "I can only wake up from these dreams when I reach the large wardrobe at the end."
+objectives_ch1.po#119 [objectives.name.ch1.blackpass_3_leave]
+EN: "Get to the Wardrobe"
+objectives_ch1.po#120 [objectives.desc.ch1.blackpass_3_leave]
+EN: "I can only wake up from these dreams when I reach the large wardrobe at the end."
+objectives_ch1.po#121 [objectives.name.ch1.blackpass_4_leave]
+EN: "Get to the Wardrobe"
+objectives_ch1.po#122 [objectives.desc.ch1.blackpass_4_leave]
+EN: "I can only wake up from these dreams when I reach the large wardrobe at the end."
+objectives_ch1.po#123
+EN: "Find a _____ for mom"
+objectives_ch1.po#124
+EN: "It's in a closet in the garage."
+
+## FILE events_Prologue_Classroom_1.po (52 entries)
+events_Prologue_Classroom_1.po#0
+EN: "I think I'll just do it later."
+events_Prologue_Classroom_1.po#1
+EN: "That was easy."
+events_Prologue_Classroom_1.po#2
+EN: "This isn't the right classroom for that."
+events_Prologue_Classroom_1.po#3
+EN: "The path is already drawn."
+events_Prologue_Classroom_1.po#4
+EN: "Not yet. I'd rather make sure I have everything I need first."
+events_Prologue_Classroom_1.po#5
+EN: "Not yet. I want to finish preparing the classrooms first."
+events_Prologue_Classroom_1.po#6
+EN: "There's some chalk here."
+events_Prologue_Classroom_1.po#7 [events.Prologue_Classroom_1.item_chalk_get.choice]
+EN: "Take it?"
+events_Prologue_Classroom_1.po#8 [events.Prologue_Classroom_1.item_chalk_get.choice.Take it?]
+EN: "Yes"
+events_Prologue_Classroom_1.po#9 [events.Prologue_Classroom_1.item_chalk_get.choice.Take it?]
+EN: "No"
+events_Prologue_Classroom_1.po#10
+EN: "I'd rather not get into anymore trouble than I already am."
+events_Prologue_Classroom_1.po#11
+EN: "This is my desk. I keep all kinds of cool stuff here."
+events_Prologue_Classroom_1.po#12
+EN: "This might be useful."
+events_Prologue_Classroom_1.po#13
+EN: "Take Dusty Hairpin?"
+events_Prologue_Classroom_1.po#14 [events.Prologue_Classroom_1.item_hairpin_get.choice.Take Dusty Hairpin?]
+EN: "Yes"
+events_Prologue_Classroom_1.po#15 [events.Prologue_Classroom_1.item_hairpin_get.choice.Take Dusty Hairpin?]
+EN: "No"
+events_Prologue_Classroom_1.po#16
+EN: "There's nothing else of use for today."
+events_Prologue_Classroom_1.po#17
+EN: "My desk. I don't need anything from it right now."
+events_Prologue_Classroom_1.po#18
+EN: "Burning the school down is not part of the ritual."
+events_Prologue_Classroom_1.po#19
+EN: "There's a pair of scissors here."
+events_Prologue_Classroom_1.po#20
+EN: "Take Scissors?"
+events_Prologue_Classroom_1.po#21 [events.Prologue_Classroom_1.item_scissors.choice.Take Scissors?]
+EN: "Yes"
+events_Prologue_Classroom_1.po#22 [events.Prologue_Classroom_1.item_scissors.choice.Take Scissors?]
+EN: "No"
+events_Prologue_Classroom_1.po#23
+EN: "It's already done."
+events_Prologue_Classroom_1.po#24
+EN: "This isn't the time for that."
+events_Prologue_Classroom_1.po#25
+EN: "Return scissors?"
+events_Prologue_Classroom_1.po#26 [events.Prologue_Classroom_1.item_scissors_on_shelf.choice.Return scissors?]
+EN: "Yes"
+events_Prologue_Classroom_1.po#27 [events.Prologue_Classroom_1.item_scissors_on_shelf.choice.Return scissors?]
+EN: "No"
+events_Prologue_Classroom_1.po#28
+EN: "Some geometry books."
+events_Prologue_Classroom_1.po#29
+EN: "A clean chalkboard."
+events_Prologue_Classroom_1.po#30
+EN: "A wooden desk."
+events_Prologue_Classroom_1.po#31
+EN: "A paper slip with rules for students."
+events_Prologue_Classroom_1.po#32
+EN: "There's no time for rules right now."
+events_Prologue_Classroom_1.po#33
+EN: "Some classroom attendance sheets and schedules."
+events_Prologue_Classroom_1.po#34
+EN: "A happy green plant."
+events_Prologue_Classroom_1.po#35
+EN: "The plant is no longer happy."
+events_Prologue_Classroom_1.po#36
+EN: "The teacher's podium."
+events_Prologue_Classroom_1.po#37
+EN: "Some boring textbooks."
+events_Prologue_Classroom_1.po#38
+EN: "Some very thick, school-related books."
+events_Prologue_Classroom_1.po#39
+EN: "Some books and... chalk."
+events_Prologue_Classroom_1.po#40 [events.Prologue_Classroom_1.misc_shelf2b.choice]
+EN: "Take it?"
+events_Prologue_Classroom_1.po#41 [events.Prologue_Classroom_1.misc_shelf2b.choice.Take it?]
+EN: "Yes"
+events_Prologue_Classroom_1.po#42 [events.Prologue_Classroom_1.misc_shelf2b.choice.Take it?]
+EN: "No"
+events_Prologue_Classroom_1.po#43
+EN: "There's nothing else of use."
+events_Prologue_Classroom_1.po#44
+EN: "A simple trash can. Its contents look trashy."
+events_Prologue_Classroom_1.po#45 [events.Prologue_Classroom_1.misc_window1.dlg.narrator]
+EN: "The curtains should stay closed."
+events_Prologue_Classroom_1.po#46 [events.Prologue_Classroom_1.misc_window2.dlg.narrator]
+EN: "The curtains should stay closed."
+events_Prologue_Classroom_1.po#47 [events.Prologue_Classroom_1.misc_window3.dlg.narrator]
+EN: "The curtains should stay closed."
+events_Prologue_Classroom_1.po#48
+EN: "Should I sort the desks in this classroom now?"
+events_Prologue_Classroom_1.po#49 [events.Prologue_Classroom_1.move_enter.choice.Should I sort the desks in this classroom now?]
+EN: "Yes"
+events_Prologue_Classroom_1.po#50
+EN: "Not yet"
+events_Prologue_Classroom_1.po#51
+EN: "This should be easy."
+
+## FILE events_Prologue_Classroom_2.po (64 entries)
+events_Prologue_Classroom_2.po#0
+EN: "Maybe I'll explore somewhere else first."
+events_Prologue_Classroom_2.po#1
+EN: "There we go."
+events_Prologue_Classroom_2.po#2 [events.Prologue_Classroom_2.item_candles_on_desks_bottom.dlg.narrator]
+EN: "Candles are already set here."
+events_Prologue_Classroom_2.po#3 [events.Prologue_Classroom_2.item_candles_on_desks_bottom.dlg.narrator]
+EN: "It's not time for that yet."
+events_Prologue_Classroom_2.po#4 [events.Prologue_Classroom_2.item_candles_on_desks_top.dlg.narrator]
+EN: "Candles are already set here."
+events_Prologue_Classroom_2.po#5 [events.Prologue_Classroom_2.item_candles_on_desks_top.dlg.narrator]
+EN: "It's not time for that yet."
+events_Prologue_Classroom_2.po#6
+EN: "The path is already drawn."
+events_Prologue_Classroom_2.po#7
+EN: "Not yet. I'd rather make sure I have everything I need first."
+events_Prologue_Classroom_2.po#8
+EN: "Not yet. I want to finish preparing the classrooms first."
+events_Prologue_Classroom_2.po#9
+EN: "Some broken chalk."
+events_Prologue_Classroom_2.po#10 [events.Prologue_Classroom_2.item_chalk_get.choice]
+EN: "Take it?"
+events_Prologue_Classroom_2.po#11 [events.Prologue_Classroom_2.item_chalk_get.choice.Take it?]
+EN: "Yes"
+events_Prologue_Classroom_2.po#12 [events.Prologue_Classroom_2.item_chalk_get.choice.Take it?]
+EN: "No"
+events_Prologue_Classroom_2.po#13
+EN: "I'd rather not get into anymore trouble than I already am."
+events_Prologue_Classroom_2.po#14
+EN: "This should do the trick."
+events_Prologue_Classroom_2.po#15
+EN: "Perfect!"
+events_Prologue_Classroom_2.po#16
+EN: "Totally. Nobody will even notice."
+events_Prologue_Classroom_2.po#17
+EN: "Let's do this."
+events_Prologue_Classroom_2.po#18
+EN: "Not yet."
+events_Prologue_Classroom_2.po#19 [events.Prologue_Classroom_2.item_lighter_on_candles_bottom.dlg.narrator]
+EN: "The candles are already lit."
+events_Prologue_Classroom_2.po#20 [events.Prologue_Classroom_2.item_lighter_on_candles_bottom.dlg.narrator]
+EN: "Burning the school down is not part of the ritual."
+events_Prologue_Classroom_2.po#21 [events.Prologue_Classroom_2.item_lighter_on_candles_top.dlg.narrator]
+EN: "The candles are already lit."
+events_Prologue_Classroom_2.po#22 [events.Prologue_Classroom_2.item_lighter_on_candles_top.dlg.narrator]
+EN: "Burning the school down is not part of the ritual."
+events_Prologue_Classroom_2.po#23
+EN: "It's already done."
+events_Prologue_Classroom_2.po#24
+EN: "This isn't the time for that."
+events_Prologue_Classroom_2.po#25
+EN: "A geography textbook."
+events_Prologue_Classroom_2.po#26
+EN: "Some textbooks you don't care about."
+events_Prologue_Classroom_2.po#27
+EN: "A clean chalkboard."
+events_Prologue_Classroom_2.po#28 [events.Prologue_Classroom_2.misc_desk_bottom.dlg.narrator]
+EN: "A wooden desk."
+events_Prologue_Classroom_2.po#29 [events.Prologue_Classroom_2.misc_desk_bottom.dlg.narrator]
+EN: "The candle burns warmly."
+events_Prologue_Classroom_2.po#30 [events.Prologue_Classroom_2.misc_desk_bottom.dlg.narrator]
+EN: "The candle is unlit."
+events_Prologue_Classroom_2.po#31 [events.Prologue_Classroom_2.misc_desk_top.dlg.narrator]
+EN: "A wooden desk."
+events_Prologue_Classroom_2.po#32 [events.Prologue_Classroom_2.misc_desk_top.dlg.narrator]
+EN: "The candle burns warmly."
+events_Prologue_Classroom_2.po#33 [events.Prologue_Classroom_2.misc_desk_top.dlg.narrator]
+EN: "The candle is unlit."
+events_Prologue_Classroom_2.po#34
+EN: "A model of Earth. It's fun to spin it."
+events_Prologue_Classroom_2.po#35
+EN: "A paper slip with a list of regulations."
+events_Prologue_Classroom_2.po#36
+EN: "No one reads these, why do they bother?"
+events_Prologue_Classroom_2.po#37
+EN: "Some classroom attendance sheets and schedules."
+events_Prologue_Classroom_2.po#38
+EN: "A happy green plant."
+events_Prologue_Classroom_2.po#39
+EN: "The plant is no longer happy."
+events_Prologue_Classroom_2.po#40
+EN: "The teacher's podium."
+events_Prologue_Classroom_2.po#41
+EN: "There's a useless history book as well."
+events_Prologue_Classroom_2.po#42
+EN: "Some boring textbooks."
+events_Prologue_Classroom_2.po#43
+EN: "Some very thick, school-related books."
+events_Prologue_Classroom_2.po#44
+EN: "Some books and... chalk."
+events_Prologue_Classroom_2.po#45 [events.Prologue_Classroom_2.misc_shelf2b.choice]
+EN: "Take it?"
+events_Prologue_Classroom_2.po#46 [events.Prologue_Classroom_2.misc_shelf2b.choice.Take it?]
+EN: "Yes"
+events_Prologue_Classroom_2.po#47 [events.Prologue_Classroom_2.misc_shelf2b.choice.Take it?]
+EN: "No"
+events_Prologue_Classroom_2.po#48
+EN: "There's nothing else of use."
+events_Prologue_Classroom_2.po#49
+EN: "A trash can. You feel uninclined to dig through it."
+events_Prologue_Classroom_2.po#50 [events.Prologue_Classroom_2.misc_window1.dlg.narrator]
+EN: "The curtains should stay closed."
+events_Prologue_Classroom_2.po#51
+EN: "Uh-oh. The curtains here are missing."
+events_Prologue_Classroom_2.po#52
+EN: "According to the ritual instructions, I need to black out all the rooms..."
+events_Prologue_Classroom_2.po#53
+EN: "But where will I find new curtains...?"
+events_Prologue_Classroom_2.po#54
+EN: "Maybe the theater club has some curtains I can borrow?"
+events_Prologue_Classroom_2.po#55
+EN: "Yeah, it does."
+events_Prologue_Classroom_2.po#56
+EN: "I hope these curtains will work."
+events_Prologue_Classroom_2.po#57
+EN: "I replaced the missing curtains. No need to mess with it anymore."
+events_Prologue_Classroom_2.po#58
+EN: "I need to block the light from this window."
+events_Prologue_Classroom_2.po#59 [events.Prologue_Classroom_2.misc_window3.dlg.narrator]
+EN: "The curtains should stay closed."
+events_Prologue_Classroom_2.po#60
+EN: "Should I sort the desks in this classroom now?"
+events_Prologue_Classroom_2.po#61 [events.Prologue_Classroom_2.move_enter.choice.Should I sort the desks in this classroom now?]
+EN: "Yes"
+events_Prologue_Classroom_2.po#62
+EN: "Not yet"
+events_Prologue_Classroom_2.po#63
+EN: "Let's get started."
+
+## FILE events_Prologue_Classroom_3.po (49 entries)
+events_Prologue_Classroom_3.po#0
+EN: "On second thought, I don't feel like it."
+events_Prologue_Classroom_3.po#1
+EN: "Phew!"
+events_Prologue_Classroom_3.po#2
+EN: "This is my desk. Juli sits in front of me, and Kaya sits behind."
+events_Prologue_Classroom_3.po#3
+EN: "I see..."
+events_Prologue_Classroom_3.po#4
+EN: "Thanks for letting me know...?"
+events_Prologue_Classroom_3.po#5
+EN: "Saki's desk."
+events_Prologue_Classroom_3.po#6
+EN: "This isn't the right classroom for that."
+events_Prologue_Classroom_3.po#7
+EN: "The path is already drawn."
+events_Prologue_Classroom_3.po#8
+EN: "Not yet. I'd rather make sure I have everything I need first."
+events_Prologue_Classroom_3.po#9
+EN: "Not yet. I want to finish preparing the classrooms first."
+events_Prologue_Classroom_3.po#10
+EN: "I'd rather not get into anymore trouble than I already am."
+events_Prologue_Classroom_3.po#11
+EN: "This window already has curtains."
+events_Prologue_Classroom_3.po#12 [events.Prologue_Classroom_3.item_lighter.dlg.narrator]
+EN: "Burning the school down is not part of the ritual."
+events_Prologue_Classroom_3.po#13 [events.Prologue_Classroom_3.item_lighter_on_desks.dlg.narrator]
+EN: "Burning the school down is not part of the ritual."
+events_Prologue_Classroom_3.po#14
+EN: "There's a red notebook here."
+events_Prologue_Classroom_3.po#15
+EN: "There's nothing else here."
+events_Prologue_Classroom_3.po#16
+EN: "It's already done."
+events_Prologue_Classroom_3.po#17
+EN: "This isn't the time for that."
+events_Prologue_Classroom_3.po#18
+EN: "Some world encyclopedias."
+events_Prologue_Classroom_3.po#19
+EN: "I would definitely steal one of these if they weren't so darn heavy."
+events_Prologue_Classroom_3.po#20
+EN: "You can borrow my books if you need..."
+events_Prologue_Classroom_3.po#21
+EN: "I'll keep that in mind."
+events_Prologue_Classroom_3.po#22
+EN: "A clean chalkboard."
+events_Prologue_Classroom_3.po#23
+EN: "A wooden desk."
+events_Prologue_Classroom_3.po#24
+EN: "Two paper slips filled with rules and regulations."
+events_Prologue_Classroom_3.po#25
+EN: "I wonder if it says somewhere that we're not allowed on school grounds at night."
+events_Prologue_Classroom_3.po#26
+EN: "Oh well! I guess we'll never know if I don't read it!"
+events_Prologue_Classroom_3.po#27
+EN: "Some classroom attendance sheets and schedules."
+events_Prologue_Classroom_3.po#28
+EN: "A happy green plant."
+events_Prologue_Classroom_3.po#29
+EN: "The plant is no longer happy."
+events_Prologue_Classroom_3.po#30
+EN: "Some cute potted plants. Their silent nature enchants you."
+events_Prologue_Classroom_3.po#31
+EN: "The teacher's podium."
+events_Prologue_Classroom_3.po#32
+EN: "A geography book and a globe sit atop it."
+events_Prologue_Classroom_3.po#33
+EN: "Some boring textbooks."
+events_Prologue_Classroom_3.po#34
+EN: "Some very thick, school-related books."
+events_Prologue_Classroom_3.po#35
+EN: "Some books and... chalk."
+events_Prologue_Classroom_3.po#36
+EN: "Take it?"
+events_Prologue_Classroom_3.po#37 [events.Prologue_Classroom_3.misc_shelf2b.choice.Take it?]
+EN: "Yes"
+events_Prologue_Classroom_3.po#38
+EN: "No"
+events_Prologue_Classroom_3.po#39
+EN: "There's nothing else of use."
+events_Prologue_Classroom_3.po#40
+EN: "A trash can."
+events_Prologue_Classroom_3.po#41
+EN: "As it's usually the case with trash cans, it's devoid of useful items."
+events_Prologue_Classroom_3.po#42 [events.Prologue_Classroom_3.misc_window1.dlg.narrator]
+EN: "The curtains should stay closed."
+events_Prologue_Classroom_3.po#43 [events.Prologue_Classroom_3.misc_window2.dlg.narrator]
+EN: "The curtains should stay closed."
+events_Prologue_Classroom_3.po#44 [events.Prologue_Classroom_3.misc_window3.dlg.narrator]
+EN: "The curtains should stay closed."
+events_Prologue_Classroom_3.po#45
+EN: "Should I sort the desks in this classroom now?"
+events_Prologue_Classroom_3.po#46 [events.Prologue_Classroom_3.move_enter.choice.Should I sort the desks in this classroom now?]
+EN: "Yes"
+events_Prologue_Classroom_3.po#47
+EN: "Not yet"
+events_Prologue_Classroom_3.po#48
+EN: "Let's do this."
+
+## FILE events_Prologue_Closet.po (70 entries)
+events_Prologue_Closet.po#0
+EN: "It's already unlocked."
+events_Prologue_Closet.po#1
+EN: "The box contains various empty notebooks, textbooks and... chalk."
+events_Prologue_Closet.po#2
+EN: "Take chalk?"
+events_Prologue_Closet.po#3 [events.Prologue_Closet.event_check_boxes2.choice.Take chalk?]
+EN: "Yes"
+events_Prologue_Closet.po#4 [events.Prologue_Closet.event_check_boxes2.choice.Take chalk?]
+EN: "No"
+events_Prologue_Closet.po#5 [events.Prologue_Closet.event_check_boxes2.dlg.narrator]
+EN: "There's nothing else of interest."
+events_Prologue_Closet.po#6
+EN: "There's some dusty documents that catch your eye."
+events_Prologue_Closet.po#7
+EN: "Read them?"
+events_Prologue_Closet.po#8 [events.Prologue_Closet.event_read_letter.choice.Read them?]
+EN: "Yes"
+events_Prologue_Closet.po#9 [events.Prologue_Closet.event_read_letter.choice.Read them?]
+EN: "No"
+events_Prologue_Closet.po#10
+EN: "..."
+events_Prologue_Closet.po#11
+EN: "It's a... lawsuit?"
+events_Prologue_Closet.po#12
+EN: "What's that doing in a place like this?"
+events_Prologue_Closet.po#13
+EN: "I heard about that from my dad."
+events_Prologue_Closet.po#14
+EN: "Supposedly someone sued the school because of their daughter's disappearance."
+events_Prologue_Closet.po#15
+EN: "Oh, the 2nd year girl?"
+events_Prologue_Closet.po#16
+EN: "I heard something happened, but I didn't know the school was involved."
+events_Prologue_Closet.po#17
+EN: "I don't know either."
+events_Prologue_Closet.po#18
+EN: "But she was last seen at school, so her family was convinced that something happened here and it was covered up."
+events_Prologue_Closet.po#19
+EN: "There's definitely an odd history of disappearances in this town."
+events_Prologue_Closet.po#20
+EN: "When I graduate, I'm out of here."
+events_Prologue_Closet.po#21
+EN: "The hairpin doesn't fit into this lock."
+events_Prologue_Closet.po#22
+EN: "The key fits!"
+events_Prologue_Closet.po#23
+EN: "The boxes are already open."
+events_Prologue_Closet.po#24
+EN: "Boxes filled with rags and other cleaning supplies."
+events_Prologue_Closet.po#25
+EN: "A sealed box."
+events_Prologue_Closet.po#26
+EN: "Some boxes filled with random objects."
+events_Prologue_Closet.po#27
+EN: "This is the lost and found box!"
+events_Prologue_Closet.po#28
+EN: "Really?"
+events_Prologue_Closet.po#29
+EN: "Look, I found my old shoe."
+events_Prologue_Closet.po#30
+EN: "A shoe...?"
+events_Prologue_Closet.po#31
+EN: "I lost it years ago."
+events_Prologue_Closet.po#32
+EN: "How do you lose one shoe?"
+events_Prologue_Closet.po#33
+EN: "It just disappeared."
+events_Prologue_Closet.po#34
+EN: "Oh! My lighter!"
+events_Prologue_Closet.po#35
+EN: "Don't you already have a lighter?"
+events_Prologue_Closet.po#36
+EN: "This is my old one."
+events_Prologue_Closet.po#37
+EN: "You lost a lighter in the school?"
+events_Prologue_Closet.po#38
+EN: "No, they confiscated it."
+events_Prologue_Closet.po#39
+EN: "Figures. Lighters can be dangerous."
+events_Prologue_Closet.po#40
+EN: "Only in the wrong hands."
+events_Prologue_Closet.po#41
+EN: "And yours aren't?"
+events_Prologue_Closet.po#42
+EN: "You shouldn't bring lighters to school..."
+events_Prologue_Closet.po#43 [events.Prologue_Closet.misc_boxes3.dlg.narrator]
+EN: "There's nothing else of interest."
+events_Prologue_Closet.po#44
+EN: "Some used brooms."
+events_Prologue_Closet.po#45
+EN: "A calendar and information sheet for the cleaning staff."
+events_Prologue_Closet.po#46
+EN: "A cleaning cart."
+events_Prologue_Closet.po#47
+EN: "It could use some cleaning."
+events_Prologue_Closet.po#48
+EN: "A dusty lamp. The light bulb is missing."
+events_Prologue_Closet.po#49
+EN: "Well that's ominous."
+events_Prologue_Closet.po#50
+EN: "A little darkness won't hurt anybody."
+events_Prologue_Closet.po#51
+EN: "...Probably."
+events_Prologue_Closet.po#52
+EN: "It doesn't work."
+events_Prologue_Closet.po#53
+EN: "A large locker that could probably fit a person."
+events_Prologue_Closet.po#54
+EN: "It's locked."
+events_Prologue_Closet.po#55
+EN: "Lots of cleaning supplies. It smells weird."
+events_Prologue_Closet.po#56
+EN: "Lots of school supplies."
+events_Prologue_Closet.po#57
+EN: "Books and paints line the shelves."
+events_Prologue_Closet.po#58
+EN: "There's a small key on one of the shelves."
+events_Prologue_Closet.po#59
+EN: "Take it?"
+events_Prologue_Closet.po#60 [events.Prologue_Closet.misc_shelf3.choice.Take it?]
+EN: "Yes"
+events_Prologue_Closet.po#61 [events.Prologue_Closet.misc_shelf3.choice.Take it?]
+EN: "No"
+events_Prologue_Closet.po#62
+EN: "A trash can, even in a place like this."
+events_Prologue_Closet.po#63
+EN: "Why would there be a trash can in a supply closet?"
+events_Prologue_Closet.po#64
+EN: "Maybe it's a spare?"
+events_Prologue_Closet.po#65
+EN: "It's... so dark."
+events_Prologue_Closet.po#66
+EN: "Come on Ponytail, don't chicken out on me now."
+events_Prologue_Closet.po#67
+EN: "Don't call me that."
+events_Prologue_Closet.po#68
+EN: "You have a ponytail, don't you?"
+events_Prologue_Closet.po#69
+EN: "I have a name too."

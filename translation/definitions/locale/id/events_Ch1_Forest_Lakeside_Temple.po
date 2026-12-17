@@ -1,0 +1,68 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "What's happening?"
+msgstr "Apa yang terjadi?"
+
+msgid "What in the world happened here...?"
+msgstr "Apa sebenarnya yang terjadi di sini...?"
+
+msgid "It's too large to fit in there."
+msgstr "Terlalu besar untuk masuk ke sana."
+
+msgid "Some pieces of old wood."
+msgstr "Beberapa potong kayu tua."
+
+msgid "They're too old to be useful."
+msgstr "Sudah terlalu tua untuk berguna."
+
+msgid "The floor in the shrine is unstable."
+msgstr "Lantai di kuil itu tidak stabil."
+
+msgid "There's a note here. It says:"
+msgstr "Ada catatan di sini. Isinya:"
+
+msgid "\"The pipes get clogged sometimes."
+msgstr "\"Pipa-pipanya kadang tersumbat."
+
+msgid "If that happens, just add:"
+msgstr "Kalau itu terjadi, cukup tambahkan:"
+
+msgid "-Some pink petals"
+msgstr "-Beberapa kelopak merah muda"
+
+msgid "-Some purple petals"
+msgstr "-Beberapa kelopak ungu"
+
+msgid "-Some white petals"
+msgstr "-Beberapa kelopak putih"
+
+msgid "-A bit of black algae"
+msgstr "-Sedikit ganggang hitam"
+
+msgid "-A bit of green algae"
+msgstr "-Sedikit ganggang hijau"
+
+msgid "-A bit of blue algae"
+msgstr "-Sedikit ganggang biru"
+
+msgid "And that's it. Make sure you get the colors right, the little keeper is delicate.\""
+msgstr "Dan selesai. Pastikan warnanya benar, penjaga kecil itu rapuh.\""
+
+msgid "A shrine of some sorts."
+msgstr "Semacam kuil."
+
+msgid "There's a bowl with a goldfish in it."
+msgstr "Ada mangkuk berisi ikan mas di dalamnya."
+
+msgid "Take the fish?"
+msgstr "Ambil ikannya?"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "A window with a view of the water."
+msgstr "Jendela dengan pemandangan air."

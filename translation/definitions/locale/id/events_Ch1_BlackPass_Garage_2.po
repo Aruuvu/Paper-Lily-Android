@@ -1,0 +1,8 @@
+msgid ""
+msgstr "Project-Id-Version: \nPOT-Creation-Date: \nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Lacie Engine 1.5.4\n"
+
+msgid "The garage door is missing. It's just a wall here."
+msgstr "Pintu garasinya tidak ada. Di sini hanya dinding."
+
+msgid "It doesn't seem to open."
+msgstr "Sepertinya tidak bisa dibuka."

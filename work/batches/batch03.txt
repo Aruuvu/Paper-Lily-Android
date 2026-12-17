@@ -1,0 +1,1480 @@
+# Batch 03 files: events_Prologue_Garden.po, events_Prologue_Global.po, events_Prologue_HOD.po, events_Prologue_HOD_Death.po, events_Prologue_Hallway.po, events_Prologue_Hallway_2.po, events_Prologue_Nightmare_1.po, events_Prologue_Nightmare_2.po, events_Prologue_Nightmare_3.po, events_Prologue_Nightmare_4.po, events_Prologue_Nightmare_5.po, events_Prologue_Nightmare_6.po, events_Prologue_Nightmare_7.po, events_Prologue_Nightmare_8.po, events_Prologue_Nightmare_Office.po
+
+
+## FILE events_Prologue_Garden.po (103 entries)
+events_Prologue_Garden.po#0
+EN: "The flower sank into the water."
+events_Prologue_Garden.po#1
+EN: "Pity."
+events_Prologue_Garden.po#2
+EN: "You thought that would work?"
+events_Prologue_Garden.po#3
+EN: "You should be more careful about the decisions you make."
+events_Prologue_Garden.po#4
+EN: "The solution may seem obvious, but..."
+events_Prologue_Garden.po#5
+EN: "THERE IS ALWAYS ANOTHER WAY"
+events_Prologue_Garden.po#6
+EN: "You may not notice it right away, but your actions will have an impact sooner or later."
+events_Prologue_Garden.po#7
+EN: "You may not even remember what you did to cause it."
+events_Prologue_Garden.po#8
+EN: "Sadly, regret is always in the shadow of choice."
+events_Prologue_Garden.po#9
+EN: "Also, you know very well this isn't your home."
+events_Prologue_Garden.po#10
+EN: "So why do you mess with things that don't belong to you?"
+events_Prologue_Garden.po#11
+EN: "YOU'RE NOT WELCOME HERE"
+events_Prologue_Garden.po#12
+EN: "Look."
+events_Prologue_Garden.po#13
+EN: "This is the result of your actions."
+events_Prologue_Garden.po#14
+EN: "The result of your expectations."
+events_Prologue_Garden.po#15
+EN: "Things are not always what they seem."
+events_Prologue_Garden.po#16
+EN: "What do you think?"
+events_Prologue_Garden.po#17
+EN: "Does this still look like a flower to you?"
+events_Prologue_Garden.po#18
+EN: "You're not prepared to deal with the truth."
+events_Prologue_Garden.po#19
+EN: "Are you?"
+events_Prologue_Garden.po#20
+EN: "I can't stop you from coming here."
+events_Prologue_Garden.po#21
+EN: "But if you're foolish enough to cross my path,"
+events_Prologue_Garden.po#22
+EN: "I'LL KILL YOU MYSELF"
+events_Prologue_Garden.po#23 [events.Prologue_Garden.event_bad_solution.dlg.narrator]
+EN: "...such is the way of our world."
+events_Prologue_Garden.po#24
+EN: "..."
+events_Prologue_Garden.po#25
+EN: "The door opened!"
+events_Prologue_Garden.po#26
+EN: "Fascinating."
+events_Prologue_Garden.po#27
+EN: "You've done the opposite of what I expected."
+events_Prologue_Garden.po#28
+EN: "A delightful surprise."
+events_Prologue_Garden.po#29
+EN: "How did you know, I wonder?"
+events_Prologue_Garden.po#30
+EN: "Perhaps you're different."
+events_Prologue_Garden.po#31
+EN: "Or perhaps..."
+events_Prologue_Garden.po#32
+EN: "...you cheated?"
+events_Prologue_Garden.po#33
+EN: "How odd."
+events_Prologue_Garden.po#34
+EN: "Regardless, I advise you not to mess with things that don't belong to you."
+events_Prologue_Garden.po#35
+EN: "It's not safe for you."
+events_Prologue_Garden.po#36
+EN: "As you already know, in this place..."
+events_Prologue_Garden.po#37
+EN: "THINGS ARE NOT ALWAYS WHAT THEY SEEM"
+events_Prologue_Garden.po#38
+EN: "The answers you're looking for are not yours to take,"
+events_Prologue_Garden.po#39
+EN: "You're not ready to learn the truth..."
+events_Prologue_Garden.po#40
+EN: "...and the truth is not willing to be learned by you."
+events_Prologue_Garden.po#41
+EN: "I can't stop you from coming."
+events_Prologue_Garden.po#42
+EN: "Just know that if you do,"
+events_Prologue_Garden.po#43
+EN: "YOU WILL BE KILLED"
+events_Prologue_Garden.po#44 [events.Prologue_Garden.event_good_solution.dlg.narrator]
+EN: "...such is the way of our world."
+events_Prologue_Garden.po#45
+EN: "The building ahead seems locked somehow."
+events_Prologue_Garden.po#46
+EN: "There's a white flower on the ground."
+events_Prologue_Garden.po#47
+EN: "Take Flower?"
+events_Prologue_Garden.po#48 [events.Prologue_Garden.item_bad_flower_get.choice.Take Flower?]
+EN: "Yes"
+events_Prologue_Garden.po#49 [events.Prologue_Garden.item_bad_flower_get.choice.Take Flower?]
+EN: "No"
+events_Prologue_Garden.po#50 [events.Prologue_Garden.item_bad_flower_on_vase1.dlg.narrator]
+EN: "There's already a flower there."
+events_Prologue_Garden.po#51 [events.Prologue_Garden.item_bad_flower_on_vase2.dlg.narrator]
+EN: "There's already a flower there."
+events_Prologue_Garden.po#52 [events.Prologue_Garden.item_bad_flower_on_vase3.dlg.narrator]
+EN: "There's already a flower there."
+events_Prologue_Garden.po#53 [events.Prologue_Garden.item_bad_flower_on_vase4.dlg.narrator]
+EN: "There's already a flower there."
+events_Prologue_Garden.po#54 [events.Prologue_Garden.item_flower_on_vase1.dlg.narrator]
+EN: "The light turned green."
+events_Prologue_Garden.po#55 [events.Prologue_Garden.item_flower_on_vase1.dlg.narrator]
+EN: "There's already a flower there."
+events_Prologue_Garden.po#56 [events.Prologue_Garden.item_flower_on_vase2.dlg.narrator]
+EN: "The light turned green."
+events_Prologue_Garden.po#57 [events.Prologue_Garden.item_flower_on_vase2.dlg.narrator]
+EN: "There's already a flower there."
+events_Prologue_Garden.po#58 [events.Prologue_Garden.item_flower_on_vase3.dlg.narrator]
+EN: "The light turned green."
+events_Prologue_Garden.po#59 [events.Prologue_Garden.item_flower_on_vase3.dlg.narrator]
+EN: "There's already a flower there."
+events_Prologue_Garden.po#60 [events.Prologue_Garden.item_flower_on_vase4.dlg.narrator]
+EN: "The light turned green."
+events_Prologue_Garden.po#61 [events.Prologue_Garden.item_flower_on_vase4.dlg.narrator]
+EN: "There's already a flower there."
+events_Prologue_Garden.po#62
+EN: "A door with 4 colored lights."
+events_Prologue_Garden.po#63
+EN: "It's locked."
+events_Prologue_Garden.po#64
+EN: "A small building adorned with flowers."
+events_Prologue_Garden.po#65
+EN: "A tree with pink flowers."
+events_Prologue_Garden.po#66 [events.Prologue_Garden.misc_vase1.dlg.narrator]
+EN: "A big flower vase with a white flower in it."
+events_Prologue_Garden.po#67 [events.Prologue_Garden.misc_vase1.choice]
+EN: "Take out the flower?"
+events_Prologue_Garden.po#68 [events.Prologue_Garden.misc_vase1.choice.Take out the flower?]
+EN: "Yes"
+events_Prologue_Garden.po#69 [events.Prologue_Garden.misc_vase1.choice.Take out the flower?]
+EN: "No"
+events_Prologue_Garden.po#70 [events.Prologue_Garden.misc_vase1.dlg.narrator]
+EN: "The green light turned red."
+events_Prologue_Garden.po#71 [events.Prologue_Garden.misc_vase1.choice]
+EN: "Put the flower back in?"
+events_Prologue_Garden.po#72 [events.Prologue_Garden.misc_vase1.choice.Put the flower back in?]
+EN: "Yes"
+events_Prologue_Garden.po#73 [events.Prologue_Garden.misc_vase1.choice.Put the flower back in?]
+EN: "No"
+events_Prologue_Garden.po#74 [events.Prologue_Garden.misc_vase1.dlg.narrator]
+EN: "The light turned back green."
+events_Prologue_Garden.po#75 [events.Prologue_Garden.misc_vase1.dlg.narrator]
+EN: "A big flower vase. The flower is missing."
+events_Prologue_Garden.po#76 [events.Prologue_Garden.misc_vase2.dlg.narrator]
+EN: "A big flower vase with a white flower in it."
+events_Prologue_Garden.po#77 [events.Prologue_Garden.misc_vase2.choice]
+EN: "Take out the flower?"
+events_Prologue_Garden.po#78 [events.Prologue_Garden.misc_vase2.choice.Take out the flower?]
+EN: "Yes"
+events_Prologue_Garden.po#79 [events.Prologue_Garden.misc_vase2.choice.Take out the flower?]
+EN: "No"
+events_Prologue_Garden.po#80 [events.Prologue_Garden.misc_vase2.dlg.narrator]
+EN: "The green light turned red."
+events_Prologue_Garden.po#81 [events.Prologue_Garden.misc_vase2.choice]
+EN: "Put the flower back in?"
+events_Prologue_Garden.po#82 [events.Prologue_Garden.misc_vase2.choice.Put the flower back in?]
+EN: "Yes"
+events_Prologue_Garden.po#83 [events.Prologue_Garden.misc_vase2.choice.Put the flower back in?]
+EN: "No"
+events_Prologue_Garden.po#84 [events.Prologue_Garden.misc_vase2.dlg.narrator]
+EN: "The light turned back green."
+events_Prologue_Garden.po#85 [events.Prologue_Garden.misc_vase2.dlg.narrator]
+EN: "A big flower vase. The flower is missing."
+events_Prologue_Garden.po#86 [events.Prologue_Garden.misc_vase3.dlg.narrator]
+EN: "A big flower vase with a white flower in it."
+events_Prologue_Garden.po#87 [events.Prologue_Garden.misc_vase3.choice]
+EN: "Take out the flower?"
+events_Prologue_Garden.po#88 [events.Prologue_Garden.misc_vase3.choice.Take out the flower?]
+EN: "Yes"
+events_Prologue_Garden.po#89 [events.Prologue_Garden.misc_vase3.choice.Take out the flower?]
+EN: "No"
+events_Prologue_Garden.po#90 [events.Prologue_Garden.misc_vase3.dlg.narrator]
+EN: "The green light turned red."
+events_Prologue_Garden.po#91 [events.Prologue_Garden.misc_vase3.choice]
+EN: "Put the flower back in?"
+events_Prologue_Garden.po#92 [events.Prologue_Garden.misc_vase3.choice.Put the flower back in?]
+EN: "Yes"
+events_Prologue_Garden.po#93 [events.Prologue_Garden.misc_vase3.choice.Put the flower back in?]
+EN: "No"
+events_Prologue_Garden.po#94 [events.Prologue_Garden.misc_vase3.dlg.narrator]
+EN: "The light turned back green."
+events_Prologue_Garden.po#95 [events.Prologue_Garden.misc_vase3.dlg.narrator]
+EN: "A big flower vase. The flower is missing."
+events_Prologue_Garden.po#96
+EN: "A big flower vase. Unlike the others, this one has no flower."
+events_Prologue_Garden.po#97
+EN: "A big flower vase. I placed a flower inside."
+events_Prologue_Garden.po#98
+EN: "Take it out?"
+events_Prologue_Garden.po#99 [events.Prologue_Garden.misc_vase4.choice.Take it out?]
+EN: "Yes"
+events_Prologue_Garden.po#100 [events.Prologue_Garden.misc_vase4.choice.Take it out?]
+EN: "No"
+events_Prologue_Garden.po#101
+EN: "The light turned back red."
+events_Prologue_Garden.po#102
+EN: "Some large windows. You can't see what's inside."
+
+## FILE events_Prologue_Global.po (311 entries)
+events_Prologue_Global.po#0
+EN: "Alright, let's see..."
+events_Prologue_Global.po#1
+EN: "According to my notes..."
+events_Prologue_Global.po#2
+EN: "I need to move the desks to the sides in all three classrooms."
+events_Prologue_Global.po#3
+EN: "Then I can draw a \"path\" in the middle of each one with chalk."
+events_Prologue_Global.po#4
+EN: "Well, I'll leave the chalk drawing for last. I want to gather everything I need first."
+events_Prologue_Global.po#5
+EN: "Oh no..."
+events_Prologue_Global.po#6
+EN: "What are you doing...? Is this part of the ritual?"
+events_Prologue_Global.po#7
+EN: "Um... what's wrong with you?"
+events_Prologue_Global.po#8
+EN: "If this ritual involves the mass genocide of harmless plants, then I want nothing to do with it."
+events_Prologue_Global.po#9
+EN: "Agreed."
+events_Prologue_Global.po#10
+EN: "Are you seriously going to go around killing all the plants?"
+events_Prologue_Global.po#11
+EN: "I knew you were a psychopath..."
+events_Prologue_Global.po#12
+EN: "Sorry Kat, but we didn't sign up for this."
+events_Prologue_Global.po#13
+EN: "I don't like this ritual anymore..."
+events_Prologue_Global.po#14
+EN: "Don't worry Kaya, we're going home now."
+events_Prologue_Global.po#15
+EN: "Don't talk to us again."
+events_Prologue_Global.po#16
+EN: "Shelves for the students to place their school bags."
+events_Prologue_Global.po#17
+EN: "There are no bags right now though."
+events_Prologue_Global.po#18
+EN: "Everything's ready."
+events_Prologue_Global.po#19
+EN: "All that's left is to wait 5 minutes and then burn the hair."
+events_Prologue_Global.po#20 [events.Global.prologue_cutscene_ritual_1.dlg.kat]
+EN: "..."
+events_Prologue_Global.po#21
+EN: "This is going to be such a pain to clean up."
+events_Prologue_Global.po#22
+EN: "Seriously? Stop messing with things!"
+events_Prologue_Global.po#23
+EN: "But everything I \"mess with\" ends up being a scam."
+events_Prologue_Global.po#24
+EN: "What if some day it isn't?"
+events_Prologue_Global.po#25
+EN: "What if you end up summoning some ghost or the devil and condemning your soul to an eternity in the netherworld?"
+events_Prologue_Global.po#26
+EN: "What if your soul is already damned!?"
+events_Prologue_Global.po#27
+EN: "Then I guess that's what's waiting for me after I die."
+events_Prologue_Global.po#28
+EN: "KAT!"
+events_Prologue_Global.po#29
+EN: "It was a joke!"
+events_Prologue_Global.po#30
+EN: "You're not gonna find him this way, you know?"
+events_Prologue_Global.po#31 [events.Global.prologue_cutscene_ritual_1.dlg.annie]
+EN: "..."
+events_Prologue_Global.po#32
+EN: "You'll just do whatever you want no matter what I say, won't you?"
+events_Prologue_Global.po#33
+EN: "It's possible."
+events_Prologue_Global.po#34
+EN: "Stubborn idiot."
+events_Prologue_Global.po#35
+EN: "I prefer \"ambitious idiot\"."
+events_Prologue_Global.po#36
+EN: "So... will you tell me where the letter is?"
+events_Prologue_Global.po#37
+EN: "You exhaust me Kat, you know that?"
+events_Prologue_Global.po#38
+EN: "And yet here we are."
+events_Prologue_Global.po#39
+EN: "Fine. You win. It's in the occult club."
+events_Prologue_Global.po#40
+EN: "There's a golden envelope in one of the drawers. But they won't let you sniff around since you're not a member."
+events_Prologue_Global.po#41
+EN: "Thanks, you're the best!"
+events_Prologue_Global.po#42 [events.Global.prologue_cutscene_ritual_1.dlg.kat]
+EN: "Huh?"
+events_Prologue_Global.po#43
+EN: "(Is there somebody at the door..?)"
+events_Prologue_Global.po#44
+EN: "Alright, now I just have to blow the candles off. So let's-"
+events_Prologue_Global.po#45
+EN: "Huh? The candles... Did they just...?"
+events_Prologue_Global.po#46 [events.Global.prologue_cutscene_ritual_2.dlg.kat]
+EN: "..."
+events_Prologue_Global.po#47
+EN: "...I guess I should count to 100..."
+events_Prologue_Global.po#48 [events.Global.prologue_cutscene_ritual_2.dlg.kat]
+EN: "1, 2, 3, 4, 5..."
+events_Prologue_Global.po#49 [events.Global.prologue_cutscene_ritual_2.dlg.kat]
+EN: "...28, 29, 30..."
+events_Prologue_Global.po#50
+EN: "(Why am I doing this? This ridiculous game couldn't possibly work.)"
+events_Prologue_Global.po#51 [events.Global.prologue_cutscene_ritual_2.dlg.kat]
+EN: "...55, 56, 57, 58..."
+events_Prologue_Global.po#52
+EN: "(I wonder if mom is worried about me...)"
+events_Prologue_Global.po#53
+EN: "(Huh? What was that?)"
+events_Prologue_Global.po#54 [events.Global.prologue_cutscene_ritual_2.dlg.kat]
+EN: "...79, 80, 81..."
+events_Prologue_Global.po#55
+EN: "(What's all that noise!?)"
+events_Prologue_Global.po#56
+EN: "Is anyone there...?"
+events_Prologue_Global.po#57
+EN: "...97, 98, 99..."
+events_Prologue_Global.po#58
+EN: "...100."
+events_Prologue_Global.po#59
+EN: "So... I... open my eyes?"
+events_Prologue_Global.po#60
+EN: "It... worked?"
+events_Prologue_Global.po#61
+EN: "It worked?"
+events_Prologue_Global.po#62
+EN: "It worked!! I can't believe it!"
+events_Prologue_Global.po#63
+EN: "This is incredible!!"
+events_Prologue_Global.po#64
+EN: "But... where am I?"
+events_Prologue_Global.po#65
+EN: "It's a... hallway? It definitely isn't the school."
+events_Prologue_Global.po#66
+EN: "This is unbelievable, how could it have worked?"
+events_Prologue_Global.po#67
+EN: "It doesn't make any logical sense. I was in the classroom a minute ago. Have I gone mad?"
+events_Prologue_Global.po#68
+EN: "THIS IS SO EXCITING, I CAN'T BELIEVE IT WORKED!"
+events_Prologue_Global.po#69
+EN: "If I wake up from this and it turns out to be a dream... well... that would be disappointing, to say the least."
+events_Prologue_Global.po#70
+EN: "Okay. I definitely need to check this place out."
+events_Prologue_Global.po#71
+EN: "Do you wish to save your progress?"
+events_Prologue_Global.po#72 [events.Global.prologue_cutscene_ritual_2.choice.Do you wish to save your progress?]
+EN: "Yes"
+events_Prologue_Global.po#73 [events.Global.prologue_cutscene_ritual_2.choice.Do you wish to save your progress?]
+EN: "No"
+events_Prologue_Global.po#74
+EN: "Now what?"
+events_Prologue_Global.po#75
+EN: "Now we just wait 5 minutes."
+events_Prologue_Global.po#76
+EN: "Doing nothing?"
+events_Prologue_Global.po#77
+EN: "Peace and quiet are not as bad as you imagine."
+events_Prologue_Global.po#78 [events.Global.prologue_cutscene_ritual_girls.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Global.po#79
+EN: "After that, I'll burn the hair and you help me blow out the candles one by one."
+events_Prologue_Global.po#80
+EN: "Burnt hair smells bad..."
+events_Prologue_Global.po#81
+EN: "It does."
+events_Prologue_Global.po#82
+EN: "But it's the last step, might as well do it right."
+events_Prologue_Global.po#83
+EN: "What happens then?"
+events_Prologue_Global.po#84
+EN: "No idea."
+events_Prologue_Global.po#85
+EN: "Really?"
+events_Prologue_Global.po#86
+EN: "We probably just clean up and go home. These rituals are a scam, you know?"
+events_Prologue_Global.po#87
+EN: "So... you're just making us make a mess, so that we can help you clean it up?"
+events_Prologue_Global.po#88
+EN: "What's the matter, are you not entertained?"
+events_Prologue_Global.po#89
+EN: "...Tsk."
+events_Prologue_Global.po#90
+EN: "I think it's time."
+events_Prologue_Global.po#91
+EN: "Finally!"
+events_Prologue_Global.po#92
+EN: "Now I just burn this..."
+events_Prologue_Global.po#93
+EN: "Quickly, put out the candles now!"
+events_Prologue_Global.po#94
+EN: "Now, shut your eyes and be quiet while I count to one hundred, okay?"
+events_Prologue_Global.po#95
+EN: "Got it."
+events_Prologue_Global.po#96
+EN: "Alright then, I'll start."
+events_Prologue_Global.po#97 [events.Global.prologue_cutscene_ritual_girls.dlg.kat]
+EN: "1, 2, 3, 4, 5..."
+events_Prologue_Global.po#98 [events.Global.prologue_cutscene_ritual_girls.dlg.kat]
+EN: "...28, 29, 30..."
+events_Prologue_Global.po#99 [events.Global.prologue_cutscene_ritual_girls.dlg.kat]
+EN: "...55, 56, 57, 58..."
+events_Prologue_Global.po#100
+EN: "Shhh!"
+events_Prologue_Global.po#101 [events.Global.prologue_cutscene_ritual_girls.dlg.kat]
+EN: "...79, 80, 81..."
+events_Prologue_Global.po#102
+EN: "(Huh...?)"
+events_Prologue_Global.po#103
+EN: "(What the hell was that!?)"
+events_Prologue_Global.po#104
+EN: "...94, 95, 96, 97, 98, 99, 100!"
+events_Prologue_Global.po#105
+EN: "Huh...?"
+events_Prologue_Global.po#106
+EN: "What the...?"
+events_Prologue_Global.po#107
+EN: "Are those...?"
+events_Prologue_Global.po#108
+EN: "Well... my lines aren't perfect, but it should do the job!"
+events_Prologue_Global.po#109
+EN: "I need to do this in all three rooms."
+events_Prologue_Global.po#110
+EN: "Two down, one to go."
+events_Prologue_Global.po#111
+EN: "That night... I got cold feet, I guess."
+events_Prologue_Global.po#112
+EN: "I went home without completing the ritual."
+events_Prologue_Global.po#113
+EN: "Despite that, I made plans to try again."
+events_Prologue_Global.po#114
+EN: "However, both my notes and the letter had disappeared without a trace."
+events_Prologue_Global.po#115
+EN: "I tried telling myself that maybe the ritual was a scam anyways..."
+events_Prologue_Global.po#116
+EN: "But now... how will I ever know?"
+events_Prologue_Global.po#117
+EN: "Dead End K2 - Cold Kat Feet"
+events_Prologue_Global.po#118
+EN: "What's... going on?"
+events_Prologue_Global.po#119
+EN: "These stairs are making no sense right now."
+events_Prologue_Global.po#120
+EN: "This building has only 3 floors. I've taken these stairs every day..."
+events_Prologue_Global.po#121 [events.Global.prologue_ending_k3.dlg.kat]
+EN: "..."
+events_Prologue_Global.po#122
+EN: "I must be really tired. I'll just go down without thinking."
+events_Prologue_Global.po#123
+EN: "I can't... get anywhere..."
+events_Prologue_Global.po#124
+EN: "Am I dreaming right now?"
+events_Prologue_Global.po#125
+EN: "I think I'll just... rest here."
+events_Prologue_Global.po#126
+EN: "Tomorrow morning... someone will wake me up."
+events_Prologue_Global.po#127
+EN: "Hopefully at home, in my own bed."
+events_Prologue_Global.po#128
+EN: "The next time I woke up, I was still in the same place."
+events_Prologue_Global.po#129
+EN: "I tried again. Going up, going down... it made no difference."
+events_Prologue_Global.po#130
+EN: "I decided to make an experiment with chalk."
+events_Prologue_Global.po#131
+EN: "Logic would dictate that this X isn't here if I go up or down a floor."
+events_Prologue_Global.po#132 [events.Global.prologue_ending_k3_pt2.dlg.kat]
+EN: "..."
+events_Prologue_Global.po#133
+EN: "I'm... trapped..."
+events_Prologue_Global.po#134
+EN: "I don't think I'm going to make it home tonight either..."
+events_Prologue_Global.po#135
+EN: "Sorry Mom."
+events_Prologue_Global.po#136
+EN: "Dead End K3 - Academic Spiral"
+events_Prologue_Global.po#137
+EN: "And so, we went home without completing the ritual."
+events_Prologue_Global.po#138
+EN: "For some reason, I lost interest after that."
+events_Prologue_Global.po#139
+EN: "In exchange, I gained some new people to talk to."
+events_Prologue_Global.po#140
+EN: "Well, I suppose the ritual couldn't have been that important anyways."
+events_Prologue_Global.po#141
+EN: "Dead End K4 - Nevermind Forever"
+events_Prologue_Global.po#142
+EN: "You know, despite the rules,"
+events_Prologue_Global.po#143
+EN: "every so often some moron thinks they can bring in an entire group."
+events_Prologue_Global.po#144
+EN: "Huh? Who's there?"
+events_Prologue_Global.po#145
+EN: "Where is this place...?"
+events_Prologue_Global.po#146
+EN: "I would have at least made it interesting for you."
+events_Prologue_Global.po#147
+EN: "But now? Forget it."
+events_Prologue_Global.po#148
+EN: "What? Wait-!"
+events_Prologue_Global.po#149
+EN: "Dead End K5 - Party Wipe"
+events_Prologue_Global.po#150
+EN: "Once they were gone, I felt a bit guilty so I went home as well."
+events_Prologue_Global.po#151
+EN: "Maybe I'll try the ritual again, some other time."
+events_Prologue_Global.po#152
+EN: "Next time, I hope not to run into anyone."
+events_Prologue_Global.po#153
+EN: "Dead End K6 - Snip snip"
+events_Prologue_Global.po#154
+EN: "And so, we left the school and walked home."
+events_Prologue_Global.po#155
+EN: "No one said anything for a while."
+events_Prologue_Global.po#156
+EN: "(I think Kat is feeling down...)"
+events_Prologue_Global.po#157
+EN: "(Yeah.)"
+events_Prologue_Global.po#158
+EN: "(Should we do something?)"
+events_Prologue_Global.po#159
+EN: "(What's on your mind?)"
+events_Prologue_Global.po#160
+EN: "(I don't know...)"
+events_Prologue_Global.po#161
+EN: "(Do you think Kat likes to sing?)"
+events_Prologue_Global.po#162
+EN: "(Hmmm...)"
+events_Prologue_Global.po#163
+EN: "(Good idea, Saki!)"
+events_Prologue_Global.po#164
+EN: "(Haven't seen you this excited about karaoke before, Kaya...)"
+events_Prologue_Global.po#165
+EN: "(That's a yes, then?)"
+events_Prologue_Global.po#166
+EN: "(Alright.)"
+events_Prologue_Global.po#167
+EN: "So..."
+events_Prologue_Global.po#168 [events.Global.prologue_ending_k7.dlg.kat]
+EN: "..."
+events_Prologue_Global.po#169
+EN: "We were thinking of going to this place..."
+events_Prologue_Global.po#170 [events.Global.prologue_ending_k7.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Global.po#171
+EN: "(I can't do this! She's ignoring me!)"
+events_Prologue_Global.po#172
+EN: "Kat!"
+events_Prologue_Global.po#173
+EN: "Hmm?"
+events_Prologue_Global.po#174
+EN: "Come with us."
+events_Prologue_Global.po#175 [events.Global.prologue_ending_k7.dlg.kat]
+EN: "Huh?"
+events_Prologue_Global.po#176
+EN: "Just come."
+events_Prologue_Global.po#177
+EN: "Sure, whatever."
+events_Prologue_Global.po#178
+EN: "(You're so good!)"
+events_Prologue_Global.po#179
+EN: "(Are they trying... to cheer me up...?)"
+events_Prologue_Global.po#180
+EN: "(Maybe... things are better this way.)"
+events_Prologue_Global.po#181
+EN: "(I need to believe that much, at least.)"
+events_Prologue_Global.po#182
+EN: "Dead End K7 - Girls' Night Out"
+events_Prologue_Global.po#183
+EN: "I didn't hear from the voice again."
+events_Prologue_Global.po#184
+EN: "But, no matter how much I wanted to, I didn't scream for help."
+events_Prologue_Global.po#185
+EN: "Someone will come for me... eventually."
+events_Prologue_Global.po#186
+EN: "I just know it."
+events_Prologue_Global.po#187
+EN: "Dead End K8 - My Way"
+events_Prologue_Global.po#188
+EN: "We're... back here?"
+events_Prologue_Global.po#189
+EN: "Maybe this is the school's way of saying \"You can't leave now.\""
+events_Prologue_Global.po#190
+EN: "How can you just say something like that?"
+events_Prologue_Global.po#191
+EN: "Are we going home soon...?"
+events_Prologue_Global.po#192
+EN: "I think I'll pass on burning the school down today."
+events_Prologue_Global.po#193
+EN: "Wow, thank you for your generosity."
+events_Prologue_Global.po#194
+EN: "What are you doing? I thought you were busy."
+events_Prologue_Global.po#195
+EN: "I'm just taking a break."
+events_Prologue_Global.po#196
+EN: "Is that so..."
+events_Prologue_Global.po#197
+EN: "Are you scared? You're scared, aren't you?"
+events_Prologue_Global.po#198
+EN: "Did you come to us for comfort?"
+events_Prologue_Global.po#199
+EN: "The only scary thing here is that attitude of yours."
+events_Prologue_Global.po#200
+EN: "She's still upset at you messing up our night, as you can see."
+events_Prologue_Global.po#201
+EN: "It's okay to be scared..."
+events_Prologue_Global.po#202
+EN: "Oh, I know! Why don't you show us your ritual as an apology?"
+events_Prologue_Global.po#203
+EN: "I'm kind of interested, too."
+events_Prologue_Global.po#204
+EN: "Well, the rules say..."
+events_Prologue_Global.po#205
+EN: "Oh come on, you don't ACTUALLY think it's gonna work, do you? It's just a game, as you said."
+events_Prologue_Global.po#206
+EN: "The rules don't actually matter."
+events_Prologue_Global.po#207 [events.Global.prologue_event_sit_with_girls.dlg.kat]
+EN: "..."
+events_Prologue_Global.po#208
+EN: "I suppose not."
+events_Prologue_Global.po#209
+EN: "Then it's decided, we will tag along with you."
+events_Prologue_Global.po#210
+EN: "You're tasked with entertaining us now."
+events_Prologue_Global.po#211
+EN: "Well, I suppose it can't be helped."
+events_Prologue_Global.po#212
+EN: "Let's go, then."
+events_Prologue_Global.po#213 [events.Global.prologue_hod_event_wake_up.dlg.kat]
+EN: "..."
+events_Prologue_Global.po#214
+EN: "I'm back in this hallway..."
+events_Prologue_Global.po#215
+EN: "I don't like this... I need to get out of here..."
+events_Prologue_Global.po#216
+EN: "Whoa... weird dream."
+events_Prologue_Global.po#217
+EN: "Everyone must be gone already."
+events_Prologue_Global.po#218
+EN: "Looks like it's eleven... I should get to it."
+events_Prologue_Global.po#219
+EN: "Ohhhh no..."
+events_Prologue_Global.po#220
+EN: "You moved it!!"
+events_Prologue_Global.po#221
+EN: "I didn't, I swear! You know I hate this type of thing!"
+events_Prologue_Global.po#222
+EN: "This can't possibly be happening..."
+events_Prologue_Global.po#223
+EN: "It spelled \"DIE\"!!-"
+events_Prologue_Global.po#224
+EN: "Oh my... Oh no..."
+events_Prologue_Global.po#225
+EN: "Stop joking around!! This is serious!!"
+events_Prologue_Global.po#226
+EN: "...Aah.... we should not have played this..."
+events_Prologue_Global.po#227
+EN: "I TOLD you we're going to be cursed!!"
+events_Prologue_Global.po#228
+EN: "WHAT WAS THAT!?"
+events_Prologue_Global.po#229
+EN: "Is that a ghost?? We summoned a ghost!"
+events_Prologue_Global.po#230
+EN: "oh my god oh my god oh my god oh my god-"
+events_Prologue_Global.po#231
+EN: "YOU'RE MAKING TOO MUCH NOISE"
+events_Prologue_Global.po#232
+EN: "Oh...It's just Kat..."
+events_Prologue_Global.po#233
+EN: "What's with the crazy knocking? What was that for!?"
+events_Prologue_Global.po#234
+EN: "Did that spook you? You're not supposed to be here, you know?"
+events_Prologue_Global.po#235
+EN: "I could say the same about you. Why are YOU here?"
+events_Prologue_Global.po#236
+EN: "Actually..."
+events_Prologue_Global.po#237
+EN: "Say hello to the new member of the occult club!"
+events_Prologue_Global.po#238
+EN: "I had the wonderful opportunity to meet all of the members yesterday."
+events_Prologue_Global.po#239
+EN: "I don't recall seeing you there."
+events_Prologue_Global.po#240
+EN: "You three are not part of the club, are you?"
+events_Prologue_Global.po#241
+EN: "That's funny. I didn't pin you of all people as the \"occult\" type, Kat."
+events_Prologue_Global.po#242
+EN: "That's because I'm not."
+events_Prologue_Global.po#243
+EN: "H-Hey!! We were doing something here!"
+events_Prologue_Global.po#244
+EN: "I'll save you the trouble. All three of you moved it."
+events_Prologue_Global.po#245
+EN: "Wha...?"
+events_Prologue_Global.po#246
+EN: "The planchette. From your game. You all moved it. There's no ghost in the room."
+events_Prologue_Global.po#247
+EN: "There's a simple scientific explanation: it's called the ideomotor effect."
+events_Prologue_Global.po#248
+EN: "Simply put, just like your body reacts to pain reflexively, it may also react to ideas and move on its own. It pretty much bypasses the part of the brain which we use for conscious behavior."
+events_Prologue_Global.po#249
+EN: "It's not all that different from blinking or breathing. The effect is even stronger when a bunch of gullible people who are desperate to believe in ghost stories get together and play."
+events_Prologue_Global.po#250
+EN: "There was an experiment where the players were blindfolded and suddenly the \"ghosts\" could no longer spell messages. You can try it if you don't believe me."
+events_Prologue_Global.po#251
+EN: "In other words, your mysterious answers from beyond... are really just your imagination playing tricks on you."
+events_Prologue_Global.po#252
+EN: "Great job killing the mood."
+events_Prologue_Global.po#253
+EN: "You must be fun at parties."
+events_Prologue_Global.po#254
+EN: "Thanks a lot, Kat."
+events_Prologue_Global.po#255
+EN: "Always a pleasure."
+events_Prologue_Global.po#256
+EN: "(Alright, time to search.)"
+events_Prologue_Global.po#257
+EN: "(I should go over my notes to make sure I don't forget anything.)"
+events_Prologue_Global.po#258
+EN: "I already have enough chalk but... the more the merrier!"
+events_Prologue_Global.po#259
+EN: "What kind of ritual is this...?"
+events_Prologue_Global.po#260
+EN: "Do I really need all of this chalk...?"
+events_Prologue_Global.po#261
+EN: "This window already has curtains."
+events_Prologue_Global.po#262
+EN: "The thought of its burning beauty charms you."
+events_Prologue_Global.po#263
+EN: "I really shouldn't, though."
+events_Prologue_Global.po#264
+EN: "It looks like a private journal."
+events_Prologue_Global.po#265
+EN: "This looks like that girl's private journal."
+events_Prologue_Global.po#266
+EN: "Look through it?"
+events_Prologue_Global.po#267 [events.Global.prologue_item_notebook.choice.Look through it?]
+EN: "Yes"
+events_Prologue_Global.po#268 [events.Global.prologue_item_notebook.choice.Look through it?]
+EN: "No"
+events_Prologue_Global.po#269
+EN: "Let's see..."
+events_Prologue_Global.po#270
+EN: "Blegh, it's just math problems... and girly doodles all over."
+events_Prologue_Global.po#271
+EN: "This isn't worth my time."
+events_Prologue_Global.po#272
+EN: "A math notebook. Nothing worth looking through."
+events_Prologue_Global.po#273
+EN: "(Alright, so I need to search the school for the items first.)"
+events_Prologue_Global.po#274
+EN: "(The rune should be in this room...)"
+events_Prologue_Global.po#275
+EN: "(...somewhere.)"
+events_Prologue_Global.po#276
+EN: "Well, I need a tuft of hair for the ritual..."
+events_Prologue_Global.po#277
+EN: "Should I cut my own hair?"
+events_Prologue_Global.po#278
+EN: "I guess..."
+events_Prologue_Global.po#279
+EN: "Forget it"
+events_Prologue_Global.po#280
+EN: "Sigh..."
+events_Prologue_Global.po#281
+EN: "Here I go, I suppose..."
+events_Prologue_Global.po#282
+EN: "I never want to do that again."
+events_Prologue_Global.po#283
+EN: "You're so brave, Kat."
+events_Prologue_Global.po#284
+EN: "Of course not."
+events_Prologue_Global.po#285
+EN: "I already have enough hair."
+events_Prologue_Global.po#286
+EN: "(Nah.)"
+events_Prologue_Global.po#287
+EN: "Um... any takers?"
+events_Prologue_Global.po#288
+EN: "What do you need?"
+events_Prologue_Global.po#289
+EN: "Just a bit of hair."
+events_Prologue_Global.po#290 [events.Global.prologue_item_scissors.dlg.prologue_girl2]
+EN: "..."
+events_Prologue_Global.po#291 [events.Global.prologue_item_scissors.dlg.prologue_girl1]
+EN: "..."
+events_Prologue_Global.po#292
+EN: "Why don't you cut your own?"
+events_Prologue_Global.po#293
+EN: "I thought you girls wanted to participate...?"
+events_Prologue_Global.po#294
+EN: "I don't mind helping..."
+events_Prologue_Global.po#295
+EN: "No Kaya, you don't have to do that."
+events_Prologue_Global.po#296
+EN: "It's alright, I'll give you mine."
+events_Prologue_Global.po#297
+EN: "...!"
+events_Prologue_Global.po#298
+EN: "There's no need for that. I'll just cut some of mine."
+events_Prologue_Global.po#299
+EN: "Are you sure?"
+events_Prologue_Global.po#300
+EN: "Yeah, it would be a waste to use yours."
+events_Prologue_Global.po#301
+EN: "Alright."
+events_Prologue_Global.po#302
+EN: "A tuft of hair from Saki. She gave it to me voluntarily."
+events_Prologue_Global.po#303
+EN: "Thanks!"
+events_Prologue_Global.po#304
+EN: "Uuugh..."
+events_Prologue_Global.po#305
+EN: "It's so dark..."
+events_Prologue_Global.po#306
+EN: "Let's see what's behind this door."
+events_Prologue_Global.po#307
+EN: "Maybe we'll find exam answers!"
+events_Prologue_Global.po#308
+EN: "Or dead bodies!"
+events_Prologue_Global.po#309
+EN: "Or... maybe it's just a supply closet."
+events_Prologue_Global.po#310
+EN: "Heh."
+
+## FILE events_Prologue_HOD.po (62 entries)
+events_Prologue_HOD.po#0
+EN: "That's strange."
+events_Prologue_HOD.po#1
+EN: "Have I already passed through here?"
+events_Prologue_HOD.po#2 [events.Prologue_HOD.event_kat_explore_1.dlg.kat]
+EN: "..."
+events_Prologue_HOD.po#3
+EN: "I have."
+events_Prologue_HOD.po#4
+EN: "Hmm..."
+events_Prologue_HOD.po#5
+EN: "There must be something I missed."
+events_Prologue_HOD.po#6
+EN: "Um... am I lost? I don't remember this hallway being so long before."
+events_Prologue_HOD.po#7
+EN: "Uh-oh... The hairpin is bent badly."
+events_Prologue_HOD.po#8
+EN: "I don't think it can take much more of this."
+events_Prologue_HOD.po#9
+EN: "The hairpin broke."
+events_Prologue_HOD.po#10
+EN: "The door unlocked!"
+events_Prologue_HOD.po#11
+EN: "Before proceeding through the door, do you wish to save your progress?"
+events_Prologue_HOD.po#12 [events.Prologue_HOD.event_move_to_hallway.choice.Before proceeding through the door, do you wish to save your progress?]
+EN: "Yes"
+events_Prologue_HOD.po#13 [events.Prologue_HOD.event_move_to_hallway.choice.Before proceeding through the door, do you wish to save your progress?]
+EN: "No"
+events_Prologue_HOD.po#14
+EN: "The lock looks really sturdy."
+events_Prologue_HOD.po#15
+EN: "Should I try to pick it?"
+events_Prologue_HOD.po#16 [events.Prologue_HOD.item_hairpin_on_door3.choice.Should I try to pick it?]
+EN: "Yes"
+events_Prologue_HOD.po#17 [events.Prologue_HOD.item_hairpin_on_door3.choice.Should I try to pick it?]
+EN: "No"
+events_Prologue_HOD.po#18
+EN: "There's a key hanging from a hook."
+events_Prologue_HOD.po#19
+EN: "Take Key?"
+events_Prologue_HOD.po#20 [events.Prologue_HOD.item_key_get.choice.Take Key?]
+EN: "Yes"
+events_Prologue_HOD.po#21 [events.Prologue_HOD.item_key_get.choice.Take Key?]
+EN: "No"
+events_Prologue_HOD.po#22
+EN: "There's nothing left."
+events_Prologue_HOD.po#23
+EN: "The key fits!"
+events_Prologue_HOD.po#24
+EN: "I don't suppose I could burn these planks down...?"
+events_Prologue_HOD.po#25
+EN: "Ugh, it's no use. I'll run out of fuel before they even warm up."
+events_Prologue_HOD.po#26
+EN: "There's no point in that."
+events_Prologue_HOD.po#27
+EN: "Hm... This is a closed space."
+events_Prologue_HOD.po#28
+EN: "If this turns out to be flammable, it could get really dangerous."
+events_Prologue_HOD.po#29
+EN: "I really shouldn't."
+events_Prologue_HOD.po#30
+EN: "This door has no keyhole."
+events_Prologue_HOD.po#31
+EN: "This key doesn't fit here."
+events_Prologue_HOD.po#32
+EN: "A black substance drips down from here."
+events_Prologue_HOD.po#33
+EN: "Where is this stuff coming from?"
+events_Prologue_HOD.po#34
+EN: "A black substance drips down from above."
+events_Prologue_HOD.po#35
+EN: "Whatever it is, it looks disgusting."
+events_Prologue_HOD.po#36
+EN: "A large amount of a black substance has accumulated under the stairs."
+events_Prologue_HOD.po#37
+EN: "This stuff makes me uneasy... What if it comes alive or something?"
+events_Prologue_HOD.po#38
+EN: "The way these mirrors are set on the walls is almost comforting."
+events_Prologue_HOD.po#39
+EN: "But staring into mirrors in a place like this..."
+events_Prologue_HOD.po#40
+EN: "It's almost like I'm asking to be jump-scared."
+events_Prologue_HOD.po#41
+EN: "Multiple reflections stare back at you."
+events_Prologue_HOD.po#42
+EN: "Nonsensical pipes run all over the place."
+events_Prologue_HOD.po#43
+EN: "They are warm to the touch. Is this some sort of heating?"
+events_Prologue_HOD.po#44 [events.Prologue_HOD.move_door1.dlg.narrator]
+EN: "A door with an odd pattern."
+events_Prologue_HOD.po#45 [events.Prologue_HOD.move_door1.dlg.kat]
+EN: "It's locked."
+events_Prologue_HOD.po#46 [events.Prologue_HOD.move_door2.dlg.narrator]
+EN: "A door with an odd pattern."
+events_Prologue_HOD.po#47
+EN: "It's very locked."
+events_Prologue_HOD.po#48
+EN: "This door is open..."
+events_Prologue_HOD.po#49
+EN: "Wasn't it boarded up...?"
+events_Prologue_HOD.po#50 [events.Prologue_HOD.move_door2.dlg.kat]
+EN: "..."
+events_Prologue_HOD.po#51
+EN: "Everything else is locked... I have no other choice but to go in..."
+events_Prologue_HOD.po#52
+EN: "A fairly normal-looking door."
+events_Prologue_HOD.po#53 [events.Prologue_HOD.move_door3.dlg.kat]
+EN: "It's locked."
+events_Prologue_HOD.po#54
+EN: "There's nothing here."
+events_Prologue_HOD.po#55
+EN: "A small door with an odd pattern."
+events_Prologue_HOD.po#56 [events.Prologue_HOD.move_door4.dlg.kat]
+EN: "It's locked."
+events_Prologue_HOD.po#57
+EN: "A door with a glossy finish."
+events_Prologue_HOD.po#58
+EN: "You can see yourself in it."
+events_Prologue_HOD.po#59 [events.Prologue_HOD.move_door5.dlg.kat]
+EN: "It's locked."
+events_Prologue_HOD.po#60 [events.Prologue_HOD.move_door6.dlg.narrator]
+EN: "A door with an odd pattern."
+events_Prologue_HOD.po#61 [events.Prologue_HOD.move_door6.dlg.kat]
+EN: "It's locked."
+
+## FILE events_Prologue_HOD_Death.po (38 entries)
+events_Prologue_HOD_Death.po#0
+EN: "A beheaded corpse."
+events_Prologue_HOD_Death.po#1
+EN: "Saki's beheaded corpse lies here."
+events_Prologue_HOD_Death.po#2 [events.Prologue_HOD_Death.chr_girl1.dlg.kat]
+EN: "..."
+events_Prologue_HOD_Death.po#3
+EN: "That can't be..."
+events_Prologue_HOD_Death.po#4
+EN: "How is this possible?"
+events_Prologue_HOD_Death.po#5
+EN: "I just saw her a while ago..."
+events_Prologue_HOD_Death.po#6
+EN: "I-I don't understand..."
+events_Prologue_HOD_Death.po#7
+EN: "A bloody corpse. The lower half is missing."
+events_Prologue_HOD_Death.po#8
+EN: "Juli's bloody corpse. Her lower half is missing."
+events_Prologue_HOD_Death.po#9 [events.Prologue_HOD_Death.chr_girl2.dlg.kat]
+EN: "..."
+events_Prologue_HOD_Death.po#10
+EN: "I..."
+events_Prologue_HOD_Death.po#11
+EN: "This is my fault..."
+events_Prologue_HOD_Death.po#12
+EN: "A bloody corpse."
+events_Prologue_HOD_Death.po#13
+EN: "Kaya's bloody corpse."
+events_Prologue_HOD_Death.po#14
+EN: "Oh no no no no no..."
+events_Prologue_HOD_Death.po#15
+EN: "Oh my god."
+events_Prologue_HOD_Death.po#16
+EN: "This can't be real... It's not real..."
+events_Prologue_HOD_Death.po#17
+EN: "Right...?"
+events_Prologue_HOD_Death.po#18
+EN: "...The door..."
+events_Prologue_HOD_Death.po#19
+EN: "I can... leave...?"
+events_Prologue_HOD_Death.po#20
+EN: "I can... go home...?"
+events_Prologue_HOD_Death.po#21
+EN: "I don't want to die..."
+events_Prologue_HOD_Death.po#22
+EN: "Why not? Everybody should try it at least once."
+events_Prologue_HOD_Death.po#23
+EN: "Right."
+events_Prologue_HOD_Death.po#24
+EN: "...It doesn't light up..."
+events_Prologue_HOD_Death.po#25
+EN: "It's as if this place isn't dark... it's just black..."
+events_Prologue_HOD_Death.po#26
+EN: "That's not going to help."
+events_Prologue_HOD_Death.po#27
+EN: "Unfortunately, the door has no keyhole."
+events_Prologue_HOD_Death.po#28
+EN: "Blood."
+events_Prologue_HOD_Death.po#29
+EN: "Blood puddles."
+events_Prologue_HOD_Death.po#30 [events.Prologue_HOD_Death.misc_blood_2.dlg.kat]
+EN: "..."
+events_Prologue_HOD_Death.po#31
+EN: "There's no door here."
+events_Prologue_HOD_Death.po#32
+EN: "I cant... go back..."
+events_Prologue_HOD_Death.po#33
+EN: "A welcoming door."
+events_Prologue_HOD_Death.po#34
+EN: "It's locked."
+events_Prologue_HOD_Death.po#35 [events.Prologue_HOD_Death.move_exit.dlg.kat]
+EN: "..."
+events_Prologue_HOD_Death.po#36
+EN: "I... have to..."
+events_Prologue_HOD_Death.po#37
+EN: "...get out..."
+
+## FILE events_Prologue_Hallway.po (85 entries)
+events_Prologue_Hallway.po#0
+EN: "The keyhole has vanished, making it impossible to pick."
+events_Prologue_Hallway.po#1
+EN: "What... the hell? Are you guys seeing what I'm seeing?"
+events_Prologue_Hallway.po#2
+EN: "Maybe it's a sign..."
+events_Prologue_Hallway.po#3 [events.Prologue_Hallway.event_closet_door_locked_forever.dlg.kat]
+EN: "..."
+events_Prologue_Hallway.po#4
+EN: "This leads downstairs and outside of the school."
+events_Prologue_Hallway.po#5
+EN: "I should be able to find everything I need on this floor."
+events_Prologue_Hallway.po#6
+EN: "No need to go downstairs."
+events_Prologue_Hallway.po#7 [events.Prologue_Hallway.event_exit.choice]
+EN: "Give up and go home?"
+events_Prologue_Hallway.po#8
+EN: "Yes, this is scary"
+events_Prologue_Hallway.po#9
+EN: "No, let's finish this"
+events_Prologue_Hallway.po#10
+EN: "What are you doing? Are we done already?"
+events_Prologue_Hallway.po#11
+EN: "Are we going home?"
+events_Prologue_Hallway.po#12
+EN: "Yeah, let's go"
+events_Prologue_Hallway.po#13
+EN: "No, we're not done"
+events_Prologue_Hallway.po#14
+EN: "Really? I guess I'll go get my stuff."
+events_Prologue_Hallway.po#15
+EN: "I am a little creeped out but..."
+events_Prologue_Hallway.po#16
+EN: "I'm going to finish what I started."
+events_Prologue_Hallway.po#17 [events.Prologue_Hallway.event_exit_2.choice]
+EN: "Give up and go home?"
+events_Prologue_Hallway.po#18
+EN: "Yes, let's go home"
+events_Prologue_Hallway.po#19
+EN: "No, let's stay"
+events_Prologue_Hallway.po#20 [events.Prologue_Hallway.event_lockpick_closet_fail.dlg.kat]
+EN: "..."
+events_Prologue_Hallway.po#21 [events.Prologue_Hallway.event_lockpick_closet_success.dlg.narrator]
+EN: "The door unlocked!"
+events_Prologue_Hallway.po#22 [events.Prologue_Hallway.event_lockpick_theater_fail.dlg.kat]
+EN: "..."
+events_Prologue_Hallway.po#23
+EN: "Well, that didn't go as planned."
+events_Prologue_Hallway.po#24
+EN: "This room is..."
+events_Prologue_Hallway.po#25
+EN: "What IS this room, anyways?"
+events_Prologue_Hallway.po#26
+EN: "I don't think I've ever seen anybody use it."
+events_Prologue_Hallway.po#27
+EN: "Me neither."
+events_Prologue_Hallway.po#28
+EN: "Say, why don't we check it out?"
+events_Prologue_Hallway.po#29
+EN: "You want to break into this room...?"
+events_Prologue_Hallway.po#30
+EN: "Why not? Can't be any worse than trying a silly ritual."
+events_Prologue_Hallway.po#31
+EN: "I hope it's safe..."
+events_Prologue_Hallway.po#32
+EN: "We would need a way to open it, though."
+events_Prologue_Hallway.po#33
+EN: "We're counting on you."
+events_Prologue_Hallway.po#34
+EN: "You can do it, Kat."
+events_Prologue_Hallway.po#35
+EN: "I never said-"
+events_Prologue_Hallway.po#36
+EN: "Geez, fine."
+events_Prologue_Hallway.po#37 [events.Prologue_Hallway.event_theater_door_unlock.dlg.narrator]
+EN: "The door unlocked!"
+events_Prologue_Hallway.po#38
+EN: "I'm really curious as to what's behind this door..."
+events_Prologue_Hallway.po#39
+EN: "But I don't have time for this right now."
+events_Prologue_Hallway.po#40 [events.Prologue_Hallway.item_hairpin_on_door_closet.dlg.narrator]
+EN: "It's already open."
+events_Prologue_Hallway.po#41
+EN: "You can't do that anymore."
+events_Prologue_Hallway.po#42
+EN: "I've gotta get in somehow."
+events_Prologue_Hallway.po#43
+EN: "Should I try to pick the lock?"
+events_Prologue_Hallway.po#44
+EN: "Yes"
+events_Prologue_Hallway.po#45
+EN: "No"
+events_Prologue_Hallway.po#46
+EN: "Let's give it a shot."
+events_Prologue_Hallway.po#47 [events.Prologue_Hallway.item_hairpin_on_door_theater.dlg.narrator]
+EN: "It's already open."
+events_Prologue_Hallway.po#48 [events.Prologue_Hallway.item_hairpin_on_door_theater.dlg.kat]
+EN: "I don't think I need anything from here."
+events_Prologue_Hallway.po#49
+EN: "I have the key, so there's no point in that."
+events_Prologue_Hallway.po#50
+EN: "This key doesn't fit here."
+events_Prologue_Hallway.po#51 [events.Prologue_Hallway.item_key_on_door_theater.dlg.narrator]
+EN: "It's already open."
+events_Prologue_Hallway.po#52
+EN: "That's not how locks work."
+events_Prologue_Hallway.po#53
+EN: "It reads \"No running in the hallways.\""
+events_Prologue_Hallway.po#54 [events.Prologue_Hallway.misc_paper2.dlg.narrator]
+EN: "A list of safety regulations."
+events_Prologue_Hallway.po#55
+EN: "The exams schedule."
+events_Prologue_Hallway.po#56 [events.Prologue_Hallway.misc_paper4.dlg.narrator]
+EN: "A list of safety regulations."
+events_Prologue_Hallway.po#57
+EN: "A pinboard with some important school papers."
+events_Prologue_Hallway.po#58 [events.Prologue_Hallway.misc_plaque1.dlg.narrator]
+EN: "\"Club Room\""
+events_Prologue_Hallway.po#59
+EN: "\"Classroom 3-A\""
+events_Prologue_Hallway.po#60
+EN: "\"Classroom 3-B\""
+events_Prologue_Hallway.po#61
+EN: "\"Classroom 3-C\""
+events_Prologue_Hallway.po#62 [events.Prologue_Hallway.misc_plaque5.dlg.narrator]
+EN: "\"Club Room\""
+events_Prologue_Hallway.po#63
+EN: "An unexciting trash can."
+events_Prologue_Hallway.po#64
+EN: "A boring trash can."
+events_Prologue_Hallway.po#65
+EN: "The front yard of the school is visible from here."
+events_Prologue_Hallway.po#66
+EN: "Better stay clear of the windows or someone might see me."
+events_Prologue_Hallway.po#67
+EN: "The windows of the classroom."
+events_Prologue_Hallway.po#68
+EN: "I can't see much through them."
+events_Prologue_Hallway.po#69
+EN: "The window is cracked."
+events_Prologue_Hallway.po#70
+EN: "That spooked me..."
+events_Prologue_Hallway.po#71
+EN: "This isn't good for my heart..."
+events_Prologue_Hallway.po#72
+EN: "There's a handprint on the window."
+events_Prologue_Hallway.po#73
+EN: "Was this always here?"
+events_Prologue_Hallway.po#74
+EN: "It's locked."
+events_Prologue_Hallway.po#75
+EN: "It won't open anymore."
+events_Prologue_Hallway.po#76
+EN: "This is the Theater Club's room. It's locked."
+events_Prologue_Hallway.po#77 [events.Prologue_Hallway.move_club_theater.dlg.kat]
+EN: "I don't think I need anything from here."
+events_Prologue_Hallway.po#78
+EN: "I may be able to find some curtains in there."
+events_Prologue_Hallway.po#79
+EN: "I wonder if any of the girls is a member of this club?"
+events_Prologue_Hallway.po#80
+EN: "I'm not on great terms with them though..."
+events_Prologue_Hallway.po#81
+EN: "I wonder if any of the girls is a member of this club."
+events_Prologue_Hallway.po#82
+EN: "But I have the key now."
+events_Prologue_Hallway.po#83
+EN: "How am I going to open it now...?"
+events_Prologue_Hallway.po#84
+EN: "Maybe I should deliver that notebook."
+
+## FILE events_Prologue_Hallway_2.po (6 entries)
+events_Prologue_Hallway_2.po#0
+EN: "Wait a moment."
+events_Prologue_Hallway_2.po#1
+EN: "This doesn't look right. We should've come across stairs a while back."
+events_Prologue_Hallway_2.po#2
+EN: "That's true."
+events_Prologue_Hallway_2.po#3
+EN: "Maybe we took a wrong turn somewhere...?"
+events_Prologue_Hallway_2.po#4
+EN: "Let's just keep going."
+events_Prologue_Hallway_2.po#5
+EN: "I want to see what's on the other side of this hallway."
+
+## FILE events_Prologue_Nightmare_1.po (13 entries)
+events_Prologue_Nightmare_1.po#0
+EN: "Interestingly, there's no keyhole on this side."
+events_Prologue_Nightmare_1.po#1
+EN: "A paper slip with some rules and regulations."
+events_Prologue_Nightmare_1.po#2
+EN: "\"No running in the hallways.\nNo screaming during recess.\nNo escaping, ever.\""
+events_Prologue_Nightmare_1.po#3
+EN: "\"Classroom 4-A\""
+events_Prologue_Nightmare_1.po#4
+EN: "\"Classroom 56-W\""
+events_Prologue_Nightmare_1.po#5
+EN: "It's too dark to see anything on the other side."
+events_Prologue_Nightmare_1.po#6
+EN: "Huh? What's this?"
+events_Prologue_Nightmare_1.po#7
+EN: "Am I back at the school already?"
+events_Prologue_Nightmare_1.po#8
+EN: "Let's have some fun, shall we? Entertain me for a while, and in return you get..."
+events_Prologue_Nightmare_1.po#9
+EN: "Nothing."
+events_Prologue_Nightmare_1.po#10
+EN: "Huh?"
+events_Prologue_Nightmare_1.po#11
+EN: "Who's talking...?"
+events_Prologue_Nightmare_1.po#12
+EN: "The door won't open. It seems to be locked."
+
+## FILE events_Prologue_Nightmare_2.po (8 entries)
+events_Prologue_Nightmare_2.po#0
+EN: "...Damn it."
+events_Prologue_Nightmare_2.po#1
+EN: "There's nothing there."
+events_Prologue_Nightmare_2.po#2
+EN: "It's too dark to see anything on the other side."
+events_Prologue_Nightmare_2.po#3
+EN: "Do you even know where you are? You chose a one-way trip to hell, kid."
+events_Prologue_Nightmare_2.po#4
+EN: "Where are you...?"
+events_Prologue_Nightmare_2.po#5
+EN: "Well, If you're not gonna help, then be quiet."
+events_Prologue_Nightmare_2.po#6
+EN: "I'll leave once I find what I came for."
+events_Prologue_Nightmare_2.po#7
+EN: "The door is stuck. It won't open."
+
+## FILE events_Prologue_Nightmare_3.po (16 entries)
+events_Prologue_Nightmare_3.po#0
+EN: "Unsealed golden letters scattered across the floor."
+events_Prologue_Nightmare_3.po#1
+EN: "They seem to be rituals with various titles."
+events_Prologue_Nightmare_3.po#2
+EN: "\"The Mirror Ritual\""
+events_Prologue_Nightmare_3.po#3
+EN: "\"The Ritual of the Well\""
+events_Prologue_Nightmare_3.po#4
+EN: "\"The Bus Ritual\""
+events_Prologue_Nightmare_3.po#5
+EN: "\"The Three-Room Ritual\""
+events_Prologue_Nightmare_3.po#6
+EN: "This is the one I did..."
+events_Prologue_Nightmare_3.po#7
+EN: "These all come in golden letters... do they all work?"
+events_Prologue_Nightmare_3.po#8
+EN: "I should look into this when I get home."
+events_Prologue_Nightmare_3.po#9
+EN: "It's too dark to see anything on the other side."
+events_Prologue_Nightmare_3.po#10
+EN: "You think you can leave?"
+events_Prologue_Nightmare_3.po#11
+EN: "Now that you can prove that these rituals work, you have no way of going back to tell anyone."
+events_Prologue_Nightmare_3.po#12
+EN: "The knowledge will die with you."
+events_Prologue_Nightmare_3.po#13
+EN: "That's... that's a lie, right?"
+events_Prologue_Nightmare_3.po#14
+EN: "You're just trying to scare me."
+events_Prologue_Nightmare_3.po#15
+EN: "The door is stuck. It won't open."
+
+## FILE events_Prologue_Nightmare_4.po (8 entries)
+events_Prologue_Nightmare_4.po#0
+EN: "\"Are you lost?\""
+events_Prologue_Nightmare_4.po#1
+EN: "\"You should give up, you will never leave this place.\""
+events_Prologue_Nightmare_4.po#2
+EN: "The figures stare at you from the other side of the windows."
+events_Prologue_Nightmare_4.po#3
+EN: "Your mother will be devastated to learn that she's now completely alone."
+events_Prologue_Nightmare_4.po#4
+EN: "No husband, no daughter. Everybody left her. How pitiful."
+events_Prologue_Nightmare_4.po#5
+EN: "How dare you... say something like that..."
+events_Prologue_Nightmare_4.po#6
+EN: "You know nothing about me."
+events_Prologue_Nightmare_4.po#7
+EN: "The door is stuck. It won't open."
+
+## FILE events_Prologue_Nightmare_5.po (15 entries)
+events_Prologue_Nightmare_5.po#0
+EN: "\"You couldn't tell your father goodbye back then, and now you won't get to tell your mother goodbye either.\""
+events_Prologue_Nightmare_5.po#1 [events.Prologue_Nightmare_5.misc_paper1.dlg.kat]
+EN: "..."
+events_Prologue_Nightmare_5.po#2
+EN: "\"What if I told you that someone you know is in here with you?\""
+events_Prologue_Nightmare_5.po#3
+EN: "\"Would that make you hopeful? Relieved?\""
+events_Prologue_Nightmare_5.po#4
+EN: "\"I know you're thinking you can escape with them...\""
+events_Prologue_Nightmare_5.po#5
+EN: "\"...but these rituals have no way back. They were never designed that way.\""
+events_Prologue_Nightmare_5.po#6
+EN: "\"After all,\""
+events_Prologue_Nightmare_5.po#7
+EN: "\"Why would you give your prey an escape?\""
+events_Prologue_Nightmare_5.po#8 [events.Prologue_Nightmare_5.misc_paper4.dlg.kat]
+EN: "..."
+events_Prologue_Nightmare_5.po#9
+EN: "The figures are bunched up against the glass."
+events_Prologue_Nightmare_5.po#10
+EN: "The glass seems to be giving out."
+events_Prologue_Nightmare_5.po#11
+EN: "Kat, I know more about you than you think."
+events_Prologue_Nightmare_5.po#12
+EN: "Let me show you something."
+events_Prologue_Nightmare_5.po#13
+EN: "Huh...? This is..."
+events_Prologue_Nightmare_5.po#14
+EN: "The door is stuck. It won't open."
+
+## FILE events_Prologue_Nightmare_6.po (1 entries)
+events_Prologue_Nightmare_6.po#0
+EN: "A poor drawing of a door. It's just a wall."
+
+## FILE events_Prologue_Nightmare_7.po (1 entries)
+events_Prologue_Nightmare_7.po#0
+EN: "There's nothing here other than a solid wall."
+
+## FILE events_Prologue_Nightmare_8.po (23 entries)
+events_Prologue_Nightmare_8.po#0
+EN: "In the meantime,"
+events_Prologue_Nightmare_8.po#1
+EN: "I'll just watch you rot away."
+events_Prologue_Nightmare_8.po#2
+EN: "SHUT UP! THAT'S ENOUGH!"
+events_Prologue_Nightmare_8.po#3
+EN: "Whoever you are, GET OUT OF MY HEAD!"
+events_Prologue_Nightmare_8.po#4 [events.Prologue_Nightmare_8.event_break.dlg.kat]
+EN: "..."
+events_Prologue_Nightmare_8.po#5
+EN: "My life... is my business... my decisions, are mine alone."
+events_Prologue_Nightmare_8.po#6 [events.Prologue_Nightmare_8.event_break.choice]
+EN: "..."
+events_Prologue_Nightmare_8.po#7
+EN: "Please, let me out"
+events_Prologue_Nightmare_8.po#8
+EN: "Be strong"
+events_Prologue_Nightmare_8.po#9
+EN: "Let me out of this place. I know there's a way out, there has to be."
+events_Prologue_Nightmare_8.po#10
+EN: "Please..."
+events_Prologue_Nightmare_8.po#11
+EN: "...I want to go home..."
+events_Prologue_Nightmare_8.po#12
+EN: "That's more like it."
+events_Prologue_Nightmare_8.po#13
+EN: "I... am not going to give you the reaction you want."
+events_Prologue_Nightmare_8.po#14
+EN: "...I'm better than that."
+events_Prologue_Nightmare_8.po#15
+EN: "You think you can come here and torture me?"
+events_Prologue_Nightmare_8.po#16
+EN: "If entertainment is what you want, then I'll just bore you to death."
+events_Prologue_Nightmare_8.po#17
+EN: "I hope you have a good book nearby."
+events_Prologue_Nightmare_8.po#18 [events.Prologue_Nightmare_8.event_break.dlg.narrator]
+EN: "..."
+events_Prologue_Nightmare_8.po#19
+EN: "Have it your way."
+events_Prologue_Nightmare_8.po#20
+EN: "Do you like it? I think it's just what you need."
+events_Prologue_Nightmare_8.po#21
+EN: "Maybe now you will reflect on the stupidity of your actions."
+events_Prologue_Nightmare_8.po#22
+EN: "\"How would you like to stay trapped in here until you die?\""
+
+## FILE events_Prologue_Nightmare_Office.po (34 entries)
+events_Prologue_Nightmare_Office.po#0
+EN: "There's no keyhole on the door."
+events_Prologue_Nightmare_Office.po#1
+EN: "The bookshelf towers over your small figure."
+events_Prologue_Nightmare_Office.po#2
+EN: "The bookshelf has always felt too large for comfort."
+events_Prologue_Nightmare_Office.po#3
+EN: "The bookshelf is filled with hard to read books."
+events_Prologue_Nightmare_Office.po#4
+EN: "The bookshelf has books with titles you can't even pronounce."
+events_Prologue_Nightmare_Office.po#5
+EN: "A pile of science books."
+events_Prologue_Nightmare_Office.po#6
+EN: "A pile of science books. Many pages are bookmarked."
+events_Prologue_Nightmare_Office.po#7
+EN: "Books on out-of-body experiences."
+events_Prologue_Nightmare_Office.po#8
+EN: "A pile of books. The top one is called \"Depictions of psychological trauma in research patients.\""
+events_Prologue_Nightmare_Office.po#9
+EN: "A pile of anatomy textbooks."
+events_Prologue_Nightmare_Office.po#10
+EN: "What the hell."
+events_Prologue_Nightmare_Office.po#11
+EN: "Was that...?"
+events_Prologue_Nightmare_Office.po#12
+EN: "Was that...!?"
+events_Prologue_Nightmare_Office.po#13
+EN: "No. It wasn't."
+events_Prologue_Nightmare_Office.po#14
+EN: "It's just an empty couch."
+events_Prologue_Nightmare_Office.po#15
+EN: "A familiar desk."
+events_Prologue_Nightmare_Office.po#16
+EN: "______val of souls from_____avel below the_____ot follow instructions____velope______."
+events_Prologue_Nightmare_Office.po#17
+EN: "It's too hazy to read."
+events_Prologue_Nightmare_Office.po#18
+EN: "A story book and a photo of someone."
+events_Prologue_Nightmare_Office.po#19
+EN: "Some books on physiological changes in humans in specific environments."
+events_Prologue_Nightmare_Office.po#20
+EN: "There's also a notebook filled with rough scribbles and notes."
+events_Prologue_Nightmare_Office.po#21
+EN: "A painting of a vague memory."
+events_Prologue_Nightmare_Office.po#22 [events.Prologue_Nightmare_Office.misc_painting_2.dlg.kat]
+EN: "..."
+events_Prologue_Nightmare_Office.po#23
+EN: "A trashcan filled with blank pieces of paper."
+events_Prologue_Nightmare_Office.po#24
+EN: "...!"
+events_Prologue_Nightmare_Office.po#25
+EN: "Just what is this place..."
+events_Prologue_Nightmare_Office.po#26
+EN: "Not interested, huh?"
+events_Prologue_Nightmare_Office.po#27
+EN: "So? What do you think? I can see everything that's in your head."
+events_Prologue_Nightmare_Office.po#28 [events.Prologue_Nightmare_Office.move_next.dlg.kat]
+EN: "..."
+events_Prologue_Nightmare_Office.po#29
+EN: "You really should make an effort to be more lively."
+events_Prologue_Nightmare_Office.po#30
+EN: "You only have until I decide I'm done playing around with you, you know?"
+events_Prologue_Nightmare_Office.po#31
+EN: "And then..."
+events_Prologue_Nightmare_Office.po#32
+EN: "...snap."
+events_Prologue_Nightmare_Office.po#33
+EN: "The door you came through won't open anymore."
