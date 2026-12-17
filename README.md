@@ -18,3 +18,6 @@ Private backup of the Paper Lily Android port project (Project 3), by GALAT143 (
 
 ## Not included
 Game data/packs, images/audio/video/fonts, extracted assets, keystore or passwords. Those stay in local workspace / Google Drive only. See `INVENTORY.md`.
+
+## Disclaimer
+This is an **unofficial fan port** of *Paper Lily - Chapter 1*. All rights to the original game, story, characters, artwork, and audio belong to **Leef 6010**. This project is non-commercial and is not endorsed by the original creator.2
