@@ -1,6 +1,6 @@
-# Paper Lily — Chapter 1 Android (Indonesian)
+# Paper Lily — Chapter 1 Unofficial Android Port
 
-Private backup of the Paper Lily Android port + Bahasa Indonesia localization project (Project 3), by GALAT143 (Kiki / Aruuvu). Research and personal use only.
+Private backup of the Paper Lily Android port project (Project 3), by GALAT143 (Kiki / Aruuvu). Research and personal use only. Do not commercialize this project, all rights reserved © Leef 6010.
 
 - Game: Paper Lily — Chapter 1 by Leef 6010, v1.1.6 (Godot 3.5.3 Mono / Lacie Engine)
 - 11 supported languages
