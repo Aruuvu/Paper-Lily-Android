@@ -1,9 +1,43 @@
-Disclaimer & Attribution:
-This repository is an unofficial community project related to "Paper Lily - Chapter 1".
+MIT License
+
+Copyright (c) 2026 Aruuvu & GALAT143
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the original code, scripts, and porting tools included in this repository
+(the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom
+the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+DISCLAIMER & THIRD-PARTY RIGHTS
+-------------------------------------------------------------------------------
+
+This repository is an unofficial, non-commercial fan port and is not affiliated
+with, endorsed, or sponsored by Leef 6010.
+
+The MIT License above applies ONLY to the original porting code, wrappers,
+build scripts, and documentation created for this repository. It does NOT apply
+to "Paper Lily - Chapter 1" itself or any of its original assets, including
+but not limited to artwork, sprites, audio, music, dialogue, story, and
+trademarks. All rights to the original game remain the sole property of
+Leef 6010 and their respective owners.
+
+No copyrighted game assets are intended to be redistributed here. Users must
+obtain the original game files from official distribution platforms (such as
+Steam or itch.io).
+
 All original game assets, characters, story, music, and trademarks belong to their
 respective owners, including the game's creator, Leef 6010. This repository does
 not claim ownership over the original game or its proprietary assets.
-
-The original contributions created specifically for this repository are provided under the
-MIT License / All Rights Reserved by Aruuvu & GALAT143, unless
-stated otherwise.
